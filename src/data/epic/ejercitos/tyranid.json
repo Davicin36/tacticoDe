@@ -11,7 +11,7 @@
    "tipo": "individuos",
    "nota": "Up to one of each type of individual may be taken per army.",
    "notaEs": "Se puede tomar como máximo uno de cada tipo de individuo por ejército.",
-   "nombreEs": "Cosechadores necrones"
+   "nombreEs": "Individuos del Enjambre Tiránido"
   },
   {
    "id": "synapse-swarm-formations",
@@ -51,7 +51,7 @@
    "costeTexto": "+50 points",
    "max": 1,
    "nombreEs": "Nido de Progenie",
-   "unidadesEs": "Al inicio de la partida, designa un objetivo en tu mitad de la mesa como Brood Nest antes de desplegar naves y guarniciones. El Brood Nest sirve como medio para que las formaciones entren en juego (ver Xeno-Biology) y como objetivo a efectos de reglas. No puede ser destruido. Solo las formaciones compuestas por completo de infantería, vehículos ligeros, Carnifex, Hive Tyrant y unidades con la habilidad Tunneler pueden usar el Brood Nest para entrar en juego."
+   "unidadesEs": "Al inicio de la partida, designa un objetivo en tu mitad de la mesa como Nido de Progenie antes de desplegar naves y guarniciones. El Nido de Progenie sirve como medio para que las formaciones entren en juego (ver Xenobiología) y como objetivo a efectos de reglas. No puede ser destruido. Solo las formaciones compuestas por completo de infantería, vehículos ligeros, Carnifex, Tirano de Enjambre y unidades con la habilidad Tunelador pueden usar el Nido de Progenie para entrar en juego."
   },
   {
    "id": "tyranid-individuals-symbiote",
@@ -62,7 +62,7 @@
    "costeTexto": "+50 points",
    "max": 1,
    "nombreEs": "Simbionte",
-   "unidadesEs": "Añade como máximo un personaje Symbiote por ejército a un Hive Tyrant o Dominatrix."
+   "unidadesEs": "Añade como máximo un personaje Symbiote por ejército a un Tirano de Enjambre o Dominatrix."
   },
   {
    "id": "synapse-swarm-formations-tyranid-swarm",
