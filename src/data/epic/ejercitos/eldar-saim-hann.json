@@ -10,8 +10,8 @@
    "nombre": "Saim-Hann Craftworld Individuals",
    "tipo": "individuos",
    "nota": "Up to one of each type of individual may be taken per army.",
-   "notaEs": "Se puede tomar como máximo uno de cada tipo de individuo por ejército.",
-   "nombreEs": "Individuos del Mundo Astronave de Saim-Hann"
+   "notaEs": "Se puede tomar como máximo uno de cada tipo de personaje por ejército.",
+   "nombreEs": "Personajes del Mundo Astronave de Saim-Hann"
   },
   {
    "id": "saim-hann-craftworld-warhosts",
@@ -369,7 +369,7 @@
    "titulo": "Lista de ejército del Mundo Astronave Eldar de Saim-Hann",
    "parrafos": [
     "Fuerzas: Esta lista usa los perfiles de atributos de 5.28.",
-    "Uso de la lista de ejército: Las formaciones del Mundo Astronave de Saim-Hann son de tres tipos; los dos primeros son las formaciones de hueste de guerra y de troupe. Cada hueste de guerra que incluyas en el ejército te permite desplegar dos formaciones de troupe cualesquiera. Aunque solo puedes llevar una formación de troupe si antes llevas una hueste de guerra, se tratan como formaciones independientes durante la batalla y no tienen que moverse juntas. El tercer tipo son las formaciones de Naves Espaciales, Aeronaves y Titanes del Mundo Astronave de Saim-Hann. Puede gastarse en ellas un máximo de un tercio de los puntos disponibles para el ejército. Por último, los Individuos del Mundo Astronave de SaimHann incluyen personajes especiales, formaciones y opciones de objetivo. Cada individuo solo puede adquirirse una vez por",
+    "Uso de la lista de ejército: Las formaciones del Mundo Astronave de Saim-Hann son de tres tipos; los dos primeros son las formaciones de hueste de guerra y de troupe. Cada hueste de guerra que incluyas en el ejército te permite desplegar dos formaciones de troupe cualesquiera. Aunque solo puedes llevar una formación de troupe si antes llevas una hueste de guerra, se tratan como formaciones independientes durante la batalla y no tienen que moverse juntas. El tercer tipo son las formaciones de Naves Espaciales, Aeronaves y Titanes del Mundo Astronave de Saim-Hann. Puede gastarse en ellas un máximo de un tercio de los puntos disponibles para el ejército. Por último, los Personajes del Mundo Astronave de SaimHann incluyen personajes especiales, formaciones y opciones de objetivo. Cada personaje solo puede adquirirse una vez por",
     "ejército. La lista incluye la misma información que la de BielTan (véase 6.6).",
     "Reglas especiales: La regla Tácticas de ataque y retirada se aplica a todas las formaciones eldars (véase 5.6.2). Además, ciertas unidades y armas tienen capacidades especiales descritas en Videncia (véase 5.6.1) y Tecnología Eldar (véase 5.6.3).",
     "Factor de estrategia: 4.",

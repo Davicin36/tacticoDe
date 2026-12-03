@@ -10,8 +10,8 @@
    "nombre": "Tyranid Individuals",
    "tipo": "individuos",
    "nota": "Up to one of each type of individual may be taken per army.",
-   "notaEs": "Se puede tomar como máximo uno de cada tipo de individuo por ejército.",
-   "nombreEs": "Individuos del Enjambre Tiránido"
+   "notaEs": "Se puede tomar como máximo uno de cada tipo de personaje por ejército.",
+   "nombreEs": "Personajes del Enjambre Tiránido"
   },
   {
    "id": "synapse-swarm-formations",
@@ -384,7 +384,7 @@
    "parrafos": [
     "Fuerzas: Esta lista usa los perfiles de atributos de 5.21.",
     "Uso de la lista de ejército: Las formaciones tiránidas de la",
-    "Flota Enjambre Onachus son de tres tipos: enjambres sinápticos, enjambres independientes e Máquinas de Guerra. Cada enjambre sináptico que incluyas en el ejército te permite desplegar un enjambre independiente. No puede gastarse en Máquinas de Guerra más de un tercio de los puntos disponibles. Por último, los Individuos Tiránidos incluyen personajes especiales y opciones de objetivo. Cada individuo solo puede adquirirse una vez por ejército. Las reglas de uso de cada individuo figuran más abajo, en «Notas de la lista». La lista incluye la siguiente información:",
+    "Flota Enjambre Onachus son de tres tipos: enjambres sinápticos, enjambres independientes e Máquinas de Guerra. Cada enjambre sináptico que incluyas en el ejército te permite desplegar un enjambre independiente. No puede gastarse en Máquinas de Guerra más de un tercio de los puntos disponibles. Por último, los Personajes Tiránidos incluyen personajes especiales y opciones de objetivo. Cada personaje solo puede adquirirse una vez por ejército. Las reglas de uso de cada personaje figuran más abajo, en «Notas de la lista». La lista incluye la siguiente información:",
     "• Tipo: El nombre de la formación.",
     "• Unidades principales: Las unidades que componen la formación. Pueden duplicarse o triplicarse. Una formación con el número normal de unidades principales se denomina formación pequeña (S); con el doble, mediana (M); y con el triple, grande (L).",
     "• Coste: Los costes de una formación figuran bajo S, M y L (pequeña, mediana o grande, respectivamente).",
