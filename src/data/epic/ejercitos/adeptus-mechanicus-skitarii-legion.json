@@ -197,7 +197,7 @@
    "extras": [
     {
      "texto": "Linked Neural Network: give all infantry units in the formation Self-Reliant",
-     "textoEs": "Red Neural Enlazada: da Autosuficiente a todas las unidades de infantería de la formación",
+     "textoEs": "Red Neural Enlazada: da Autónomo a todas las unidades de infantería de la formación",
      "coste": 25
     }
    ],
@@ -392,7 +392,7 @@
    "coste": 25,
    "costeTexto": "+25 points",
    "nombreEs": "Red Neural Enlazada",
-   "textoEs": "Da Autosuficiente a todas las unidades de infantería de la formación"
+   "textoEs": "Da Autónomo a todas las unidades de infantería de la formación"
   },
   {
    "id": "magos",
@@ -432,7 +432,7 @@
    "texto": "",
    "coste": 0,
    "costeTexto": "Free",
-   "nombreEs": "Plataforma de Aterrizaje en el Caparazón",
+   "nombreEs": "Plataforma de Aterrizaje de Caparazón",
    "arma": true
   },
   {
@@ -478,7 +478,7 @@
    "costeTexto": "+50 points each",
    "porUnidad": true,
    "max": 10,
-   "nombreEs": "Bláster Láser",
+   "nombreEs": "Bláster láser",
    "arma": true
   },
   {
@@ -488,7 +488,7 @@
    "texto": "",
    "coste": 0,
    "costeTexto": "Free",
-   "nombreEs": "Quemador Láser",
+   "nombreEs": "Quemador láser",
    "arma": true
   },
   {
@@ -500,7 +500,7 @@
    "costeTexto": "+50 points each",
    "porUnidad": true,
    "max": 10,
-   "nombreEs": "Cañón Melta",
+   "nombreEs": "Cañón de fusión",
    "arma": true
   },
   {
@@ -512,7 +512,7 @@
    "costeTexto": "+25 points each",
    "porUnidad": true,
    "max": 10,
-   "nombreEs": "Cañón de Plasma",
+   "nombreEs": "Cañón de plasma",
    "arma": true
   },
   {
@@ -524,7 +524,7 @@
    "costeTexto": "+75 points each",
    "porUnidad": true,
    "max": 10,
-   "nombreEs": "Destructor de Plasma (solo montura de caparazón)",
+   "nombreEs": "Destructor de plasma (solo montura de caparazón)",
    "arma": true,
    "montura": "caparazon"
   },
@@ -537,7 +537,7 @@
    "costeTexto": "+75 points each",
    "porUnidad": true,
    "max": 10,
-   "nombreEs": "Cañón Sísmico",
+   "nombreEs": "Cañón sísmico",
    "arma": true
   },
   {
@@ -582,7 +582,7 @@
    "texto": "",
    "coste": 0,
    "costeTexto": "Free",
-   "nombreEs": "Cañón Bláster de Plasma",
+   "nombreEs": "Cañón bláster de plasma",
    "arma": true
   },
   {
@@ -594,7 +594,7 @@
    "costeTexto": "+25 points each",
    "porUnidad": true,
    "max": 10,
-   "nombreEs": "Destructor Turboláser",
+   "nombreEs": "Destructor turboláser",
    "arma": true
   },
   {
