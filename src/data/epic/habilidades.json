@@ -246,13 +246,13 @@
  },
  {
   "id": "2.1.24",
-  "titulo": "Autosuficiente (Self-Reliant)",
+  "titulo": "Autónomo (Self-Reliant)",
   "claves": [
-   "Autosuficiente"
+   "Autónomo"
   ],
   "parrafos": [
-   "Algunas unidades o personajes se indican como autosuficientes. Una formación que incluya una o más unidades autosuficientes puede quitar un Marcador de Explosión adicional siempre que se reagrupe o se reorganice con éxito. Tener varias unidades autosuficientes en una formación no le permite quitar varios Marcadores de Explosión: simplemente comprueba si hay una o más unidades autosuficientes y, si las hay, quita un Marcador de Explosión.",
-   "Algunas unidades autosuficientes pueden tener un número entre paréntesis (p. ej., Autosuficiente (x)). En ese caso, quita un número de Marcadores de Explosión igual a «x» (p. ej., una formación de unidades con Autosuficiente (2) quitaría dos Marcadores de Explosión en lugar de uno). Si una unidad tiene varias capacidades de Autosuficiente, usa la de mayor número e ignora el resto. Del mismo modo, si una formación contiene unidades con distintas capacidades de Autosuficiente, usa la de mayor número e ignora el resto."
+   "Algunas unidades o personajes se indican como autónomas. Una formación que incluya una o más unidades autónomas puede quitar un Marcador de Explosión adicional siempre que se reagrupe o se reorganice con éxito. Tener varias unidades autónomas en una formación no le permite quitar varios Marcadores de Explosión: simplemente comprueba si hay una o más unidades autónomas y, si las hay, quita un Marcador de Explosión.",
+   "Algunas unidades autónomas pueden tener un número entre paréntesis (p. ej., Autónomo (x)). En ese caso, quita un número de Marcadores de Explosión igual a «x» (p. ej., una formación de unidades con Autónomo (2) quitaría dos Marcadores de Explosión en lugar de uno). Si una unidad tiene varias capacidades de Autónomo, usa la de mayor número e ignora el resto. Del mismo modo, si una formación contiene unidades con distintas capacidades de Autónomo, usa la de mayor número e ignora el resto."
   ]
  },
  {
