@@ -228,8 +228,8 @@
     "Hero",
     "Skyclaws"
    ],
-   "nombreEs": "Garras Celestes",
-   "unidadesEs": "Seis Garras Celestes"
+   "nombreEs": "Garras Sangrientas de Asalto",
+   "unidadesEs": "Seis Garras Sangrientas de Asalto"
   },
   {
    "id": "hunting-packs-swiftclaws",
@@ -424,8 +424,8 @@
    "texto": "Add two Skyclaws",
    "coste": 75,
    "costeTexto": "+75 points",
-   "nombreEs": "Garras Celestes",
-   "textoEs": "Añade dos Garras Celestes"
+   "nombreEs": "Garras Sangrientas de Asalto",
+   "textoEs": "Añade dos Garras Sangrientas de Asalto"
   },
   {
    "id": "snipers",
@@ -530,7 +530,7 @@
  "compras": [],
  "fraccionAliados": 0.3333333333333333,
  "nombreEs": "Marines Espaciales – Lobos Espaciales",
- "iniciativaEs": "Las formaciones de Garras Sangrientas, Lobos de Fenris, Garras Celestes, Garras Veloces y aeronaves de la Armada Imperial tienen un valor de iniciativa de 2+ (véase Sin sangrar). Todas las demás formaciones tienen un valor de iniciativa de 1+.",
+ "iniciativaEs": "Las formaciones de Garras Sangrientas, Lobos de Fenris, Garras Sangrientas de Asalto, Garras Veloces y aeronaves de la Armada Imperial tienen un valor de iniciativa de 2+ (véase Sin sangrar). Todas las demás formaciones tienen un valor de iniciativa de 1+.",
  "reglas": [
   {
    "id": "6.26",
@@ -555,7 +555,7 @@
    "titulo": "Transporte de los Lobos Espaciales",
    "parrafos": [
     "Los Lobos Espaciales son un ejército muy móvil. Por ello, el coste en puntos de una formación suele incluir suficientes Rhinos para transportarla a ella y a las mejoras adquiridas. Determina el número de Rhinos necesarios una vez adquiridas todas las mejoras. El número de Rhinos será siempre el mínimo necesario: ¡no puedes llevar de más para cubrir pérdidas! Ten en cuenta que muchas formaciones no reciben Rhinos, normalmente porque no caben en ellos. Los destacamentos que incluyen Rhinos aparecen con la indicación «más transporte» en la sección de unidades. Ten en cuenta también que no estás obligado a llevar los Rhinos. Si prefieres desplegar la formación a pie, por ejemplo para que actúe como patrulla o para transportarla en una Cañonera Thunderhawk, puedes hacerlo.",
-    "Además, puedes sustituir los Rhinos de un destacamento por Cápsulas de Desembarco de los Lobos Espaciales. En ese caso, el destacamento entrará en juego en una Cápsula de Desembarco usando las reglas de Caída orbital (véase 4.4). Necesitarás también al menos un Crucero de Asalto o una Barcaza de Batalla de Marines Espaciales desde el que lanzarlas. Antes de cada partida, una vez conocido el ejército contrario pero antes de colocar los objetivos, el jugador de los Lobos Espaciales puede elegir qué formaciones con «más transporte» se despliegan en Rhinos, en Cápsulas de Desembarco o a pie. Si la formación tiene alguna unidad que no pueda desplegarse en Cápsulas de Desembarco, no puede elegirse esa opción. Si la",
+    "Además, puedes sustituir los Rhinos de un destacamento por Cápsulas de Desembarco de los Lobos Espaciales. En ese caso, el destacamento entrará en juego en una Cápsula de Desembarco usando las reglas de Descenso orbital (véase 4.4). Necesitarás también al menos un Crucero de Asalto o una Barcaza de Batalla de Marines Espaciales desde el que lanzarlas. Antes de cada partida, una vez conocido el ejército contrario pero antes de colocar los objetivos, el jugador de los Lobos Espaciales puede elegir qué formaciones con «más transporte» se despliegan en Rhinos, en Cápsulas de Desembarco o a pie. Si la formación tiene alguna unidad que no pueda desplegarse en Cápsulas de Desembarco, no puede elegirse esa opción. Si la",
     "formación tiene alguna unidad que no pueda transportarse en Rhinos, no la cuentes al determinar el número de Rhinos necesarios."
    ]
   },
@@ -765,7 +765,7 @@
     }
    ],
    "notas": "Retrorreactores.",
-   "nombreEs": "Garras Celestes"
+   "nombreEs": "Garras Sangrientas de Asalto"
   },
   {
    "nombre": "Swiftclaw Bikes",
@@ -842,7 +842,8 @@
      "potencia": "Armas ligeras, MA"
     }
    ],
-   "notas": "Explorador, Gravitatorio."
+   "notas": "Explorador, Gravitatorio.",
+   "nombreEs": "Land Speeder"
   },
   {
    "nombre": "Land Speeder Tornado",
@@ -863,7 +864,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Explorador, Gravitatorio."
+   "notas": "Explorador, Gravitatorio.",
+   "nombreEs": "Land Speeder Tornado"
   },
   {
    "nombre": "Land Speeder Typhoon",
@@ -884,7 +886,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Explorador, Gravitatorio."
+   "notas": "Explorador, Gravitatorio.",
+   "nombreEs": "Land Speeder Typhoon"
   },
   {
    "nombre": "Multi-melta Attack Bike",
@@ -937,7 +940,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Bípode. Armado con un Lanzamisiles y un Cañón láser doble, o con un Cañón de asalto y un Puño de combate."
+   "notas": "Bípode. Armado con un Lanzamisiles y un Cañón láser doble, o con un Cañón de asalto y un Puño de combate.",
+   "nombreEs": "Dreadnought"
   },
   {
    "nombre": "Hunter",
@@ -953,7 +957,8 @@
      "potencia": "AT4+/AA4+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hunter"
   },
   {
    "nombre": "Land Raider",
@@ -974,7 +979,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Blindaje Reforzado, Blindaje adicional posterior, Transporte. Puede transportar una unidad de Exterminadores o dos unidades de infantería sin Retrorreactores ni Montado."
+   "notas": "Blindaje Reforzado, Blindaje adicional posterior, Transporte. Puede transportar una unidad de Exterminadores o dos unidades de infantería sin Retrorreactores ni Montado.",
+   "nombreEs": "Land Raider"
   },
   {
    "nombre": "Land Raider Crusader",
@@ -995,7 +1001,8 @@
      "potencia": "AP4+/AT4+"
     }
    ],
-   "notas": "Blindaje Reforzado, Blindaje adicional posterior, Transporte. Puede transportar tres unidades de infantería sin Retrorreactores ni Montado; los Exterminadores cuentan como una unidad y media cada uno, redondeando hacia arriba. Cuenta como un Land Raider a efectos de transporte."
+   "notas": "Blindaje Reforzado, Blindaje adicional posterior, Transporte. Puede transportar tres unidades de infantería sin Retrorreactores ni Montado; los Exterminadores cuentan como una unidad y media cada uno, redondeando hacia arriba. Cuenta como un Land Raider a efectos de transporte.",
+   "nombreEs": "Land Raider Crusader"
   },
   {
    "nombre": "Predator Annihilator",
@@ -1016,7 +1023,8 @@
      "potencia": "AT5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Predator Annihilator"
   },
   {
    "nombre": "Predator Destructor",
@@ -1037,7 +1045,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Predator Destructor"
   },
   {
    "nombre": "Razorback",
@@ -1058,7 +1067,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Transporte. Puede transportar una unidad de infantería (excepto Exterminadores) sin Retrorreactores ni Montado. Armado con un Cañón láser doble o un Bólter pesado doble. Los Razorbacks armados con un Bólter pesado doble aumentan su tiroteo a 4+."
+   "notas": "Transporte. Puede transportar una unidad de infantería (excepto Exterminadores) sin Retrorreactores ni Montado. Armado con un Cañón láser doble o un Bólter pesado doble. Los Razorbacks armados con un Bólter pesado doble aumentan su tiroteo a 4+.",
+   "nombreEs": "Razorback"
   },
   {
    "nombre": "Rhino",
@@ -1074,7 +1084,8 @@
      "potencia": "Armas ligeras"
     }
    ],
-   "notas": "Transporte. Puede transportar dos unidades de infantería (excepto Exterminadores) sin Retrorreactores ni Montado."
+   "notas": "Transporte. Puede transportar dos unidades de infantería (excepto Exterminadores) sin Retrorreactores ni Montado.",
+   "nombreEs": "Rhino"
   },
   {
    "nombre": "Venerable Dreadnought",
@@ -1122,7 +1133,8 @@
      "potencia": "AP3+/AT4+, IC"
     }
    ],
-   "notas": "Bípode."
+   "notas": "Bípode.",
+   "nombreEs": "Vindicator"
   },
   {
    "nombre": "Whirlwind",
@@ -1138,7 +1150,8 @@
      "potencia": "1PA, Ind"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Whirlwind"
   },
   {
    "nombre": "Landing Craft",
@@ -1160,7 +1173,7 @@
      "potencia": "AP4+/AA5+"
     }
    ],
-   "notas": "Factor de Daños 4, Coraje, Caída orbital, Blindaje Reforzado, Transporte. Puede transportar doce unidades de infantería, Motos de Ataque o Dreadnoughts (los Exterminadores y los Dreadnoughts cuentan como dos unidades cada uno); más seis unidades cualesquiera de vehículo blindado (excepto Dreadnoughts); los Land Raiders cuentan como una unidad y media cada uno, redondeando hacia arriba. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas. Todas las unidades a 5 cm o menos sufren un impacto."
+   "notas": "Factor de Daños 4, Coraje, Descenso orbital, Blindaje Reforzado, Transporte. Puede transportar doce unidades de infantería, Motos de Ataque o Dreadnoughts (los Exterminadores y los Dreadnoughts cuentan como dos unidades cada uno); más seis unidades cualesquiera de vehículo blindado (excepto Dreadnoughts); los Land Raiders cuentan como una unidad y media cada uno, redondeando hacia arriba. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas. Todas las unidades a 5 cm o menos sufren un impacto."
   },
   {
    "nombre": "Marauder Bomber",
@@ -1231,7 +1244,7 @@
      "potencia": "8PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa."
+   "notas": "Lento y Pesado."
   },
   {
    "nombre": "Lunar Class Cruiser",
@@ -1341,7 +1354,7 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Caída orbital, Transporte. Puede transportar una formación compuesta solo por las siguientes unidades: Garras Sangrientas, Cazadores Grises, Colmillos Largos, Dreadnought, Dreadnought Venerable, Exterminadores de la Guardia del Lobo. Tras aterrizar la cápsula, su Viento de Muerte ataca a todas las unidades enemigas a 15 cm o menos. Cada formación enemiga atacada recibe un Marcador de Explosión por estar bajo fuego y otro adicional por cada baja. Después, las tropas que lleve la cápsula deben desembarcar a 5 cm o menos de ella o de otra unidad de su formación que ya haya aterrizado, siempre que todas queden a 15 cm o menos de la cápsula. Las miniaturas de cápsula de desembarco se quitan del tablero cuando la formación que transportan ha desembarcado. Cuenta como una Cápsula de Desembarco a efectos de transporte."
+   "notas": "Descenso orbital, Transporte. Puede transportar una formación compuesta solo por las siguientes unidades: Garras Sangrientas, Cazadores Grises, Colmillos Largos, Dreadnought, Dreadnought Venerable, Exterminadores de la Guardia del Lobo. Tras aterrizar la cápsula, su Viento de Muerte ataca a todas las unidades enemigas a 15 cm o menos. Cada formación enemiga atacada recibe un Marcador de Explosión por estar bajo fuego y otro adicional por cada baja. Después, las tropas que lleve la cápsula deben desembarcar a 5 cm o menos de ella o de otra unidad de su formación que ya haya aterrizado, siempre que todas queden a 15 cm o menos de la cápsula. Las miniaturas de cápsula de desembarco se quitan del tablero cuando la formación que transportan ha desembarcado. Cuenta como una Cápsula de Desembarco a efectos de transporte."
   },
   {
    "nombre": "Strike Cruiser",
@@ -1375,7 +1388,7 @@
      "potencia": "14PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa, Transporte. Puede transportar 60 unidades de infantería, Motos de Ataque o Dreadnoughts; más 60 vehículos blindados (excepto Dreadnoughts); más nueve Cañoneras Thunderhawk y suficientes Cápsulas de Desembarco o Lanzaderas de Desembarco para transportar al resto de unidades."
+   "notas": "Lento y Pesado, Transporte. Puede transportar 60 unidades de infantería, Motos de Ataque o Dreadnoughts; más 60 vehículos blindados (excepto Dreadnoughts); más nueve Cañoneras Thunderhawk y suficientes Cápsulas de Desembarco o Lanzaderas de Desembarco para transportar al resto de unidades."
   },
   {
    "nombre": "Thunderhawk Gunship",
@@ -1407,7 +1420,7 @@
      "potencia": "AP4+/AA5+, Der."
     }
    ],
-   "notas": "Factor de Daños 2, Caída orbital, Blindaje Reforzado, Transporte. Puede transportar ocho unidades de infantería, Motos de Ataque o Dreadnoughts; los Exterminadores y los Dreadnoughts cuentan como dos unidades cada uno. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas."
+   "notas": "Factor de Daños 2, Descenso orbital, Blindaje Reforzado, Transporte. Puede transportar ocho unidades de infantería, Motos de Ataque o Dreadnoughts; los Exterminadores y los Dreadnoughts cuentan como dos unidades cada uno. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas."
   }
  ]
 }

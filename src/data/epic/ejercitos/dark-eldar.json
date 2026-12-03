@@ -623,7 +623,7 @@
     "R: Solo si su movimiento lo dirige un jugador eldar oscuro.",
     "P: ¿Evita el Kashnarak el terreno infranqueable?",
     "R: Sí; toma el camino más corto para rodearlo. Si hay varios caminos igual de cortos, el jugador hacia cuya formación se mueve puede elegir cuál toma.",
-    "P: ¿Evita el Kashnarak el fuego de Fuego de Supresión?",
+    "P: ¿Evita el Kashnarak el fuego de Fuego de Acobardamiento?",
     "R: Solo si su movimiento lo dirige un jugador eldar oscuro.",
     "P: ¿Puede el Kashnarak declarar que hay formaciones entremezcladas?",
     "R: Solo si su movimiento lo dirige un jugador eldar oscuro. En caso contrario, las formaciones solo se consideran entremezcladas si el Kashnarak se pone en contacto peana con peana con cada una de ellas.",
@@ -650,10 +650,10 @@
    "id": "5.13.3",
    "titulo": "Tecnología Eldar Oscura (Dark Eldar Technology)",
    "parrafos": [
-    "Portales de la Telaraña: Los Eldars Oscuros usan estos pequeños portales tanto como los eldars. Permiten viajar con seguridad por la Disformidad; cada Portal de la Telaraña incluido en el ejército permite al jugador eldar oscuro mantener hasta tres formaciones en Commorragh. Cualquiera de estas formaciones en reserva puede entrar en juego a través de un Portal realizando una acción que le permita mover, midiendo su primer movimiento desde el portal sobre la mesa. No puede pasar más de una formación por un mismo portal en cada turno. El uso de las Portales Espectrales (Wraithgate) está limitado a formaciones compuestas exclusivamente por infantería, vehículos ligeros y vehículos blindados con la capacidad de Bípode (el temido Kashnarak es la excepción a la regla).",
+    "Portales de la Telaraña: Los Eldars Oscuros usan estos pequeños portales tanto como los eldars. Permiten viajar con seguridad por la Disformidad; cada Portal de la Telaraña incluido en el ejército permite al jugador eldar oscuro mantener hasta tres formaciones en Commorragh. Cualquiera de estas formaciones en reserva puede entrar en juego a través de un Portal realizando una acción que le permita mover, midiendo su primer movimiento desde el portal sobre la mesa. No puede pasar más de una formación por un mismo portal en cada turno. El uso de las Portales Espectrales (Wraithgate) está limitado a formaciones compuestas exclusivamente por infantería, vehículos",
     "Campos de Sombras (Shadowfields): Las Máquinas de Guerra eldars oscuras están envueltas en pantallas de energía que absorben la luz y les sirven de poderosa defensa contra los cañones masivos de sus presas acorraladas. Cada campo de sombras absorbe un impacto con éxito antes de caer; este impacto no causa Marcadores de Explosión (esto incluye el tiroteo, pero no el combate cuerpo a cuerpo). Una Máquina de Guerra al que le quede al menos un campo de sombras recobra automáticamente un campo adicional al final de la fase de reorganización de cada turno. Si los campos de sombras quedan completamente anulados, no volverán durante el resto de la partida. La Máquina de Guerra nunca puede tener más campos de sombras de los asignados originalmente. Además, un Campo de Sombras activo siempre cuenta como a cubierto (aplica el modificador de -1 por cobertura). Esto no tiene efecto en sus combates, ni en combate cuerpo a cuerpo ni en tiroteo.",
     "FAQ",
-    "P: ¿Cuentan las Brujas y las Bestias de la Disformidad como si tuvieran blindaje 5+ cuando reciben fuego de Fuego de Supresión al hacer un movimiento de carga?",
+    "P: ¿Cuentan las Brujas y las Bestias de la Disformidad como si tuvieran blindaje 5+ cuando reciben fuego de Fuego de Acobardamiento al hacer un movimiento de carga?",
     "R: No."
    ]
   }
@@ -690,7 +690,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Comandante, Salvación Invulnerable, Líder."
+   "notas": "Comandante, Salvación Invulnerable, Líder.",
+   "nombreEs": "Dracon"
   },
   {
    "nombre": "Sybarite",
@@ -757,7 +758,8 @@
      "potencia": "Armas ligeras"
     }
    ],
-   "notas": "Retrorreactores, Explorador."
+   "notas": "Retrorreactores, Explorador.",
+   "nombreEs": "Hellions"
   },
   {
    "nombre": "Incubi",
@@ -956,7 +958,8 @@
      "potencia": "Armas de asalto, MA"
     }
    ],
-   "notas": "Coraje, Blindaje Reforzado, Bípode."
+   "notas": "Coraje, Blindaje Reforzado, Bípode.",
+   "nombreEs": "Talos"
   },
   {
    "nombre": "Barge of Pleasure",
@@ -1020,7 +1023,7 @@
      "potencia": "Armas ligeras, AE(+2)"
     }
    ],
-   "notas": "Factor de Daños 6, Coraje, Blindaje Reforzado, Auto-caída orbital, 4 Campos de Sombras, Nave de Apoyo, Transporte, Portal de la Telaraña. Puede transportar ocho unidades de vehículo blindado, ligero o Máquina de Guerra (las Máquinas de Guerra cuentan como tantas unidades como su factor de daños inicial); más 16 unidades de infantería. Efecto de Impacto Crítico: la unidad pierde todas sus armas, no tiene valor de combate cuerpo a cuerpo y su tiroteo pasa a 6+. Los daños críticos posteriores causan un punto de daño."
+   "notas": "Factor de Daños 6, Coraje, Blindaje Reforzado, Auto-descenso orbital, 4 Campos de Sombras, Nave de Apoyo, Transporte, Portal de la Telaraña. Puede transportar ocho unidades de vehículo blindado, ligero o Máquina de Guerra (las Máquinas de Guerra cuentan como tantas unidades como su factor de daños inicial); más 16 unidades de infantería. Efecto de Impacto Crítico: la unidad pierde todas sus armas, no tiene valor de combate cuerpo a cuerpo y su tiroteo pasa a 6+. Los daños críticos posteriores causan un punto de daño."
   },
   {
    "nombre": "Kashnarak",
@@ -1036,7 +1039,8 @@
      "potencia": "Armas de asalto, AE(+2), MA"
     }
    ],
-   "notas": "Factor de Daños 4, Coraje, Infiltrador, Inspirador, Explorador, Bípode. Efecto de Impacto Crítico: destruida."
+   "notas": "Factor de Daños 4, Coraje, Infiltrador, Inspirador, Explorador, Bípode. Efecto de Impacto Crítico: destruida.",
+   "nombreEs": "Kashnarak"
   },
   {
    "nombre": "Perditor",
@@ -1057,7 +1061,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Factor de Daños 2, Coraje, Blindaje Reforzado. Efecto de Impacto Crítico: la unidad queda destruida."
+   "notas": "Factor de Daños 2, Coraje, Blindaje Reforzado. Efecto de Impacto Crítico: la unidad queda destruida.",
+   "nombreEs": "Perditor"
   },
   {
    "nombre": "Tormentor Titan",
@@ -1187,7 +1192,7 @@
      "potencia": "AP5+/AA5+"
     }
    ],
-   "notas": "Factor de Daños 2, Caída orbital, 1 Campo de Sombras, Transporte. Puede transportar ocho Talos o unidades de infantería sin Montado; los Talos cuentan como dos unidades cada uno; más cuatro unidades de Mandrágoras. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas."
+   "notas": "Factor de Daños 2, Descenso orbital, 1 Campo de Sombras, Transporte. Puede transportar ocho Talos o unidades de infantería sin Montado; los Talos cuentan como dos unidades cada uno; más cuatro unidades de Mandrágoras. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas."
   },
   {
    "nombre": "Corsair Class Escort",

@@ -32,7 +32,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 150
+     "coste": 150,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -58,7 +59,7 @@
      "coste": 35,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+35 c/u: Koptero, Flakwagon, Kamión"
+     "textoEs": "+35 c/u: Koptero, Flakwagon, Karro Kañonero"
     },
     {
      "texto": "Add up to one Gunfortress for +125 points",
@@ -68,11 +69,11 @@
     {
      "texto": "Add up to one Oddboy character to a Gunfortress or Gunwagon unit for +50 points",
      "coste": 50,
-     "textoEs": "Hasta un personaje Eztrambotiko en una Fortaleza Kañonera o Kamión por +50"
+     "textoEs": "Hasta un personaje Eztrambotiko en una Fortaleza Kañonera o Karro Kañonero por +50"
     }
    ],
    "nombreEs": "Brigada Blitz",
-   "unidadesEs": "Cuatro cualesquiera de: Koptero, Flakwagon, Kamión"
+   "unidadesEs": "Cuatro cualesquiera de: Koptero, Flakwagon, Karro Kañonero"
   },
   {
    "id": "ork-formations-kill-kroozer",
@@ -89,7 +90,8 @@
      "textoEs": "Sustituir el Kill Kroozer por un Battlekroozer por +50"
     }
    ],
-   "unidadesEs": "Un Kill Kroozer"
+   "unidadesEs": "Un Kill Kroozer",
+   "nombreEs": null
   },
   {
    "id": "ork-formations-kommando-warhorde",
@@ -127,7 +129,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 200
+     "coste": 200,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -153,12 +156,12 @@
      "coste": 35,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+35 c/u: Koptero, Flakwagon, Kamión"
+     "textoEs": "+35 c/u: Koptero, Flakwagon, Karro Kañonero"
     },
     {
      "texto": "Add up to one Oddboy character to a Gunwagon unit for +50 points",
      "coste": 50,
-     "textoEs": "Hasta un personaje Eztrambotiko en un Kamión por +50"
+     "textoEs": "Hasta un personaje Eztrambotiko en un Karro Kañonero por +50"
     }
    ],
    "nombreEs": "Kulto de la Velocidad",
@@ -174,7 +177,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 125
+     "coste": 125,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -226,7 +230,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 175
+     "coste": 175,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -306,7 +311,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 200
+     "coste": 200,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -332,7 +338,7 @@
      "coste": 35,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+35 c/u: Koptero, Dreadnought, Flakwagon, Kamión"
+     "textoEs": "+35 c/u: Koptero, Dreadnought, Flakwagon, Karro Kañonero"
     },
     {
      "texto": "Add up to two Nobz for +35 points each",
@@ -365,7 +371,7 @@
     {
      "texto": "Add up to one Oddboy character to a Battlefortresses, Big Gunz, Gunfortress or Gunwagon unit for +50 points",
      "coste": 50,
-     "textoEs": "Hasta un personaje Eztrambotiko en una Fortaleza Rodante, Zakeadores Orkos, Fortaleza Kañonera o Kamión por +50"
+     "textoEs": "Hasta un personaje Eztrambotiko en una Fortaleza Rodante, Zakeadores Orkos, Fortaleza Kañonera o Karro Kañonero por +50"
     }
    ],
    "nombreEs": "Partida de Guerra",
@@ -408,7 +414,8 @@
    "unidades": "One Landa",
    "coste": 200,
    "costeTexto": "Normal 200",
-   "unidadesEs": "Un Landa"
+   "unidadesEs": "Un Landa",
+   "nombreEs": null
   }
  ],
  "mejoras": [],
@@ -432,7 +439,7 @@
     "Iniciativa: Todas las formaciones tienen un valor de iniciativa de 3+, pero reciben modificadores según la acción elegida al hacer una tirada de acción (véase El Poder del ¡Waaagh!) o según el tamaño de la formación al reorganizarse (véase Cuantoz máz mejor).",
     "Notas de la lista (reglas que el original recoge en las notas de sus tablas)",
     "• 0–1 Kill Kroozer por ejército (puede sustituirse por un Battlekroozer por +50 puntos).",
-    "• Eztrambotiko: como máximo uno por formación (límite que se dobla o triplica en formaciones grandes o enormes), y solo en las unidades indicadas: en una Fortaleza Kañonera o Kamión (Brigada Blitz), en un Kamión (Kulto de la Velocidad), en unos Zakeadores Orkos (Gunzmob), o en una Fortaleza Rodante, Zakeadores Orkos, Fortaleza Kañonera o Kamión (Partida de Guerra).",
+    "• Eztrambotiko: como máximo uno por formación (límite que se dobla o triplica en formaciones grandes o enormes), y solo en las unidades indicadas: en una Fortaleza Kañonera o Karro Kañonero (Brigada Blitz), en un Karro Kañonero (Kulto de la Velocidad), en unos Zakeadores Orkos (Gunzmob), o en una Fortaleza Rodante, Zakeadores Orkos, Fortaleza Kañonera o Karro Kañonero (Partida de Guerra).",
     "• El Stompamob del Mekániko puede añadir hasta un SupaStompa (+275 puntos)."
    ]
   },
@@ -450,7 +457,7 @@
    "id": "6.5.2",
    "titulo": "Fortalezas Rodantes y Fortalezas",
    "parrafos": [
-    "Kañoneraz En las partidas de torneo, estas unidades solo pueden transportar unidades de su propia formación (es decir, las reglas de Máquinas de Guerra de transporte no se les aplican al usar las listas de ejército de torneo)."
+    "Kañoneras En las partidas de torneo, estas unidades solo pueden transportar unidades de su propia formación (es decir, las reglas de Máquinas de Guerra de transporte no se les aplican al usar las listas de ejército de torneo)."
    ]
   },
   {
@@ -458,7 +465,7 @@
    "titulo": "Cuantoz máz mejor (Mob Rule)",
    "parrafos": [
     "Los orkos creen que, mientras haya un montón de ellos luchando juntos (algo más de los que saben contar es lo ideal), siempre existe la posibilidad de imponerse, por desfavorables que sean las circunstancias. Para representarlo, las formaciones orkas con más de cinco unidades (es decir, demasiadas para contarlas con los dedos de una mano), sin contar las unidades",
-    "de Gretchin o Zakeadores Orkos, reciben un modificador de +1 a sus tiradas de reorganización, y las formaciones con más de 10 unidades de ese tipo reciben un +2. A efectos de esta regla, las Máquinas de Guerra cuentan cada punto de factor de daños inicial como una unidad."
+    "de Gretchins o Zakeadores Orkos, reciben un modificador de +1 a sus chequeos de reorganización, y las formaciones con más de 10 unidades de ese tipo reciben un +2. A efectos de esta regla, las Máquinas de Guerra cuentan cada punto de factor de daños inicial como una unidad."
    ]
   },
   {
@@ -472,7 +479,7 @@
    "id": "5.5.3",
    "titulo": "Pantallas de Energía (Power Fields)",
    "parrafos": [
-    "Algunos Máquinas de Guerra orkas están protegidas por baterías de pantallas de energía. El número que tiene cada Máquina figura en su perfil de atributos. Las pantallas de energía funcionan exactamente igual que los Pantallas de Vacío Imperiales (véase 5.4.1), con la única excepción de que no pueden repararse una vez derribadas por un impacto, y permanecen caídas el resto de la batalla."
+    "Algunas Máquinas de Guerra orkas están protegidas por baterías de pantallas de energía. El número que tiene cada Máquina figura en su perfil de atributos. Las pantallas de energía funcionan exactamente igual que las Pantallas de Vacío Imperiales (véase 5.4.1), con la única excepción de que no pueden repararse una vez derribadas por un impacto, y permanecen caídas el resto de la batalla."
    ]
   }
  ],
@@ -581,7 +588,8 @@
      "potencia": "AP6+/AT6+"
     }
    ],
-   "notas": "Infiltrador, Explorador."
+   "notas": "Infiltrador, Explorador.",
+   "nombreEs": "Kommandos"
   },
   {
    "nombre": "Nobz",
@@ -670,7 +678,8 @@
      "potencia": "AP4+, IC"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Achicharrador"
   },
   {
    "nombre": "Warbuggy",
@@ -725,7 +734,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Bípode."
+   "notas": "Bípode.",
+   "nombreEs": "Dreadnought"
   },
   {
    "nombre": "Flakwagon",
@@ -741,11 +751,12 @@
      "potencia": "2x AP6+/AT6+/AA6+"
     }
    ],
-   "notas": "Transporte. Puede transportar una unidad de infantería sin Retrorreactores ni Montado."
+   "notas": "Transporte. Puede transportar una unidad de infantería sin Retrorreactores ni Montado.",
+   "nombreEs": "Flakwagon"
   },
   {
    "nombre": "Gunwagon",
-   "nombreEs": "Kamión",
+   "nombreEs": "Karro Kañonero",
    "tipo": "VB",
    "velocidad": "30cm",
    "blindaje": "5+",
@@ -806,7 +817,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Blindaje Reforzado, Bípode. Armado con tres Zakeadores Orkos, o con dos Zakeadores Orkos y un martillo de kombate."
+   "notas": "Blindaje Reforzado, Bípode. Armado con tres Zakeadores Orkos, o con dos Zakeadores Orkos y un martillo de kombate.",
+   "nombreEs": "Stompa"
   },
   {
    "nombre": "Battlefortress",
@@ -827,7 +839,8 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport eight infantry units without Jump Packs or Mounted; only one of the eight units may be a Big Gunz; plus four units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+."
+   "notas": "Damage Capacity 3, Transport. May transport eight infantry units without Jump Packs or Mounted; only one of the eight units may be a Big Gunz; plus four units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "nombreEs": "Fortaleza Rodante"
   },
   {
    "nombre": "Gargant",
@@ -927,7 +940,8 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport four infantry units without Jump Packs or Mounted; only one of the four units may be a Big Gunz; plus two units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+."
+   "notas": "Damage Capacity 3, Transport. May transport four infantry units without Jump Packs or Mounted; only one of the four units may be a Big Gunz; plus two units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "nombreEs": "Fortaleza Kañonera"
   },
   {
    "nombre": "Supa-Stompa",
@@ -958,7 +972,8 @@
      "potencia": "Armas de asalto, AE(+1), MT(D3)"
     }
    ],
-   "notas": "Factor de Daños 4, Coraje, D3 Pantallas de Energía, Blindaje Reforzado, Bípode. Armado con tres Soopaguns, o con dos Soopaguns y una Mega rebanadora. Efecto de Impacto Crítico: la unidad sufre un -1 para impactar durante el resto de la partida. Los daños críticos posteriores causan un punto de daño adicional."
+   "notas": "Factor de Daños 4, Coraje, D3 Pantallas de Energía, Blindaje Reforzado, Bípode. Armado con tres Soopaguns, o con dos Soopaguns y una Mega rebanadora. Efecto de Impacto Crítico: la unidad sufre un -1 para impactar durante el resto de la partida. Los daños críticos posteriores causan un punto de daño adicional.",
+   "nombreEs": "Super-Stompa"
   },
   {
    "nombre": "Fighta Bommer",
@@ -979,7 +994,8 @@
      "potencia": "AT4+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Fighta Bommer"
   },
   {
    "nombre": "Landa",
@@ -1000,7 +1016,8 @@
      "potencia": "AT4+, FxF"
     }
    ],
-   "notas": "Factor de Daños 3, Caída orbital, Blindaje Reforzado, Transporte. Puede transportar diez unidades de infantería (excepto Zakeadores Orkos), unidades de vehículo ligero, Latas Asesinas o Dreadnoughts; más cuatro unidades de Gretchins. Los vehículos ligeros y los Dreadnoughts cuentan como dos unidades cada uno. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas."
+   "notas": "Factor de Daños 3, Descenso orbital, Blindaje Reforzado, Transporte. Puede transportar diez unidades de infantería (excepto Zakeadores Orkos), unidades de vehículo ligero, Latas Asesinas o Dreadnoughts; más cuatro unidades de Gretchins. Los vehículos ligeros y los Dreadnoughts cuentan como dos unidades cada uno. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas.",
+   "nombreEs": "Landa"
   },
   {
    "nombre": "Battlekroozer",
@@ -1016,7 +1033,8 @@
      "potencia": "D6+3PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa, Transporte. Puede transportar doce Landas y las unidades que lleven."
+   "notas": "Lento y Pesado, Transporte. Puede transportar doce Landas y las unidades que lleven.",
+   "nombreEs": "Battlekroozer"
   },
   {
    "nombre": "Kill Kroozer",
@@ -1032,7 +1050,8 @@
      "potencia": "D6+1PA, MA"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Kill Kroozer"
   }
  ]
 }

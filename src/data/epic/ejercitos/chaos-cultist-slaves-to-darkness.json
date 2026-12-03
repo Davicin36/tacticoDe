@@ -749,7 +749,8 @@
      "potencia": "AP6+/AT6+/AA6+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Technical"
   },
   {
    "nombre": "Contagion Tower",
@@ -1110,7 +1111,8 @@
      "potencia": "2x AP4+/AT5+/AA6+, FxF, IC"
     }
    ],
-   "notas": "Salvación Invulnerable."
+   "notas": "Salvación Invulnerable.",
+   "nombreEs": "Doomwing"
   },
   {
    "nombre": "Firelord",

@@ -32,7 +32,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 150
+     "coste": 150,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -51,21 +52,21 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Chicoz, Kamión Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
+     "textoEs": "+25 c/u: Chicoz, Trukk Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
     },
     {
      "texto": "Add any number of the following units for +35 points each: Deth Kopta, Flakwagon, Gunwagon",
      "coste": 35,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+35 c/u: Koptero, Flakwagon, Kamión"
+     "textoEs": "+35 c/u: Koptero, Flakwagon, Karro Kañonero"
     },
     {
      "texto": "Add up to one of the following units for +35 points each: Nobz (and a Trukk), Nob Warbikes",
      "coste": 35,
      "porUnidad": true,
      "max": 1,
-     "textoEs": "Hasta uno de Noblez (y un Trukk) o Noblez en Moto de Guerra por +35"
+     "textoEs": "Hasta uno de Noblez (y un Trukk) o Noblez en Moto Orka por +35"
     },
     {
      "texto": "Add up to one Mekboy Speedsta for +50 points",
@@ -81,7 +82,7 @@
     }
    ],
    "nombreEs": "Brigada Blitz",
-   "unidadesEs": "Cuatro cualesquiera de: Koptero, Flakwagon, Kamión"
+   "unidadesEs": "Cuatro cualesquiera de: Koptero, Flakwagon, Karro Kañonero"
   },
   {
    "id": "ork-formations-fortress-mob",
@@ -93,7 +94,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 275
+     "coste": 275,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -126,7 +128,7 @@
      "coste": 35,
      "porUnidad": true,
      "max": 1,
-     "textoEs": "Hasta uno de Noblez (y un Trukk) o Noblez en Moto de Guerra por +35"
+     "textoEs": "Hasta uno de Noblez (y un Trukk) o Noblez en Moto Orka por +35"
     },
     {
      "texto": "Add any number of Battlefortresses for +115 points each",
@@ -161,7 +163,8 @@
      "textoEs": "Sustituir el Kill Kroozer por un Battlekroozer por +50"
     }
    ],
-   "unidadesEs": "Un Kill Kroozer"
+   "unidadesEs": "Un Kill Kroozer",
+   "nombreEs": null
   },
   {
    "id": "ork-formations-kult-of-speed",
@@ -173,7 +176,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 200
+     "coste": 200,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -192,19 +196,19 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Kamión Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
+     "textoEs": "+25 c/u: Trukk Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
     },
     {
      "texto": "Add any number of the following units for +35 points each: Deth Kopta, Flakwagon, Gunwagon",
      "coste": 35,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+35 c/u: Koptero, Flakwagon, Kamión"
+     "textoEs": "+35 c/u: Koptero, Flakwagon, Karro Kañonero"
     },
     {
      "texto": "Add up to one Nob Warbikes for +35 points",
      "coste": 35,
-     "textoEs": "Hasta una unidad de Noblez en Moto de Guerra por +35"
+     "textoEs": "Hasta una unidad de Noblez en Moto Orka por +35"
     },
     {
      "texto": "Add up to one Mekboy Speedsta for +50 points",
@@ -213,7 +217,7 @@
     }
    ],
    "nombreEs": "Kulto de la Velocidad",
-   "unidadesEs": "Ocho cualesquiera de: Kamión Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
+   "unidadesEs": "Ocho cualesquiera de: Trukk Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
   },
   {
    "id": "ork-formations-warband",
@@ -225,7 +229,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 200
+     "coste": 200,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -244,14 +249,14 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Zakeadores Orkos, Chicoz y un Trukk, Kamión Kañonero, Skorcha, Tropas de Asalto, Motos Orkas, Buggie de Guerra"
+     "textoEs": "+25 c/u: Zakeadores Orkos, Chicoz y un Trukk, Trukk Kañonero, Skorcha, Tropas de Asalto, Motos Orkas, Buggie de Guerra"
     },
     {
      "texto": "Add any number of the following units for +35 points each: Battlewagon, Deth Kopta, Flakwagon, Gunwagon",
      "coste": 35,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+35 c/u: Karro de Guerra, Koptero, Flakwagon, Kamión"
+     "textoEs": "+35 c/u: Karro de Guerra, Koptero, Flakwagon, Karro Kañonero"
     },
     {
      "texto": "Add up to one Nobz (and a Trukk) for +35 points",
@@ -268,7 +273,7 @@
      "coste": 0,
      "porUnidad": true,
      "max": 2,
-     "textoEs": "Sustituye cualquier número de Noblez (y Trukk) por el mismo número de Noblez en Moto de Guerra gratis",
+     "textoEs": "Sustituye cualquier número de Noblez (y Trukk) por el mismo número de Noblez en Moto Orka gratis",
      "sustituye": {
       "base": 1,
       "extras": [
@@ -278,7 +283,7 @@
     }
    ],
    "nombreEs": "Partida de Guerra",
-   "unidadesEs": "Un Noblez, tres Chicoz y cuatro Trukks, más cuatro cualesquiera de: Kamión Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
+   "unidadesEs": "Un Noblez, tres Chicoz y cuatro Trukks, más cuatro cualesquiera de: Trukk Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
   },
   {
    "id": "ork-formations-warbike-outriders",
@@ -290,7 +295,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 150
+     "coste": 150,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -325,7 +331,8 @@
    "unidades": "One Landa",
    "coste": 200,
    "costeTexto": "Normal 200",
-   "unidadesEs": "Un Landa"
+   "unidadesEs": "Un Landa",
+   "nombreEs": null
   }
  ],
  "mejoras": [],
@@ -346,7 +353,7 @@
     "Notas de la lista (reglas que el original recoge en las notas de sus tablas)",
     "• 0–1 Kill Kroozer por ejército.",
     "• Batidores en Motos Orkas: todas las unidades de la formación tienen Explorador.",
-    "• En la Partida de Guerra pueden sustituirse gratis Noblez (y su Trukk) por Noblez en Moto de Guerra.",
+    "• En la Partida de Guerra pueden sustituirse gratis Noblez (y su Trukk) por Noblez en Moto Orka.",
     "• Mekániko Speedsta: hasta uno por formación, y solo en la Brigada Blitz, el Kulto de la Velocidad y la Partida de Guerra."
    ]
   },
@@ -354,7 +361,7 @@
    "id": "6.10.1",
    "titulo": "Reglas especiales de torneo de los Lokoz de la Velozidad",
    "parrafos": [
-    "Todo ejército orko Speed Freek debe incluir una unidad de Mekboy Bad Ork Bikerboy. La unidad es gratuita, no tienes que pagar puntos por él, y puede añadirse a cualquier formación del ejército. Toda unidad de un ejército Speed Freek debe tener una velocidad de 30 cm o más, o ir transportada en una unidad con velocidad de 30 cm o más. Es decir, las formaciones no pueden incluir unidades con velocidad inferior a 30 cm salvo que tengan también un vehículo de transporte capaz de llevarlas. Los ejércitos de Lokoz de la Velozidad de la Muerte Ardiente pueden desplegar una formación de Batidores en Moto de Guerra (Moto Orka Outriders). Todas las unidades de la formación tienen Explorador."
+    "Todo ejército de los Lokoz de la Velozidad debe incluir una unidad de Mekániko Motorista Orko Malo (Mekboy Bad Ork Bikerboy). La unidad es gratuita, no tienes que pagar puntos por ella, y puede añadirse a cualquier formación del ejército. Toda unidad de un ejército de los Lokoz de la Velozidad debe tener una velocidad de 30 cm o más, o ir transportada en una unidad con velocidad de 30 cm o más. Es decir, las formaciones no pueden incluir unidades con velocidad inferior a 30 cm salvo que tengan también un vehículo de transporte capaz de llevarlas. Los ejércitos de Lokoz de la Velozidad de la Muerte Ardiente pueden desplegar una formación de Batidores en Motos Orkas (Warbike Outriders). Todas las unidades de la formación tienen Explorador."
    ]
   },
   {
@@ -362,7 +369,7 @@
    "titulo": "Cuantoz máz mejor (Mob Rule)",
    "parrafos": [
     "Los orkos creen que, mientras haya un montón de ellos luchando juntos (algo más de los que saben contar es lo ideal), siempre existe la posibilidad de imponerse, por desfavorables que sean las circunstancias. Para representarlo, las formaciones orkas con más de cinco unidades (es decir, demasiadas para contarlas con los dedos de una mano), sin contar las unidades",
-    "de Gretchin o Zakeadores Orkos, reciben un modificador de +1 a sus tiradas de reorganización, y las formaciones con más de 10 unidades de ese tipo reciben un +2. A efectos de esta regla, las Máquinas de Guerra cuentan cada punto de factor de daños inicial como una unidad."
+    "de Gretchins o Zakeadores Orkos, reciben un modificador de +1 a sus chequeos de reorganización, y las formaciones con más de 10 unidades de ese tipo reciben un +2. A efectos de esta regla, las Máquinas de Guerra cuentan cada punto de factor de daños inicial como una unidad."
    ]
   },
   {
@@ -437,7 +444,7 @@
   },
   {
    "nombre": "Nob Warbikes",
-   "nombreEs": "Noblez en Moto de Guerra",
+   "nombreEs": "Noblez en Moto Orka",
    "tipo": "INF",
    "velocidad": "35cm",
    "blindaje": "4+",
@@ -532,7 +539,7 @@
   },
   {
    "nombre": "Guntrukk",
-   "nombreEs": "Kamión Kañonero",
+   "nombreEs": "Trukk Kañonero",
    "tipo": "VL",
    "velocidad": "35cm",
    "blindaje": "5+",
@@ -561,7 +568,8 @@
      "potencia": "AP4+, IC"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Achicharrador"
   },
   {
    "nombre": "Trukk",
@@ -577,7 +585,8 @@
      "potencia": ""
     }
    ],
-   "notas": "Transporte. Puede transportar una unidad de infantería sin Retrorreactores ni Montado. Salvo los Zakeadores Orkos, las unidades transportadas no tienen que desembarcar para disparar o usar su tiroteo si esta unidad puede disparar, asaltar o prestar apoyo."
+   "notas": "Transporte. Puede transportar una unidad de infantería sin Retrorreactores ni Montado. Salvo los Zakeadores Orkos, las unidades transportadas no tienen que desembarcar para disparar o usar su tiroteo si esta unidad puede disparar, asaltar o prestar apoyo.",
+   "nombreEs": "Trukk"
   },
   {
    "nombre": "Warbuggy",
@@ -627,11 +636,12 @@
      "potencia": "2x AP6+/AT6+/AA6+"
     }
    ],
-   "notas": "Transporte. Puede transportar una unidad de infantería sin Retrorreactores ni Montado."
+   "notas": "Transporte. Puede transportar una unidad de infantería sin Retrorreactores ni Montado.",
+   "nombreEs": "Flakwagon"
   },
   {
    "nombre": "Gunwagon",
-   "nombreEs": "Kamión",
+   "nombreEs": "Karro Kañonero",
    "tipo": "VB",
    "velocidad": "30cm",
    "blindaje": "5+",
@@ -682,7 +692,8 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport eight infantry units without Jump Packs or Mounted; only one of the eight units may be a Big Gunz; plus four units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+."
+   "notas": "Damage Capacity 3, Transport. May transport eight infantry units without Jump Packs or Mounted; only one of the eight units may be a Big Gunz; plus four units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "nombreEs": "Fortaleza Rodante"
   },
   {
    "nombre": "Gunfortress",
@@ -703,7 +714,8 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport four infantry units without Jump Packs or Mounted; only one of the four units may be a Big Gunz; plus two units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+."
+   "notas": "Damage Capacity 3, Transport. May transport four infantry units without Jump Packs or Mounted; only one of the four units may be a Big Gunz; plus two units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "nombreEs": "Fortaleza Kañonera"
   },
   {
    "nombre": "Fighta Bommer",
@@ -724,7 +736,8 @@
      "potencia": "AT4+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Fighta Bommer"
   },
   {
    "nombre": "Landa",
@@ -745,7 +758,8 @@
      "potencia": "AT4+, FxF"
     }
    ],
-   "notas": "Factor de Daños 3, Caída orbital, Blindaje Reforzado, Transporte. Puede transportar diez unidades de infantería (excepto Zakeadores Orkos), unidades de vehículo ligero, Latas Asesinas o Dreadnoughts; más cuatro unidades de Gretchins. Los vehículos ligeros y los Dreadnoughts cuentan como dos unidades cada uno. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas."
+   "notas": "Factor de Daños 3, Descenso orbital, Blindaje Reforzado, Transporte. Puede transportar diez unidades de infantería (excepto Zakeadores Orkos), unidades de vehículo ligero, Latas Asesinas o Dreadnoughts; más cuatro unidades de Gretchins. Los vehículos ligeros y los Dreadnoughts cuentan como dos unidades cada uno. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas.",
+   "nombreEs": "Landa"
   },
   {
    "nombre": "Kill Kroozer",
@@ -761,7 +775,8 @@
      "potencia": "D6+1PA, MA"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Kill Kroozer"
   },
   {
    "nombre": "Battlekroozer",
@@ -777,7 +792,8 @@
      "potencia": "D6+3PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa, Transporte. Puede transportar doce Landas y las unidades que lleven."
+   "notas": "Lento y Pesado, Transporte. Puede transportar doce Landas y las unidades que lleven.",
+   "nombreEs": "Battlekroozer"
   }
  ]
 }

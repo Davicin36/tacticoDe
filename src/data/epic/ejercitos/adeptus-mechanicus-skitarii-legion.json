@@ -658,7 +658,7 @@
    "id": "6.32.1",
    "titulo": "Reglas especiales de torneo de la Legión Skitarii de Gryphonne IV",
    "parrafos": [
-    "Todos los Monturas de armas de una formación de aliados del Mechanicus o de una unidad de Ordinatus Minorus deben llevar un arma montada. Los Monturas de armas de Ordinatus Minorus deben ser Armas de Titán de Batalla, y pagan recargos adicionales de +50 puntos por una Plataforma de Aterrizaje en el Caparazón y de +25 puntos por un Cañón Sísmico (Quake Cannon)."
+    "Todas las monturas de armas de una formación de aliados del Mechanicus o de una unidad de Ordinatus Minorus deben llevar un arma montada. Los Monturas de armas de Ordinatus Minorus deben ser Armas de Titán de Batalla, y pagan recargos adicionales de +50 puntos por una Plataforma de Aterrizaje en el Caparazón y de +25 puntos por un Cañón Sísmico (Quake Cannon)."
    ]
   }
  ],
@@ -835,7 +835,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Coraje, Salvación Invulnerable, Comandante Supremo."
+   "notas": "Coraje, Salvación Invulnerable, Comandante Supremo.",
+   "nombreEs": "Magos"
   },
   {
    "nombre": "Melta Cannon",
@@ -1114,7 +1115,8 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Sagitarii"
   },
   {
    "nombre": "Secutor",
@@ -1140,7 +1142,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Comandante, Blindaje Reforzado."
+   "notas": "Comandante, Blindaje Reforzado.",
+   "nombreEs": "Secutor"
   },
   {
    "nombre": "Rapier",
@@ -1156,7 +1159,8 @@
      "potencia": "AP6+/AT4+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Rapier"
   },
   {
    "nombre": "Crusader Robot",
@@ -1209,7 +1213,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Transporte. Puede transportar una unidad de infantería sin Retrorreactores ni Montado, excepto Servidores de Combate Pretorianos y Rapier."
+   "notas": "Transporte. Puede transportar una unidad de infantería sin Retrorreactores ni Montado, excepto Servidores de Combate Pretorianos y Rapier.",
+   "nombreEs": "Chimedon"
   },
   {
    "nombre": "Colossus Robot",
@@ -1257,7 +1262,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hydra"
   },
   {
    "nombre": "Imperator Class Titan",
@@ -1325,7 +1331,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Factor de Daños 2, Blindaje Reforzado. Efecto de Impacto Crítico: destruida."
+   "notas": "Factor de Daños 2, Blindaje Reforzado. Efecto de Impacto Crítico: destruida.",
+   "nombreEs": "Macharius"
   },
   {
    "nombre": "Macharius Command",
@@ -1393,7 +1400,8 @@
      "potencia": "AT5+"
     }
    ],
-   "notas": "Factor de Daños 4, Coraje, Inspirador, Blindaje Reforzado, 4 Pantallas de Vacío. Efecto de Impacto Crítico: destruida. Todas las unidades a 15 cm o menos de la miniatura sufren un impacto con 5+ y todas las formaciones del Adeptus Mechanicus con una unidad con línea de fuego hacia el Ordinatus Majoris reciben un Marcador de Explosión. Los Ordinatus de Marte van armados con un Disruptor Sónico; los Ordinatus de Golgotha, con Misiles Hellfire (que usan la plantilla de 12 cm); y los Ordinatus de Armageddon, con un Cañón Nova."
+   "notas": "Factor de Daños 4, Coraje, Inspirador, Blindaje Reforzado, 4 Pantallas de Vacío. Efecto de Impacto Crítico: destruida. Todas las unidades a 15 cm o menos de la miniatura sufren un impacto con 5+ y todas las formaciones del Adeptus Mechanicus con una unidad con línea de fuego hacia el Ordinatus Majoris reciben un Marcador de Explosión. Los Ordinatus de Marte van armados con un Disruptor Sónico; los Ordinatus de Golgotha, con Misiles Hellfire (que usan la plantilla de 12 cm); y los Ordinatus de Armageddon, con un Cañón Nova.",
+   "nombreEs": "Ordinatus Majoris"
   },
   {
    "nombre": "Ordinatus Minorus",
@@ -1414,7 +1422,8 @@
      "potencia": "AP5+/AA6+"
     }
    ],
-   "notas": "Factor de Daños 2, Coraje, Blindaje Reforzado, 2 Pantallas de Vacío. Efecto de Impacto Crítico: destruida. Todas las unidades a 15 cm o menos de la miniatura sufren un impacto con 5+. Si se monta un Arma de combate cuerpo a cuerpo o un Quemador láser en el Montura de armas de caparazón, la unidad tiene un valor de combate cuerpo a cuerpo de 3+. Si se monta una Cápsula de Asalto Corvus en el Montura de armas de caparazón, la unidad tiene una velocidad de 25 cm."
+   "notas": "Factor de Daños 2, Coraje, Blindaje Reforzado, 2 Pantallas de Vacío. Efecto de Impacto Crítico: destruida. Todas las unidades a 15 cm o menos de la miniatura sufren un impacto con 5+. Si se monta un Arma de combate cuerpo a cuerpo o un Quemador láser en el Montura de armas de caparazón, la unidad tiene un valor de combate cuerpo a cuerpo de 3+. Si se monta una Cápsula de Asalto Corvus en el Montura de armas de caparazón, la unidad tiene una velocidad de 25 cm.",
+   "nombreEs": "Ordinatus Minorus"
   },
   {
    "nombre": "Avenger Strike Fighter",

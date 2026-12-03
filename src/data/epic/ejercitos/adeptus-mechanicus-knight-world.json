@@ -458,7 +458,8 @@
      "potencia": "AP6+/AT4+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Rapier"
   },
   {
    "nombre": "Rough Riders",
@@ -479,7 +480,8 @@
      "potencia": "Armas de asalto, AE(+1), DP"
     }
    ],
-   "notas": "Infiltrador, Montado, Explorador."
+   "notas": "Infiltrador, Montado, Explorador.",
+   "nombreEs": "Rough Riders"
   },
   {
    "nombre": "Snipers",
@@ -512,7 +514,8 @@
      "potencia": "AP4+/AT6+, Ind"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Thudd Gun"
   },
   {
    "nombre": "AA Gun",
@@ -838,7 +841,7 @@
      "potencia": "8PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa."
+   "notas": "Lento y Pesado."
   },
   {
    "nombre": "Lunar Class Cruiser",

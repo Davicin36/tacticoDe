@@ -626,7 +626,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Basilisk"
   },
   {
    "nombre": "Bombard",
@@ -647,7 +648,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Bombard"
   },
   {
    "nombre": "Chimera",
@@ -683,7 +685,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado. Armado con un Multiláser, un Bólter pesado doble o un Lanzallamas pesado."
+   "notas": "Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado. Armado con un Multiláser, un Bólter pesado doble o un Lanzallamas pesado.",
+   "nombreEs": "Chimera"
   },
   {
    "nombre": "Deathstrike",
@@ -704,7 +707,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Deathstrike"
   },
   {
    "nombre": "Destroyer Tank Hunter",
@@ -742,7 +746,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Griffon"
   },
   {
    "nombre": "Hellhound",
@@ -763,7 +768,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hellhound"
   },
   {
    "nombre": "Hydra",
@@ -784,7 +790,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hydra"
   },
   {
    "nombre": "Leman Russ",
@@ -810,7 +817,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ"
   },
   {
    "nombre": "Leman Russ Conqueror",
@@ -831,7 +839,8 @@
      "potencia": "AT5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ Conqueror"
   },
   {
    "nombre": "Leman Russ Demolisher",
@@ -857,7 +866,8 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ Demolisher"
   },
   {
    "nombre": "Leman Russ Executioner",
@@ -878,7 +888,8 @@
      "potencia": "AT5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ Executioner"
   },
   {
    "nombre": "Leman Russ Exterminator",
@@ -904,7 +915,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ Exterminator"
   },
   {
    "nombre": "Leman Russ Vanquisher",
@@ -930,7 +942,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ Vanquisher"
   },
   {
    "nombre": "Manticore",
@@ -951,7 +964,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Manticore"
   },
   {
    "nombre": "Medusa",
@@ -972,7 +986,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Medusa"
   },
   {
    "nombre": "Salamander Command",
@@ -1037,7 +1052,8 @@
      "potencia": "AP3+/AT4+, IC"
     }
    ],
-   "notas": "Blindaje Reforzado, Blindaje adicional posterior."
+   "notas": "Blindaje Reforzado, Blindaje adicional posterior.",
+   "nombreEs": "Thunderer"
   },
   {
    "nombre": "Valkyrie",
@@ -1063,7 +1079,8 @@
      "potencia": "1PA, D, DU"
     }
    ],
-   "notas": "Explorador, Gravitatorio, Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado."
+   "notas": "Explorador, Gravitatorio, Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado.",
+   "nombreEs": "Valkyrie"
   },
   {
    "nombre": "Vulture",
@@ -1089,7 +1106,8 @@
      "potencia": "AT2+, DU"
     }
    ],
-   "notas": "Explorador, Gravitatorio."
+   "notas": "Explorador, Gravitatorio.",
+   "nombreEs": "Vulture"
   },
   {
    "nombre": "Baneblade",
@@ -1125,7 +1143,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+."
+   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+.",
+   "nombreEs": "Baneblade"
   },
   {
    "nombre": "Shadowsword",
@@ -1146,7 +1165,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+."
+   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+.",
+   "nombreEs": "Shadowsword"
   },
   {
    "nombre": "Stormblade",
@@ -1177,7 +1197,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+."
+   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+.",
+   "nombreEs": "Stormblade"
   },
   {
    "nombre": "Stormhammer",
@@ -1198,7 +1219,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Factor de Daños 3, Blindaje Reforzado, Blindaje adicional posterior. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+."
+   "notas": "Factor de Daños 3, Blindaje Reforzado, Blindaje adicional posterior. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+.",
+   "nombreEs": "Stormhammer"
   },
   {
    "nombre": "Stormsword",
@@ -1234,7 +1256,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+."
+   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+.",
+   "nombreEs": "Stormsword"
   },
   {
    "nombre": "Marauder Bomber",
@@ -1305,7 +1328,7 @@
      "potencia": "8PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa."
+   "notas": "Lento y Pesado."
   },
   {
    "nombre": "Lunar Class Cruiser",
