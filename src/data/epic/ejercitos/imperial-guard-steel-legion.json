@@ -525,7 +525,8 @@
      "potencia": "Armas de asalto, AE(+1), DP"
     }
    ],
-   "notas": "Infiltrador, Montado, Explorador."
+   "notas": "Infiltrador, Montado, Explorador.",
+   "nombreEs": "Rough Riders"
   },
   {
    "nombre": "Snipers",
@@ -609,7 +610,8 @@
      "potencia": "AP5+/AT6+"
     }
    ],
-   "notas": "Explorador, Bípode."
+   "notas": "Explorador, Bípode.",
+   "nombreEs": "Sentinel"
   },
   {
    "nombre": "Basilisk",
@@ -635,7 +637,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Basilisk"
   },
   {
    "nombre": "Bombard",
@@ -656,7 +659,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Bombard"
   },
   {
    "nombre": "Chimera",
@@ -677,7 +681,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado."
+   "notas": "Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado.",
+   "nombreEs": "Chimera"
   },
   {
    "nombre": "Deathstrike",
@@ -698,7 +703,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Deathstrike"
   },
   {
    "nombre": "Griffon",
@@ -719,7 +725,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Griffon"
   },
   {
    "nombre": "Hellhound",
@@ -740,7 +747,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hellhound"
   },
   {
    "nombre": "Hydra",
@@ -761,7 +769,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hydra"
   },
   {
    "nombre": "Leman Russ",
@@ -787,7 +796,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ"
   },
   {
    "nombre": "Leman Russ Demolisher",
@@ -813,7 +823,8 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ Demolisher"
   },
   {
    "nombre": "Marauder Bomber",
@@ -884,7 +895,7 @@
      "potencia": "8PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa."
+   "notas": "Lento y Pesado."
   },
   {
    "nombre": "Lunar Class Cruiser",

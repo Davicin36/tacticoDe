@@ -714,7 +714,8 @@
      "potencia": "AP6+"
     }
    ],
-   "notas": "Transporte. Puede transportar una unidad de infantería con Retrorreactores o Montado. Si transporta un Mortero Pesado o un Lanzador Cuádruple, la velocidad de la unidad se reduce a 20 cm."
+   "notas": "Transporte. Puede transportar una unidad de infantería con Retrorreactores o Montado. Si transporta un Mortero Pesado o un Lanzador Cuádruple, la velocidad de la unidad se reduce a 20 cm.",
+   "nombreEs": "Centaur"
   },
   {
    "nombre": "Earthshaker Platform",
@@ -813,7 +814,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Bombard"
   },
   {
    "nombre": "Hellhound",
@@ -834,7 +836,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hellhound"
   },
   {
    "nombre": "Leman Russ",
@@ -860,7 +863,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ"
   },
   {
    "nombre": "Leman Russ Demolisher",
@@ -886,7 +890,8 @@
      "potencia": "AP4+/AT4+, Baj"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ Demolisher"
   },
   {
    "nombre": "Leman Russ Vanquisher",
@@ -912,7 +917,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ Vanquisher"
   },
   {
    "nombre": "Thunderer",
@@ -928,7 +934,8 @@
      "potencia": "AP3+/AT4+, IC"
     }
    ],
-   "notas": "Blindaje Reforzado, Blindaje adicional posterior."
+   "notas": "Blindaje Reforzado, Blindaje adicional posterior.",
+   "nombreEs": "Thunderer"
   },
   {
    "nombre": "Trojan",
@@ -944,7 +951,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Transporte. Puede transportar una de las siguientes unidades: Plataforma Earthshaker, Plataforma Antiaérea Pesada, Plataforma Hydra, Plataforma Medusa."
+   "notas": "Transporte. Puede transportar una de las siguientes unidades: Plataforma Earthshaker, Plataforma Antiaérea Pesada, Plataforma Hydra, Plataforma Medusa.",
+   "nombreEs": "Trojan"
   },
   {
    "nombre": "Baneblade",
@@ -985,7 +993,8 @@
      "potencia": "AT5+"
     }
    ],
-   "notas": "Factor de Daños 3. Blindaje Reforzado. Efecto de daño crítico: explosión del polvorín; el Baneblade sufre un punto de daño adicional."
+   "notas": "Factor de Daños 3. Blindaje Reforzado. Efecto de daño crítico: explosión del polvorín; el Baneblade sufre un punto de daño adicional.",
+   "nombreEs": "Baneblade"
   },
   {
    "nombre": "Deathstrike Silo",
@@ -1023,7 +1032,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Factor de Daños 3, Blindaje Reforzado, Transporte, Bípode. Puede transportar diez unidades de infantería sin Retrorreactores ni Montado. Efecto de Impacto Crítico: inmovilizada, y D6 unidades transportadas sufren un impacto. Los daños críticos posteriores destruyen la unidad."
+   "notas": "Factor de Daños 3, Blindaje Reforzado, Transporte, Bípode. Puede transportar diez unidades de infantería sin Retrorreactores ni Montado. Efecto de Impacto Crítico: inmovilizada, y D6 unidades transportadas sufren un impacto. Los daños críticos posteriores destruyen la unidad.",
+   "nombreEs": "Gorgon"
   },
   {
    "nombre": "Macharius",
@@ -1049,7 +1059,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Factor de Daños 2, Blindaje Reforzado. Efecto de Impacto Crítico: destruida."
+   "notas": "Factor de Daños 2, Blindaje Reforzado. Efecto de Impacto Crítico: destruida.",
+   "nombreEs": "Macharius"
   },
   {
    "nombre": "Macharius Command",
@@ -1102,7 +1113,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Factor de Daños 3. Blindaje Reforzado. Efecto de daño crítico: estallan las bobinas de energía del cañón Volcán; el Shadowsword queda destruido y toda unidad a 5 cm o menos sufre un impacto con un 6 en 1D6."
+   "notas": "Factor de Daños 3. Blindaje Reforzado. Efecto de daño crítico: estallan las bobinas de energía del cañón Volcán; el Shadowsword queda destruido y toda unidad a 5 cm o menos sufre un impacto con un 6 en 1D6.",
+   "nombreEs": "Shadowsword"
   },
   {
    "nombre": "Stormblade",
@@ -1133,7 +1145,8 @@
      "potencia": "AT5+"
     }
    ],
-   "notas": "Factor de Daños 3. Blindaje Reforzado. Efecto de daño crítico: estallan las bobinas de energía del cañón bláster de plasma; el Stormblade queda destruido y toda unidad a 5 cm o menos sufre un impacto con un 6 en 1D6."
+   "notas": "Factor de Daños 3. Blindaje Reforzado. Efecto de daño crítico: estallan las bobinas de energía del cañón bláster de plasma; el Stormblade queda destruido y toda unidad a 5 cm o menos sufre un impacto con un 6 en 1D6.",
+   "nombreEs": "Stormblade"
   },
   {
    "nombre": "Stormsword",
@@ -1169,7 +1182,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+."
+   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+.",
+   "nombreEs": "Stormsword"
   },
   {
    "nombre": "Marauder Heavy Bomber",
@@ -1284,7 +1298,7 @@
      "potencia": "8PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa: no puede usarse en los turnos uno y dos salvo que el escenario indique lo contrario."
+   "notas": "Lento y Pesado: no puede usarse en los turnos uno y dos salvo que el escenario indique lo contrario."
   },
   {
    "nombre": "Lunar Class Cruiser",
@@ -1462,7 +1476,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ Executioner"
   },
   {
    "nombre": "Ulani Leman Russ Conqueror",
@@ -1593,7 +1608,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hydra"
   },
   {
    "nombre": "Griffon",
@@ -1614,7 +1630,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Griffon"
   },
   {
    "nombre": "Basilisk",
@@ -1640,7 +1657,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Puede disparar normalmente o hacer un disparo de artillería; solo puede usar Fuego Indirecto cuando dispara un disparo de artillería."
+   "notas": "Puede disparar normalmente o hacer un disparo de artillería; solo puede usar Fuego Indirecto cuando dispara un disparo de artillería.",
+   "nombreEs": "Basilisk"
   },
   {
    "nombre": "Vanaheim Supreme Commander",
@@ -1875,7 +1893,8 @@
      "potencia": "1PA, D, DU"
     }
    ],
-   "notas": "Explorador, Gravitatorio, Transporte (puede llevar hasta dos de: Tropas de Asalto, Comandante Supremo de Vanaheim, Comandante de Vanaheim, Infantería de Vanaheim, Apoyo de Fuego de Vanaheim, Apoyo de Morteros, Francotiradores, Sentinel Ligero o Sentinel de Apoyo)."
+   "notas": "Explorador, Gravitatorio, Transporte (puede llevar hasta dos de: Tropas de Asalto, Comandante Supremo de Vanaheim, Comandante de Vanaheim, Infantería de Vanaheim, Apoyo de Fuego de Vanaheim, Apoyo de Morteros, Francotiradores, Sentinel Ligero o Sentinel de Apoyo).",
+   "nombreEs": "Valkyrie"
   },
   {
    "nombre": "Vulture",
@@ -1901,7 +1920,8 @@
      "potencia": "AT2+, DU"
     }
    ],
-   "notas": "Explorador, Gravitatorio."
+   "notas": "Explorador, Gravitatorio.",
+   "nombreEs": "Vulture"
   },
   {
    "nombre": "Lightning Strike Fighter",
@@ -1954,7 +1974,8 @@
      "potencia": "AT4+, FxF"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Marauder Destroyer"
   },
   {
    "nombre": "Elysian Supreme Commander",
@@ -2136,7 +2157,8 @@
      "potencia": "AP4+/AT4+, DU"
     }
    ],
-   "notas": "Infiltrador, Teletransporte. El Cyclops se quita del juego (sin causar Marcador de Explosión) si se usa en un ataque."
+   "notas": "Infiltrador, Teletransporte. El Cyclops se quita del juego (sin causar Marcador de Explosión) si se usa en un ataque.",
+   "nombreEs": "Cíclope"
   },
   {
    "nombre": "Tauros",
@@ -2152,7 +2174,8 @@
      "potencia": "AP4+, IC"
     }
    ],
-   "notas": "Bípode, Explorador."
+   "notas": "Bípode, Explorador.",
+   "nombreEs": "Tauros"
   },
   {
    "nombre": "Tauros Venator",
@@ -2173,7 +2196,8 @@
      "potencia": "AT4+"
     }
    ],
-   "notas": "Bípode, Explorador. Con el láser doble su Fuego de Tiroteo (TT) es 6+."
+   "notas": "Bípode, Explorador. Con el láser doble su Fuego de Tiroteo (TT) es 6+.",
+   "nombreEs": "Tauros Venator"
   },
   {
    "nombre": "Valkyrie / Vendetta",
@@ -2204,7 +2228,8 @@
      "potencia": "AT4+"
     }
    ],
-   "notas": "Gravitatorio, Explorador, Transporte (puede llevar dos unidades que no sean Sentinel o un Tauros). La Vendetta sustituye el multiláser, los bólteres pesados y las cápsulas de cohetes por 3 láseres dobles."
+   "notas": "Gravitatorio, Explorador, Transporte (puede llevar dos unidades que no sean Sentinel o un Tauros). La Vendetta sustituye el multiláser, los bólteres pesados y las cápsulas de cohetes por 3 láseres dobles.",
+   "nombreEs": "Valkyrie / Vendetta"
   },
   {
    "nombre": "Valkyrie Sky Talon",
@@ -2225,7 +2250,8 @@
      "potencia": "1PA, D, DU"
     }
    ],
-   "notas": "Gravitatorio, Transporte (puede llevar dos Sentinels de Desembarco, o un Tauros, o un Tauros Venator)."
+   "notas": "Gravitatorio, Transporte (puede llevar dos Sentinels de Desembarco, o un Tauros, o un Tauros Venator).",
+   "nombreEs": "Valkyrie Sky Talon"
   },
   {
    "nombre": "Lightning Fighter",

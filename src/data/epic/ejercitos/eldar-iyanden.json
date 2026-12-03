@@ -701,7 +701,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Explorador, Francotirador."
+   "notas": "Explorador, Francotirador.",
+   "nombreEs": "Rangers"
   },
   {
    "nombre": "Shining Spears",
@@ -851,7 +852,8 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Gravitatorio."
+   "notas": "Gravitatorio.",
+   "nombreEs": "Vyper"
   },
   {
    "nombre": "War Walker",
@@ -894,7 +896,8 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Gravitatorio, Transporte. Puede transportar una unidad de infantería (excepto Plataformas de Armas de Apoyo y Guardia Espectral) sin Retrorreactores ni Montado."
+   "notas": "Gravitatorio, Transporte. Puede transportar una unidad de infantería (excepto Plataformas de Armas de Apoyo y Guardia Espectral) sin Retrorreactores ni Montado.",
+   "nombreEs": "Falcon"
   },
   {
    "nombre": "Fire Prism",
@@ -927,7 +930,8 @@
      "potencia": "2x AP5+/AT5+/AA4+"
     }
    ],
-   "notas": "Gravitatorio, Transporte. Puede transportar una unidad de infantería (excepto Plataformas de Armas de Apoyo y Guardia Espectral) sin Retrorreactores ni Montado."
+   "notas": "Gravitatorio, Transporte. Puede transportar una unidad de infantería (excepto Plataformas de Armas de Apoyo y Guardia Espectral) sin Retrorreactores ni Montado.",
+   "nombreEs": "Firestorm"
   },
   {
    "nombre": "Night Spinner",
@@ -1004,7 +1008,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Comandante, Factor de Daños 3, Coraje, Inspirador, Salvación Invulnerable, Bípode. Efecto de Impacto Crítico: la unidad queda destruida. Todas las formaciones eldars con una unidad con línea de fuego hacia el Avatar reciben un Marcador de Explosión."
+   "notas": "Comandante, Factor de Daños 3, Coraje, Inspirador, Salvación Invulnerable, Bípode. Efecto de Impacto Crítico: la unidad queda destruida. Todas las formaciones eldars con una unidad con línea de fuego hacia el Avatar reciben un Marcador de Explosión.",
+   "nombreEs": "Avatar"
   },
   {
    "nombre": "Cobra",
@@ -1035,7 +1040,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Factor de Daños 3, Blindaje Reforzado, Gravitatorio. Efecto de Impacto Crítico: la unidad queda destruida. Todas las unidades a 5 cm o menos sufren un impacto con 6+."
+   "notas": "Factor de Daños 3, Blindaje Reforzado, Gravitatorio. Efecto de Impacto Crítico: la unidad queda destruida. Todas las unidades a 5 cm o menos sufren un impacto con 6+.",
+   "nombreEs": "Cobra"
   },
   {
    "nombre": "Phantom Titan",
@@ -1115,7 +1121,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Factor de Daños 3, Blindaje Reforzado, Gravitatorio. Efecto de Impacto Crítico: la unidad queda destruida. Todas las unidades a 5 cm o menos sufren un impacto con 6+."
+   "notas": "Factor de Daños 3, Blindaje Reforzado, Gravitatorio. Efecto de Impacto Crítico: la unidad queda destruida. Todas las unidades a 5 cm o menos sufren un impacto con 6+.",
+   "nombreEs": "Scorpion"
   },
   {
    "nombre": "Storm Serpent",
@@ -1254,7 +1261,8 @@
      "potencia": "AP5+/AT5+/AA5+, FxF"
     }
    ],
-   "notas": "Factor de Daños 2, Caída orbital, Blindaje Reforzado, Transporte. Puede transportar ocho unidades de infantería sin Montado. La Guardia Espectral cuenta como dos unidades. Efecto de Impacto Crítico: la unidad y todas las unidades a bordo quedan destruidas."
+   "notas": "Factor de Daños 2, Descenso orbital, Blindaje Reforzado, Transporte. Puede transportar ocho unidades de infantería sin Montado. La Guardia Espectral cuenta como dos unidades. Efecto de Impacto Crítico: la unidad y todas las unidades a bordo quedan destruidas.",
+   "nombreEs": "Vampire Raider"
   },
   {
    "nombre": "Dragonship",

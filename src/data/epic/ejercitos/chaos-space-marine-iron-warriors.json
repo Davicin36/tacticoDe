@@ -773,7 +773,8 @@
      "potencia": "AP5+/AT6+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Havocs"
   },
   {
    "nombre": "Obliterators",
@@ -833,7 +834,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Basilisk"
   },
   {
    "nombre": "Chaos Dreadnought",
@@ -1020,7 +1022,8 @@
      "potencia": "2x AP5+/AT6+/AA5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Stalker"
   },
   {
    "nombre": "Decimator",
@@ -1046,7 +1049,8 @@
      "potencia": "AP3+/AT5+, Der."
     }
    ],
-   "notas": "Factor de Daños 3, Coraje, Blindaje Reforzado. Efecto de Impacto Crítico: la unidad queda destruida. Todas las unidades a 5 cm o menos sufren un impacto con 6+."
+   "notas": "Factor de Daños 3, Coraje, Blindaje Reforzado. Efecto de Impacto Crítico: la unidad queda destruida. Todas las unidades a 5 cm o menos sufren un impacto con 6+.",
+   "nombreEs": "Decimator"
   },
   {
    "nombre": "Ordinatus Medrengard",
@@ -1072,7 +1076,8 @@
      "potencia": "AP5+/AA6+"
     }
    ],
-   "notas": "Factor de Daños 4, Blindaje Reforzado, 4 Pantallas de Vacío. Efecto de Impacto Crítico: destruida. Todas las unidades a 15 cm o menos de la miniatura sufren un impacto con 4+."
+   "notas": "Factor de Daños 4, Blindaje Reforzado, 4 Pantallas de Vacío. Efecto de Impacto Crítico: destruida. Todas las unidades a 15 cm o menos de la miniatura sufren un impacto con 4+.",
+   "nombreEs": "Ordinatus Medrengard"
   },
   {
    "nombre": "Ravager Titan",
@@ -1177,7 +1182,8 @@
      "potencia": "6PA, FxF, IC"
     }
    ],
-   "notas": "Factor de Daños 4, Salvación Invulnerable, Blindaje Reforzado. Efecto de Impacto Crítico: la unidad queda destruida."
+   "notas": "Factor de Daños 4, Salvación Invulnerable, Blindaje Reforzado. Efecto de Impacto Crítico: la unidad queda destruida.",
+   "nombreEs": "Harbinger"
   },
   {
    "nombre": "Hell Blade",
@@ -1193,7 +1199,8 @@
      "potencia": "AP4+/AT6+/AA5+, FxF"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hell Blade"
   },
   {
    "nombre": "Hell Talon",
@@ -1219,7 +1226,8 @@
      "potencia": "AP5+/AT6+, FxF"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hell Talon"
   },
   {
    "nombre": "Despoiler Class Battleship",
@@ -1241,7 +1249,7 @@
      "potencia": "MA2+, MT(D3)"
     }
    ],
-   "notas": "Lenta y tediosa, Transporte. Puede transportar 40 unidades de infantería o Dreadnoughts del Caos; más nueve Thunderhawks del Caos y suficientes Garras del Terror para transportar al resto de unidades."
+   "notas": "Lento y Pesado, Transporte. Puede transportar 40 unidades de infantería o Dreadnoughts del Caos; más nueve Thunderhawks del Caos y suficientes Garras del Terror para transportar al resto de unidades."
   },
   {
    "nombre": "Devastation Class Cruiser",
@@ -1280,7 +1288,7 @@
      "potencia": ""
     }
    ],
-   "notas": "Caída orbital, Transporte. Puede transportar una formación de unidades de infantería (excepto Motocicletas de Marines del Caos) y Dreadnoughts del Caos. La Garra del Terror no se desvía 2D6 cm tras colocarse a 15 cm o menos de las coordenadas de la zona de caída anotadas al comienzo de la partida (véase Caída orbital). Las tropas transportadas en la Garra del Terror deben desembarcar a 5 cm o menos de ella o de otra unidad de su formación que ya haya aterrizado, siempre que todas queden a 15 cm o menos de la Garra del Terror. Las miniaturas de Garra del Terror se quitan del tablero cuando la formación que transportan ha desembarcado."
+   "notas": "Descenso orbital, Transporte. Puede transportar una formación de unidades de infantería (excepto Motocicletas de Marines del Caos) y Dreadnoughts del Caos. La Garra del Terror no se desvía 2D6 cm tras colocarse a 15 cm o menos de las coordenadas de la zona de caída anotadas al comienzo de la partida (véase Descenso orbital). Las tropas transportadas en la Garra del Terror deben desembarcar a 5 cm o menos de ella o de otra unidad de su formación que ya haya aterrizado, siempre que todas queden a 15 cm o menos de la Garra del Terror. Las miniaturas de Garra del Terror se quitan del tablero cuando la formación que transportan ha desembarcado."
   }
  ]
 }

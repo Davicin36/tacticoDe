@@ -24,7 +24,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 100
+     "coste": 100,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -43,16 +44,16 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Orkos Montados"
+     "textoEs": "+25 c/u: Jinetes de Jabalí"
     },
     {
      "texto": "Add up to one Wyrdboy character to any unit for +50 points",
      "coste": 50,
-     "textoEs": "Hasta un personaje Eztrambotiko Salvaje en cualquier unidad por +50"
+     "textoEs": "Hasta un personaje Rarito en cualquier unidad por +50"
     }
    ],
-   "nombreEs": "Horda de Orkos Montados",
-   "unidadesEs": "Cinco Orkos Montados"
+   "nombreEs": "Horda de Jinetes de Jabalí",
+   "unidadesEs": "Cinco Jinetes de Jabalí"
   },
   {
    "id": "ork-formations-junka-brigade",
@@ -64,7 +65,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 175
+     "coste": 175,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -88,7 +90,7 @@
     {
      "texto": "Add up to one Wyrdboy character to any unit for +50 points",
      "coste": 50,
-     "textoEs": "Hasta un personaje Eztrambotiko Salvaje en cualquier unidad por +50"
+     "textoEs": "Hasta un personaje Rarito en cualquier unidad por +50"
     }
    ],
    "nombreEs": "Brigada Chatarrera",
@@ -108,18 +110,18 @@
      "coste": 15,
      "porUnidad": true,
      "max": 6,
-     "textoEs": "Hasta seis Akribilladores Salvajes por +15 c/u"
+     "textoEs": "Hasta seis Orkos Lokoz por +15 c/u"
     },
     {
      "texto": "Add up to three Wyrdboy characters to any unit(s) for +50 points each",
      "coste": 50,
      "porUnidad": true,
      "max": 3,
-     "textoEs": "Hasta tres personajes Eztrambotiko Salvaje en cualquier unidad por +50 c/u"
+     "textoEs": "Hasta tres personajes Rarito en cualquier unidad por +50 c/u"
     }
    ],
-   "nombreEs": "Horda de Akribilladores Salvajes",
-   "unidadesEs": "Seis Akribilladores Salvajes"
+   "nombreEs": "Horda de Orkos Lokoz",
+   "unidadesEs": "Seis Orkos Lokoz"
   },
   {
    "id": "ork-formations-steam-gargant",
@@ -132,7 +134,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 200
+     "coste": 200,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -164,7 +167,7 @@
     }
    ],
    "notaEs": "Todas las unidades de la formación tienen Scout",
-   "nombreEs": "Trampeadores",
+   "nombreEs": "Tramperoz",
    "unidadesEs": "Seis Orkos Salvajes. Nota: todas las unidades de la formación tienen Explorador"
   },
   {
@@ -177,7 +180,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 200
+     "coste": 200,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -196,7 +200,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Orkos Montados, Chicoz con un Gretchin opcional, dos unidades de Orkos Salvajes"
+     "textoEs": "+25 c/u: Jinetes de Jabalí, Chicoz con un Gretchin opcional, dos unidades de Orkos Salvajes"
     },
     {
      "texto": "Add any number of Squiggoths for +50 points each",
@@ -220,7 +224,7 @@
     {
      "texto": "Add up to one Wyrdboy character to any unit for +50 points",
      "coste": 50,
-     "textoEs": "Hasta un personaje Eztrambotiko Salvaje en cualquier unidad por +50"
+     "textoEs": "Hasta un personaje Rarito en cualquier unidad por +50"
     },
     {
      "texto": "Add up to one Orkeosaurus for +175 points",
@@ -241,7 +245,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 125
+     "coste": 125,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -260,7 +265,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Orkos Montados, dos unidades de Orkos Salvajes"
+     "textoEs": "+25 c/u: Jinetes de Jabalí, dos unidades de Orkos Salvajes"
     },
     {
      "texto": "Add any number of Squiggoths for +50 points each",
@@ -284,7 +289,7 @@
     {
      "texto": "Add up to one Wyrdboy character to any unit for +50 points",
      "coste": 50,
-     "textoEs": "Hasta un personaje Eztrambotiko Salvaje en cualquier unidad por +50"
+     "textoEs": "Hasta un personaje Rarito en cualquier unidad por +50"
     },
     {
      "texto": "Add up to one Orkeosaurus for +175 points",
@@ -312,7 +317,7 @@
     "Factor de estrategia: 3.",
     "Iniciativa: Todas las formaciones tienen un valor de iniciativa de 3+, pero reciben modificadores según la acción elegida al hacer una tirada de acción (véase El Poder del ¡Waaagh!) o según el tamaño de la formación al reorganizarse (véase Cuantoz máz mejor).",
     "Notas de la lista (reglas que el original recoge en las notas de sus tablas)",
-    "• 0–1 Horda de Akribilladores Salvajes y 0–1 Gargante de Vapor por ejército.",
+    "• 0–1 Horda de Orkos Lokoz y 0–1 Gargante de Vapor por ejército.",
     "• Tramperoz (Trappa): todas las unidades de la formación tienen Explorador.",
     "• La Brigada Chatarrera no puede ser enorme."
    ]
@@ -329,7 +334,7 @@
    "id": "5.8.1",
    "titulo": "Cuantoz máz mejor (Mob Rule)",
    "parrafos": [
-    "Los orkos creen que, mientras haya un montón de ellos luchando juntos, siempre existe la posibilidad de imponerse, por desfavorables que sean las circunstancias. Para representarlo, las formaciones orkas con más de cinco unidades, sin contar las unidades de Gretchins o Squig Katapultz, reciben un modificador de +1 a sus tiradas de reorganización, y las formaciones con más de 10 unidades de ese tipo reciben un +2. A efectos de esta regla, las Máquinas de Guerra cuentan cada punto de factor de daños inicial como una unidad."
+    "Los orkos creen que, mientras haya un montón de ellos luchando juntos, siempre existe la posibilidad de imponerse, por desfavorables que sean las circunstancias. Para representarlo, las formaciones orkas con más de cinco unidades, sin contar las unidades de Gretchins o Squig Katapultz, reciben un modificador de +1 a sus chequeos de reorganización, y las formaciones con más de 10 unidades de ese tipo reciben un +2. A efectos de esta regla, las Máquinas de Guerra cuentan cada punto de factor de daños inicial como una unidad."
    ]
   },
   {
@@ -360,7 +365,7 @@
   },
   {
    "nombre": "Wyrdboy",
-   "nombreEs": "Eztrambotiko Salvaje",
+   "nombreEs": "Rarito",
    "tipo": "PJ",
    "velocidad": "—",
    "blindaje": "n/a",
@@ -377,7 +382,7 @@
   },
   {
    "nombre": "Boarboyz",
-   "nombreEs": "Orkos Montados",
+   "nombreEs": "Jinetes de Jabalí",
    "tipo": "INF",
    "velocidad": "20cm",
    "blindaje": "5+",
@@ -428,7 +433,7 @@
   },
   {
    "nombre": "Madboyz",
-   "nombreEs": "Akribilladores Salvajes",
+   "nombreEs": "Orkos Lokoz",
    "tipo": "INF",
    "velocidad": "15cm",
    "blindaje": "6+",
@@ -467,7 +472,7 @@
   },
   {
    "nombre": "Squig Katapult",
-   "nombreEs": "Katapulta de Snotlings",
+   "nombreEs": "Katapulta de Squigs",
    "tipo": "INF",
    "velocidad": "10cm",
    "blindaje": "-",
@@ -513,7 +518,8 @@
      "potencia": "AP6+/AT6+"
     }
    ],
-   "notas": "Transporte. Puede transportar una de las siguientes unidades: Chicoz, Gretchins, Noblez. Las unidades transportadas no tienen que desembarcar para disparar o usar su tiroteo si esta unidad puede disparar, asaltar o prestar apoyo."
+   "notas": "Transporte. Puede transportar una de las siguientes unidades: Chicoz, Gretchins, Noblez. Las unidades transportadas no tienen que desembarcar para disparar o usar su tiroteo si esta unidad puede disparar, asaltar o prestar apoyo.",
+   "nombreEs": "Junkatrukk"
   },
   {
    "nombre": "Squiggoth",
@@ -539,7 +545,8 @@
      "potencia": "Armas de asalto, AE(+D3), MA"
     }
    ],
-   "notas": "Blindaje Reforzado, Blindaje adicional posterior, Transporte. Puede transportar cuatro de las siguientes unidades: Chicoz, Gretchins, Noblez, Orkos Salvajes; más dos unidades de Gretchins."
+   "notas": "Blindaje Reforzado, Blindaje adicional posterior, Transporte. Puede transportar cuatro de las siguientes unidades: Chicoz, Gretchins, Noblez, Orkos Salvajes; más dos unidades de Gretchins.",
+   "nombreEs": "Squiggoth"
   },
   {
    "nombre": "Orkeosaurus",
@@ -570,7 +577,8 @@
      "potencia": "Armas de asalto, AE(+1), MT(D3)"
     }
    ],
-   "notas": "Factor de Daños 6, Blindaje Reforzado, Blindaje adicional posterior, Transporte. Puede transportar doce de las siguientes unidades: Chicoz, Gretchins, Noblez, Orkos Salvajes; más seis unidades de Gretchins. Efecto de Impacto Crítico: la unidad sufre un punto de daño y se mueve 3D6 cm en una dirección aleatoria. Si entra en terreno infranqueable, se detiene y queda destruida. Si choca con otra u otras unidades, se detiene y una de ellas sufre un impacto de macro-arma."
+   "notas": "Factor de Daños 6, Blindaje Reforzado, Blindaje adicional posterior, Transporte. Puede transportar doce de las siguientes unidades: Chicoz, Gretchins, Noblez, Orkos Salvajes; más seis unidades de Gretchins. Efecto de Impacto Crítico: la unidad sufre un punto de daño y se mueve 3D6 cm en una dirección aleatoria. Si entra en terreno infranqueable, se detiene y queda destruida. Si choca con otra u otras unidades, se detiene y una de ellas sufre un impacto de macro-arma.",
+   "nombreEs": "Orkeosaurus"
   },
   {
    "nombre": "Steam Gargant",

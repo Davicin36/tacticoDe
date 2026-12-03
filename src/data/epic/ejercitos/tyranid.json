@@ -421,7 +421,7 @@
    "id": "5.21.1",
    "titulo": "Xenosociología (Xeno-Sociology)",
    "parrafos": [
-    "Una invasión tiránida se parece más a una infestación. Las criaturas menores están por todas partes, ya sea porque se separaron de un enjambre o porque acaban de hacer caída orbital en una Espora Micética. Estas criaturas buscan instintivamente los conductos psíquicos de la Mente Enjambre que son las criaturas sinápticas. Esto se representa con las siguientes reglas:",
+    "Una invasión tiránida se parece más a una infestación. Las criaturas menores están por todas partes, ya sea porque se separaron de un enjambre o porque acaban de hacer descenso orbital en una Espora Micética. Estas criaturas buscan instintivamente los conductos psíquicos de la Mente Enjambre que son las criaturas sinápticas. Esto se representa con las siguientes reglas:",
     "Progenie (Brood): Las unidades con Progenie (unidades de progenie) se colocan en la «reserva de enjambre» fuera del tablero del ejército cuando son destruidas. Pueden volver al juego mediante el enjambrado a cambio de un número de puntos de enjambre igual a su valor de progenie (el número entre paréntesis tras «Progenie»).",
     "Sinapsis (Synapse): Las formaciones que contienen al menos una unidad con Sinapsis (unidad sináptica) pueden devolver al juego unidades de progenie de la reserva de enjambre mediante el enjambrado. Cada unidad sináptica tiene un valor de sinapsis, el número entre paréntesis tras «Sinapsis». Algunos personajes tienen Sinapsis (+x), que aumenta el valor de sinapsis de la unidad a la que se añaden en «x».",
     "Enjambrar (Swarming): Después de que una formación se reagrupe, o en la fase de finalización una vez que todas las formaciones se han reorganizado, una formación que esté sobre el tablero con al menos una unidad sináptica puede «enjambrar». Suma todos los valores de sinapsis de la formación: ese es el número de «puntos de enjambre» disponibles. Las unidades con Progenie de la reserva de enjambre pueden volver al juego a",
@@ -509,7 +509,8 @@
      "potencia": "Armas de asalto, DP"
     }
    ],
-   "notas": "Infiltrador, Explorador."
+   "notas": "Infiltrador, Explorador.",
+   "nombreEs": "Genestealers"
   },
   {
    "nombre": "Hormagaunts",
@@ -615,7 +616,8 @@
      "potencia": "Armas de asalto, S"
     }
    ],
-   "notas": "Daña primero, Infiltrador, Salvación Invulnerable, Explorador, Teletransporte."
+   "notas": "Daña primero, Infiltrador, Salvación Invulnerable, Explorador, Teletransporte.",
+   "nombreEs": "Lictor"
   },
   {
    "nombre": "Zoanthrope",
@@ -658,7 +660,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Coraje, Blindaje Reforzado."
+   "notas": "Coraje, Blindaje Reforzado.",
+   "nombreEs": "Carnifex"
   },
   {
    "nombre": "Dactylis",
@@ -674,7 +677,8 @@
      "potencia": "1PA, D, Ind"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Dactylis"
   },
   {
    "nombre": "Exocrine",
@@ -756,7 +760,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Blindaje Reforzado, Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado."
+   "notas": "Blindaje Reforzado, Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado.",
+   "nombreEs": "Malefactor"
   },
   {
    "nombre": "Dominatrix",
@@ -787,7 +792,8 @@
      "potencia": "Armas de asalto, AE(+1), MT"
     }
    ],
-   "notas": "Factor de Daños 4, Comandante, Coraje, Salvación Invulnerable, Líder, Regeneración, Blindaje Reforzado, Sinapsis (2). Puede pasar por encima de unidades y elementos de terreno más bajos que el abdomen de la unidad y de menos de 2 cm de ancho. Efecto de Impacto Crítico: la unidad sufre un punto de daño. Tira un D6: con un 1, todas las unidades a 5 cm o menos sufren un impacto con 6+; con un 6, la unidad pierde Comandante, Líder y Sinapsis (2)."
+   "notas": "Factor de Daños 4, Comandante, Coraje, Salvación Invulnerable, Líder, Regeneración, Blindaje Reforzado, Sinapsis (2). Puede pasar por encima de unidades y elementos de terreno más bajos que el abdomen de la unidad y de menos de 2 cm de ancho. Efecto de Impacto Crítico: la unidad sufre un punto de daño. Tira un D6: con un 1, todas las unidades a 5 cm o menos sufren un impacto con 6+; con un 6, la unidad pierde Comandante, Líder y Sinapsis (2).",
+   "nombreEs": "Dominatrix"
   },
   {
    "nombre": "Harridan",
@@ -808,7 +814,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Factor de Daños 3, Coraje, Blindaje Reforzado, Gravitatorio, Transporte. Puede transportar cuatro Gárgolas. Efecto de Impacto Crítico: la unidad sufre un punto de daño adicional."
+   "notas": "Factor de Daños 3, Coraje, Blindaje Reforzado, Gravitatorio, Transporte. Puede transportar cuatro Gárgolas. Efecto de Impacto Crítico: la unidad sufre un punto de daño adicional.",
+   "nombreEs": "Harridan"
   },
   {
    "nombre": "Trygon",
@@ -829,7 +836,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Factor de Daños 2, Coraje, Blindaje Reforzado, Tunelador. Efecto de Impacto Crítico: destruida."
+   "notas": "Factor de Daños 2, Coraje, Blindaje Reforzado, Tunelador. Efecto de Impacto Crítico: destruida.",
+   "nombreEs": "Trygon"
   },
   {
    "nombre": "Hierodule Bio-Titan",

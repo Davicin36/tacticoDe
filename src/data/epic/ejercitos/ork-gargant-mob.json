@@ -156,7 +156,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 200
+     "coste": 200,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -193,7 +194,8 @@
      "textoEs": "Sustituir el Kill Kroozer por un Battlekroozer por +50"
     }
    ],
-   "unidadesEs": "Un Kill Kroozer"
+   "unidadesEs": "Un Kill Kroozer",
+   "nombreEs": null
   },
   {
    "id": "gargant-mob-support-and-aircraft-formations-gargant-mob-support-loota-warband",
@@ -205,7 +207,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 150
+     "coste": 150,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -244,7 +247,8 @@
    "tamanos": [
     {
      "nombre": "Normal",
-     "coste": 175
+     "coste": 175,
+     "nombreEs": null
     },
     {
      "nombre": "Big",
@@ -294,7 +298,7 @@
     "Snappa (Belly weapon mount only)",
     "Supa-Zzap-Gun"
    ],
-   "nombreEs": "Turba de Supa-Stompa",
+   "nombreEs": "Turba de Super-Stompa",
    "unidadesEs": "Un Supa-Stompa y tres armas de Supa-Stompa"
   },
   {
@@ -324,7 +328,8 @@
    "coste": 175,
    "costeTexto": "Normal 175",
    "mejoras": [],
-   "unidadesEs": "Un Bommer"
+   "unidadesEs": "Un Bommer",
+   "nombreEs": null
   }
  ],
  "mejoras": [
@@ -334,7 +339,9 @@
    "seccion": "gargant-weapons",
    "texto": "",
    "coste": 75,
-   "costeTexto": "+75 points"
+   "costeTexto": "+75 points",
+   "nombreEs": "Kañón de la Muerte",
+   "textoEs": null
   },
   {
    "id": "krooz-missiles-arm-weapon-mount-only",
@@ -343,7 +350,8 @@
    "texto": "",
    "coste": 75,
    "costeTexto": "+75 points",
-   "nombreEs": "Misiles Krooz (solo montura de brazo)"
+   "nombreEs": "Misiles Krooz (solo montura de brazo)",
+   "textoEs": null
   },
   {
    "id": "krusha-arm-weapon-mount-only",
@@ -352,7 +360,8 @@
    "texto": "",
    "coste": 25,
    "costeTexto": "+25 points",
-   "nombreEs": "Krusha (solo montura de brazo)"
+   "nombreEs": "Aplaztador (solo montura de brazo)",
+   "textoEs": null
   },
   {
    "id": "lifta-droppa-arm-weapon-mount-only",
@@ -361,7 +370,8 @@
    "texto": "",
    "coste": 75,
    "costeTexto": "+75 points",
-   "nombreEs": "Lifta-Droppa (solo montura de brazo)"
+   "nombreEs": "Alza-Suelta (solo montura de brazo)",
+   "textoEs": null
   },
   {
    "id": "supa-lifta-droppa-arm-weapon-mount-only",
@@ -370,7 +380,8 @@
    "texto": "",
    "coste": 50,
    "costeTexto": "+50 points",
-   "nombreEs": "Supa-Lifta-Droppa (solo montura de brazo)"
+   "nombreEs": "Super-Alza-Suelta (solo montura de brazo)",
+   "textoEs": null
   },
   {
    "id": "twin-soopagun",
@@ -379,7 +390,8 @@
    "texto": "",
    "coste": 75,
    "costeTexto": "+75 points",
-   "nombreEs": "Soopagun doble"
+   "nombreEs": "Superkañón doble",
+   "textoEs": null
   },
   {
    "id": "ultra-lobba-arm-weapon-mount-only",
@@ -388,7 +400,8 @@
    "texto": "",
    "coste": 75,
    "costeTexto": "+75 points",
-   "nombreEs": "Ultra-Lobba (solo montura de brazo)"
+   "nombreEs": "Ultra-Lanzador (solo montura de brazo)",
+   "textoEs": null
   },
   {
    "id": "gatling-cannon",
@@ -397,7 +410,8 @@
    "texto": "",
    "coste": 50,
    "costeTexto": "+50 points",
-   "nombreEs": "Cañón Gatling"
+   "nombreEs": "Cañón Gatling",
+   "textoEs": null
   },
   {
    "id": "loadz-o-guns",
@@ -406,7 +420,8 @@
    "texto": "",
    "coste": 25,
    "costeTexto": "+25 points",
-   "nombreEs": "Montonez de Armaz (Loadz o’ Guns)"
+   "nombreEs": "Montonez de Armaz (Loadz o’ Guns)",
+   "textoEs": null
   },
   {
    "id": "mega-choppa-arm-weapon-mount-only",
@@ -415,7 +430,8 @@
    "texto": "",
    "coste": 25,
    "costeTexto": "+25 points",
-   "nombreEs": "Mega rebanadora (solo montura de brazo)"
+   "nombreEs": "Mega rebanadora (solo montura de brazo)",
+   "textoEs": null
   },
   {
    "id": "mega-lobba-arm-weapon-mount-only",
@@ -424,7 +440,8 @@
    "texto": "",
    "coste": 50,
    "costeTexto": "+50 points",
-   "nombreEs": "Mega-Lobba (solo montura de brazo)"
+   "nombreEs": "Mega-Lanzador (solo montura de brazo)",
+   "textoEs": null
   },
   {
    "id": "soopagun",
@@ -432,7 +449,9 @@
    "seccion": "supa-stompa-weapons",
    "texto": "",
    "coste": 50,
-   "costeTexto": "+50 points"
+   "costeTexto": "+50 points",
+   "nombreEs": "Superkañón",
+   "textoEs": null
   },
   {
    "id": "snappa-belly-weapon-mount-only",
@@ -441,7 +460,8 @@
    "texto": "",
    "coste": 25,
    "costeTexto": "+25 points",
-   "nombreEs": "Snappa (solo montura de panza)"
+   "nombreEs": "Pinzaz (solo montura de panza)",
+   "textoEs": null
   },
   {
    "id": "supa-zzap-gun",
@@ -449,7 +469,9 @@
    "seccion": "supa-stompa-weapons",
    "texto": "",
    "coste": 50,
-   "costeTexto": "+50 points"
+   "costeTexto": "+50 points",
+   "nombreEs": "Super-Kañón Zzap",
+   "textoEs": null
   },
   {
    "id": "banna",
@@ -457,7 +479,9 @@
    "seccion": "kustom-upgrades",
    "texto": "",
    "coste": 25,
-   "costeTexto": "+25 points"
+   "costeTexto": "+25 points",
+   "nombreEs": "Eztandarte",
+   "textoEs": null
   },
   {
    "id": "big-gun-or-skorcha-head",
@@ -466,7 +490,8 @@
    "texto": "",
    "coste": 0,
    "costeTexto": "Free",
-   "nombreEs": "Cabeza de Big Gun o de Skorcha"
+   "nombreEs": "Cabeza de Big Gun o de Skorcha",
+   "textoEs": null
   },
   {
    "id": "eavy-armour",
@@ -475,7 +500,8 @@
    "texto": "",
    "coste": 75,
    "costeTexto": "+75 points",
-   "nombreEs": "Blindaje Pezado (’Eavy Armour)"
+   "nombreEs": "Blindaje Pezado (’Eavy Armour)",
+   "textoEs": null
   },
   {
    "id": "flak-gunz",
@@ -484,7 +510,8 @@
    "texto": "",
    "coste": 25,
    "costeTexto": "+25 points",
-   "nombreEs": "Kañonez antiaéreoz (Fuego antiaéreo Gunz)"
+   "nombreEs": "Kañonez antiaéreoz (Flak Gunz)",
+   "textoEs": null
   },
   {
    "id": "gork-or-mork-head",
@@ -493,7 +520,8 @@
    "texto": "",
    "coste": 50,
    "costeTexto": "+50 points",
-   "nombreEs": "Cabeza de Gork o de Mork"
+   "nombreEs": "Cabeza de Gork o de Mork",
+   "textoEs": null
   },
   {
    "id": "kart",
@@ -503,7 +531,9 @@
    "coste": 25,
    "costeTexto": "+25 points per 4 DC",
    "porUnidad": true,
-   "max": 10
+   "max": 10,
+   "nombreEs": null,
+   "textoEs": null
   },
   {
    "id": "ordz-duruk",
@@ -511,7 +541,9 @@
    "seccion": "kustom-upgrades",
    "texto": "",
    "coste": 50,
-   "costeTexto": "+50 points"
+   "costeTexto": "+50 points",
+   "nombreEs": null,
+   "textoEs": null
   },
   {
    "id": "battlefortress",
@@ -574,7 +606,8 @@
      "textoEs": "Sustituye una Lata Asesina por un Dreadnought (+10)"
     }
    ],
-   "textoEs": "Añade un Dreadnought, o sustituye una Lata Asesina por un Dreadnought"
+   "textoEs": "Añade un Dreadnought, o sustituye una Lata Asesina por un Dreadnought",
+   "nombreEs": null
   },
   {
    "id": "flakwagon",
@@ -583,7 +616,8 @@
    "texto": "Add one Flakwagon",
    "coste": 35,
    "costeTexto": "+35 points",
-   "textoEs": "Añade un Flakwagon"
+   "textoEs": "Añade un Flakwagon",
+   "nombreEs": null
   },
   {
    "id": "gunfortress",
@@ -632,7 +666,8 @@
    "texto": "Add one Stompa",
    "coste": 50,
    "costeTexto": "+50 points",
-   "textoEs": "Añade un Stompa"
+   "textoEs": "Añade un Stompa",
+   "nombreEs": null
   }
  ],
  "compras": [],
@@ -667,7 +702,7 @@
    "id": "6.34.1",
    "titulo": "Reglas especiales de torneo de la Gran Turba de Gargantes de Orkimedes",
    "parrafos": [
-    "Todo ejército de la Gran Turba de Gargantes de Orkimedes debe incluir un personaje Comandante Supremo llamado Gran Jefe Mekániko (Mekboy Big Boss). Es gratuito; no tienes que pagar puntos por él. Se unirá a la formación de Gargante más cara del ejército. Todos los Monturas de armas de las formaciones de Turba de Supa-Stompas y de Gargantes deben llevar un arma montada."
+    "Todo ejército de la Gran Turba de Gargantes de Orkimedes debe incluir un personaje Comandante Supremo llamado Gran Jefe Mekániko (Mekboy Big Boss). Es gratuito; no tienes que pagar puntos por él. Se unirá a la formación de Gargante más cara del ejército. Todas las monturas de armas de las formaciones de Turba de Supa-Stompas y de Gargantes deben llevar un arma montada."
    ]
   },
   {
@@ -682,7 +717,7 @@
    "titulo": "Cuantoz máz mejor (Mob Rule)",
    "parrafos": [
     "Los orkos creen que, mientras haya un montón de ellos luchando juntos, siempre existe la posibilidad de imponerse, por desfavorables que sean las circunstancias. Para representarlo, las",
-    "formaciones orkas con más de cinco unidades, sin contar las unidades de Gretchin o Zakeadores Orkos, reciben un modificador de +1 a sus tiradas de reorganización, y las formaciones con más de diez unidades de ese tipo reciben un +2. A efectos de esta regla, los Gargantes cuentan como si tuvieran más de diez unidades y los Supa-Stompas como si tuvieran más de cinco. Todos los demás Máquinas de Guerra cuentan cada punto de factor de daños inicial como una unidad."
+    "Los orkos creen que, mientras haya un montón de ellos luchando juntos, siempre existe la posibilidad de imponerse, por desfavorables que sean las circunstancias. Para representarlo, las formaciones orkas con más de cinco unidades, sin contar las unidades de Gretchins o Zakeadores Orkos, reciben un modificador de +1 a sus chequeos de reorganización, y las formaciones con más de diez unidades de ese tipo reciben un +2. A efectos de esta regla, los Gargantes cuentan como si tuvieran más de diez unidades y los Super-Stompas como si tuvieran más de cinco. Todas las demás Máquinas de Guerra cuentan cada punto de factor de daños inicial como una unidad."
    ]
   },
   {
@@ -708,11 +743,12 @@
      "potencia": ""
     }
    ],
-   "notas": "Líder."
+   "notas": "Líder.",
+   "nombreEs": "Eztandarte"
   },
   {
    "nombre": "Big Gun or Skorcha Head",
-   "nombreEs": "Cabeza de Big Gun o Skorcha",
+   "nombreEs": "Cabeza de Gran Kañón o Achicharrador",
    "tipo": "PJ",
    "velocidad": "—",
    "blindaje": "n/a",
@@ -751,7 +787,8 @@
      "potencia": "MA3+, MT(D3)"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Kañón de la Muerte"
   },
   {
    "nombre": "'Eavy Armour",
@@ -783,7 +820,8 @@
      "potencia": "D3+1x AA6+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Kañonez Antiaéreoz"
   },
   {
    "nombre": "Gatling Cannon",
@@ -833,7 +871,8 @@
      "potencia": ""
     }
    ],
-   "notas": "Por cada punto de factor de daños inicial, la unidad puede transportar: dos unidades de infantería sin Retrorreactores ni Montado, unidades de vehículo ligero, Latas Asesinas o Dreadnoughts; más una unidad de Gretchins. Los vehículos ligeros y los Dreadnoughts cuentan como dos unidades cada uno. Como máximo puede transportarse una unidad de Zakeadores Orkos."
+   "notas": "Por cada punto de factor de daños inicial, la unidad puede transportar: dos unidades de infantería sin Retrorreactores ni Montado, unidades de vehículo ligero, Latas Asesinas o Dreadnoughts; más una unidad de Gretchins. Los vehículos ligeros y los Dreadnoughts cuentan como dos unidades cada uno. Como máximo puede transportarse una unidad de Zakeadores Orkos.",
+   "nombreEs": "Kart"
   },
   {
    "nombre": "Krooz Missiles",
@@ -866,7 +905,8 @@
      "potencia": "Armas de asalto, AE(+D3), MT(D3)"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Aplaztador"
   },
   {
    "nombre": "Lifta-Droppa",
@@ -887,7 +927,8 @@
      "potencia": "Armas de asalto, AE(+1), MT(D3)"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Alza-Suelta"
   },
   {
    "nombre": "Loadz o' Guns",
@@ -956,7 +997,8 @@
      "potencia": "D3+3PA"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Mega-Lanzador"
   },
   {
    "nombre": "Mekboy Big Boss",
@@ -1011,7 +1053,8 @@
      "potencia": ""
     }
    ],
-   "notas": "D3 Pantallas de Energía."
+   "notas": "D3 Pantallas de Energía.",
+   "nombreEs": "Ordz Duruk"
   },
   {
    "nombre": "Soopagun",
@@ -1027,7 +1070,8 @@
      "potencia": "2PA, MA"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Superkañón"
   },
   {
    "nombre": "Snappa",
@@ -1048,7 +1092,8 @@
      "potencia": "Armas de asalto, AE(+1), MT(D3)"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Pinzaz"
   },
   {
    "nombre": "Supa-Lifta-Droppa",
@@ -1064,7 +1109,8 @@
      "potencia": "MA4+, MT(D6)"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Super-Alza-Suelta"
   },
   {
    "nombre": "Supa-Zzap-Gun",
@@ -1080,11 +1126,12 @@
      "potencia": "MA3+, MT(D3)"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Super-Kañón Zzap"
   },
   {
    "nombre": "Twin Soopagun",
-   "nombreEs": "Soopagun Doble",
+   "nombreEs": "Superkañón Doble",
    "tipo": "PJ",
    "velocidad": "—",
    "blindaje": "n/a",
@@ -1113,7 +1160,8 @@
      "potencia": "2D3+3PA"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Ultra-Lanzador"
   },
   {
    "nombre": "Big Gunz",
@@ -1224,7 +1272,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Bípode."
+   "notas": "Bípode.",
+   "nombreEs": "Dreadnought"
   },
   {
    "nombre": "Flakwagon",
@@ -1240,7 +1289,8 @@
      "potencia": "2x AP6+/AT6+/AA6+"
     }
    ],
-   "notas": "Transporte. Puede transportar una unidad de infantería sin Retrorreactores ni Montado."
+   "notas": "Transporte. Puede transportar una unidad de infantería sin Retrorreactores ni Montado.",
+   "nombreEs": "Flakwagon"
   },
   {
    "nombre": "Killa Kan",
@@ -1288,7 +1338,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Blindaje Reforzado, Bípode. Armado con tres Zakeadores Orkos, o con dos Zakeadores Orkos y un martillo de kombate."
+   "notas": "Blindaje Reforzado, Bípode. Armado con tres Zakeadores Orkos, o con dos Zakeadores Orkos y un martillo de kombate.",
+   "nombreEs": "Stompa"
   },
   {
    "nombre": "Battlefortress",
@@ -1309,7 +1360,8 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport eight infantry units without Jump Packs or Mounted; only one of the eight units may be a Big Gunz; plus four units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+."
+   "notas": "Damage Capacity 3, Transport. May transport eight infantry units without Jump Packs or Mounted; only one of the eight units may be a Big Gunz; plus four units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "nombreEs": "Fortaleza Rodante"
   },
   {
    "nombre": "Gargant",
@@ -1399,7 +1451,8 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport four infantry units without Jump Packs or Mounted; only one of the four units may be a Big Gunz; plus two units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+."
+   "notas": "Damage Capacity 3, Transport. May transport four infantry units without Jump Packs or Mounted; only one of the four units may be a Big Gunz; plus two units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "nombreEs": "Fortaleza Kañonera"
   },
   {
    "nombre": "Mega Gargant",
@@ -1487,7 +1540,8 @@
      "potencia": "FxF, WM"
     }
    ],
-   "notas": "Factor de Daños 4, Coraje, D3 Pantallas de Energía, Blindaje Reforzado, Bípode. Efecto de Impacto Crítico: la unidad sufre un -1 para impactar durante el resto de la partida. Los daños críticos posteriores causan un punto de daño adicional."
+   "notas": "Factor de Daños 4, Coraje, D3 Pantallas de Energía, Blindaje Reforzado, Bípode. Efecto de Impacto Crítico: la unidad sufre un -1 para impactar durante el resto de la partida. Los daños críticos posteriores causan un punto de daño adicional.",
+   "nombreEs": "Super-Stompa"
   },
   {
    "nombre": "Fighta Bommer",
@@ -1508,7 +1562,8 @@
      "potencia": "AT4+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Fighta Bommer"
   },
   {
    "nombre": "Bommer",
@@ -1529,7 +1584,8 @@
      "potencia": "D3+1PA, FxF"
     }
    ],
-   "notas": "Factor de Daños 2, Blindaje Reforzado. Efecto de Impacto Crítico: destruida."
+   "notas": "Factor de Daños 2, Blindaje Reforzado. Efecto de Impacto Crítico: destruida.",
+   "nombreEs": "Bommer"
   },
   {
    "nombre": "Fuego antiaéreo Gunz",
@@ -1561,7 +1617,8 @@
      "potencia": "D6+1PA, MA"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Kill Kroozer"
   },
   {
    "nombre": "Battlekroozer",
@@ -1577,7 +1634,8 @@
      "potencia": "D6+3PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa, Transporte. Puede transportar doce Landas y las unidades que lleven."
+   "notas": "Lento y Pesado, Transporte. Puede transportar doce Landas y las unidades que lleven.",
+   "nombreEs": "Battlekroozer"
   }
  ]
 }

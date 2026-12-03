@@ -479,7 +479,7 @@
    "titulo": "Transportes Deathwatch",
    "parrafos": [
     "La Guardia de la Muerte es un ejército muy móvil. Por ello, el coste en puntos de ciertas formaciones incluye suficientes Rhinos para transportarlas a ellas y a las mejoras adquiridas. Determina el número de Rhinos necesarios una vez adquiridas todas las mejoras. El número de Rhinos será siempre el mínimo necesario: no puedes llevar de más para cubrir la pérdida de otros transportes.",
-    "Ten en cuenta que muchas formaciones no reciben Rhinos, normalmente porque no caben en ellos. Las formaciones que incluyen Rhinos aparecen con la indicación «más transporte» en la sección de unidades. Ten en cuenta también que no estás obligado a llevar los Rhinos. Si prefieres desplegar la formación a pie, por ejemplo para que actúe como patrulla o para transportarla en una Cañonera Thunderhawk, puedes hacerlo. Antes de cada partida, una vez conocido el ejército contrario pero antes de colocar los objetivos, puedes sustituir los Rhinos de una formación por Cápsulas de Desembarco Deathwatch. Las formaciones que hagan caída orbital mediante Cápsulas de Desembarco Deathwatch (o mediante otra unidad con esa capacidad) pueden mejorarse con Corvus Blackstars; se supone que estos hacen la caída orbital junto con la infantería y no necesitan ser transportados en otra unidad con caída orbital."
+    "Ten en cuenta que muchas formaciones no reciben Rhinos, normalmente porque no caben en ellos. Las formaciones que incluyen Rhinos aparecen con la indicación «más transporte» en la sección de unidades. Ten en cuenta también que no estás obligado a llevar los Rhinos. Si prefieres desplegar la formación a pie, por ejemplo para que actúe como patrulla o para transportarla en una Cañonera Thunderhawk, puedes hacerlo. Antes de cada partida, una vez conocido el ejército contrario pero antes de colocar los objetivos, puedes sustituir los Rhinos de una formación por Cápsulas de Desembarco Deathwatch. Las formaciones que hagan descenso orbital mediante Cápsulas de Desembarco Deathwatch (o mediante otra unidad con esa capacidad) pueden mejorarse con Corvus Blackstars; se supone que estos hacen el descenso orbital junto con la infantería y no necesitan ser transportados en otra unidad con descenso orbital."
    ]
   },
   {
@@ -822,7 +822,8 @@
      "potencia": "Armas de asalto, AE(+1), DP"
     }
    ],
-   "notas": "Infiltrador, Montado, Explorador."
+   "notas": "Infiltrador, Montado, Explorador.",
+   "nombreEs": "Rough Riders"
   },
   {
    "nombre": "Land Speeder Tornado",
@@ -843,7 +844,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Explorador, Gravitatorio."
+   "notas": "Explorador, Gravitatorio.",
+   "nombreEs": "Land Speeder Tornado"
   },
   {
    "nombre": "Land Speeder Typhoon",
@@ -864,7 +866,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Explorador, Gravitatorio."
+   "notas": "Explorador, Gravitatorio.",
+   "nombreEs": "Land Speeder Typhoon"
   },
   {
    "nombre": "Sentinel",
@@ -880,7 +883,8 @@
      "potencia": "AP5+/AT6+"
     }
    ],
-   "notas": "Explorador, Bípode."
+   "notas": "Explorador, Bípode.",
+   "nombreEs": "Sentinel"
   },
   {
    "nombre": "Corvus Blackstar",
@@ -906,7 +910,8 @@
      "potencia": "AT4+"
     }
    ],
-   "notas": "Caída orbital, Blindaje Reforzado, Gravitatorio, Transporte. Puede transportar dos unidades de infantería. Los Exterminadores y las unidades con Montado o Retrorreactores cuentan como dos unidades cada una. No puede ser transportado por una Lanzadera de Desembarco."
+   "notas": "Descenso orbital, Blindaje Reforzado, Gravitatorio, Transporte. Puede transportar dos unidades de infantería. Los Exterminadores y las unidades con Montado o Retrorreactores cuentan como dos unidades cada una. No puede ser transportado por una Lanzadera de Desembarco.",
+   "nombreEs": "Corvus Blackstar"
   },
   {
    "nombre": "Chimera",
@@ -927,7 +932,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado."
+   "notas": "Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado.",
+   "nombreEs": "Chimera"
   },
   {
    "nombre": "Hydra",
@@ -948,7 +954,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hydra"
   },
   {
    "nombre": "Land Raider",
@@ -969,7 +976,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Blindaje Reforzado, Blindaje adicional posterior, Transporte. Puede transportar una unidad de Exterminadores o dos unidades de infantería sin Retrorreactores ni Montado."
+   "notas": "Blindaje Reforzado, Blindaje adicional posterior, Transporte. Puede transportar una unidad de Exterminadores o dos unidades de infantería sin Retrorreactores ni Montado.",
+   "nombreEs": "Land Raider"
   },
   {
    "nombre": "Leman Russ",
@@ -995,7 +1003,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Blindaje Reforzado."
+   "notas": "Blindaje Reforzado.",
+   "nombreEs": "Leman Russ"
   },
   {
    "nombre": "Razorback",
@@ -1016,7 +1025,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Transporte. Puede transportar una unidad de infantería (excepto Exterminadores) sin Retrorreactores ni Montado. Armado con un Cañón láser doble o un Bólter pesado doble. Los Razorbacks armados con un Bólter pesado doble aumentan su tiroteo a 4+."
+   "notas": "Transporte. Puede transportar una unidad de infantería (excepto Exterminadores) sin Retrorreactores ni Montado. Armado con un Cañón láser doble o un Bólter pesado doble. Los Razorbacks armados con un Bólter pesado doble aumentan su tiroteo a 4+.",
+   "nombreEs": "Razorback"
   },
   {
    "nombre": "Rhino",
@@ -1032,7 +1042,8 @@
      "potencia": "Armas ligeras"
     }
    ],
-   "notas": "Transporte. Puede transportar dos unidades de infantería (excepto Exterminadores) sin Retrorreactores ni Montado."
+   "notas": "Transporte. Puede transportar dos unidades de infantería (excepto Exterminadores) sin Retrorreactores ni Montado.",
+   "nombreEs": "Rhino"
   },
   {
    "nombre": "Valkyrie",
@@ -1058,7 +1069,8 @@
      "potencia": "1PA, D, DU"
     }
    ],
-   "notas": "Explorador, Gravitatorio, Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado."
+   "notas": "Explorador, Gravitatorio, Transporte. Puede transportar dos unidades de infantería sin Retrorreactores ni Montado.",
+   "nombreEs": "Valkyrie"
   },
   {
    "nombre": "Venerable Dreadnought",
@@ -1112,7 +1124,7 @@
      "potencia": "AP4+/AA5+"
     }
    ],
-   "notas": "Factor de Daños 4, Coraje, Caída orbital, Blindaje Reforzado, Transporte. Puede transportar doce unidades de infantería, Motos de Ataque o Dreadnoughts (los Exterminadores y los Dreadnoughts cuentan como dos unidades cada uno); más seis unidades cualesquiera de vehículo blindado (excepto Dreadnoughts); los Land Raiders cuentan como una unidad y media cada uno, redondeando hacia arriba. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas. Todas las unidades a 5 cm o menos sufren un impacto."
+   "notas": "Factor de Daños 4, Coraje, Descenso orbital, Blindaje Reforzado, Transporte. Puede transportar doce unidades de infantería, Motos de Ataque o Dreadnoughts (los Exterminadores y los Dreadnoughts cuentan como dos unidades cada uno); más seis unidades cualesquiera de vehículo blindado (excepto Dreadnoughts); los Land Raiders cuentan como una unidad y media cada uno, redondeando hacia arriba. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas. Todas las unidades a 5 cm o menos sufren un impacto."
   },
   {
    "nombre": "Marauder Bomber",
@@ -1183,7 +1195,7 @@
      "potencia": "8PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa."
+   "notas": "Lento y Pesado."
   },
   {
    "nombre": "Lunar Class Cruiser",
@@ -1293,7 +1305,7 @@
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Caída orbital, Transporte. Puede transportar una formación compuesta solo por las siguientes unidades: Exploradores, Exterminadores y Veteranos Deathwatch, Dreadnought Venerable. Tras aterrizar la cápsula, su Viento de Muerte ataca a todas las unidades enemigas a 15 cm o menos. Cada formación enemiga atacada recibe un Marcador de Explosión por estar bajo fuego y otro adicional por cada baja. Después, las tropas que lleve la cápsula deben desembarcar a 5 cm o menos de ella o de otra unidad de su formación que ya haya aterrizado, siempre que todas queden a 15 cm o menos de la cápsula. Las miniaturas de cápsula de desembarco se quitan del tablero cuando la formación que transportan ha desembarcado. Cuenta como una Cápsula de Desembarco a efectos de transporte. Cuenta como una Cápsula de Desembarco a efectos de transporte."
+   "notas": "Descenso orbital, Transporte. Puede transportar una formación compuesta solo por las siguientes unidades: Exploradores, Exterminadores y Veteranos Deathwatch, Dreadnought Venerable. Tras aterrizar la cápsula, su Viento de Muerte ataca a todas las unidades enemigas a 15 cm o menos. Cada formación enemiga atacada recibe un Marcador de Explosión por estar bajo fuego y otro adicional por cada baja. Después, las tropas que lleve la cápsula deben desembarcar a 5 cm o menos de ella o de otra unidad de su formación que ya haya aterrizado, siempre que todas queden a 15 cm o menos de la cápsula. Las miniaturas de cápsula de desembarco se quitan del tablero cuando la formación que transportan ha desembarcado. Cuenta como una Cápsula de Desembarco a efectos de transporte. Cuenta como una Cápsula de Desembarco a efectos de transporte."
   },
   {
    "nombre": "Strike Cruiser",
@@ -1327,7 +1339,7 @@
      "potencia": "14PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa, Transporte. Puede transportar 60 unidades de infantería, Motos de Ataque o Dreadnoughts; más 60 vehículos blindados (excepto Dreadnoughts); más nueve Cañoneras Thunderhawk y suficientes Cápsulas de Desembarco o Lanzaderas de Desembarco para transportar al resto de unidades."
+   "notas": "Lento y Pesado, Transporte. Puede transportar 60 unidades de infantería, Motos de Ataque o Dreadnoughts; más 60 vehículos blindados (excepto Dreadnoughts); más nueve Cañoneras Thunderhawk y suficientes Cápsulas de Desembarco o Lanzaderas de Desembarco para transportar al resto de unidades."
   },
   {
    "nombre": "Thunderhawk Gunship",
@@ -1359,7 +1371,7 @@
      "potencia": "AP4+/AA5+, Der."
     }
    ],
-   "notas": "Factor de Daños 2, Caída orbital, Blindaje Reforzado, Transporte. Puede transportar ocho unidades de infantería, Motos de Ataque o Dreadnoughts; los Exterminadores y los Dreadnoughts cuentan como dos unidades cada uno. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas."
+   "notas": "Factor de Daños 2, Descenso orbital, Blindaje Reforzado, Transporte. Puede transportar ocho unidades de infantería, Motos de Ataque o Dreadnoughts; los Exterminadores y los Dreadnoughts cuentan como dos unidades cada uno. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas."
   }
  ]
 }

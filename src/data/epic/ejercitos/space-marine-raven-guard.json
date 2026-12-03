@@ -312,7 +312,7 @@
    "coste": 50,
    "costeTexto": "+50 points",
    "nombreEs": "Emboscada",
-   "textoEs": "Da Auto-caída orbital a todas las unidades de infantería"
+   "textoEs": "Da Auto-descenso orbital a todas las unidades de infantería"
   },
   {
    "id": "battle-barge",
@@ -392,7 +392,7 @@
      "textoEs": "Land Speeder Typhoon (+45 c/u)"
     }
    ],
-   "textoEs": "Añade hasta dos de: Land Speeder, Land Speeder Tornado (estas unidades tienen Caída orbital) Land Speeder Typhoon"
+   "textoEs": "Añade hasta dos de: Land Speeder, Land Speeder Tornado (estas unidades tienen Descenso orbital) Land Speeder Typhoon"
   },
   {
    "id": "planetfall",
@@ -401,8 +401,8 @@
    "texto": "Give all units in the formation Planetfall",
    "coste": 25,
    "costeTexto": "+25 points",
-   "nombreEs": "Caída orbital",
-   "textoEs": "Da Caída orbital a todas las unidades de la formación"
+   "nombreEs": "Descenso orbital",
+   "textoEs": "Da Descenso orbital a todas las unidades de la formación"
   },
   {
    "id": "razorbacks",
@@ -477,7 +477,7 @@
     "Iniciativa: Las formaciones de aeronaves de la Armada Imperial tienen un valor de iniciativa de 2+. Todas las demás formaciones tienen un valor de iniciativa de 1+.",
     "Notas de la lista (reglas que el original recoge en las notas de sus tablas)",
     "• Puede desplegarse un destacamento de élite y uno de apoyo por cada destacamento. 0–1 Exterminadores; 0–1 Crucero de Asalto.",
-    "• Emboscada (+50): da Auto-caída orbital a todas las unidades de infantería de la formación. Caída orbital (+25): da Caída orbital a todas las unidades de la formación. Los Land Speeders añadidos como mejora tienen Caída orbital.",
+    "• Emboscada (+50): da Auto-descenso orbital a todas las unidades de infantería de la formación. Descenso orbital (+25): da Descenso orbital a todas las unidades de la formación. Los Land Speeders añadidos como mejora tienen Descenso orbital.",
     "• Tempests / Typhoons: sustituyen cualquier número de Land Speeders por Land Speeder Tempest (+15 c/u) o Typhoon (+10 c/u)."
    ]
   },
@@ -486,8 +486,8 @@
    "titulo": "Transporte de la Guardia del Cuervo",
    "parrafos": [
     "La Guardia del Cuervo es un ejército muy móvil. Por ello, el coste en puntos de ciertas formaciones incluye suficientes Rhinos para transportarlas a ellas y a las mejoras adquiridas. Determina el número de Rhinos necesarios una vez adquiridas todas las mejoras. El número de Rhinos será siempre el mínimo necesario: no puedes llevar de más para cubrir la pérdida de otros transportes.",
-    "Las formaciones que incluyen Rhinos aparecen con la indicación «más transporte» en la sección de unidades. Las formaciones de la Guardia del Cuervo deben llevar sus vehículos de transporte: no puedes dejarlos atrás para desplegar la formación como patrulla. Solo puedes ignorar esto si la formación entra en juego mediante una regla especial (p. ej., caída orbital o caída orbital propia) o en una aeronave.",
-    "Antes de cada partida, una vez conocido el ejército contrario pero antes de colocar los objetivos, puedes sustituir los Rhinos de una formación por Cápsulas de Desembarco. Las formaciones que hagan caída orbital mediante Cápsulas de Desembarco (o mediante otra unidad con esa capacidad) pueden mejorarse con Land Speeders; se supone que estos hacen la caída orbital junto con la infantería y no necesitan ser transportados por Cápsulas de Desembarco ni por otra unidad con caída orbital."
+    "Las formaciones que incluyen Rhinos aparecen con la indicación «más transporte» en la sección de unidades. Las formaciones de la Guardia del Cuervo deben llevar sus vehículos de transporte: no puedes dejarlos atrás para desplegar la formación como patrulla. Solo puedes ignorar esto si la formación entra en juego mediante una regla especial (p. ej., descenso orbital o auto-descenso orbital) o en una aeronave.",
+    "Antes de cada partida, una vez conocido el ejército contrario pero antes de colocar los objetivos, puedes sustituir los Rhinos de una formación por Cápsulas de Desembarco. Las formaciones que hagan descenso orbital mediante Cápsulas de Desembarco (o mediante otra unidad con esa capacidad) pueden mejorarse con Land Speeders; se supone que estos hacen el descenso orbital junto con la infantería y no necesitan ser transportados por Cápsulas de Desembarco ni por otra unidad con descenso orbital."
    ]
   },
   {
@@ -803,7 +803,8 @@
      "potencia": "Armas ligeras, MA"
     }
    ],
-   "notas": "Explorador, Gravitatorio."
+   "notas": "Explorador, Gravitatorio.",
+   "nombreEs": "Land Speeder"
   },
   {
    "nombre": "Land Speeder Storm",
@@ -819,7 +820,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Explorador, Gravitatorio, Transporte. Puede transportar una unidad de Exploradores."
+   "notas": "Explorador, Gravitatorio, Transporte. Puede transportar una unidad de Exploradores.",
+   "nombreEs": "Land Speeder Storm"
   },
   {
    "nombre": "Land Speeder Tempest",
@@ -845,7 +847,8 @@
      "potencia": "AA5+"
     }
    ],
-   "notas": "Gravitatorio."
+   "notas": "Gravitatorio.",
+   "nombreEs": "Land Speeder Tempest"
   },
   {
    "nombre": "Land Speeder Tornado",
@@ -866,7 +869,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Explorador, Gravitatorio."
+   "notas": "Explorador, Gravitatorio.",
+   "nombreEs": "Land Speeder Tornado"
   },
   {
    "nombre": "Land Speeder Typhoon",
@@ -887,7 +891,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Explorador, Gravitatorio."
+   "notas": "Explorador, Gravitatorio.",
+   "nombreEs": "Land Speeder Typhoon"
   },
   {
    "nombre": "Multi-melta Attack Bike",
@@ -925,7 +930,8 @@
      "potencia": "AT4+/AA4+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hunter"
   },
   {
    "nombre": "Razorback",
@@ -946,7 +952,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Transporte. Puede transportar una unidad de infantería (excepto Exterminadores) sin Retrorreactores ni Montado. Armado con un Cañón láser doble o un Bólter pesado doble. Los Razorbacks armados con un Bólter pesado doble aumentan su tiroteo a 4+."
+   "notas": "Transporte. Puede transportar una unidad de infantería (excepto Exterminadores) sin Retrorreactores ni Montado. Armado con un Cañón láser doble o un Bólter pesado doble. Los Razorbacks armados con un Bólter pesado doble aumentan su tiroteo a 4+.",
+   "nombreEs": "Razorback"
   },
   {
    "nombre": "Rhino",
@@ -962,7 +969,8 @@
      "potencia": "Armas ligeras"
     }
    ],
-   "notas": "Transporte. Puede transportar dos unidades de infantería (excepto Exterminadores) sin Retrorreactores ni Montado."
+   "notas": "Transporte. Puede transportar dos unidades de infantería (excepto Exterminadores) sin Retrorreactores ni Montado.",
+   "nombreEs": "Rhino"
   },
   {
    "nombre": "Storm Eagle",
@@ -989,7 +997,7 @@
      "potencia": "2PA, FxF"
     }
    ],
-   "notas": "Factor de Daños 1, Caída orbital, Blindaje adicional posterior, Transporte. Puede transportar cuatro unidades de infantería sin Retrorreactores ni Montado. Cuenta como una Thunderhawk a efectos de transporte."
+   "notas": "Factor de Daños 1, Descenso orbital, Blindaje adicional posterior, Transporte. Puede transportar cuatro unidades de infantería sin Retrorreactores ni Montado. Cuenta como una Thunderhawk a efectos de transporte."
   },
   {
    "nombre": "Marauder Bomber",
@@ -1060,7 +1068,7 @@
      "potencia": "8PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa."
+   "notas": "Lento y Pesado."
   },
   {
    "nombre": "Lunar Class Cruiser",
@@ -1187,7 +1195,7 @@
      "potencia": "14PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa, Transporte. Puede transportar 60 unidades de infantería, Motos de Ataque o Dreadnoughts; más 60 vehículos blindados (excepto Dreadnoughts); más nueve Cañoneras Thunderhawk y suficientes Cápsulas de Desembarco o Lanzaderas de Desembarco para transportar al resto de unidades."
+   "notas": "Lento y Pesado, Transporte. Puede transportar 60 unidades de infantería, Motos de Ataque o Dreadnoughts; más 60 vehículos blindados (excepto Dreadnoughts); más nueve Cañoneras Thunderhawk y suficientes Cápsulas de Desembarco o Lanzaderas de Desembarco para transportar al resto de unidades."
   },
   {
    "nombre": "Thunderhawk Gunship",
@@ -1219,7 +1227,7 @@
      "potencia": "AP4+/AA5+, Der."
     }
    ],
-   "notas": "Factor de Daños 2, Caída orbital, Blindaje Reforzado, Transporte. Puede transportar ocho unidades de infantería, Motos de Ataque o Dreadnoughts; los Exterminadores y los Dreadnoughts cuentan como dos unidades cada uno. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas."
+   "notas": "Factor de Daños 2, Descenso orbital, Blindaje Reforzado, Transporte. Puede transportar ocho unidades de infantería, Motos de Ataque o Dreadnoughts; los Exterminadores y los Dreadnoughts cuentan como dos unidades cada uno. Efecto de Impacto Crítico: la unidad y todas las unidades transportadas quedan destruidas."
   },
   {
    "nombre": "Storm Talon Gunship",

@@ -393,7 +393,7 @@
    "costeTexto": "+75 points each",
    "porUnidad": true,
    "max": 10,
-   "nombreEs": "Destructor de plasma (solo montura de caparazón) (solo montura de caparazón)",
+   "nombreEs": "Destructor de plasma (solo montura de caparazón)",
    "arma": true,
    "montura": "caparazon"
   },
@@ -418,7 +418,7 @@
    "costeTexto": "+75 points each",
    "porUnidad": true,
    "max": 10,
-   "nombreEs": "Misil de Apoyo (solo montura de caparazón) (solo montura de caparazón)",
+   "nombreEs": "Misil de Apoyo (solo montura de caparazón)",
    "arma": true,
    "montura": "caparazon"
   },
@@ -538,7 +538,7 @@
    "id": "6.22.1",
    "titulo": "Reglas especiales de torneo de los Grifos de Guerra",
    "parrafos": [
-    "Todos los Monturas de armas de una formación de Titán Explorador o de Batalla deben llevar un arma montada. Además, cada formación de Titán Explorador o de Batalla debe elegir al menos dos armas distintas o pagar un recargo adicional de +25 puntos."
+    "Todas las monturas de armas de una formación de Titán Explorador o de Batalla deben llevar un arma montada. Además, cada formación de Titán Explorador o de Batalla debe elegir al menos dos armas distintas o pagar un recargo adicional de +25 puntos."
    ]
   },
   {
@@ -981,7 +981,8 @@
      "potencia": "Armas de asalto, AE(+1), MA"
     }
    ],
-   "notas": "Comandante, Blindaje Reforzado."
+   "notas": "Comandante, Blindaje Reforzado.",
+   "nombreEs": "Secutor"
   },
   {
    "nombre": "Crusader Robot",
@@ -1305,7 +1306,7 @@
      "potencia": "8PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa."
+   "notas": "Lento y Pesado."
   },
   {
    "nombre": "Lunar Class Cruiser",

@@ -354,7 +354,7 @@
     "FAQ",
     "P: ¿Qué es una posición fortificada?",
     "R: No son unidades. Son escenografía que coloca el jugador.",
-    "P: ¿Bloquean la línea de fuego las posiciones fortificadas?",
+    "P: ¿Bloquean la línea de visión las posiciones fortificadas?",
     "R: No.",
     "P: ¿Funcionan contra el fuego procedente de todas las direcciones?",
     "R: Sí.",
@@ -444,7 +444,8 @@
      "potencia": "Armas de asalto, AE(+1), DP"
     }
    ],
-   "notas": "Infiltrador, Montado, Explorador."
+   "notas": "Infiltrador, Montado, Explorador.",
+   "nombreEs": "Rough Riders"
   },
   {
    "nombre": "Sappers",
@@ -538,7 +539,8 @@
      "potencia": "AP4+/AT6+, Ind"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Thudd Gun"
   },
   {
    "nombre": "Blitzen AA Gun",
@@ -571,7 +573,8 @@
      "potencia": "AP6+"
     }
    ],
-   "notas": "Transporte. Puede transportar una de las siguientes unidades: Cañón antiaéreo Blitzen, Obús Götterdämmerung, Destructor Láser Rapier, Thudd Gun."
+   "notas": "Transporte. Puede transportar una de las siguientes unidades: Cañón antiaéreo Blitzen, Obús Götterdämmerung, Destructor Láser Rapier, Thudd Gun.",
+   "nombreEs": "Bruenhilde"
   },
   {
    "nombre": "Götterdämmerung Howitzer",
@@ -625,7 +628,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Bombard"
   },
   {
    "nombre": "Deathstrike",
@@ -646,7 +650,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Deathstrike"
   },
   {
    "nombre": "Griffon",
@@ -667,7 +672,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Griffon"
   },
   {
    "nombre": "Hellhound",
@@ -688,7 +694,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Hellhound"
   },
   {
    "nombre": "Ragnarok Heavy Tank",
@@ -746,7 +753,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+."
+   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+.",
+   "nombreEs": "Baneblade"
   },
   {
    "nombre": "Shadowsword",
@@ -767,7 +775,8 @@
      "potencia": "AP5+"
     }
    ],
-   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+."
+   "notas": "Factor de Daños 3, Blindaje Reforzado. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 6+.",
+   "nombreEs": "Shadowsword"
   },
   {
    "nombre": "Marauder Bomber",
@@ -838,7 +847,7 @@
      "potencia": "8PA, MA"
     }
    ],
-   "notas": "Lenta y tediosa."
+   "notas": "Lento y Pesado."
   },
   {
    "nombre": "Lunar Class Cruiser",

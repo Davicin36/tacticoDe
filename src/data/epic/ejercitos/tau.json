@@ -491,8 +491,8 @@
    "titulo": "Tecnología Tau (Tau Technology)",
    "parrafos": [
     "Escudo Deflector (Deflector Shield): Los escudos deflectores tau funcionan como una salvación invulnerable en todos los aspectos, salvo que esta salvación invulnerable es siempre de 5+.",
-    "Misiles Guiados (Guided Missiles): Los misiles guiados solo pueden dispararse contra una formación objetivo «marcada», pero pueden dispararse sin línea de fuego si el objetivo está marcado.",
-    "Marcadores Láser (Markerlights): Toda formación enemiga con al menos una unidad a 30 cm o menos y en línea de fuego de al menos una unidad tau con la capacidad de marcadores láser se considera «marcada». Al disparar a una formación marcada, todos los ataques de potencia de fuego a distancia suman +1 a su tirada para impactar. Esta bonificación no puede usarse al hacer ataques antiaéreos. Una formación tau que esté desmoralizada o haya marchado este turno no puede marcar a una formación enemiga.",
+    "Misiles Guiados (Guided Missiles): Los misiles guiados solo pueden dispararse contra una formación objetivo «marcada», pero pueden dispararse sin línea de visión si el objetivo está marcado.",
+    "Marcadores Láser (Markerlights): Toda formación enemiga con al menos una unidad a 30 cm o menos y en línea de visión de al menos una unidad tau con la capacidad de marcadores láser se considera «marcada». Al disparar a una formación marcada, todos los ataques de potencia de fuego a distancia suman +1 a su tirada para impactar. Esta bonificación no puede usarse al hacer ataques antiaéreos. Una formación tau que esté desmoralizada o haya marchado este turno no puede marcar a una formación enemiga.",
     "Retrorreactores Tau (Tau Jet Packs): Siguen todas las reglas de los Retrorreactores (Jump Packs). Además, las unidades con retrorreactores tau pueden hacer un movimiento adicional de 10 cm al final de una orden de Avanzar, Doble o Marcha. El movimiento adicional se permite tanto si la unidad dispara como si no, y tiene lugar después de cualquier disparo. Puede hacerse en cualquier dirección y sigue todas las reglas normales de movimiento, así que deben respetarse como siempre la cohesión de unidad y las zonas de control. No se permite movimiento adicional con órdenes distintas de Avanzar, Doble o Marcha.",
     "En las formaciones en las que solo algunas unidades tienen retrorreactores tau, las unidades sin ellos no pueden hacer el movimiento adicional."
    ]
@@ -691,7 +691,8 @@
      "potencia": "Armas de asalto, AE(+1)"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Krootox"
   },
   {
    "nombre": "Pathfinders",
@@ -790,7 +791,8 @@
      "potencia": "AP6+"
     }
    ],
-   "notas": "Fuego Coordinado, Marcadores Láser, Explorador, Gravitatorio."
+   "notas": "Fuego Coordinado, Marcadores Láser, Explorador, Gravitatorio.",
+   "nombreEs": "Tetra"
   },
   {
    "nombre": "Devilfish",
@@ -998,7 +1000,8 @@
      "potencia": "AP5+/AT6+, FxF"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Barracuda"
   },
   {
    "nombre": "Manta",
@@ -1034,7 +1037,8 @@
      "potencia": "AT6+, Guía"
     }
    ],
-   "notas": "Factor de Daños 8, Escudo Deflector, Coraje, Marcadores Láser, Caída orbital, Blindaje Reforzado, Nave de Apoyo, Transporte. Puede transportar 20 unidades de infantería o Armaduras de Combate Apocalipsis; más cuatro unidades de vehículo blindado o ligero (excepto Apocalipsis); los Tetra cuentan como un tercio de unidad cada uno, redondeando hacia arriba. Las Armaduras de Combate Crisis cuentan como dos unidades cada una. Efecto de Impacto Crítico: la unidad pierde el escudo deflector tau. Los daños críticos posteriores causan un punto de daño adicional."
+   "notas": "Factor de Daños 8, Escudo Deflector, Coraje, Marcadores Láser, Descenso orbital, Blindaje Reforzado, Nave de Apoyo, Transporte. Puede transportar 20 unidades de infantería o Armaduras de Combate Apocalipsis; más cuatro unidades de vehículo blindado o ligero (excepto Apocalipsis); los Tetra cuentan como un tercio de unidad cada uno, redondeando hacia arriba. Las Armaduras de Combate Crisis cuentan como dos unidades cada una. Efecto de Impacto Crítico: la unidad pierde el escudo deflector tau. Los daños críticos posteriores causan un punto de daño adicional.",
+   "nombreEs": "Manta"
   },
   {
    "nombre": "Orca",
@@ -1060,7 +1064,8 @@
      "potencia": "AT6+, Guía"
     }
    ],
-   "notas": "Factor de Daños 2, Caída orbital, Transporte. Puede transportar doce unidades de infantería (excepto Krootox) o Armaduras de Combate Apocalipsis; las Armaduras de Combate Crisis cuentan como dos unidades cada una. Efecto de Impacto Crítico: la unidad y todas las unidades a bordo quedan destruidas."
+   "notas": "Factor de Daños 2, Descenso orbital, Transporte. Puede transportar doce unidades de infantería (excepto Krootox) o Armaduras de Combate Apocalipsis; las Armaduras de Combate Crisis cuentan como dos unidades cada una. Efecto de Impacto Crítico: la unidad y todas las unidades a bordo quedan destruidas.",
+   "nombreEs": "Orca"
   },
   {
    "nombre": "Tiger Shark",

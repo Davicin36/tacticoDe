@@ -490,7 +490,7 @@
     "• Mejoras: Una formación puede añadir cualquiera de las unidades indicadas aquí por su coste. Si hay un límite en el número de unidades que pueden añadirse o sustituirse, se duplica en las formaciones medianas y se triplica en las grandes.",
     "Todas las unidades principales y de mejora de una formación cuentan como parte de una única formación. Las distintas unidades no pueden activarse por su cuenta.",
     "Factor de estrategia: 2.",
-    "Iniciativa: Todas las formaciones tienen un valor de iniciativa de 2+, pero pueden recibir un modificador en sus tiradas de reorganización (véase Voluntad de Hierro).",
+    "Iniciativa: Todas las formaciones tienen un valor de iniciativa de 2+, pero pueden recibir un modificador en sus chequeos de reorganización (véase Voluntad de Hierro).",
     "Notas de la lista (reglas que el original recoge en las notas de sus tablas)",
     "• 0–1 Gran Señor de la Guerra (+50): se añade a un Señor de la Guerra, a un Maestro del Gremio o a una unidad de una formación de Máquina de Guerra.",
     "• 0–1 Ancestro Viviente (+50): se añade a un Señor de la Guerra o a una unidad de una formación de Máquina de Guerra.",
@@ -523,14 +523,14 @@
    "id": "5.36.1",
    "titulo": "Dirigido (Directed)",
    "parrafos": [
-    "Las armas Dirigidas no requieren línea de fuego hacia las unidades enemigas hacia las que tenga línea de fuego un Observador (véase 5.36.2) de la formación de su unidad. Si disparan sin línea de fuego contra una de esas unidades, el arma tiene un alcance mínimo de 30 cm."
+    "Las armas Dirigidas no requieren línea de visión hacia las unidades enemigas hacia las que tenga línea de visión un Observador (véase 5.36.2) de la formación de su unidad. Si disparan sin línea de visión contra una de esas unidades, el arma tiene un alcance mínimo de 30 cm."
    ]
   },
   {
    "id": "5.36.2",
    "titulo": "Observador (Spotter)",
    "parrafos": [
-    "Un Observador permite a las armas Dirigidas (véase 5.36.1) de las unidades de su formación disparar a las unidades enemigas hacia las que él tenga línea de fuego."
+    "Un Observador permite a las armas Dirigidas (véase 5.36.1) de las unidades de su formación disparar a las unidades enemigas hacia las que él tenga línea de visión."
    ]
   }
  ],
@@ -583,7 +583,8 @@
      "potencia": "Armas ligeras"
     }
    ],
-   "notas": "Infiltrador."
+   "notas": "Infiltrador.",
+   "nombreEs": "Berserkers"
   },
   {
    "nombre": "Guild Bikers",
@@ -650,7 +651,8 @@
      "potencia": "AP6+/AT4+"
     }
    ],
-   "notas": "Cuenta como dos unidades a efectos de transporte."
+   "notas": "Cuenta como dos unidades a efectos de transporte.",
+   "nombreEs": "Rapier"
   },
   {
    "nombre": "Tarantula",
@@ -666,7 +668,8 @@
      "potencia": "AT5+"
     }
    ],
-   "notas": "Cuenta como dos unidades a efectos de transporte."
+   "notas": "Cuenta como dos unidades a efectos de transporte.",
+   "nombreEs": "Tarántula"
   },
   {
    "nombre": "Thudd Gun",
@@ -682,7 +685,8 @@
      "potencia": "AP4+/AT6+, Ind"
     }
    ],
-   "notas": "Cuenta como dos unidades a efectos de transporte."
+   "notas": "Cuenta como dos unidades a efectos de transporte.",
+   "nombreEs": "Thudd Gun"
   },
   {
    "nombre": "Thunderers",
@@ -703,7 +707,8 @@
      "potencia": "AP4+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Thunderers"
   },
   {
    "nombre": "Warlord",
@@ -910,7 +915,8 @@
      "potencia": "Armas ligeras"
     }
    ],
-   "notas": "Transporte. Puede transportar dos unidades de infantería (excepto Exterminadores) sin Retrorreactores ni Montado."
+   "notas": "Transporte. Puede transportar dos unidades de infantería (excepto Exterminadores) sin Retrorreactores ni Montado.",
+   "nombreEs": "Rhino"
   },
   {
    "nombre": "Steel Hawk",
@@ -975,7 +981,8 @@
      "potencia": "AA4+"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Thunderfire"
   },
   {
    "nombre": "War Hawk",
@@ -1028,7 +1035,8 @@
      "potencia": "2PA, Fro, Ind, DU"
     }
    ],
-   "notas": "Factor de Daños 5, Coraje, Blindaje Reforzado, Blindaje adicional posterior, 6 Pantallas de Vacío. Efecto de Impacto Crítico: la unidad sufre un punto de daño adicional y queda inmovilizada. Los daños críticos posteriores destruyen la unidad y todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 4+."
+   "notas": "Factor de Daños 5, Coraje, Blindaje Reforzado, Blindaje adicional posterior, 6 Pantallas de Vacío. Efecto de Impacto Crítico: la unidad sufre un punto de daño adicional y queda inmovilizada. Los daños críticos posteriores destruyen la unidad y todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 4+.",
+   "nombreEs": "Colossus"
   },
   {
    "nombre": "Cyclops",
@@ -1064,7 +1072,8 @@
      "potencia": "1PA, Fro, Ind, DU"
     }
    ],
-   "notas": "Factor de Daños 5, Coraje, Blindaje Reforzado, Blindaje adicional posterior, 5 Pantallas de Vacío. Efecto de Impacto Crítico: la unidad sufre un punto de daño adicional y sufrirá otro punto de daño adicional cada vez que falle el Cañón Hellfury. Los daños críticos posteriores destruyen la unidad y todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 4+."
+   "notas": "Factor de Daños 5, Coraje, Blindaje Reforzado, Blindaje adicional posterior, 5 Pantallas de Vacío. Efecto de Impacto Crítico: la unidad sufre un punto de daño adicional y sufrirá otro punto de daño adicional cada vez que falle el Cañón Hellfury. Los daños críticos posteriores destruyen la unidad y todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 4+.",
+   "nombreEs": "Cíclope"
   },
   {
    "nombre": "Goliath",
@@ -1080,7 +1089,8 @@
      "potencia": "3PA, IC, Ind"
     }
    ],
-   "notas": "Factor de Daños 2. Esta unidad debe disparar indirectamente o no disparar. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 4+."
+   "notas": "Factor de Daños 2. Esta unidad debe disparar indirectamente o no disparar. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 4+.",
+   "nombreEs": "Goliath"
   },
   {
    "nombre": "Land Train",
@@ -1197,7 +1207,8 @@
      "potencia": "Armas ligeras, MA"
     }
    ],
-   "notas": "Factor de Daños 3, Salvación Invulnerable, Blindaje Reforzado, Nave de Apoyo. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 5+."
+   "notas": "Factor de Daños 3, Salvación Invulnerable, Blindaje Reforzado, Nave de Apoyo. Efecto de Impacto Crítico: destruida. Todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 5+.",
+   "nombreEs": "Overlord"
   },
   {
    "nombre": "Berserker Battlecar",
@@ -1314,7 +1325,8 @@
      "potencia": "2x AA4+"
     }
    ],
-   "notas": "Factor de Daños 1, 1 Escudo de Vacío."
+   "notas": "Factor de Daños 1, 1 Escudo de Vacío.",
+   "nombreEs": "Carro de Batalla Skyhammer"
   }
  ]
 }
