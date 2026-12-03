@@ -10,8 +10,8 @@
    "nombre": "Dark Eldar Individuals",
    "tipo": "individuos",
    "nota": "Up to one of each type of individual may be taken per army.",
-   "notaEs": "Se puede tomar como máximo uno de cada tipo de individuo por ejército.",
-   "nombreEs": "Individuos eldars oscuros"
+   "notaEs": "Se puede tomar como máximo uno de cada tipo de personaje por ejército.",
+   "nombreEs": "Personajes eldars oscuros"
   },
   {
    "id": "dark-eldar-kabals",
@@ -583,7 +583,7 @@
     "Uso de la lista de ejército: Las formaciones de la Cábala de la",
     "Senda del Dolor son de dos tipos: cábalas y partisanos. Cada cábala que incluyas en el ejército te permite desplegar dos formaciones de partisanos cualesquiera. Aunque solo puedes llevar una formación de partisanos si antes llevas una cábala, se tratan como formaciones independientes durante la batalla y no tienen que moverse juntas.",
     "Además, las formaciones pueden recibir mejoras. Las mejoras que puede recibir cada formación figuran en la columna «Mejoras». Se añaden a la formación y no son una formación independiente. Cada mejora adquirida se suma al coste de la formación, según la tabla de mejoras. Ten en cuenta que nunca puedes superar las ocho unidades de infantería en una formación. Los ejércitos de Eldars Oscuros pueden recibir apoyo de formaciones de Aeronaves, Naves Espaciales y Otros Horrores Eldars Oscuros. Puede gastarse en ellas un máximo de un tercio de los puntos disponibles para el ejército.",
-    "Por último, los Individuos Eldars Oscuros incluyen personajes especiales, formaciones y opciones de objetivo. Cada individuo solo puede adquirirse una vez por ejército. Las reglas de uso de cada individuo figuran más abajo, en «Notas de la lista».",
+    "Por último, los Personajes Eldars Oscuros incluyen personajes especiales, formaciones y opciones de objetivo. Cada personaje solo puede adquirirse una vez por ejército. Las reglas de uso de cada personaje figuran más abajo, en «Notas de la lista».",
     "Reglas especiales: Las reglas Tácticas de ataque y retirada (véase 5.13.1) y Flota a pie (véase 5.13.2) se aplican a todas las formaciones eldars oscuras. Además, ciertas unidades y armas tienen capacidades especiales descritas en Tecnología Eldar Oscura (véase 5.13.3).",
     "Factor de estrategia: 3.",
     "Iniciativa: Las formaciones de Cábalas eldars oscuras, Atormentador y Executor tienen un valor de iniciativa de 1+. Todas las demás formaciones tienen un valor de iniciativa de 2+.",
