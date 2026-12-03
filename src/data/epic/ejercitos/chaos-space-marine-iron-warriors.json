@@ -65,8 +65,8 @@
    "nombre": "Iron Warrior Individuals",
    "tipo": "individuos",
    "nota": "Up to one of each type of individual may be taken per army.",
-   "notaEs": "Se puede tomar como máximo uno de cada tipo de individuo por ejército.",
-   "nombreEs": "Individuos de los Guerreros de Hierro"
+   "notaEs": "Se puede tomar como máximo uno de cada tipo de personaje por ejército.",
+   "nombreEs": "Personajes de los Guerreros de Hierro"
   }
  ],
  "formaciones": [
@@ -429,7 +429,7 @@
     }
    ],
    "nombreEs": "Herrero de Guerra",
-   "unidadesEs": "Sustituye un Iron Warriors Lord por un Warsmith; o añade un Warsmith a un Daemon Prince; o añade un Warsmith a un Dreadnought Assault Pack",
+   "unidadesEs": "Sustituye a un Señor de los Guerreros de Hierro por un Herrero de Guerra, o añade un Herrero de Guerra a un Príncipe Demonio o a una Jauría de Asalto de Dreadnoughts",
    "tamanosTitulo": "Cómo se incorpora"
   }
  ],
@@ -586,7 +586,7 @@
     "Fuerzas: Esta lista usa los perfiles de atributos de 5.31.",
     "Uso de la lista de ejército: Esta lista permite desplegar un ejército de los Guerreros de Hierro.",
     "Las formaciones de los Guerreros de Hierro son de tres tipos: formaciones principales, formaciones de apoyo de asedio y formaciones de asalto de asedio. Cada formación principal que incluyas en el ejército te permite desplegar dos formaciones de apoyo de asedio cualesquiera y una formación de asalto de asedio cualquiera. Aunque solo puedes llevar una formación de apoyo o de asalto de asedio si antes llevas una formación principal, se tratan como formaciones independientes durante la batalla y no tienen que moverse juntas. Además, las formaciones pueden recibir mejoras, pero cada mejora solo puede adquirirse una vez por formación. Las mejoras que puede recibir cada formación figuran en la columna «Mejoras». Se añaden a la formación y no son una formación independiente. Cada mejora adquirida se suma al coste de la formación, según la tabla de mejoras.",
-    "Los ejércitos de los Guerreros de Hierro pueden recibir apoyo de formaciones de la Armada del Caos y de Máquinas de Guerra. Puede gastarse en ellas hasta un tercio de los puntos disponibles para el ejército. Por último, los Individuos de los Guerreros de Hierro incluyen el personaje especial del Herrero de Guerra (Warsmith). Cada individuo solo puede adquirirse una vez por ejército. Las reglas de uso de cada individuo figuran más abajo, en «Notas de la lista».",
+    "Los ejércitos de los Guerreros de Hierro pueden recibir apoyo de formaciones de la Armada del Caos y de Máquinas de Guerra. Puede gastarse en ellas hasta un tercio de los puntos disponibles para el ejército. Por último, los Personajes de los Guerreros de Hierro incluyen el personaje especial del Herrero de Guerra (Warsmith). Cada personaje solo puede adquirirse una vez por ejército. Las reglas de uso de cada personaje figuran más abajo, en «Notas de la lista».",
     "Factor de estrategia: 4.",
     "Iniciativa: Las formaciones de la Armada del Caos tienen un valor de iniciativa de 2+. Todas las demás formaciones tienen un valor de iniciativa de 1+.",
     "Notas de la lista (reglas que el original recoge en las notas de sus tablas)",

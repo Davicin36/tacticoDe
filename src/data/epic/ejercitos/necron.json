@@ -10,15 +10,15 @@
    "nombre": "Necron Individuals",
    "tipo": "individuos",
    "nota": "Up to one of each type of individual may be taken per army.",
-   "notaEs": "Se puede tomar como máximo uno de cada tipo de individuo por ejército.",
-   "nombreEs": "Individuos necrones"
+   "notaEs": "Se puede tomar como máximo uno de cada tipo de personaje por ejército.",
+   "nombreEs": "Personajes necrones"
   },
   {
    "id": "necron-phalanxes",
    "nombre": "Necron Phalanxes",
    "tipo": "nucleo",
    "nota": "",
-   "nombreEs": "Individuos necrones"
+   "nombreEs": "Personajes necrones"
   },
   {
    "id": "necron-support-formations",
@@ -277,7 +277,7 @@
    "parrafos": [
     "Fuerzas: Esta lista usa los perfiles de atributos de 5.15.",
     "Uso de la lista de ejército: Las formaciones necronas del conflicto de Scarab son de tres tipos; los dos primeros son falanges y formaciones de apoyo. Cada falange que incluyas en el ejército te permite desplegar tres formaciones de apoyo cualesquiera. Aunque solo puedes llevar una formación de apoyo si antes llevas una falange, se tratan como formaciones independientes durante la batalla y no tienen que moverse juntas. El tercer tipo son las formaciones de Cosechadores (Harvestor). Puede gastarse en ellas un máximo de un tercio de los puntos disponibles para el ejército.",
-    "Por último, los Individuos Necrones incluyen personajes especiales, formaciones y opciones de objetivo. Cada individuo solo puede adquirirse una vez por ejército. Las reglas de uso de cada individuo figuran más abajo, en «Notas de la lista».",
+    "Por último, los Personajes Necrones incluyen personajes especiales, formaciones y opciones de objetivo. Cada personaje solo puede adquirirse una vez por ejército. Las reglas de uso de cada personaje figuran más abajo, en «Notas de la lista».",
     "esa columna, en cualquier número salvo que se indique lo contrario; todas las unidades principales y adicionales cuentan como parte de una única formación y no pueden separarse por su cuenta) y Coste (el valor en puntos de la formación).",
     "Reglas especiales: La regla Avance Implacable se aplica a todas las formaciones necronas (véase 5.15.2) y la regla Desmaterialización se aplica a ciertas formaciones (véase 5.15.3). Además, ciertas unidades y armas tienen capacidades especiales descritas en Tecnología Necrona (véase 5.15.1).",
     "Factor de estrategia: 2.",

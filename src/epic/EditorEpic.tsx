@@ -16,7 +16,7 @@ interface Props {
 type ModalAbierto = null | 'anadir' | 'editar' | 'texto' | 'borrar';
 
 const TIPO: Record<string, string> = {
-  nucleo: 'Principal', apoyo: 'Apoyo', tercio: 'Aliados / aeronaves / titanes', individuos: 'Individuos (0–1 cada uno)',
+  nucleo: 'Principal', apoyo: 'Apoyo', tercio: 'Aliados / aeronaves / titanes', individuos: 'Personajes (0–1 cada uno)',
 };
 
 export function EditorEpic({ lista, onCambiar, onVolver, onBorrar, onDuplicar }: Props) {

@@ -10,8 +10,8 @@
    "nombre": "Squat Individuals",
    "tipo": "individuos",
    "nota": "Up to one of each type of individual may be taken per army.",
-   "notaEs": "Se puede tomar como máximo uno de cada tipo de individuo por ejército.",
-   "nombreEs": "Individuos squats"
+   "notaEs": "Se puede tomar como máximo uno de cada tipo de personaje por ejército.",
+   "nombreEs": "Personajes squats"
   },
   {
    "id": "brotherhoods",
@@ -483,7 +483,7 @@
    "titulo": "Lista de ejército squat de la Fortaleza de Grindel",
    "parrafos": [
     "Fuerzas: Esta lista usa los perfiles de atributos de 5.36.",
-    "Uso de la lista de ejército: Las formaciones squats de la Fortaleza de Grindel son de tres tipos: hermandades, formaciones de apoyo e Máquinas de Guerra. Cada hermandad que incluyas en el ejército te permite desplegar dos formaciones de apoyo. Aunque solo puedes llevar una formación de apoyo si antes llevas una hermandad, se tratan como formaciones independientes durante la batalla y no tienen que moverse juntas. Puedes llevar cualquier número de formaciones de Máquinas de Guerra siempre que no gastes en ellas más de un tercio de los puntos disponibles. Por último, los Individuos Squats son personajes especiales que solo pueden adquirirse una vez por ejército. Las reglas de uso de cada individuo figuran más abajo, en «Notas de la lista».",
+    "Uso de la lista de ejército: Las formaciones squats de la Fortaleza de Grindel son de tres tipos: hermandades, formaciones de apoyo e Máquinas de Guerra. Cada hermandad que incluyas en el ejército te permite desplegar dos formaciones de apoyo. Aunque solo puedes llevar una formación de apoyo si antes llevas una hermandad, se tratan como formaciones independientes durante la batalla y no tienen que moverse juntas. Puedes llevar cualquier número de formaciones de Máquinas de Guerra siempre que no gastes en ellas más de un tercio de los puntos disponibles. Por último, los Personajes Squats son personajes especiales que solo pueden adquirirse una vez por ejército. Las reglas de uso de cada personaje figuran más abajo, en «Notas de la lista».",
     "• Tipo: El nombre de la formación.",
     "• Unidades principales: Las unidades que componen la formación. Pueden duplicarse o triplicarse. Una formación con el número normal de unidades principales se denomina pequeña (S); con el doble, mediana (M); y con el triple, grande (L).",
     "• Coste: Los costes figuran bajo S, M y L (pequeña, mediana o grande, respectivamente).",
