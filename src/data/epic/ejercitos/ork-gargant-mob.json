@@ -39,7 +39,7 @@
    "nota": "Each weapon mount in the formation must be mounted with a weapon.",
    "unaVez": false,
    "notaEs": "Cada montaje de armas de la formación debe llevar un arma.",
-   "nombreEs": "Armas de Gargant"
+   "nombreEs": "Armas de Gargante"
   },
   {
    "id": "supa-stompa-weapons",
@@ -48,7 +48,7 @@
    "nota": "Each weapon mount in the formation must be mounted with a weapon.",
    "unaVez": false,
    "notaEs": "Cada montaje de armas de la formación debe llevar un arma.",
-   "nombreEs": "Armas de Supa-Stompa"
+   "nombreEs": "Armas de Super-Stompa"
   },
   {
    "id": "kustom-upgrades",
@@ -56,7 +56,7 @@
    "tipo": "mejoras",
    "nota": "Each upgrade may be added to a Great Gargant, Gargant or Supa-Stompa once.",
    "unaVez": false,
-   "notaEs": "Cada mejora puede añadirse una vez a un Great Gargant, Gargant o Supa-Stompa.",
+   "notaEs": "Cada mejora puede añadirse una vez a un Gran Gargante, Gargante o Super-Stompa.",
    "nombreEs": "Mejoras Kustom"
   },
   {
@@ -100,7 +100,7 @@
     "Supa-Zzap-Gun"
    ],
    "nombreEs": "Gargante",
-   "unidadesEs": "Un Gargante y tres armas de Gargante o de Supa-Stompa"
+   "unidadesEs": "Un Gargante y tres armas de Gargante o de Super-Stompa"
   },
   {
    "id": "gargant-mob-core-formations-great-gargant",
@@ -133,7 +133,7 @@
     "Supa-Zzap-Gun"
    ],
    "nombreEs": "Gran Gargante",
-   "unidadesEs": "Un Gran Gargante y tres armas de Gargante o de Supa-Stompa"
+   "unidadesEs": "Un Gran Gargante y tres armas de Gargante o de Super-Stompa"
   },
   {
    "id": "gargant-mob-core-formations-mega-gargant",
@@ -299,7 +299,7 @@
     "Supa-Zzap-Gun"
    ],
    "nombreEs": "Turba de Super-Stompa",
-   "unidadesEs": "Un Supa-Stompa y tres armas de Supa-Stompa"
+   "unidadesEs": "Un Super-Stompa y tres armas de Super-Stompa"
   },
   {
    "id": "gargant-mob-aircraft-fighta-sqwadron",
@@ -688,13 +688,13 @@
     "• Unidades principales: Las unidades que componen la formación. El jugador orko puede duplicar o triplicar el número de unidades; una formación con el doble de unidades se denomina grande y con el triple, enorme.",
     "• Coste: La mayoría de las formaciones orkas tienen tres valores: el coste de la formación básica, el de la grande y el de la enorme. Si solo tiene un coste, no puede aumentarse de tamaño.",
     "• Mejoras: Una formación orka puede incluir mejoras. Las mejoras que puede recibir figuran en la columna «Mejoras». Cada mejora adquirida se suma al coste de la formación, según las tablas de Armas y Mejoras de la Turba de Gargantes. Puedes incluir cualquier número de mejoras salvo que se indique lo contrario. Si hay un límite, se duplica en una formación grande y se triplica en una enorme. Por ejemplo, una Partida de Saqueadores (Loota Warband) normal puede incluir 0–1 Eztrambotiko; una grande, 0–2; y una enorme, 0–3. Todas las unidades principales y mejoras de una formación orka cuentan como parte de una única gran formación y no pueden separarse por su cuenta.",
-    "Cada Gargante, Gran Gargante y Soopa-Stompa lleva exactamente tres Armas de Gargante y/o de Supa-Stompa. Su coste figura en las tablas de Armas de Gargante y de Soopa-Stompa y no está incluido en el coste de la formación. Son mejoras obligatorias que la formación debe adquirir y pagar.",
+    "Cada Gargante, Gran Gargante y Super-Stompa lleva exactamente tres Armas de Gargante y/o de Super-Stompa. Su coste figura en las tablas de Armas de Gargante y de Super-Stompa y no está incluido en el coste de la formación. Son mejoras obligatorias que la formación debe adquirir y pagar.",
     "Reglas especiales: Las reglas Cuantoz máz mejor (véase 5.34.1) y El Poder del ¡Waaagh! (véase 5.5.2) se aplican a todas las formaciones.",
     "Factor de estrategia: 3.",
     "Iniciativa: Todas las formaciones tienen un valor de iniciativa de 3+, pero reciben modificadores según la acción elegida al activarse (véase El Poder del ¡Waaagh!) o según el tamaño de la formación al reorganizarse (véase Cuantoz máz mejor).",
     "Notas de la lista (reglas que el original recoge en las notas de sus tablas)",
     "• Tres formaciones de apoyo o de aeronaves por cada formación principal. 0–1 Kill Kroozer por ejército.",
-    "• Gargante y Gran Gargante: 0–2 Mejoras Kustom; Turba de Supa-Stompa: 0–1. Mejoras de apoyo limitadas: 0–1 Fortaleza Rodante, 0–2 Fortaleza Kañonera, 0–1 Noblez, 0–1 Eztrambotiko (según la formación).",
+    "• Gargante y Gran Gargante: 0–2 Mejoras Kustom; Turba de Super-Stompa: 0–1. Mejoras de apoyo limitadas: 0–1 Fortaleza Rodante, 0–2 Fortaleza Kañonera, 0–1 Noblez, 0–1 Eztrambotiko (según la formación).",
     "• Cada montura de armas debe llevar un arma; algunas solo pueden ir en montura de brazo o de panza."
    ]
   },
@@ -702,7 +702,7 @@
    "id": "6.34.1",
    "titulo": "Reglas especiales de torneo de la Gran Turba de Gargantes de Orkimedes",
    "parrafos": [
-    "Todo ejército de la Gran Turba de Gargantes de Orkimedes debe incluir un personaje Comandante Supremo llamado Gran Jefe Mekániko (Mekboy Big Boss). Es gratuito; no tienes que pagar puntos por él. Se unirá a la formación de Gargante más cara del ejército. Todas las monturas de armas de las formaciones de Turba de Supa-Stompas y de Gargantes deben llevar un arma montada."
+    "Todo ejército de la Gran Turba de Gargantes de Orkimedes debe incluir un personaje Comandante Supremo llamado Gran Jefe Mekániko (Mekboy Big Boss). Es gratuito; no tienes que pagar puntos por él. Se unirá a la formación de Gargante más cara del ejército. Todas las monturas de armas de las formaciones de Turba de Super-Stompas y de Gargantes deben llevar un arma montada."
    ]
   },
   {
@@ -756,22 +756,22 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "0–1x Big Gun",
+     "nombre": "0–1x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     },
     {
-     "nombre": "0–1x Skorcha",
+     "nombre": "0–1x Achicharrador",
      "alcance": "15cm",
      "potencia": "AP4+, IC"
     },
     {
-     "nombre": "y 0–1x Skorcha",
+     "nombre": "y 0–1x Achicharrador",
      "alcance": "(15cm)",
      "potencia": "Armas ligeras, AE(+1), IC"
     }
    ],
-   "notas": "Armado con un Big Gun o un Skorcha."
+   "notas": "Armado con un Gran Kañón o un Achicharrador."
   },
   {
    "nombre": "Deth Kannon",
@@ -782,7 +782,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Deth Kannon",
+     "nombre": "Kañón de la Muerte",
      "alcance": "90cm",
      "potencia": "MA3+, MT(D3)"
     }
@@ -804,7 +804,8 @@
      "potencia": ""
     }
    ],
-   "notas": "Aumenta en D3 el factor de daños inicial de la unidad."
+   "notas": "Aumenta en D3 el factor de daños inicial de la unidad.",
+   "nombreEs": "Blindaje Pezado"
   },
   {
    "nombre": "Flak Gunz",
@@ -815,7 +816,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Flak Gunz",
+     "nombre": "Kañonez antiaéreoz",
      "alcance": "30cm",
      "potencia": "D3+1x AA6+"
     }
@@ -900,7 +901,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Krusha",
+     "nombre": "Aplaztador",
      "alcance": "(peana)",
      "potencia": "Armas de asalto, AE(+D3), MT(D3)"
     }
@@ -917,12 +918,12 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Lifta-Droppa",
+     "nombre": "Alza-Suelta",
      "alcance": "60cm",
      "potencia": "MA3+, MT(D3)"
     },
     {
-     "nombre": "y Lifta-Droppa",
+     "nombre": "y Alza-Suelta",
      "alcance": "(peana)",
      "potencia": "Armas de asalto, AE(+1), MT(D3)"
     }
@@ -940,17 +941,17 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "2–4x Big Gun",
+     "nombre": "2–4x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     },
     {
-     "nombre": "0–1x Skorcha",
+     "nombre": "0–1x Achicharrador",
      "alcance": "15cm",
      "potencia": "AP4+, IC"
     },
     {
-     "nombre": "y 0–1x Skorcha",
+     "nombre": "y 0–1x Achicharrador",
      "alcance": "(15cm)",
      "potencia": "Armas ligeras, AE(+1), IC"
     },
@@ -960,7 +961,7 @@
      "potencia": "2x AP6+/AT6+/AA6+"
     }
    ],
-   "notas": "Armado con cuatro Zakeadores Orkos; uno puede sustituirse por un Skorcha y otro por un Cañón antiaéreo."
+   "notas": "Armado con cuatro Zakeadores Orkos; uno puede sustituirse por un Achicharrador y otro por un Cañón antiaéreo."
   },
   {
    "nombre": "Mega-Choppa",
@@ -981,7 +982,8 @@
      "potencia": "Armas de asalto, AE(+1), MT(D3)"
     }
    ],
-   "notas": ""
+   "notas": "",
+   "nombreEs": "Mega Rebanadora"
   },
   {
    "nombre": "Mega-Lobba",
@@ -992,7 +994,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Mega-Lobba",
+     "nombre": "Mega-Lanzador",
      "alcance": "60cm",
      "potencia": "D3+3PA"
     }
@@ -1010,7 +1012,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Blastas Kustom",
+     "nombre": "Reventadorez Kustom",
      "alcance": "(15cm)",
      "potencia": "Armas ligeras, AE(+1), MA"
     }
@@ -1027,17 +1029,17 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "0–1x Supa-Zzap-Gun",
+     "nombre": "0–1x Super-Kañón Zzap",
      "alcance": "60cm",
      "potencia": "MA3+, MT(D3)"
     },
     {
-     "nombre": "0–1x Soopagun",
+     "nombre": "0–1x Superkañón",
      "alcance": "60cm",
      "potencia": "2PA, MA"
     }
    ],
-   "notas": "Sustituye un Big Gun por un Supa-Zzap-Gun o un Soopagun; alternativamente, la unidad puede recibir D3 Pantallas de Energía."
+   "notas": "Sustituye un Gran Kañón por un Super-Kañón Zzap o un Superkañón; alternativamente, la unidad puede recibir D3 Pantallas de Energía."
   },
   {
    "nombre": "Ordz Duruk",
@@ -1065,7 +1067,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Soopagun",
+     "nombre": "Superkañón",
      "alcance": "60cm",
      "potencia": "2PA, MA"
     }
@@ -1082,7 +1084,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Snappa",
+     "nombre": "Pinzaz",
      "alcance": "(15cm)",
      "potencia": "Armas ligeras, AE(+2), IC"
     },
@@ -1104,7 +1106,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Supa-Lifta-Droppa",
+     "nombre": "Super-Alza-Suelta",
      "alcance": "45cm",
      "potencia": "MA4+, MT(D6)"
     }
@@ -1121,7 +1123,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Supa-Zzap-Gun",
+     "nombre": "Super-Kañón Zzap",
      "alcance": "60cm",
      "potencia": "MA3+, MT(D3)"
     }
@@ -1139,7 +1141,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Soopagun doble",
+     "nombre": "Superkañón doble",
      "alcance": "60cm",
      "potencia": "3PA, MA"
     }
@@ -1155,7 +1157,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Ultra-Lobba",
+     "nombre": "Ultra-Lanzador",
      "alcance": "60cm",
      "potencia": "2D3+3PA"
     }
@@ -1173,7 +1175,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Big Gun",
+     "nombre": "Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
@@ -1190,7 +1192,7 @@
    "ff": "6+",
    "armas": [
     {
-     "nombre": "Big Shoota",
+     "nombre": "Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     }
@@ -1224,7 +1226,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "2x Big Shoota",
+     "nombre": "2x Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     },
@@ -1246,7 +1248,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Big Shoota doble",
+     "nombre": "Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     }
@@ -1262,7 +1264,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "2x Big Shoota",
+     "nombre": "2x Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     },
@@ -1302,7 +1304,7 @@
    "ff": "6+",
    "armas": [
     {
-     "nombre": "Big Shoota",
+     "nombre": "Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     },
@@ -1323,7 +1325,7 @@
    "ff": "4+",
    "armas": [
     {
-     "nombre": "2–3x Big Gun",
+     "nombre": "2–3x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     },
@@ -1350,17 +1352,17 @@
    "ff": "4+",
    "armas": [
     {
-     "nombre": "4x Twin Big Shoota",
+     "nombre": "4x Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     },
     {
-     "nombre": "Big Gun",
+     "nombre": "Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport eight infantry units without Jump Packs or Mounted; only one of the eight units may be a Big Gunz; plus four units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "notas": "Factor de Daños 3, Transporte. Puede transportar ocho unidades de infantería sin Retrorreactores ni Montado (solo una de ellas puede ser Zakeadores Orkos); más cuatro unidades de Gretchins. Efecto de daño crítico: mueve la unidad D6 cm en una dirección aleatoria; todas las unidades bajo ella sufren un impacto. La unidad queda destruida y todas las unidades transportadas también, salvo que saquen 6+.",
    "nombreEs": "Fortaleza Rodante"
   },
   {
@@ -1383,7 +1385,7 @@
      "potencia": "FxF, WM"
     },
     {
-     "nombre": "brazo 1x Montura de armas ven tral",
+     "nombre": "brazo 1x Montura de armas ventral",
      "alcance": "-",
      "potencia": "FxF, WM"
     }
@@ -1405,17 +1407,17 @@
      "potencia": "MA4+, MT"
     },
     {
-     "nombre": "0–2x Big Gun",
+     "nombre": "0–2x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     },
     {
-     "nombre": "0–2x Skorcha",
+     "nombre": "0–2x Achicharrador",
      "alcance": "15cm",
      "potencia": "AP4+, IC"
     },
     {
-     "nombre": "y 0–2x Skorcha",
+     "nombre": "y 0–2x Achicharrador",
      "alcance": "(15cm)",
      "potencia": "Armas ligeras, AE(+1), IC"
     },
@@ -1425,12 +1427,12 @@
      "potencia": "FxF, WM"
     },
     {
-     "nombre": "brazo 1x Montura de armas ven tral",
+     "nombre": "brazo 1x Montura de armas ventral",
      "alcance": "-",
      "potencia": "FxF, WM"
     }
    ],
-   "notas": "Factor de Daños 12, Coraje, D6+6 Pantallas de Energía, Blindaje Reforzado, Bípode. Armado con dos Zakeadores Orkos o dos Skorchas, o uno de cada. Efecto de Impacto Crítico: la unidad se incendia. Tira un D6 por cada incendio activo en la unidad en la fase de finalización de cada turno. Con un 1 se inicia un segundo incendio, y con un 5–6 el incendio se apaga. Cada incendio no apagado causa un punto de daño."
+   "notas": "Factor de Daños 12, Coraje, D6+6 Pantallas de Energía, Blindaje Reforzado, Bípode. Armado con dos Zakeadores Orkos o dos Achicharradores, o uno de cada. Efecto de Impacto Crítico: la unidad se incendia. Tira un D6 por cada incendio activo en la unidad en la fase de finalización de cada turno. Con un 1 se inicia un segundo incendio, y con un 5–6 el incendio se apaga. Cada incendio no apagado causa un punto de daño."
   },
   {
    "nombre": "Gunfortress",
@@ -1441,17 +1443,17 @@
    "ff": "4+",
    "armas": [
     {
-     "nombre": "5x Twin Big Shoota",
+     "nombre": "5x Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     },
     {
-     "nombre": "3x Big Gun",
+     "nombre": "3x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport four infantry units without Jump Packs or Mounted; only one of the four units may be a Big Gunz; plus two units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "notas": "Factor de Daños 3, Transporte. Puede transportar cuatro unidades de infantería sin Retrorreactores ni Montado (solo una de ellas puede ser Zakeadores Orkos); más dos unidades de Gretchins. Efecto de daño crítico: mueve la unidad D6 cm en una dirección aleatoria; todas las unidades bajo ella sufren un impacto. La unidad queda destruida y todas las unidades transportadas también, salvo que saquen 6+.",
    "nombreEs": "Fortaleza Kañonera"
   },
   {
@@ -1474,7 +1476,7 @@
      "potencia": "3PA, FxF, MA"
     },
     {
-     "nombre": "7x Soopagun",
+     "nombre": "7x Superkañón",
      "alcance": "60cm",
      "potencia": "2PA, FxF, MA"
     },
@@ -1484,12 +1486,12 @@
      "potencia": "MA3+, Ind, DU, MT(D3)"
     },
     {
-     "nombre": "Supa-Zzap-Gun",
+     "nombre": "Super-Kañón Zzap",
      "alcance": "60cm",
      "potencia": "MA3+, FxF, MT(D3)"
     },
     {
-     "nombre": "Supa-Lifta-Droppa",
+     "nombre": "Super-Alza-Suelta",
      "alcance": "45cm",
      "potencia": "MA4+, FxF, MT(D6)"
     },
@@ -1499,17 +1501,17 @@
      "potencia": "MA5+/AA5+, MA"
     },
     {
-     "nombre": "2x Big Gun",
+     "nombre": "2x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+, Izq."
     },
     {
-     "nombre": "2x Big Gun",
+     "nombre": "2x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+, Der."
     },
     {
-     "nombre": "Krusha",
+     "nombre": "Aplaztador",
      "alcance": "(peana)",
      "potencia": "Armas de asalto, AE(+D3), MT(D3)"
     }
@@ -1535,7 +1537,7 @@
      "potencia": "FxF, WM"
     },
     {
-     "nombre": "brazo 1x Montura de armas ven tral",
+     "nombre": "brazo 1x Montura de armas ventral",
      "alcance": "-",
      "potencia": "FxF, WM"
     }
@@ -1552,7 +1554,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Akribilladorez pesadoz",
+     "nombre": "Akribilladorez pezadoz",
      "alcance": "15cm",
      "potencia": "AP5+/AA5+"
     },
@@ -1579,29 +1581,13 @@
      "potencia": "D6+3x AP5+/AA6+"
     },
     {
-     "nombre": "Bombas Blasta",
+     "nombre": "Bombas Reventadoras",
      "alcance": "15cm",
      "potencia": "D3+1PA, FxF"
     }
    ],
    "notas": "Factor de Daños 2, Blindaje Reforzado. Efecto de Impacto Crítico: destruida.",
    "nombreEs": "Bommer"
-  },
-  {
-   "nombre": "Fuego antiaéreo Gunz",
-   "tipo": "PJ",
-   "velocidad": "—",
-   "blindaje": "n/a",
-   "cc": "n/a",
-   "ff": "n/a",
-   "armas": [
-    {
-     "nombre": "Kañonez antiaéreoz",
-     "alcance": "30cm",
-     "potencia": "D3+1x AA6+"
-    }
-   ],
-   "notas": ""
   },
   {
    "nombre": "Kill Kroozer",

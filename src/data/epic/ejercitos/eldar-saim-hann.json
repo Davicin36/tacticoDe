@@ -489,7 +489,7 @@
      "potencia": "Armas ligeras, AE(+1)"
     },
     {
-     "nombre": "Arma de combate del Au tarca",
+     "nombre": "Arma de combate del Autarca",
      "alcance": "(peana)",
      "potencia": "Armas de asalto, AE(+1), MA"
     }
@@ -610,7 +610,7 @@
   },
   {
    "nombre": "Saim-Hann Jetbikes",
-   "nombreEs": "Motos Jet de Saim- Hann",
+   "nombreEs": "Motos Jet de Saim-Hann",
    "tipo": "INF",
    "velocidad": "35cm",
    "blindaje": "5+",

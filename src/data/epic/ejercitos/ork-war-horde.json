@@ -52,7 +52,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Skorcha, Motos Orkas, Buggie de Guerra"
+     "textoEs": "+25 c/u: Achicharrador, Motos Orkas, Buggie de Guerra"
     },
     {
      "texto": "Add any number of the following units for +35 points each: Deth Kopta, Flakwagon, Gunwagon",
@@ -106,7 +106,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Kommandos, Skorcha, Tropas de Asalto, Motos Orkas, Buggie de Guerra"
+     "textoEs": "+25 c/u: Kommandos, Achicharrador, Tropas de Asalto, Motos Orkas, Buggie de Guerra"
     },
     {
      "texto": "Add any number of Deth Koptas for +35 points each",
@@ -149,7 +149,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Skorcha, Motos Orkas, Buggie de Guerra"
+     "textoEs": "+25 c/u: Achicharrador, Motos Orkas, Buggie de Guerra"
     },
     {
      "texto": "Add any number of the following units for +35 points each: Deth Kopta, Flakwagon, Gunwagon",
@@ -165,7 +165,7 @@
     }
    ],
    "nombreEs": "Kulto de la Velocidad",
-   "unidadesEs": "Ocho cualesquiera de: Skorcha, Motos Orkas, Buggie de Guerra"
+   "unidadesEs": "Ocho cualesquiera de: Achicharrador, Motos Orkas, Buggie de Guerra"
   },
   {
    "id": "ork-formations-mekboy-gunzmob",
@@ -269,7 +269,7 @@
     {
      "texto": "Add up to one Supa-Stompa for +275 points",
      "coste": 275,
-     "textoEs": "Hasta un Supa-Stompa por +275"
+     "textoEs": "Hasta un Super-Stompa por +275"
     }
    ],
    "nombreEs": "Stompamob del Mekániko",
@@ -288,7 +288,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Kommandos, Skorcha, Tropas de Asalto, Motos Orkas, Buggie de Guerra"
+     "textoEs": "+25 c/u: Kommandos, Achicharrador, Tropas de Asalto, Motos Orkas, Buggie de Guerra"
     },
     {
      "texto": "Add any number of Deth Koptas for +35 points each",
@@ -331,7 +331,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Karro de Guerra, Zakeadores Orkos, Chicoz con un Gretchin opcional, Lata Asesina, Kommandos, Skorcha, Tropas de Asalto, Motos Orkas, Buggie de Guerra"
+     "textoEs": "+25 c/u: Karro de Guerra, Zakeadores Orkos, Chicoz con un Gretchin opcional, Lata Asesina, Kommandos, Achicharrador, Tropas de Asalto, Motos Orkas, Buggie de Guerra"
     },
     {
      "texto": "Add any number of the following units for +35 points each: Deth Kopta, Dreadnought, Flakwagon, Gunwagon",
@@ -494,17 +494,17 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "0–1x Supa-Zzap-Gun",
+     "nombre": "0–1x Super-Kañón Zzap",
      "alcance": "60cm",
      "potencia": "MA3+, MT(D3)"
     },
     {
-     "nombre": "0–1x Soopagun",
+     "nombre": "0–1x Superkañón",
      "alcance": "60cm",
      "potencia": "2PA, MA"
     }
    ],
-   "notas": "Sustituye un Big Gun por un Supa-Zzap-Gun o un Soopagun; alternativamente, la unidad puede recibir D3 Pantallas de Energía."
+   "notas": "Sustituye un Gran Kañón por un Super-Kañón Zzap o un Superkañón; alternativamente, la unidad puede recibir D3 Pantallas de Energía."
   },
   {
    "nombre": "Warlord",
@@ -533,7 +533,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Big Gun",
+     "nombre": "Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
@@ -550,7 +550,7 @@
    "ff": "6+",
    "armas": [
     {
-     "nombre": "Big Shoota",
+     "nombre": "Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     }
@@ -583,7 +583,7 @@
    "ff": "6+",
    "armas": [
     {
-     "nombre": "Big Shoota",
+     "nombre": "Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     }
@@ -601,7 +601,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "2x Big Shoota",
+     "nombre": "2x Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     },
@@ -640,7 +640,7 @@
    "ff": "6+",
    "armas": [
     {
-     "nombre": "Big Shoota recortado doble",
+     "nombre": "Akribillador pezado recortado doble",
      "alcance": "15cm",
      "potencia": "AP5+/AT5+"
     }
@@ -657,7 +657,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Big Shoota doble",
+     "nombre": "Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     }
@@ -673,7 +673,7 @@
    "ff": "4+",
    "armas": [
     {
-     "nombre": "Skorcha",
+     "nombre": "Achicharrador",
      "alcance": "15cm",
      "potencia": "AP4+, IC"
     }
@@ -691,7 +691,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Big Shoota doble",
+     "nombre": "Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     }
@@ -708,7 +708,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "2x Big Shoota doble",
+     "nombre": "2x Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     }
@@ -724,7 +724,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "2x Big Shoota",
+     "nombre": "2x Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     },
@@ -764,7 +764,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Big Gun",
+     "nombre": "Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
@@ -781,7 +781,7 @@
    "ff": "6+",
    "armas": [
     {
-     "nombre": "Big Shoota",
+     "nombre": "Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     },
@@ -802,7 +802,7 @@
    "ff": "4+",
    "armas": [
     {
-     "nombre": "2–3x Big Gun",
+     "nombre": "2–3x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     },
@@ -829,17 +829,17 @@
    "ff": "4+",
    "armas": [
     {
-     "nombre": "4x Twin Big Shoota",
+     "nombre": "4x Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     },
     {
-     "nombre": "Big Gun",
+     "nombre": "Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport eight infantry units without Jump Packs or Mounted; only one of the eight units may be a Big Gunz; plus four units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "notas": "Factor de Daños 3, Transporte. Puede transportar ocho unidades de infantería sin Retrorreactores ni Montado (solo una de ellas puede ser Zakeadores Orkos); más cuatro unidades de Gretchins. Efecto de daño crítico: mueve la unidad D6 cm en una dirección aleatoria; todas las unidades bajo ella sufren un impacto. La unidad queda destruida y todas las unidades transportadas también, salvo que saquen 6+.",
    "nombreEs": "Fortaleza Rodante"
   },
   {
@@ -857,12 +857,12 @@
      "potencia": "MA4+, MT"
     },
     {
-     "nombre": "2–3x Soopagun",
+     "nombre": "2–3x Superkañón",
      "alcance": "60cm",
      "potencia": "2PA, FxF, MA"
     },
     {
-     "nombre": "0–1x Supa-Zzap-Gun",
+     "nombre": "0–1x Super-Kañón Zzap",
      "alcance": "60cm",
      "potencia": "MA3+, FxF, MT(D3)"
     },
@@ -877,7 +877,7 @@
      "potencia": "Armas de asalto, AE(+1), MT(D3)"
     }
    ],
-   "notas": "Factor de Daños 8, Coraje, D3+3 Pantallas de Energía, Blindaje Reforzado, Bípode. Armado con tres Soopaguns, o con dos Soopaguns y una de las siguientes: Mega rebanadora, Supa-Zzap- Gun. Efecto de Impacto Crítico: la unidad se incendia. Tira un D6 por cada incendio activo en la unidad en la fase de finalización de cada turno. Con un 1 se inicia un segundo incendio, y con un 5–6 el incendio se apaga. Cada incendio no apagado causa un punto de daño."
+   "notas": "Factor de Daños 8, Coraje, D3+3 Pantallas de Energía, Blindaje Reforzado, Bípode. Armado con tres Superkañones, o con dos Superkañones y una de las siguientes: Mega rebanadora, Supa-Zzap- Gun. Efecto de Impacto Crítico: la unidad se incendia. Tira un D6 por cada incendio activo en la unidad en la fase de finalización de cada turno. Con un 1 se inicia un segundo incendio, y con un 5–6 el incendio se apaga. Cada incendio no apagado causa un punto de daño."
   },
   {
    "nombre": "Great Gargant",
@@ -894,32 +894,32 @@
      "potencia": "MA4+, MT"
     },
     {
-     "nombre": "2x Big Gun",
+     "nombre": "2x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     },
     {
-     "nombre": "Soopagun",
+     "nombre": "Superkañón",
      "alcance": "60cm",
      "potencia": "2PA, FxF, MA"
     },
     {
-     "nombre": "1–2x Soopagun doble",
+     "nombre": "1–2x Superkañón doble",
      "alcance": "60cm",
      "potencia": "3PA, FxF, MA"
     },
     {
-     "nombre": "0–1x Lifta-Droppa",
+     "nombre": "0–1x Alza-Suelta",
      "alcance": "60cm",
      "potencia": "MA3+, FxF, MT(D3)"
     },
     {
-     "nombre": "y 0–1x Lifta-Droppa",
+     "nombre": "y 0–1x Alza-Suelta",
      "alcance": "(peana)",
      "potencia": "Armas de asalto, AE(+1), MT(D3)"
     }
    ],
-   "notas": "Factor de Daños 12, Coraje, D6+6 Pantallas de Energía, Blindaje Reforzado, Bípode. Armado con dos Soopaguns dobles, o con un Soopagun doble y un Lifta-Droppa. Efecto de Impacto Crítico: la unidad se incendia. Tira un D6 por cada incendio activo en la unidad en la fase de finalización de cada turno. Con un 1 se inicia un segundo incendio, y con un 5–6 el incendio se apaga. Cada incendio no apagado causa un punto de daño."
+   "notas": "Factor de Daños 12, Coraje, D6+6 Pantallas de Energía, Blindaje Reforzado, Bípode. Armado con dos Superkañones dobles, o con un Superkañón doble y un Lifta-Droppa. Efecto de Impacto Crítico: la unidad se incendia. Tira un D6 por cada incendio activo en la unidad en la fase de finalización de cada turno. Con un 1 se inicia un segundo incendio, y con un 5–6 el incendio se apaga. Cada incendio no apagado causa un punto de daño."
   },
   {
    "nombre": "Gunfortress",
@@ -930,17 +930,17 @@
    "ff": "4+",
    "armas": [
     {
-     "nombre": "5x Twin Big Shoota",
+     "nombre": "5x Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     },
     {
-     "nombre": "3x Big Gun",
+     "nombre": "3x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport four infantry units without Jump Packs or Mounted; only one of the four units may be a Big Gunz; plus two units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "notas": "Factor de Daños 3, Transporte. Puede transportar cuatro unidades de infantería sin Retrorreactores ni Montado (solo una de ellas puede ser Zakeadores Orkos); más dos unidades de Gretchins. Efecto de daño crítico: mueve la unidad D6 cm en una dirección aleatoria; todas las unidades bajo ella sufren un impacto. La unidad queda destruida y todas las unidades transportadas también, salvo que saquen 6+.",
    "nombreEs": "Fortaleza Kañonera"
   },
   {
@@ -957,7 +957,7 @@
      "potencia": "MA4+, MT"
     },
     {
-     "nombre": "2–3x Soopagun",
+     "nombre": "2–3x Superkañón",
      "alcance": "60cm",
      "potencia": "2PA, FxF, MA"
     },
@@ -972,7 +972,7 @@
      "potencia": "Armas de asalto, AE(+1), MT(D3)"
     }
    ],
-   "notas": "Factor de Daños 4, Coraje, D3 Pantallas de Energía, Blindaje Reforzado, Bípode. Armado con tres Soopaguns, o con dos Soopaguns y una Mega rebanadora. Efecto de Impacto Crítico: la unidad sufre un -1 para impactar durante el resto de la partida. Los daños críticos posteriores causan un punto de daño adicional.",
+   "notas": "Factor de Daños 4, Coraje, D3 Pantallas de Energía, Blindaje Reforzado, Bípode. Armado con tres Superkañones, o con dos Superkañones y una Mega rebanadora. Efecto de Impacto Crítico: la unidad sufre un -1 para impactar durante el resto de la partida. Los daños críticos posteriores causan un punto de daño adicional.",
    "nombreEs": "Super-Stompa"
   },
   {
@@ -984,7 +984,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Akribilladorez pesadoz",
+     "nombre": "Akribilladorez pezadoz",
      "alcance": "15cm",
      "potencia": "AP5+/AA5+"
     },
