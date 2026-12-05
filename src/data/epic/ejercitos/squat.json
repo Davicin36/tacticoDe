@@ -712,7 +712,7 @@
   },
   {
    "nombre": "Warlord",
-   "nombreEs": "Kaudillo",
+   "nombreEs": "Señor de la Guerra",
    "tipo": "INF",
    "velocidad": "15cm",
    "blindaje": "4+",
@@ -1073,7 +1073,7 @@
     }
    ],
    "notas": "Factor de Daños 5, Coraje, Blindaje Reforzado, Blindaje adicional posterior, 5 Pantallas de Vacío. Efecto de Impacto Crítico: la unidad sufre un punto de daño adicional y sufrirá otro punto de daño adicional cada vez que falle el Cañón Hellfury. Los daños críticos posteriores destruyen la unidad y todas las unidades a 5 cm o menos de la miniatura sufren un impacto con 4+.",
-   "nombreEs": "Cíclope"
+   "nombreEs": "Cyclops"
   },
   {
    "nombre": "Goliath",
@@ -1309,7 +1309,8 @@
      "potencia": "1PA, Ind, MA"
     }
    ],
-   "notas": "Factor de Daños 1, 1 Escudo de Vacío."
+   "notas": "Factor de Daños 1, 1 Escudo de Vacío.",
+   "nombreEs": "Carro de Batalla Mortero"
   },
   {
    "nombre": "Skyhammer Battlecar",

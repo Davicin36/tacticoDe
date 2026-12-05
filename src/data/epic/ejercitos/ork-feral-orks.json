@@ -214,7 +214,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 3,
-     "textoEs": "Hasta tres Katapultas de Snotlings por +25 c/u"
+     "textoEs": "Hasta tres Katapultas de Squigs por +25 c/u"
     },
     {
      "texto": "Add up to one Nobz for +35 points",
@@ -279,7 +279,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 3,
-     "textoEs": "Hasta tres Katapultas de Snotlings por +25 c/u"
+     "textoEs": "Hasta tres Katapultas de Squigs por +25 c/u"
     },
     {
      "texto": "Add up to one Nobz for +35 points",
@@ -407,7 +407,7 @@
    "ff": "6+",
    "armas": [
     {
-     "nombre": "Big Shoota",
+     "nombre": "Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     }
@@ -458,7 +458,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "2x Big Shoota",
+     "nombre": "2x Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     },
@@ -480,7 +480,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Katapulta de Snotlings",
+     "nombre": "Katapulta de Squigs",
      "alcance": "45cm",
      "potencia": "1PA, D"
     }
@@ -513,7 +513,7 @@
    "ff": "6+",
    "armas": [
     {
-     "nombre": "Big Shoota",
+     "nombre": "Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     }
@@ -530,12 +530,12 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Big Gun",
+     "nombre": "Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     },
     {
-     "nombre": "2x Big Shoota doble",
+     "nombre": "2x Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     },
@@ -557,12 +557,12 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "2x Big Gun",
+     "nombre": "2x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     },
     {
-     "nombre": "4x Big Shoota doble",
+     "nombre": "4x Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     },
@@ -590,7 +590,7 @@
    "ff": "4+",
    "armas": [
     {
-     "nombre": "0–2x Soopagun",
+     "nombre": "0–2x Superkañón",
      "alcance": "60cm",
      "potencia": "2PA, FxF, MA"
     },
@@ -605,7 +605,7 @@
      "potencia": "MA5+/AA5+, MA"
     }
    ],
-   "notas": "Factor de Daños 4, Coraje, Blindaje Reforzado, Bípode. Armado con dos cualesquiera de las siguientes armas: Soopagun, Mega rebanadora. Efecto de Impacto Crítico: la unidad queda destruida. Todas las unidades a 2D6 cm o menos sufren un impacto."
+   "notas": "Factor de Daños 4, Coraje, Blindaje Reforzado, Bípode. Armado con dos cualesquiera de las siguientes armas: Superkañón, Mega rebanadora. Efecto de Impacto Crítico: la unidad queda destruida. Todas las unidades a 2D6 cm o menos sufren un impacto."
   }
  ]
 }

@@ -52,7 +52,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Chicoz, Trukk Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
+     "textoEs": "+25 c/u: Chicoz, Trukk Kañonero, Achicharrador, Motos Orkas, Buggie de Guerra"
     },
     {
      "texto": "Add any number of the following units for +35 points each: Deth Kopta, Flakwagon, Gunwagon",
@@ -196,7 +196,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Trukk Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
+     "textoEs": "+25 c/u: Trukk Kañonero, Achicharrador, Motos Orkas, Buggie de Guerra"
     },
     {
      "texto": "Add any number of the following units for +35 points each: Deth Kopta, Flakwagon, Gunwagon",
@@ -217,7 +217,7 @@
     }
    ],
    "nombreEs": "Kulto de la Velocidad",
-   "unidadesEs": "Ocho cualesquiera de: Trukk Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
+   "unidadesEs": "Ocho cualesquiera de: Trukk Kañonero, Achicharrador, Motos Orkas, Buggie de Guerra"
   },
   {
    "id": "ork-formations-warband",
@@ -249,7 +249,7 @@
      "coste": 25,
      "porUnidad": true,
      "max": 20,
-     "textoEs": "+25 c/u: Zakeadores Orkos, Chicoz y un Trukk, Trukk Kañonero, Skorcha, Tropas de Asalto, Motos Orkas, Buggie de Guerra"
+     "textoEs": "+25 c/u: Zakeadores Orkos, Chicoz y un Trukk, Trukk Kañonero, Achicharrador, Tropas de Asalto, Motos Orkas, Buggie de Guerra"
     },
     {
      "texto": "Add any number of the following units for +35 points each: Battlewagon, Deth Kopta, Flakwagon, Gunwagon",
@@ -283,7 +283,7 @@
     }
    ],
    "nombreEs": "Partida de Guerra",
-   "unidadesEs": "Un Noblez, tres Chicoz y cuatro Trukks, más cuatro cualesquiera de: Trukk Kañonero, Skorcha, Motos Orkas, Buggie de Guerra"
+   "unidadesEs": "Un Noblez, tres Chicoz y cuatro Trukks, más cuatro cualesquiera de: Trukk Kañonero, Achicharrador, Motos Orkas, Buggie de Guerra"
   },
   {
    "id": "ork-formations-warbike-outriders",
@@ -391,7 +391,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Big Gun",
+     "nombre": "Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
@@ -408,7 +408,7 @@
    "ff": "6+",
    "armas": [
     {
-     "nombre": "Big Shoota",
+     "nombre": "Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     }
@@ -425,12 +425,12 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Blasta Kustom recortado",
+     "nombre": "Reventador Kustom recortado",
      "alcance": "15cm",
      "potencia": "MA5+, MA"
     },
     {
-     "nombre": "y Blasta Kustom recortado",
+     "nombre": "y Reventador Kustom recortado",
      "alcance": "(15cm)",
      "potencia": "Armas ligeras, AE(+1), MA"
     },
@@ -452,7 +452,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "2x Big Shoota",
+     "nombre": "2x Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     },
@@ -474,7 +474,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "2x Big Shoota",
+     "nombre": "2x Akribillador pezado",
      "alcance": "30cm",
      "potencia": "AP6+/AT6+"
     },
@@ -513,7 +513,7 @@
    "ff": "6+",
    "armas": [
     {
-     "nombre": "Big Shoota recortado doble",
+     "nombre": "Akribillador pezado recortado doble",
      "alcance": "15cm",
      "potencia": "AP5+/AT5+"
     }
@@ -530,7 +530,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Big Shoota doble",
+     "nombre": "Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     }
@@ -547,7 +547,7 @@
    "ff": "6+",
    "armas": [
     {
-     "nombre": "Big Gun",
+     "nombre": "Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
@@ -563,7 +563,7 @@
    "ff": "4+",
    "armas": [
     {
-     "nombre": "Skorcha",
+     "nombre": "Achicharrador",
      "alcance": "15cm",
      "potencia": "AP4+, IC"
     }
@@ -598,7 +598,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Big Shoota doble",
+     "nombre": "Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     }
@@ -615,7 +615,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "2x Big Shoota doble",
+     "nombre": "2x Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     }
@@ -649,7 +649,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Big Gun",
+     "nombre": "Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
@@ -682,17 +682,17 @@
    "ff": "4+",
    "armas": [
     {
-     "nombre": "4x Twin Big Shoota",
+     "nombre": "4x Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     },
     {
-     "nombre": "Big Gun",
+     "nombre": "Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport eight infantry units without Jump Packs or Mounted; only one of the eight units may be a Big Gunz; plus four units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "notas": "Factor de Daños 3, Transporte. Puede transportar ocho unidades de infantería sin Retrorreactores ni Montado (solo una de ellas puede ser Zakeadores Orkos); más cuatro unidades de Gretchins. Efecto de daño crítico: mueve la unidad D6 cm en una dirección aleatoria; todas las unidades bajo ella sufren un impacto. La unidad queda destruida y todas las unidades transportadas también, salvo que saquen 6+.",
    "nombreEs": "Fortaleza Rodante"
   },
   {
@@ -704,17 +704,17 @@
    "ff": "4+",
    "armas": [
     {
-     "nombre": "5x Twin Big Shoota",
+     "nombre": "5x Akribillador pezado doble",
      "alcance": "30cm",
      "potencia": "AP5+/AT6+"
     },
     {
-     "nombre": "3x Big Gun",
+     "nombre": "3x Gran Kañón",
      "alcance": "45cm",
      "potencia": "AP5+/AT5+"
     }
    ],
-   "notas": "Damage Capacity 3, Transport. May transport four infantry units without Jump Packs or Mounted; only one of the four units may be a Big Gunz; plus two units of Grotz. Critical Hit Effect: Move the unit D6cm in a random direction, all units under it suffer a hit. The unit is destroyed and all units being carried are destroyed unless they roll a 6+.",
+   "notas": "Factor de Daños 3, Transporte. Puede transportar cuatro unidades de infantería sin Retrorreactores ni Montado (solo una de ellas puede ser Zakeadores Orkos); más dos unidades de Gretchins. Efecto de daño crítico: mueve la unidad D6 cm en una dirección aleatoria; todas las unidades bajo ella sufren un impacto. La unidad queda destruida y todas las unidades transportadas también, salvo que saquen 6+.",
    "nombreEs": "Fortaleza Kañonera"
   },
   {
@@ -726,7 +726,7 @@
    "ff": "n/a",
    "armas": [
     {
-     "nombre": "Akribilladorez pesadoz",
+     "nombre": "Akribilladorez pezadoz",
      "alcance": "15cm",
      "potencia": "AP5+/AA5+"
     },

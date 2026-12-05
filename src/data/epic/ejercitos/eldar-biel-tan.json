@@ -442,7 +442,7 @@
      "potencia": "Armas ligeras, AE(+1)"
     },
     {
-     "nombre": "Arma de combate del Au tarca",
+     "nombre": "Arma de combate del Autarca",
      "alcance": "(peana)",
      "potencia": "Armas de asalto, AE(+1), MA"
     }
@@ -1091,7 +1091,7 @@
    "ff": "5+",
    "armas": [
     {
-     "nombre": "Batería del Hilador del Va cío",
+     "nombre": "Batería del Hilador del Vacío",
      "alcance": "60cm",
      "potencia": "3PA, D, Ind"
     }
