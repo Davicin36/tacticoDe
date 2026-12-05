@@ -190,26 +190,6 @@
   "iniciativaEs": "Las formaciones de grupos de batalla de la Legión de Titanes tienen un valor de iniciativa de 1+. Todas las demás formaciones tienen un valor de iniciativa de 2+."
  },
  {
-  "id": "imperial-guard-ulani-tank-regiment",
-  "nombre": "Imperial Guard – Ulani Tank Regiment",
-  "familia": "Imperial Guard",
-  "version": "Codex Imperial Guard 2010-06-25",
-  "nombreEs": "Guardia Imperial – Regimiento de Tanques Ulani",
-  "familiaEs": "Guardia Imperial",
-  "estrategia": 2,
-  "iniciativaEs": "Todas las formaciones del Regimiento de Tanques Ulani y de la Armada Imperial tienen un valor de iniciativa de 2+."
- },
- {
-  "id": "imperial-guard-vanaheim-air-cavalry",
-  "nombre": "Imperial Guard – Vanaheim Air Cavalry",
-  "familia": "Imperial Guard",
-  "version": "Codex Imperial Guard 2010-06-25",
-  "nombreEs": "Guardia Imperial – Caballería Aérea de Vanaheim",
-  "familiaEs": "Guardia Imperial",
-  "estrategia": 2,
-  "iniciativaEs": "Todas las formaciones de la Caballería Aérea de Vanaheim y de la Armada Imperial tienen un valor de iniciativa de 2+."
- },
- {
   "id": "inquisition-ordo-xenos",
   "nombre": "Inquisition – Ordo Xenos",
   "familia": "Inquisition",
