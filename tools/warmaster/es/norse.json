@@ -1,0 +1,21 @@
+{"nombre": "Nórdicos", "en": "Norse",
+"unidades": ["Esclavos", "Huscarls", "Cazadores", "Berserkers", "Pieles de Lobo", "Jinetes", "Gigante de la Tormenta", "Mamut de Guerra", "Valquirias", "Jarl", "Héroe", "Chamán", "Cambiapieles", "Cuerno de Resonancia"],
+"monturas": {"Cambiapieles": ["General", "Héroe", "Hechicero"], "Cuerno de Resonancia": ["Hechicero"]},
+"maxEjercito": {"Cuerno de Resonancia": 1},
+"sinObjetos": ["Pieles de Lobo"],
+"reglasEjercito": [],
+"reglas": {
+"1": ["Berserkers", "Siempre usan su iniciativa para cargar si pueden y no reciben órdenes en su lugar; nunca se evaden. No pueden ser rechazados por disparos ni tiran por retroceso, y deben perseguir o avanzar si vencen. No les afecta el terror en combate."],
+"2": ["Pieles de Lobo", "Se colocan de cara al lado corto, como la caballería. +1 Ataque al cargar contra un enemigo al descubierto, como monstruos y carros, y pueden perseguir caballería y carros. Nunca apoyan ni son apoyados. Solo los personajes con Cambiapieles pueden unirse a ellos. No pueden llevar objetos mágicos."],
+"3": ["Gigante de la Tormenta", "Siempre recibe órdenes por separado (solo en brigada con otros Gigantes). Si falla la orden, ignora las pifias y tira en la tabla «El Gigante se desmadra»: 1 no hace nada; 2 va hacia el borde de mesa más cercano y carga contra quien encuentre; 3 lanza algo a la unidad visible más cercana a 5×D6 cm (3 Ataques); 4 avanza recto, carga a enemigos y atraviesa a amigos confundiéndolos; 5 va hacia el enemigo visible más cercano y carga; 6 corre al doble contra él y dobla sus Ataques en la primera ronda. Si acumula 5-7 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: 4 Impactos y 4 Ataques. Causa terror."],
+"4": ["Mamut de Guerra", "Peana de 40×60mm con el lado corto al frente. Causa terror. En asedios puede atacar a tropas en las murallas con la trompa como un Gigante, o golpear una muralla o puerta como un ariete; si está en contacto con una muralla, una unidad de infantería nórdica puede asaltarla a través de él (el enemigo cuenta como defendido, no fortificado) y entonces el Mamut no ataca ni golpea. Si acumula 6-9 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: 5 Impactos y 4 Ataques."],
+"5": ["Valquirias", "Vuelan. Siempre usan su iniciativa para cargar si pueden y no reciben órdenes en su lugar; nunca se evaden. No les afecta el terror en combate."],
+"6": ["Cambiapieles", "Cualquier personaje puede tomar esta mejora (no es una montura de verdad): +1 Ataque y la unidad a la que se une causa terror. Sin restricciones de terreno."],
+"7": ["Cuerno de Resonancia", "Mejora de carro para un único Chamán: +1 Ataque. Una vez por batalla, el Chamán suma +1 a todas sus tiradas de Mando ese turno."]
+},
+"hechizos": [
+["Aspecto de Wulfen", "4+", "30cm", "Sobre una unidad amiga, la vea o no: causa terror durante la fase de Combate."],
+["Ojo del Cuervo", "5+", "N/A", "Puedes repetir un único D6 hasta el final de tu siguiente fase de Mando. El resultado no puede cambiarse ni repetirse otra vez, ni usarse sobre un dado ya repetido ni para evitar una pifia (sí en la tabla de pifias). Solo uno activo por turno."],
+["Trueno de Fo'Wor", "5+", "30cm", "Línea imaginaria de 30cm desde el Chamán: cada unidad bajo ella (también las propias) sufre tres ataques de disparo. Puede rechazar a las no trabadas; en las trabadas los impactos pasan a la primera ronda de combate."],
+["Rencor de Low'Key", "5+", "30cm", "Hasta el final de la fase de Mando enemiga, los personajes enemigos a 30cm que saquen dobles cometen pifia (y fallan la orden). El General enemigo no se ve afectado."]
+]}

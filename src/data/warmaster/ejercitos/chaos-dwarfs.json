@@ -1,0 +1,322 @@
+{
+ "id": "chaos-dwarfs",
+ "nombre": "Enanos del Caos",
+ "en": "Chaos Dwarfs",
+ "unidades": [
+  {
+   "nombre": "Enanos del Caos",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "4",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": 2,
+   "max": 4,
+   "reglas": []
+  },
+  {
+   "nombre": "Trabucos",
+   "tipo": "infanteria",
+   "ataques": "3/2",
+   "impactos": "4",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 90,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Hobgoblins",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 45,
+   "min": null,
+   "max": null,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Orcos Negros",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "4",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Esclavos Orcos",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 40,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Jinetes de Lobo Hobgoblin",
+   "tipo": "caballeria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 75,
+   "min": null,
+   "max": null,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Centauros Toro",
+   "tipo": "caballeria",
+   "ataques": "4",
+   "impactos": "4",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 140,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Cañón Estremecedor",
+   "tipo": "artilleria",
+   "ataques": "1/3",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 90,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Lanzacohetes de la Muerte",
+   "tipo": "artilleria",
+   "ataques": "1/1D6",
+   "impactos": "2",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 60,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ]
+  },
+  {
+   "nombre": "Lanzavirotes",
+   "tipo": "artilleria",
+   "ataques": "1/2+skewer",
+   "impactos": "2",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "2",
+   "coste": 65,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ]
+  },
+  {
+   "nombre": "General",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "9",
+   "tamano": "1",
+   "coste": 125,
+   "min": 1,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Héroe",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Hechicero",
+   "tipo": "hechicero",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 90,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Gran Tauro",
+   "tipo": "montura-monstruosa",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "7"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Lammasu",
+   "tipo": "montura-monstruosa",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 35,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "8"
+   ],
+   "para": [
+    "Hechicero"
+   ],
+   "maxEjercito": 1
+  },
+  {
+   "nombre": "Señor Hechicero",
+   "tipo": "mejora-especial",
+   "ataques": "-",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 25,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "9"
+   ],
+   "para": [
+    "General"
+   ]
+  }
+ ],
+ "reglasEjercito": [],
+ "reglas": {
+  "1": [
+   "Trabucos",
+   "Alcance de disparo de 15cm y 2 ataques de disparo; el enemigo sufre -1 a sus tiradas de Armadura. Por cada 1000 puntos completos, una unidad de Trabucos puede sustituir a una de Enanos del Caos y seguir contando para su mín./máx. (y para el máximo de Trabucos)."
+  ],
+  "2": [
+   "Hobgoblins",
+   "Hobgoblins y Jinetes de Lobo Hobgoblin disparan solo hasta 15cm y tienen visión de 360° (para cargar necesitan línea de visión desde el frente). No pueden ir en brigada con Orcos Negros ni Esclavos Orcos salvo que la brigada incluya Enanos del Caos o Trabucos."
+  ],
+  "3": [
+   "Esclavos Orcos",
+   "Sufren un -1 adicional al Mando al recibir órdenes, salvo en brigada con Orcos Negros, Enanos del Caos o Trabucos."
+  ],
+  "4": [
+   "Cañón Estremecedor",
+   "Es un Lanzapiedras (reglamento p.75), pero su retroceso causa confusión con 4+ en vez de 6, y las unidades en contacto con la víctima quedan confundidas con un 6 en 1D6 (tira por cada una). Solo una pieza entre Cañones Estremecedores y Lanzacohetes por cada 1000 puntos."
+  ],
+  "5": [
+   "Lanzacohetes de la Muerte",
+   "Como un Lanzapiedras (reglamento p.75), pero dispara 1D6 veces por fase y la Armadura salva con -1. Si la tirada de disparos es un 1, tira en la tabla de fallos: 1 ¡Bum! explota; 2-3 solo un ataque; 4-5 se pasa y hace D6 ataques a la primera unidad tras el objetivo, sin importar el alcance (si sale 1 no se vuelve a tirar fallo); 6 hace 2D6 ataques. Solo una pieza entre Lanzacohetes y Cañones Estremecedores por cada 1000 puntos."
+  ],
+  "6": [
+   "Lanzavirotes",
+   "Es un Lanzavirotes hobgoblin (reglamento p.75)."
+  ],
+  "7": [
+   "Gran Tauro",
+   "Cualquier personaje puede montarlo. Causa terror y vuela."
+  ],
+  "8": [
+   "Lammasu",
+   "Un Hechicero enano del Caos puede montarlo. Vuela y, una vez por turno, puede intentar anular con 4+ un hechizo enemigo lanzado sobre una unidad amiga a 30cm. Solo uno en el ejército."
+  ],
+  "9": [
+   "Señor Hechicero",
+   "El General puede ser un Señor Hechicero: lanza hechizos como un Hechicero, puede llevar un objeto de Hechicero y, una vez por batalla, suma +1 a la tirada para lanzar un hechizo (anunciándolo antes)."
+  ]
+ },
+ "hechizos": [
+  [
+   "Mano Llameante",
+   "4+",
+   "N/A",
+   "Si el Hechicero está en una unidad trabada: tres ataques contra una unidad enemiga en contacto con ella; los impactos pasan a la primera ronda de combate."
+  ],
+  [
+   "Palabra de Miedo",
+   "4+",
+   "30cm",
+   "Sobre una unidad amiga, la vea o no: causa terror durante la fase de Combate."
+  ],
+  [
+   "Erupción Volcánica",
+   "6+",
+   "30cm",
+   "Cada unidad enemiga a 30cm del Hechicero sufre 3 Ataques. No rechaza; en las trabadas los impactos pasan a la primera ronda de combate."
+  ],
+  [
+   "Lluvia de Meteoritos",
+   "5+",
+   "30cm",
+   "Línea imaginaria de 30cm desde el Hechicero: cada unidad bajo ella (también las propias) sufre tres ataques de disparo. Puede rechazar a las no trabadas; en las trabadas los impactos pasan a la primera ronda de combate."
+  ]
+ ],
+ "maxConjunto": [
+  {
+   "unidades": [
+    "Cañón Estremecedor",
+    "Lanzacohetes de la Muerte"
+   ],
+   "max": 1,
+   "texto": "Solo una pieza entre Cañones Estremecedores y Lanzacohetes de la Muerte por cada 1000 puntos."
+  }
+ ]
+}

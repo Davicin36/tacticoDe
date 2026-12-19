@@ -1,0 +1,18 @@
+{"nombre": "Condes Vampiro", "en": "Vampire Counts",
+"unidades": ["Esqueletos", "Zombis", "Necrófagos", "Guardia de los Túmulos", "Huestes Etéreas", "Caballeros Negros", "Lobos Espectrales", "Murciélagos Gigantes", "Señor Vampiro", "Vampiro", "Nigromante", "Pesadilla Alada", "Carruaje Negro"],
+"monturas": {"Pesadilla Alada": ["General", "Héroe", "Hechicero"], "Carruaje Negro": ["General", "Héroe"]},
+"reglasEjercito": [["No Muertos", "Se aplica a todas las unidades salvo los Necrófagos (mortales). Nunca actúan por iniciativa: solo se mueven en la fase de Mando si reciben órdenes (los Murciélagos pueden volver junto a un personaje), por lo que no pueden hacer cargas de apoyo a Necrófagos que cargan por iniciativa. No les afecta el -1 al Mando por enemigos a 20cm, ni el -1 en combate contra tropas terroríficas, ni la Confusión."]],
+"reglas": {
+"1": ["Huestes Etéreas", "Sus Ataques siempre impactan con 4+, esté el enemigo al descubierto, defendido o fortificado (por lo demás el estado cuenta normalmente). No puede ser rechazada por disparos ni tira por retroceso. Causa terror. No puede llevar objetos mágicos."],
+"2": ["Lobos Espectrales", "Al cargar contra un enemigo al descubierto ganan +1 Ataque adicional, como carros y monstruos. No pueden llevar objetos mágicos."],
+"3": ["Murciélagos Gigantes", "Vuelan. Aunque no actúan por iniciativa, pueden volver junto a un personaje sin necesidad de orden. Se colocan de cara al lado largo de la peana, como la infantería."],
+"4": ["Señor Vampiro", "Además de General es un hechicero: lanza hechizos como un Hechicero y puede llevar un objeto de General o de Hechicero. Su alcance de Mando sigue siendo todo el campo."],
+"5": ["Pesadilla Alada", "Cualquier personaje puede montarla. Vuela (100cm) y añade +2 Ataques. La unidad a la que se une causa terror."],
+"6": ["Carruaje Negro", "Un Señor Vampiro o un Vampiro puede ir en él: +1 Ataque y la unidad a la que se une causa terror."]
+},
+"hechizos": [
+["Levantar Muertos", "5+", "30cm", "Sobre un combate a 30cm, lo vea o no; cada combate solo una vez por turno. Se crea una unidad de tres peanas de Esqueletos: cada peana en contacto frontal con un enemigo de ese combate o apoyando a una amiga, sin dividir el combate; si no caben todas, falla. No cuentan como cargando en la primera ronda y se ignoran para el punto de ruptura y los puntos de victoria."],
+["Danza Macabra de Vanhel", "5+", "40cm", "Sobre una unidad amiga (no Necrófagos), la vea o no, nunca una brigada: puede moverse como si hubiera recibido una orden. Los personajes unidos no se mueven con ella."],
+["Rayo de Muerte", "5+", "30cm", "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo que ignoran la armadura. Puede rechazar."],
+["Maldición de los Años", "6+", "N/A", "Si el Hechicero está en una unidad trabada, sobre una unidad enemiga en contacto con ella: seis ataques; los impactos pasan a la primera ronda de combate."]
+]}

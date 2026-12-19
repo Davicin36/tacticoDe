@@ -1,0 +1,290 @@
+{
+ "id": "beastmen",
+ "nombre": "Hombres Bestia",
+ "en": "Beastmen",
+ "unidades": [
+  {
+   "nombre": "Gor",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": 2,
+   "max": null,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Ungor",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 45,
+   "min": 2,
+   "max": null,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Bestigors",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 80,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Minotauros",
+   "tipo": "infanteria",
+   "ataques": "5",
+   "impactos": "4",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 80,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Centigors",
+   "tipo": "caballeria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 75,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Mastines del Caos",
+   "tipo": "caballeria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 40,
+   "min": null,
+   "max": 6,
+   "reglas": []
+  },
+  {
+   "nombre": "Carros de Jabalíes",
+   "tipo": "carro",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 95,
+   "min": null,
+   "max": 4,
+   "reglas": []
+  },
+  {
+   "nombre": "Ogros Dragón",
+   "tipo": "monstruo",
+   "ataques": "6",
+   "impactos": "4",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 230,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Engendro del Caos",
+   "tipo": "monstruo",
+   "ataques": "3/3",
+   "impactos": "4",
+   "armadura": "3+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 110,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "5"
+   ]
+  },
+  {
+   "nombre": "Ogro Dragón Shaggoth",
+   "tipo": "monstruo",
+   "ataques": "8",
+   "impactos": "8",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 160,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ]
+  },
+  {
+   "nombre": "Caudillo",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "9",
+   "tamano": "1",
+   "coste": 125,
+   "min": 1,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Minotauro Destripador",
+   "tipo": "heroe",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "6",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "7"
+   ]
+  },
+  {
+   "nombre": "Beligor",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Chamán del Rebaño",
+   "tipo": "hechicero",
+   "ataques": "+0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Carro de Jabalíes",
+   "tipo": "montura-carro",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 5,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "8"
+   ],
+   "para": [
+    "General",
+    "Beligor"
+   ]
+  }
+ ],
+ "reglasEjercito": [
+  [
+   "Lo que acecha en el bosque",
+   "La infantería de los Hombres Bestia no sufre el -1 al Mando habitual dentro de bosques."
+  ]
+ ],
+ "reglas": {
+  "1": [
+   "Gor / Ungor",
+   "Hasta la mitad de las unidades de Gor y la mitad de las de Ungor (redondeando abajo) pueden ser Emboscadores (dilo al rival al empezar). Se despliegan en cualquier fase de Mando: elige un personaje, las unidades y un punto en terreno denso o en cualquier borde salvo el del rival, y da una orden de emboscada (puede estar fuera de alcance; aplica distancia y enemigos cercanos, no terreno denso). Si sale bien, coloca una peana en el punto y el resto en formación alrededor (las de la brigada a un movimiento completo), toda peana al menos parcialmente en el terreno si es denso y a más de 1cm del enemigo. Cuenta como su primera orden; si falla, pueden intentarlo más tarde. Los Ungor tienen alcance de disparo de 15cm."
+  ],
+  "2": [
+   "Minotauros",
+   "Sed de sangre: siempre usan la iniciativa para cargar si pueden y no reciben órdenes en su lugar; nunca se evaden y deben perseguir o avanzar. Inmunes al terror, no pueden ser rechazados por disparos ni tiran por retroceso."
+  ],
+  "3": [
+   "Centigors",
+   "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (para cargar necesitan línea de visión desde el frente)."
+  ],
+  "4": [
+   "Ogros Dragón",
+   "Inmunes al terror."
+  ],
+  "5": [
+   "Engendro del Caos",
+   "-1 al Mando si no va en una brigada con más unidades que no sean Engendros. Hasta dos Engendros por brigada, sin contar para su tamaño máximo. Causa terror, no puede ser rechazado por disparos ni tira por retroceso y debe perseguir o avanzar si vence. Alcance de disparo de 15cm y visión de 360° (para cargar necesita línea de visión desde el frente)."
+  ],
+  "6": [
+   "Ogro Dragón Shaggoth",
+   "Siempre recibe órdenes por separado y no puede ir en brigada, ni con otros Shaggoth. Si acumula 5-7 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: 4 Impactos y 4 Ataques. Causa terror."
+  ],
+  "7": [
+   "Minotauro Destripador",
+   "La unidad a la que se une causa terror. Los Gor, Ungor y Bestigors a los que se une sufren Sed de sangre como los Minotauros hasta el final de la siguiente fase de Mando de los Hombres Bestia."
+  ],
+  "8": [
+   "Carro de Jabalíes",
+   "El Caudillo o los Beligors pueden ir en él: +1 Ataque."
+  ]
+ },
+ "hechizos": [
+  [
+   "Bestias Traidoras",
+   "4+",
+   "30cm",
+   "Sobre una unidad enemiga de caballería, carros o monstruos, la vea o no, hasta el final del siguiente turno del rival: no puede usar su iniciativa y toda orden a ella o a su brigada tiene -1 al Mando."
+  ],
+  [
+   "Rayo del Caos",
+   "5+",
+   "30cm",
+   "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo que ignoran la armadura. Puede rechazar."
+  ],
+  [
+   "A la Caza de Sangre",
+   "5+",
+   "30cm",
+   "Sobre una unidad amiga no trabada (nunca una brigada), la vea o no: puede moverse como si hubiera recibido una orden. Los personajes unidos no se mueven con ella."
+  ],
+  [
+   "Poder del Rebaño",
+   "6+",
+   "30cm",
+   "Sobre todas las unidades de Gor, Ungor y Centigors trabadas a su alcance, las vea o no: +1 Ataque por peana (incluidos personajes) durante su siguiente combate, pero no al avanzar contra nuevos enemigos."
+  ]
+ ]
+}

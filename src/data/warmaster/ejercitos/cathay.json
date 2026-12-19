@@ -1,0 +1,326 @@
+{
+ "id": "cathay",
+ "nombre": "Catay",
+ "en": "Cathay",
+ "unidades": [
+  {
+   "nombre": "Abanderados",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 50,
+   "min": 3,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Ballesteros",
+   "tipo": "infanteria",
+   "ataques": "2/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 40,
+   "min": 1,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Arcabuceros",
+   "tipo": "infanteria",
+   "ataques": "2/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 50,
+   "min": null,
+   "max": null,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Guerreros de Terracota",
+   "tipo": "infanteria",
+   "ataques": "2",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 30,
+   "min": null,
+   "max": 6,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Devoradores de Hombres",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "4",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 140,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Carros",
+   "tipo": "carro",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Caballería Imperial",
+   "tipo": "caballeria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 90,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Caballería Hu",
+   "tipo": "caballeria",
+   "ataques": "2/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": null,
+   "max": 3,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Lanzacohetes",
+   "tipo": "artilleria",
+   "ataques": "1/1D6",
+   "impactos": "2",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 55,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Arcos Triples",
+   "tipo": "artilleria",
+   "ataques": "1/2+skewer",
+   "impactos": "2",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "2",
+   "coste": 65,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ]
+  },
+  {
+   "nombre": "General",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "9",
+   "tamano": "1",
+   "coste": 125,
+   "min": 1,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Héroe",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Hechicero",
+   "tipo": "hechicero",
+   "ataques": "0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "7",
+   "tamano": "1",
+   "coste": 45,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Carro",
+   "tipo": "montura-carro",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 5,
+   "min": null,
+   "max": 1,
+   "reglas": [],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Dragón Celestial",
+   "tipo": "montura-monstruosa",
+   "ataques": "+3",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "+1",
+   "tamano": "-",
+   "coste": 100,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ],
+   "para": [
+    "Hechicero"
+   ],
+   "maxEjercito": 1
+  },
+  {
+   "nombre": "Tigre",
+   "tipo": "montura-especial",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 20,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "7"
+   ],
+   "para": [
+    "General",
+    "Héroe"
+   ]
+  },
+  {
+   "nombre": "Qilin",
+   "tipo": "montura-especial",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 15,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "8"
+   ],
+   "para": [
+    "Hechicero"
+   ]
+  }
+ ],
+ "reglasEjercito": [
+  [
+   "Estructura y Disciplina",
+   "Los comandantes de Catay pueden dar órdenes a brigadas de hasta 6 unidades en vez de 4, pero esas brigadas de 6 deben incluir al menos 2 unidades de Abanderados y no pueden incluir carros, caballería ni Guerreros de Terracota."
+  ]
+ ],
+ "reglas": {
+  "1": [
+   "Arcabuceros",
+   "Cualquier unidad de Ballesteros (o todas) puede cambiarse por Arcabuceros y seguir contando para el mín./máx. de Ballesteros. El enemigo sufre -1 a sus tiradas de Armadura contra ellos."
+  ],
+  "2": [
+   "Guerreros de Terracota",
+   "Son No Muertos: no actúan por iniciativa, no les afecta el terror ni los enemigos a 20cm y no quedan confundidos. Solo van en brigada, apoyan y son apoyados entre ellos. Solo los Hechiceros pueden darles órdenes, con +1 al Mando."
+  ],
+  "3": [
+   "Caballería Hu",
+   "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (para cargar necesitan línea de visión desde el frente)."
+  ],
+  "4": [
+   "Lanzacohetes",
+   "Como un Lanzapiedras (reglamento p.75), pero dispara 1D6 veces por fase y la Armadura salva con -1. Si la tirada de disparos es un 1, tira en la tabla de fallos: 1 ¡Bum! explota; 2-3 solo un ataque; 4-5 se pasa y hace D6 ataques a la primera unidad tras el objetivo, sin importar el alcance (si sale 1 no se vuelve a tirar fallo); 6 hace 2D6 ataques."
+  ],
+  "5": [
+   "Arcos Triples",
+   "Son Lanzavirotes (reglamento p.75)."
+  ],
+  "6": [
+   "Dragón Celestial",
+   "Un Hechicero por ejército puede convertirse en dragón: vuela, da órdenes, lanza hechizos y causa terror. No puede dar órdenes a los Guerreros de Terracota."
+  ],
+  "7": [
+   "Tigre",
+   "Los Hechiceros no pueden montarlo."
+  ],
+  "8": [
+   "Qilin",
+   "Solo un Hechicero puede montarlo. Una vez por batalla suma +1 a la tirada para lanzar un hechizo (anunciándolo antes)."
+  ]
+ },
+ "hechizos": [
+  [
+   "Gloria de Catay",
+   "4+",
+   "30cm",
+   "Sobre una unidad amiga no trabada de infantería con proyectiles o carros, la vea o no: puede disparar dos veces este turno (si ya disparó, otra vez de inmediato). El segundo disparo tiene -1 (impacta con 5+)."
+  ],
+  [
+   "Ferocidad de los Tigres",
+   "5+",
+   "30cm",
+   "Sobre una unidad amiga trabada, la vea o no, durante la siguiente fase de Combate: cada peana suma +1 Ataque y la unidad es inmune al terror."
+  ],
+  [
+   "Ataque de los Perros León",
+   "4+",
+   "30cm",
+   "Sobre una unidad enemiga, la vea o no, hasta el final del siguiente turno del rival: no puede cargar y, si está trabada, no persigue ni avanza, aunque estuviera obligada a hacerlo."
+  ],
+  [
+   "Tranquilidad Celestial",
+   "5+",
+   "15cm",
+   "Todas las unidades amigas a 15cm del Hechicero son inmunes al terror hasta el final del siguiente turno del rival."
+  ]
+ ]
+}

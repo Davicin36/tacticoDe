@@ -1,0 +1,25 @@
+{"nombre": "Skaven", "en": "Skaven",
+"unidades": ["Guerreros del Clan", "Guerreros Alimaña", "Jezzails", "Monjes de Plaga", "Enjambres de Ratas", "Corredores de Alcantarilla", "Ratas Ogro", "Cañón de Disformidad", "Rueda de la Muerte", "Vidente Gris", "Héroe", "Brujo", "Campana Gritona", "Guardaespaldas Rata Ogro"],
+"monturas": {"Guardaespaldas Rata Ogro": ["General", "Héroe", "Hechicero"]},
+"maxEjercito": {"Campana Gritona": 1},
+"reglasEjercito": [
+ ["Fuerza del Número", "Las brigadas pueden ser de cualquier tamaño, sin el límite normal de cuatro unidades."],
+ ["Marea de Guerreros Alimaña", "Las unidades skaven que ganan una ronda de combate pueden perseguir a cualquier tipo de enemigo (incluida la artillería skaven persiguiendo a voladores, caballería o carros), aunque siguen limitadas por el terreno y las fortificaciones."],
+ ["Bajo el Látigo", "Todos los personajes skaven, incluido el General, tienen un alcance de Mando de 20cm."]],
+"reglas": {
+"1": ["Jezzails", "Los enemigos cuentan su Armadura un punto peor contra sus disparos (6+ no salva)."],
+"2": ["Monjes de Plaga", "Siempre usan su iniciativa para cargar si pueden y no reciben órdenes en su lugar; nunca se evaden. No pueden ser rechazados por disparos ni tiran por retroceso, y deben perseguir o avanzar si vencen. No les afecta el terror en combate."],
+"3": ["Enjambres de Ratas", "No pueden ser rechazados por disparos ni tiran por retroceso. Solo pueden ser apoyados por otras peanas de Enjambres, aunque ellos sí apoyan a otra infantería. No pueden llevar objetos mágicos."],
+"4": ["Corredores de Alcantarilla", "Disparan como si tuvieran arcos con alcance de 15cm y visión de 360° (para cargar necesitan línea de visión desde el frente). Pueden no desplegarse e infiltrarse una vez empezada la partida: elige un punto en terreno denso o en cualquier borde salvo el del rival y da una orden de infiltración desde cualquier personaje (su alcance cubre toda la mesa e ignora «Bajo el Látigo»; aplica distancia y enemigos cercanos, no terreno denso). Si sale bien, coloca una peana allí y el resto alrededor, sin tocar enemigos; cuenta como su primera orden. Si falla, puede intentarlo otro turno. No sufren -1 al Mando por terreno denso."],
+"5": ["Cañón de Disformidad", "Sigue las reglas del Lanzavirotes élfico (reglamento p.75), pero puede mover 20cm (10cm a media velocidad). Si al disparar saca doble uno para impactar (también al resistir una carga), queda confundido."],
+"6": ["Rueda de la Muerte", "Al cargar contra objetivos al descubierto gana D6 Ataques adicionales además del +1 por cargar (no en persecuciones, avances ni si la cargan). Mueve 20cm y causa terror."],
+"7": ["Vidente Gris", "Es el General del ejército, usa la magia skaven como un Brujo y puede llevar un objeto mágico de General o de Hechicero."],
+"8": ["Campana Gritona", "Usa una peana de 40×60mm con el lado corto al frente. No se mueve por sí sola: solo en la fase de Mando formando brigada con infantería, 20cm a paso de infantería. No actúa por iniciativa ni puede ser rechazada por disparos. Si debe retirarse en combate queda destruida; persigue, avanza o retrocede solo si toca infantería skaven al principio y al final. Las unidades skaven en contacto con ella ignoran el terror. Los Héroes y Brujos skaven a 30cm suman +1 al Mando y los personajes enemigos a 30cm restan -1. Máximo una por ejército."],
+"9": ["Guardaespaldas Rata Ogro", "El Vidente Gris, los Héroes y los Brujos pueden llevar uno: +1 Ataque."]
+},
+"hechizos": [
+["Marchitar", "4+", "30cm", "Sobre una unidad enemiga trabada, la vea o no. Durante la siguiente fase de Combate cada peana, incluidos los personajes unidos, resta -1 a sus Ataques."],
+["Rayo de Disformidad", "5+", "30cm", "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo que ignoran la armadura. Puede rechazar."],
+["Plaga", "6+", "30cm", "Sobre una unidad enemiga no trabada a su alcance, la vea o no: seis ataques. No puede ser rechazada por ella."],
+["Frenesí Mortal", "5+", "30cm", "Sobre una unidad amiga trabada, la vea o no. Gana ataques adicionales en la siguiente fase de Combate: tira dados de uno en uno (máximo uno por peana) y suma; puedes parar cuando quieras. Si un dado repite un valor ya sacado, esos ataques se dirigen contra la propia unidad, una sola vez en la primera ronda."]
+]}

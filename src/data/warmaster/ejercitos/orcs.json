@@ -1,0 +1,321 @@
+{
+ "id": "orcs",
+ "nombre": "Orcos",
+ "en": "Orcs",
+ "unidades": [
+  {
+   "nombre": "Guerreros Orcos",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": 2,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Goblins",
+   "tipo": "infanteria",
+   "ataques": "2/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 30,
+   "min": 2,
+   "max": null,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Orcos Negros",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "4",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Trolls",
+   "tipo": "infanteria",
+   "ataques": "5",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 3,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Ogros",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "4",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 105,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Jinetes de Jabalí",
+   "tipo": "caballeria",
+   "ataques": "4",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Jinetes de Lobo",
+   "tipo": "caballeria",
+   "ataques": "2/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": null,
+   "max": null,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Carros de Lobos",
+   "tipo": "carro",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 75,
+   "min": null,
+   "max": 3,
+   "reglas": []
+  },
+  {
+   "nombre": "Gigante",
+   "tipo": "monstruo",
+   "ataques": "8",
+   "impactos": "8",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 135,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ]
+  },
+  {
+   "nombre": "Lanzapiedroz",
+   "tipo": "artilleria",
+   "ataques": "1/3",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 75,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ]
+  },
+  {
+   "nombre": "General Orco",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 95,
+   "min": 1,
+   "max": 1,
+   "reglas": [
+    "7"
+   ]
+  },
+  {
+   "nombre": "Héroe Orco",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Chamán Orco",
+   "tipo": "hechicero",
+   "ataques": "+0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "7",
+   "tamano": "1",
+   "coste": 45,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Héroe Goblin",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "7",
+   "tamano": "1",
+   "coste": 45,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Chamán Goblin",
+   "tipo": "hechicero",
+   "ataques": "+0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "6",
+   "tamano": "1",
+   "coste": 30,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Serpiente Alada",
+   "tipo": "montura-monstruosa",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "8"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Carro",
+   "tipo": "montura-carro",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 5,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "9"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  }
+ ],
+ "reglasEjercito": [],
+ "reglas": {
+  "1": [
+   "Goblins",
+   "Pueden disparar como si tuvieran arcos, pero con alcance de 15cm."
+  ],
+  "2": [
+   "Trolls",
+   "Al dar una orden a una unidad de Trolls o a una brigada que la incluya, la penalización de Mando por distancia se duplica (a 40cm -2, a 60cm -4…). Regeneran: en cada ronda de combate, tras retirar las peanas completas, regeneran un impacto sobrante, que sigue contando para el resultado."
+  ],
+  "3": [
+   "Ogros",
+   "Si al inicio de la fase de Mando pueden usar su iniciativa para cargar contra humanos, deben hacerlo automáticamente («humanos» incluye Guerreros y Bárbaros del Caos, no Enanos ni Elfos)."
+  ],
+  "4": [
+   "Jinetes de Lobo",
+   "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (también a enemigos que cargan); para cargar necesitan línea de visión desde el frente."
+  ],
+  "5": [
+   "Gigantes",
+   "Siempre reciben órdenes por separado (solo pueden ir en brigada con otros Gigantes). Si falla la orden, ignora las pifias y tira en la tabla «El Gigante se desmadra»: 1 no hace nada; 2 va hacia el borde de mesa más cercano y carga contra quien encuentre; 3 lanza algo a la unidad visible más cercana a 5×D6 cm (3 Ataques); 4 avanza recto a toda velocidad, carga a enemigos y atraviesa a amigos confundiéndolos; 5 va hacia el enemigo visible más cercano y carga; 6 corre al doble contra el enemigo visible más cercano y dobla sus Ataques en la primera ronda. Si acumula 5-7 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: se descartan los impactos y queda en 4 Impactos y 4 Ataques. Causa terror."
+  ],
+  "6": [
+   "Lanzapiedroz",
+   "Es un Lanzapiedras según el reglamento (p.75)."
+  ],
+  "7": [
+   "General Orco",
+   "Una vez por partida, en la fase de Mando, ignora durante esa fase la penalización por tener un enemigo a 20cm de una unidad."
+  ],
+  "8": [
+   "Serpiente Alada",
+   "Generales, Hechiceros y Héroes pueden montarlo. Vuela (de 60 a 100cm) y añade +2 Ataques. Una unidad con un jinete de Serpiente Alada causa terror."
+  ],
+  "9": [
+   "Carro",
+   "Un General, Hechicero o Héroe puede ir en carro: +1 Ataque."
+  ]
+ },
+ "hechizos": [
+  [
+   "Pie de Gork",
+   "6+",
+   "50cm",
+   "Sobre una unidad enemiga no trabada a su alcance, la vea o no: seis ataques. No puede ser rechazada por él."
+  ],
+  [
+   "¡Te pillé!",
+   "5+",
+   "30cm",
+   "Línea imaginaria de 30cm desde el Chamán: cada unidad bajo ella (también las propias) sufre tres ataques de disparo. Puede rechazar a las no trabadas; en las trabadas, los impactos pasan a la primera ronda de combate."
+  ],
+  [
+   "¡Largo!",
+   "5+",
+   "60cm",
+   "Sobre una unidad enemiga no trabada a su alcance, la vea o no: retrocede 1D6×5cm hacia su borde de mesa por el camino más corto, como un retroceso por disparo, pero sin desbandarse."
+  ],
+  [
+   "¡Waaagh!",
+   "4+",
+   "30cm",
+   "Sobre una unidad amiga de Orcos o Goblins trabada (no Trolls, Ogros ni Gigantes), la vea o no. Durante la siguiente fase de Combate cada peana, incluidos los personajes unidos, suma +1 Ataque."
+  ]
+ ]
+}

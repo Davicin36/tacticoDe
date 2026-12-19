@@ -1,0 +1,287 @@
+{
+ "id": "dark-elves",
+ "nombre": "Elfos Oscuros",
+ "en": "Dark Elves",
+ "unidades": [
+  {
+   "nombre": "Lanceros",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": 2,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Ballesteros",
+   "tipo": "infanteria",
+   "ataques": "3/2",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 75,
+   "min": 1,
+   "max": null,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Elfas Brujas",
+   "tipo": "infanteria",
+   "ataques": "5",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 70,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Jinetes Oscuros",
+   "tipo": "caballeria",
+   "ataques": "3/2",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 95,
+   "min": null,
+   "max": 3,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Caballeros Gélidos",
+   "tipo": "caballeria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 130,
+   "min": null,
+   "max": 3,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Arpías",
+   "tipo": "monstruo",
+   "ataques": "2",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 65,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Hidra de Guerra",
+   "tipo": "monstruo",
+   "ataques": "6/2",
+   "impactos": "4",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 125,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ]
+  },
+  {
+   "nombre": "Lanzavirotes",
+   "tipo": "artilleria",
+   "ataques": "1/3",
+   "impactos": "2",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "2",
+   "coste": 55,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ]
+  },
+  {
+   "nombre": "General",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "10",
+   "tamano": "1",
+   "coste": 155,
+   "min": 1,
+   "max": 1,
+   "reglas": [
+    "7"
+   ]
+  },
+  {
+   "nombre": "Héroe",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Hechicera",
+   "tipo": "hechicero",
+   "ataques": "+0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Mantícora",
+   "tipo": "montura-monstruosa",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "8"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Carro",
+   "tipo": "montura-carro",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 5,
+   "min": null,
+   "max": 1,
+   "reglas": [],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Caldero de Sangre",
+   "tipo": "montura-carro",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 15,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "9"
+   ],
+   "para": [
+    "Hechicero"
+   ]
+  }
+ ],
+ "reglasEjercito": [],
+ "reglas": {
+  "1": [
+   "Ballesteros y Jinetes Oscuros",
+   "Llevan ballestas de repetición: disparan una vez hasta 30cm y dos veces hasta 15cm (una unidad de tres peanas hace 6 Ataques a 15cm o menos y 3 a más distancia). Contra enemigos que les cargan disparan 1 Ataque por peana."
+  ],
+  "2": [
+   "Elfas Brujas",
+   "Siempre usan su iniciativa para cargar si pueden y no reciben órdenes en su lugar; nunca se evaden. No pueden ser rechazadas por disparos ni tiran por retroceso, y deben perseguir o avanzar si vencen. No les afecta el terror en combate."
+  ],
+  "3": [
+   "Caballeros Gélidos",
+   "+1 Ataque en la primera ronda de cada combate luchando por el frente (tocando al enemigo con el frente o las esquinas frontales). Solo pueden formar brigada con otros Caballeros Gélidos."
+  ],
+  "4": [
+   "Arpías",
+   "Se colocan de cara al lado largo de la peana, como la infantería. Vuelan. Ningún personaje puede unirse a ellas."
+  ],
+  "5": [
+   "Hidra de Guerra",
+   "No puede formar parte de una brigada, ni con otras Hidras. Causa terror. Aliento de fuego: 20cm y 2 Ataques. Al final de cada ronda, si sigue viva, regenera automáticamente 1 impacto sufrido en esa ronda (que sigue contando para el resultado)."
+  ],
+  "6": [
+   "Lanzavirotes",
+   "Es un Lanzavirotes élfico (reglamento p.75)."
+  ],
+  "7": [
+   "General",
+   "Si un Héroe o la Hechicera saca doble seis al dar órdenes, el General debe perder 1 nivel de Mando (de 10 a 9) o ejecutar al subordinado (se retira como baja, sin dar puntos de victoria al rival). Si el propio General pifia, pierde 1 nivel automáticamente. Como mucho baja 2 niveles (mínimo 8); después, los subordinados que pifien son ejecutados y las pifias del General solo terminan la fase."
+  ],
+  "8": [
+   "Mantícora",
+   "Generales, Héroes y la Hechicera pueden montarla. Vuela (100cm) y añade +2 Ataques. La unidad a la que se une el personaje causa terror."
+  ],
+  "9": [
+   "Caldero de Sangre",
+   "La Hechicera puede tenerlo; su movimiento baja a 30cm. Solo uno en el ejército y solo si hay al menos una unidad de Elfas Brujas. Añade +2 Ataques y, una vez por batalla, +1 a la tirada para lanzar un hechizo (anunciándolo antes)."
+  ]
+ },
+ "hechizos": [
+  [
+   "Rayo Funesto",
+   "5+",
+   "30cm",
+   "Línea imaginaria de 30cm desde la Hechicera: cada unidad bajo ella (también las propias) sufre tres ataques de disparo. Puede rechazar a las no trabadas; en las trabadas los impactos pasan a la primera ronda de combate."
+  ],
+  [
+   "Dominio",
+   "4+",
+   "60cm",
+   "Sobre una unidad enemiga a su alcance, la vea o no, hasta el final del siguiente turno del rival: no puede cargar y, si está trabada, no persigue ni avanza, aunque esté obligada."
+  ],
+  [
+   "Horror Negro",
+   "6+",
+   "50cm",
+   "Sobre una unidad enemiga visible y no trabada: 4 Ataques sin tirada de Armadura. No rechaza."
+  ],
+  [
+   "Robo de Almas",
+   "5+",
+   "N/A",
+   "Si la Hechicera está en una unidad trabada, sobre una unidad enemiga en contacto con ella: tres ataques sin tirada de Armadura; los impactos pasan a la primera ronda de combate."
+  ]
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "id": "witch-hunters",
+ "nombre": "Cazadores de Brujas",
+ "en": "Witch Hunters",
+ "unidades": [
+  {
+   "nombre": "Zelotes",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 35,
+   "min": 3,
+   "max": null,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Alabarderos",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 45,
+   "min": null,
+   "max": 4,
+   "reglas": []
+  },
+  {
+   "nombre": "Ballesteros",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 55,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Arcabuceros",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 65,
+   "min": null,
+   "max": 4,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Flagelantes",
+   "tipo": "infanteria",
+   "ataques": "5",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 70,
+   "min": null,
+   "max": 4,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Mastines de Guerra",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "0 or 6+",
+   "mando": "-",
+   "tamano": "+1",
+   "coste": 20,
+   "min": null,
+   "max": null,
+   "reglas": [
+    "4"
+   ],
+   "agregadoA": [
+    "Infantería"
+   ]
+  },
+  {
+   "nombre": "Caballeros",
+   "tipo": "caballeria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Pistoleros",
+   "tipo": "caballeria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 95,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ]
+  },
+  {
+   "nombre": "Cañón",
+   "tipo": "artilleria",
+   "ataques": "1/2+ bounce",
+   "impactos": "2",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "2",
+   "coste": 85,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ]
+  },
+  {
+   "nombre": "General",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "9",
+   "tamano": "1",
+   "coste": 125,
+   "min": 1,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Héroe",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Sacerdote Guerrero",
+   "tipo": "hechicero",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "7",
+   "tamano": "1",
+   "coste": 55,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Altar de Guerra",
+   "tipo": "montura-carro",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 15,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "7"
+   ],
+   "para": [
+    "Sacerdote Guerrero"
+   ]
+  }
+ ],
+ "reglasEjercito": [
+  [
+   "Caos y No Muertos",
+   "Algunas reglas afectan al «Caos y/o No Muertos». «Caos» son los ejércitos del Caos, Demonios, Hombres Bestia, Enanos del Caos y Skaven. «No Muertos» son los Reyes Funerarios y los Condes Vampiro (incluidos los Necrófagos)."
+  ]
+ ],
+ "reglas": {
+  "1": [
+   "Zelotes",
+   "+1 Ataque en la primera ronda de combate contra No Muertos o Caos (cargue quien cargue) y siempre usan su iniciativa para cargar contra ellos si pueden. Si les vencen deben perseguir o avanzar si es posible."
+  ],
+  "2": [
+   "Arcabuceros",
+   "Los enemigos cuentan su Armadura un punto peor contra sus disparos (6+ no salva)."
+  ],
+  "3": [
+   "Flagelantes",
+   "Siempre usan su iniciativa para cargar si pueden y no reciben órdenes en su lugar; nunca se evaden. No pueden ser rechazados por disparos ni tiran por retroceso, y deben perseguir o avanzar si vencen. No les afecta el terror en combate."
+  ],
+  "4": [
+   "Mastines de Guerra",
+   "No se despliegan como unidades independientes: cualquier unidad de infantería puede añadir una peana de Mastines (4 peanas). Tienen la misma Armadura que su unidad, combaten con ella y pueden retirarse como baja; sus bajas no cuentan para el Mando ni para la formación irregular. La unidad con Mastines puede perseguir caballería y carros."
+  ],
+  "5": [
+   "Pistoleros",
+   "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (para cargar necesitan línea de visión desde el frente)."
+  ],
+  "6": [
+   "Cañón",
+   "Ver el reglamento (p.74)."
+  ],
+  "7": [
+   "Altar de Guerra",
+   "Un Sacerdote Guerrero puede montarlo; su movimiento baja a 30cm. Solo uno en el ejército y solo si hay al menos una unidad de Flagelantes. Añade +2 Ataques y, una vez por batalla, +1 a la tirada para lanzar un hechizo (anunciándolo antes)."
+  ]
+ },
+ "hechizos": [
+  [
+   "Santuario",
+   "5+",
+   "N/A",
+   "Sobre la unidad a la que se ha unido el Sacerdote: cuenta como defendida aunque esté al descubierto (si ya lo estaba, como fortificada), también la caballería. Dura hasta que la unidad se mueva, el Sacerdote la deje o lance otro hechizo."
+  ],
+  [
+   "Fervor Sagrado",
+   "4+",
+   "N/A",
+   "Sobre la unidad a la que se ha unido el Sacerdote: cada peana, incluidos los personajes, gana +1 Ataque en la siguiente fase de Combate."
+  ],
+  [
+   "Doctrina de Sigmar",
+   "5+",
+   "30cm",
+   "Sobre una unidad amiga no trabada (nunca una brigada), la vea o no: puede moverse como si hubiera recibido una orden. Los personajes unidos no se mueven con ella."
+  ],
+  [
+   "Maldición Divina",
+   "4+",
+   "30cm",
+   "Sobre una unidad enemiga, la vea o no, hasta el final del siguiente turno del rival: mueve a media velocidad y cuenta a todos los enemigos como terroríficos aunque sea inmune; si causaba terror deja de hacerlo. No Muertos y Demonios no sufren el efecto del terror."
+  ]
+ ]
+}

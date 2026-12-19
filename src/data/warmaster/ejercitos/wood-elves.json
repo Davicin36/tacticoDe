@@ -1,0 +1,400 @@
+{
+ "id": "wood-elves",
+ "nombre": "Elfos Silvanos",
+ "en": "Wood Elves",
+ "unidades": [
+  {
+   "nombre": "Guardia del Bosque",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 65,
+   "min": 2,
+   "max": 4,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Guardia Eterna",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": null,
+   "max": 3,
+   "reglas": []
+  },
+  {
+   "nombre": "Bailarines Guerreros",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "3",
+   "armadura": "0 or 5+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 25,
+   "min": null,
+   "max": 4,
+   "reglas": [
+    "2"
+   ],
+   "agregadoA": [
+    "Guardia del Bosque",
+    "Guardia Eterna"
+   ]
+  },
+  {
+   "nombre": "Forestales",
+   "tipo": "infanteria",
+   "ataques": "1/2",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "2",
+   "coste": 60,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Dríadas",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": 1,
+   "max": null,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Arbóreos",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "4",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Jinetes del Bosque",
+   "tipo": "caballeria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 90,
+   "min": null,
+   "max": 3,
+   "reglas": []
+  },
+  {
+   "nombre": "Jinetes Salvajes",
+   "tipo": "caballeria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "nombre": "Jinetes de Halcón",
+   "tipo": "monstruo",
+   "ataques": "2/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 85,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ]
+  },
+  {
+   "nombre": "Hombre Árbol",
+   "tipo": "monstruo",
+   "ataques": "6",
+   "impactos": "4",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 130,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "4",
+    "7"
+   ]
+  },
+  {
+   "nombre": "General",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "10",
+   "tamano": "1",
+   "coste": 155,
+   "min": 1,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Noble",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Hombre Árbol Anciano",
+   "tipo": "heroe",
+   "ataques": "+3",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 130,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "8"
+   ],
+   "sinObjetos": true,
+   "maxEjercito": 1
+  },
+  {
+   "nombre": "Espíritu del Bosque",
+   "tipo": "heroe",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 90,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "9"
+   ],
+   "sinObjetos": true
+  },
+  {
+   "nombre": "Tejedor de Hechizos",
+   "tipo": "hechicero",
+   "ataques": "+0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Ciervo Gigante",
+   "tipo": "montura-especial",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 10,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "10"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Unicornio",
+   "tipo": "montura-especial",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 15,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "11"
+   ],
+   "para": [
+    "Hechicero"
+   ],
+   "maxEjercito": 1
+  },
+  {
+   "nombre": "Halcón de Guerra",
+   "tipo": "montura-monstruosa",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 15,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "12"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Dragón Forestal",
+   "tipo": "montura-monstruosa",
+   "ataques": "+3",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 100,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "13"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  }
+ ],
+ "reglasEjercito": [
+  [
+   "Gente del Bosque",
+   "La infantería elfa silvana no sufre el -1 al Mando habitual dentro de bosques."
+  ]
+ ],
+ "reglas": {
+  "1": [
+   "Guardia del Bosque",
+   "+1 a sus tiradas de disparo: impactan con 3+ al descubierto, 4+ a defendidos y 5+ a fortificados."
+  ],
+  "2": [
+   "Bailarines Guerreros",
+   "No se despliegan como unidades independientes: cualquier unidad de Guardia del Bosque o Guardia Eterna puede añadir una peana de Bailarines (4 peanas). Tienen la misma Armadura que su unidad, combaten con ella y pueden retirarse como baja; sus bajas no cuentan para el Mando ni para la formación irregular."
+  ],
+  "3": [
+   "Forestales",
+   "+1 a sus tiradas de disparo y el enemigo cuenta su Armadura un punto peor. Pueden infiltrarse una vez empezada la partida: elige un punto en terreno denso o en cualquier borde salvo el del rival y da una orden de infiltración desde cualquier personaje (alcance en toda la mesa; aplica distancia y enemigos cercanos, no terreno denso). Si sale bien, coloca una peana y el resto alrededor sin tocar enemigos; cuenta como su primera orden. Si falla, puede intentarlo otro turno. No sufren -1 por terreno denso."
+  ],
+  "4": [
+   "Espíritus del Bosque",
+   "Criaturas del bosque: inmunes al terror y sufren -1 al Mando cuando les da órdenes el General o un Noble."
+  ],
+  "5": [
+   "Jinetes Salvajes",
+   "+1 Ataque en la primera ronda de cada combate luchando por el frente."
+  ],
+  "6": [
+   "Jinetes de Halcón",
+   "Vuelan. Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (para cargar necesitan línea de visión desde el frente)."
+  ],
+  "7": [
+   "Hombre Árbol",
+   "Puede entrar en bosques sin penalización de Mando, pero no cuenta como defendido en ellos. Causa terror."
+  ],
+  "8": [
+   "Hombre Árbol Anciano",
+   "-1 al Mando al dar órdenes a unidades que no sean Espíritus del Bosque. Solo puede unirse a Espíritus del Bosque y puede lanzar «Canto Arbóreo». La unidad a la que se une causa terror. Solo uno en el ejército. No puede llevar objetos mágicos."
+  ],
+  "9": [
+   "Espíritu del Bosque",
+   "-1 al Mando al dar órdenes a unidades que no sean Espíritus del Bosque. Solo puede unirse a Espíritus del Bosque y puede lanzar «Canto Arbóreo». No puede llevar objetos mágicos."
+  ],
+  "10": [
+   "Ciervo Gigante",
+   "General, Nobles y Tejedores de Hechizos pueden montarlo: +1 Ataque."
+  ],
+  "11": [
+   "Unicornio",
+   "Solo para el Tejedor de Hechizos: +1 Ataque y, una vez por batalla, +1 a la tirada para lanzar un hechizo (anunciándolo antes). Solo uno en el ejército."
+  ],
+  "12": [
+   "Halcón de Guerra",
+   "General, Nobles y Tejedores de Hechizos pueden montarlo. Vuela (de 60 a 100cm) y añade +1 Ataque."
+  ],
+  "13": [
+   "Dragón Forestal",
+   "General, Nobles y Tejedores de Hechizos pueden montarlo. Vuela (100cm) y añade +3 Ataques. La unidad a la que se une causa terror y, mientras siga unido, puede usar su aliento corrosivo: disparo de 20cm con 3 Ataques."
+  ]
+ },
+ "hechizos": [
+  [
+   "Canto Arbóreo",
+   "5+",
+   "30cm",
+   "Sobre una unidad amiga de infantería no trabada, la vea o no, hasta el inicio del siguiente turno del lanzador o hasta que se mueva: cuenta como defendida aunque esté al descubierto."
+  ],
+  [
+   "Hueste del Crepúsculo",
+   "4+",
+   "30cm",
+   "Sobre una unidad amiga, la vea o no: causa terror durante la fase de Combate."
+  ],
+  [
+   "Llamada de la Cacería",
+   "5+",
+   "30cm",
+   "Sobre una unidad amiga no trabada (nunca una brigada), la vea o no: debe cargar contra la unidad enemiga visible más cercana con las reglas normales de carga. No puede sufrir disparos de «mantener y disparar» hasta el final de la fase de Disparo. Los personajes unidos no se mueven con ella."
+  ],
+  [
+   "Furia del Bosque",
+   "6+",
+   "60cm",
+   "Sobre un bosque a su alcance: cada unidad enemiga a 10cm o menos sufre 3 ataques de disparo, sin salvación si al menos una peana está totalmente dentro del bosque. No rechaza; en las trabadas los impactos pasan a la primera ronda de combate."
+  ]
+ ],
+ "monturasExcluye": [
+  "Hombre Árbol Anciano",
+  "Espíritu del Bosque"
+ ]
+}

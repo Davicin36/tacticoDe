@@ -1,0 +1,20 @@
+{"nombre": "Reyes Funerarios", "en": "Tomb Kings",
+"unidades": ["Esqueletos", "Arqueros Esqueletos", "Jinetes Esqueletos", "Carros de Guerra", "Carroñeros", "Gigante de Hueso", "Esfinge de Guerra", "Lanzacráneos Llameantes", "Lanzahuesos", "Rey Funerario", "Sacerdote Funerario", "Dragón Zombie", "Sacerdote en Carro"],
+"monturas": {"Dragón Zombie": ["General", "Hechicero"], "Sacerdote en Carro": ["General", "Hechicero"]},
+"reglasEjercito": [["No Muertos", "Las unidades No Muertas nunca actúan por iniciativa: solo se mueven en la fase de Mando si reciben órdenes (salvo los Carroñeros, que pueden volver junto a un personaje). No les afecta el -1 al Mando por enemigos a 20cm, ni el -1 en combate contra tropas terroríficas, ni la Confusión: nunca pueden quedar confundidas."]],
+"reglas": {
+"1": ["Carroñeros", "Vuelan. Siempre pueden volver junto a un personaje al inicio de la fase de Mando."],
+"2": ["Gigante de Hueso", "Causa terror. Cuando el Rey Funerario da una orden a un Gigante de Hueso o a una brigada que lo incluya hay un -1 al Mando; no hay penalización si la da un Sacerdote Funerario."],
+"3": ["Esfinge de Guerra", "Si al final de la fase de Disparo o de Combate ha acumulado 4-5 impactos y no está trabada, queda malherida: se descartan los impactos y sus Impactos y Ataques máximos se reducen a la mitad el resto de la batalla (3 Impactos y 2 Ataques). Causa terror."],
+"4": ["Lanzacráneos Llameantes", "Es un Lanzapiedras (reglamento p.75) con una regla añadida: si una unidad es rechazada por sus impactos, los dados de esos impactos causan Confusión con 4, 5 o 6 (en vez de solo 6). Si la unidad ha recibido otros impactos, tira los de la Catapulta aparte."],
+"5": ["Lanzahuesos", "Es un Lanzavirotes según el reglamento (p.75)."],
+"6": ["Rey Funerario", "Una vez por batalla puede aumentar en +1 los Ataques de combate de todas las peanas de una unidad a 20cm o menos durante una fase de Combate."],
+"7": ["Dragón Zombie", "Un Rey Funerario o un Sacerdote Funerario puede montarlo. Vuela (movimiento de 60 a 100cm) y añade +3 Ataques. Aliento corrosivo: si el jinete se ha unido a una unidad y no está trabado, ataque de disparo de 20cm con 3 Ataques. Una unidad con un jinete de Dragón causa terror."],
+"8": ["Sacerdote en Carro", "Un Rey Funerario o un Sacerdote Funerario puede ir en carro: +1 a sus Ataques."]
+},
+"hechizos": [
+["Levantar Muertos", "5+", "30cm", "Sobre un combate a 30cm, lo vea o no; cada combate solo puede ser objetivo una vez por turno. Se crea una unidad de tres peanas de Esqueletos: cada peana debe colocarse con el frente en contacto con una peana enemiga de ese combate o apoyando a una amiga, sin dividir el combate. Si no caben todas, el hechizo falla. No cuentan como cargando en la primera ronda y se ignoran para el punto de ruptura y los puntos de victoria."],
+["Toque de Muerte", "4+", "N/A", "La unidad objetivo (en contacto con la unidad del Hechicero) sufre tres ataques; los impactos pasan a la primera ronda de combate."],
+["Fatalidad y Desesperación", "4+", "60cm", "Sobre una unidad enemiga a su alcance, la vea o no, hasta el final del siguiente turno del rival. No puede cargar y, si está trabada, no persigue ni avanza, aunque esté obligada. Ni siquiera los No Muertos son inmunes."],
+["Rayo de Muerte", "5+", "30cm", "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo que ignoran la armadura. Puede rechazar. Si el Hechicero está en una unidad trabada, puede lanzarlo contra una unidad enemiga en contacto con ella."]
+]}

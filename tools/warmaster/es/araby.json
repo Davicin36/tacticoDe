@@ -1,0 +1,20 @@
+{"nombre": "Arabia", "en": "Araby",
+"unidades": ["Lanceros", "Arqueros", "Guardias", "Caballeros", "Jinetes del Desierto", "Jinetes de Camellos", "Alfombras Mágicas", "Elefantes", "General", "Héroe", "Mago", "Alfombra Mágica", "Elefante", "Djinn"],
+"monturas": {"Alfombra Mágica": ["General", "Héroe", "Hechicero"], "Elefante": ["General", "Héroe", "Hechicero"], "Djinn": ["Hechicero"]},
+"reglasEjercito": [],
+"reglas": {
+"1": ["Guardias", "Obedecen la primera orden de cada turno del General con un 10 o menos, sin penalizaciones; las siguientes con su Mando y penalizaciones normales. Solo para Guardias, no para brigadas con otras unidades."],
+"2": ["Jinetes del Desierto", "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (para cargar necesitan línea de visión desde el frente)."],
+"3": ["Jinetes de Camellos", "Ignoran las penalizaciones de Mando por distancia (solo ellos, no su brigada; los personajes siguen limitados por su alcance máximo). Todas las órdenes a ellos o a una brigada que los incluya tienen -1 al Mando."],
+"4": ["Alfombras Mágicas", "Vuelan (cuentan como «caballería» aérea). Por ser voladoras torpes, cualquier tropa puede perseguirlas. Alcance de disparo de 15cm y visión de 360° (para cargar necesitan línea de visión desde el frente)."],
+"5": ["Elefantes", "Causan terror y no pueden ir en brigada con caballería. Si van a quedar confundidos, en su lugar se desbocan hasta el final de la siguiente fase de Mando de su jugador: no reciben órdenes ni actúan por iniciativa, y al inicio de la fase de Mando tira 1D6: 1-2 hacia el enemigo más cercano; 3-4 se alejan del enemigo más cercano; 5 hacia la unidad amiga más cercana; 6 se alejan de la amiga más cercana. Cargan contra enemigos (y en 5-6 contra cualquiera) y atraviesan a amigos. En combate cuentan como «enemigos» para todos; si ganan deben perseguir, pero no avanzan."],
+"6": ["Alfombra Mágica (montura)", "Montura de carro voladora."],
+"7": ["Elefante (montura)", "Montura monstruosa normal, pero el personaje no puede unirse a caballería amiga. La unidad a la que se une causa terror."],
+"8": ["Djinn", "Acompaña a un Mago y los convierte en un torbellino: vuela como una montura voladora. Permite lanzar «Maldición del Djinn» con +1. Tiene +2 ataques de disparo que se suman a una peana de la unidad a la que se ha unido el Mago (solo si se ha unido). La unidad a la que se une causa terror."]
+},
+"hechizos": [
+["Tormenta de Arena", "4+", "30cm", "Se lanza sobre el propio Mago hasta el final del siguiente turno del rival: todas las unidades enemigas a 30cm o menos sufren -1 al Mando (se comprueba con cada orden)."],
+["Rayo de Sol", "5+", "30cm", "Línea imaginaria de 30cm desde el Mago: cada unidad bajo ella (también las propias) sufre tres ataques de disparo. Puede rechazar a las no trabadas; en las trabadas los impactos pasan a la primera ronda de combate."],
+["Espejismo", "4+", "60cm", "Necesitas una unidad adicional de la lista de Arabia (infantería, caballería o monstruos) como «ilusión»: se coloca a 60cm del Mago y a más de 20cm de enemigos. No mueve ni combate, pero el enemigo la trata como real (penalizaciones de Mando, obligación de dispararle si es la más cercana…) hasta que entre en contacto con ella de cualquier forma o una unidad árabe la atraviese. Mientras esté en la mesa el Mago no puede lanzar otros hechizos; si quiere, la ilusión termina."],
+["Maldición del Djinn", "6+", "30cm", "Sobre una unidad enemiga a su alcance: durante la siguiente fase de combate debe repetir todas sus tiradas de Armadura superadas. Con el Djinn tiene +1 (se lanza con 5+)."]
+]}

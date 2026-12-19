@@ -10,6 +10,9 @@ import { EditorEpic } from './epic/EditorEpic';
 import type { ListaMordheim } from './mordheim/tipos';
 import { nuevaListaMordheim } from './mordheim/logica';
 import { EditorMordheim } from './mordheim/EditorMordheim';
+import type { ListaWarmaster } from './warmaster/tipos';
+import { nuevaListaWarmaster } from './warmaster/logica';
+import { EditorWarmaster } from './warmaster/EditorWarmaster';
 
 export default function App() {
   const [estado, setEstado] = useState<Estado>(cargar);
@@ -59,9 +62,23 @@ export default function App() {
     }));
   }, []);
 
+  const cambiarWarmaster = useCallback((id: string, fn: (l: ListaWarmaster) => void) => {
+    setEstado(e => ({
+      ...e,
+      warmaster: e.warmaster.map(l => {
+        if (l.id !== id) return l;
+        const c = structuredClone(l);
+        fn(c);
+        c.actualizada = Date.now();
+        return c;
+      }),
+    }));
+  }, []);
+
   const banda = estado.bandas.find(b => b.id === abierta);
   const listaM = estado.mordheim.find(l => l.id === abierta);
   const lista = estado.ejercitos.find(l => l.id === abierta);
+  const listaW = estado.warmaster.find(l => l.id === abierta);
 
   if (banda) {
     return (
@@ -115,11 +132,29 @@ export default function App() {
     );
   }
 
+  if (listaW) {
+    return (
+      <EditorWarmaster
+        lista={listaW}
+        onCambiar={fn => cambiarWarmaster(listaW.id, fn)}
+        onVolver={() => setAbierta(null)}
+        onBorrar={() => { setEstado(e => ({ ...e, warmaster: e.warmaster.filter(l => l.id !== listaW.id) })); setAbierta(null); }}
+        onDuplicar={() => {
+          const c: ListaWarmaster = { ...structuredClone(listaW), id: nuevoId(), nombre: `${listaW.nombre} (copia)`, actualizada: Date.now() };
+          c.unidades.forEach(u => { u.uid = nuevoId(); });
+          setEstado(e => ({ ...e, warmaster: [...e.warmaster, c] }));
+          setAbierta(c.id);
+        }}
+      />
+    );
+  }
+
   return (
     <Inicio
       bandas={estado.bandas}
       ejercitos={estado.ejercitos}
       mordheim={estado.mordheim}
+      warmaster={estado.warmaster}
       ajustes={estado.ajustes}
       estado={estado}
       onAbrir={setAbierta}
@@ -138,8 +173,13 @@ export default function App() {
         setEstado(e => ({ ...e, mordheim: [...e.mordheim, l] }));
         setAbierta(l.id);
       }}
-      onBorrar={id => setEstado(e => ({ ...e, bandas: e.bandas.filter(b => b.id !== id), ejercitos: e.ejercitos.filter(l => l.id !== id), mordheim: e.mordheim.filter(l => l.id !== id) }))}
-      onImportar={(bs, es, ms) => setEstado(e => ({ ...e, bandas: [...e.bandas, ...bs], ejercitos: [...e.ejercitos, ...es], mordheim: [...e.mordheim, ...ms] }))}
+      onCrearWarmaster={(nombre, ejercito, puntos) => {
+        const l = nuevaListaWarmaster(nombre, ejercito, puntos);
+        setEstado(e => ({ ...e, warmaster: [...e.warmaster, l] }));
+        setAbierta(l.id);
+      }}
+      onBorrar={id => setEstado(e => ({ ...e, bandas: e.bandas.filter(b => b.id !== id), ejercitos: e.ejercitos.filter(l => l.id !== id), mordheim: e.mordheim.filter(l => l.id !== id), warmaster: e.warmaster.filter(l => l.id !== id) }))}
+      onImportar={(bs, es, ms, ws) => setEstado(e => ({ ...e, bandas: [...e.bandas, ...bs], ejercitos: [...e.ejercitos, ...es], mordheim: [...e.mordheim, ...ms], warmaster: [...e.warmaster, ...ws] }))}
     />
   );
 }

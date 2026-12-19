@@ -1,0 +1,22 @@
+{"nombre": "Demonios", "en": "Daemons",
+"unidades": ["Hordas Demoníacas", "Enjambres Demoníacos", "Caballería Demoníaca", "Mastines del Caos", "Carros Demoníacos", "Bestias Demoníacas", "Furias del Caos", "Gran Demonio", "Señor Demoníaco", "Caballero Demoníaco", "Hechicero Demoníaco", "Alas Diabólicas", "Favor de los Dioses", "Carro"],
+"monturas": {"Alas Diabólicas": ["General", "Héroe", "Hechicero"], "Favor de los Dioses": ["General", "Héroe", "Hechicero"], "Carro": ["General", "Héroe", "Hechicero"]},
+"mejoras": [{"nombre": "Poderes de Hechicero", "coste": 25, "para": "Señor Demoníaco", "max": 1, "texto": "El Señor Demoníaco gana los poderes de un Hechicero y puede llevar un objeto mágico de General o de Hechicero; sigue siendo el General, con alcance de Mando en todo el campo."}],
+"reglasEjercito": [
+ ["Ignoran el Terror", "Ninguna unidad sufre el -1 Ataque por combatir contra tropas terroríficas."],
+ ["Inestabilidad Demoníaca", "Al inicio de tu fase de Mando, antes de mover por iniciativa, cada unidad demoníaca que haya perdido alguna peana tira 1D6 (-1 si le queda una sola peana y está a más de 20cm de un Hechicero demoníaco): 0-1 pierde una peana (si era la última, también el personaje unido); 2-3 queda confundida; 4-5 sin efecto (si estaba confundida, deja de estarlo); 6 recupera una peana, colocada detrás, delante o al lado de otra de la unidad mirando igual (si no cabe, no se añade)."]],
+"reglas": {
+"1": ["Enjambres Demoníacos", "No puede ser rechazado por disparos ni tira por retroceso. No puede llevar objetos mágicos."],
+"2": ["Furias del Caos", "Vuelan. Se colocan de cara al lado largo de la peana, como la infantería."],
+"3": ["Gran Demonio", "Vuela aunque la miniatura no tenga alas. Causa terror. Si acumula 4-5 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: se descartan los impactos y queda en 3 Impactos y 4 Ataques."],
+"4": ["Señor Demoníaco", "Es el General. Por 25 puntos más puede tener los poderes de un Hechicero y llevar un objeto de General o de Hechicero; su alcance de Mando sigue siendo todo el campo."],
+"5": ["Alas Diabólicas", "Un personaje demoníaco puede ganar la capacidad de volar."],
+"6": ["Favor de los Dioses", "El Señor Demoníaco, un Caballero Demoníaco o un Hechicero puede tenerlo: +1 Ataque y causa terror."],
+"7": ["Carro", "Generales, Hechiceros y Héroes pueden ir en carro: +1 Ataque."]
+},
+"hechizos": [
+["Invocar Demonios", "4+", "60cm", "Sobre una unidad demoníaca amiga de tres peanas que haya perdido una o dos, la vea o no: recupera una peana, colocada detrás, delante o al lado de otra mirando igual (si está en combate puede tocar al enemigo y cuenta como cargando si la unidad cargó). Si no cabe, el hechizo no funciona."],
+["Descarga Hechicera", "5+", "30cm", "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo que ignoran la armadura. Puede rechazar."],
+["Furia Demoníaca", "5+", "30cm", "Sobre una unidad amiga trabada, la vea o no, hasta el final de la siguiente fase de Combate: repite los ataques fallados (nunca una repetición)."],
+["Frenesí del Caos", "6+", "30cm", "Afecta a todas las unidades amigas a su alcance durante la siguiente fase de Combate: cada una gana +1 Ataque, asignable a cualquier peana (y distinto en cada ronda)."]
+]}

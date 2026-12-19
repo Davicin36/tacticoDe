@@ -1,0 +1,24 @@
+{"nombre": "Nippon", "en": "Nippon",
+"unidades": ["Ashigaru", "Arqueros Ashigaru", "Ashigaru Teppo", "Samurái", "Mikata", "Ninja", "Oni", "Caballería Samurái", "Komainu", "Tengu", "Shogun", "Daimyo", "Shugenja", "Tatsu", "Santuario"],
+"monturas": {"Tatsu": ["General", "Héroe"], "Santuario": ["Shugenja"]},
+"monturasExcluye": [],
+"ajustes": {"Santuario": {"min": null}},
+"maxEjercito": {"Santuario": 1},
+"sinObjetos": ["Oni", "Komainu", "Tengu"],
+"rupturaExtra": 1,
+"reglasEjercito": [["Honor y Deber", "El ejército de Nippon suma 1 al número de unidades que debe perder para retirarse (16 unidades: se retira con 9 bajas en vez de 8)."]],
+"reglas": {
+"1": ["Ashigaru Teppo", "Arcabuces de pólvora: el enemigo sufre -1 a sus tiradas de Armadura contra ellos."],
+"2": ["Bushido", "Los Samuráis no pueden usar la iniciativa para evadirse y tiran un dado menos por retroceso."],
+"3": ["Mikata", "Siempre usan su iniciativa para cargar si pueden y no reciben órdenes en su lugar; nunca se evaden. No pueden ser rechazados por disparos ni tiran por retroceso, y deben perseguir o avanzar si vencen. No les afecta el terror en combate."],
+"4": ["Ninja", "Alcance de disparo de 15cm y visión de 360° (para cargar necesitan línea de visión desde el frente). Pueden infiltrarse una vez empezada la partida: elige un punto en terreno denso o en cualquier borde salvo el del rival y da una orden de infiltración desde cualquier personaje (alcance en toda la mesa; aplica distancia y enemigos cercanos, no terreno denso). Si sale bien, coloca una peana y el resto alrededor sin tocar enemigos; cuenta como su primera orden. Si falla, puede intentarlo otro turno. Ignoran las penalizaciones de terreno denso. Cuentan como Corredores de Alcantarilla con las reglas de exploradores."],
+"5": ["Demonios del Templo", "Inmunes al terror y no pueden llevar objetos mágicos. Inestabilidad demoníaca: al inicio de tu fase de Mando, cada unidad de Demonios que haya perdido al menos una peana tira 1D6 (-1 si solo le queda una): 0-1 pierde una peana (y el personaje unido si era la última); 2-3 queda confundida; 4-5 sin efecto, o deja de estar confundida; 6 recupera una peana en formación."],
+"6": ["Komainu", "+1 Ataque al cargar contra un enemigo al descubierto, como carros y monstruos. Sufren inestabilidad y son inmunes al terror como Demonios del Templo."],
+"7": ["Tengu", "Vuelan. Se colocan de cara al lado largo, como la infantería. Sufren inestabilidad y son inmunes al terror como Demonios del Templo."],
+"8": ["Shogun", "Si un Héroe de Nippon (Daimyo o Shugenja) saca un doble 6 al dar órdenes, tira en la tabla de pifias con -1. Si sale «Debes estar loco», el -1 al Mando se aplica a una unidad de Samuráis o Caballería Samurái de la orden o brigada, si la hay (eliges cuál)."],
+"9": ["Shugenja", "Si un Hechicero enemigo a 50cm lanza un hechizo, puede anularlo con 4+ en 1D6 (un intento por hechizo aunque haya varios Shugenja). Suma +1 a las tiradas de inestabilidad demoníaca de unidades amigas a 20cm. Puede llevar un Pergamino de Disipación."],
+"10": ["Tatsu", "El General y los Héroes pueden montarlo. Vuela, causa terror y añade +2 Ataques."],
+"11": ["Santuario", "Solo uno en el ejército, en la peana de un Shugenja. Una vez por batalla suma +1 a su intento de anular un hechizo. Además, en tu fase de Disparo puede invocar a los dioses: con 4+ en 1D6, todas las unidades de Nippon a 20cm no sufren el terror hasta el inicio de tu siguiente turno."]
+},
+"hechizos": []
+}

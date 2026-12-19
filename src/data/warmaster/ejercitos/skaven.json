@@ -1,0 +1,291 @@
+{
+ "id": "skaven",
+ "nombre": "Skaven",
+ "en": "Skaven",
+ "unidades": [
+  {
+   "nombre": "Guerreros del Clan",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 40,
+   "min": 2,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Guerreros Alimaña",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 55,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Jezzails",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 70,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Monjes de Plaga",
+   "tipo": "infanteria",
+   "ataques": "5",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 70,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Enjambres de Ratas",
+   "tipo": "infanteria",
+   "ataques": "2",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 25,
+   "min": 2,
+   "max": null,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Corredores de Alcantarilla",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Ratas Ogro",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "4",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Cañón de Disformidad",
+   "tipo": "artilleria",
+   "ataques": "1/3",
+   "impactos": "2",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "2",
+   "coste": 60,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ]
+  },
+  {
+   "nombre": "Rueda de la Muerte",
+   "tipo": "maquina",
+   "ataques": "5",
+   "impactos": "4",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 125,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ]
+  },
+  {
+   "nombre": "Vidente Gris",
+   "tipo": "general",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "9",
+   "tamano": "1",
+   "coste": 130,
+   "min": 1,
+   "max": 1,
+   "reglas": [
+    "7"
+   ]
+  },
+  {
+   "nombre": "Héroe",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 70,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Brujo",
+   "tipo": "hechicero",
+   "ataques": "+0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "6",
+   "tamano": "1",
+   "coste": 30,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Campana Gritona",
+   "tipo": "maquina",
+   "ataques": "0",
+   "impactos": "4",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 125,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "8"
+   ],
+   "maxEjercito": 1
+  },
+  {
+   "nombre": "Guardaespaldas Rata Ogro",
+   "tipo": "montura-especial",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 10,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "9"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  }
+ ],
+ "reglasEjercito": [
+  [
+   "Fuerza del Número",
+   "Las brigadas pueden ser de cualquier tamaño, sin el límite normal de cuatro unidades."
+  ],
+  [
+   "Marea de Guerreros Alimaña",
+   "Las unidades skaven que ganan una ronda de combate pueden perseguir a cualquier tipo de enemigo (incluida la artillería skaven persiguiendo a voladores, caballería o carros), aunque siguen limitadas por el terreno y las fortificaciones."
+  ],
+  [
+   "Bajo el Látigo",
+   "Todos los personajes skaven, incluido el General, tienen un alcance de Mando de 20cm."
+  ]
+ ],
+ "reglas": {
+  "1": [
+   "Jezzails",
+   "Los enemigos cuentan su Armadura un punto peor contra sus disparos (6+ no salva)."
+  ],
+  "2": [
+   "Monjes de Plaga",
+   "Siempre usan su iniciativa para cargar si pueden y no reciben órdenes en su lugar; nunca se evaden. No pueden ser rechazados por disparos ni tiran por retroceso, y deben perseguir o avanzar si vencen. No les afecta el terror en combate."
+  ],
+  "3": [
+   "Enjambres de Ratas",
+   "No pueden ser rechazados por disparos ni tiran por retroceso. Solo pueden ser apoyados por otras peanas de Enjambres, aunque ellos sí apoyan a otra infantería. No pueden llevar objetos mágicos."
+  ],
+  "4": [
+   "Corredores de Alcantarilla",
+   "Disparan como si tuvieran arcos con alcance de 15cm y visión de 360° (para cargar necesitan línea de visión desde el frente). Pueden no desplegarse e infiltrarse una vez empezada la partida: elige un punto en terreno denso o en cualquier borde salvo el del rival y da una orden de infiltración desde cualquier personaje (su alcance cubre toda la mesa e ignora «Bajo el Látigo»; aplica distancia y enemigos cercanos, no terreno denso). Si sale bien, coloca una peana allí y el resto alrededor, sin tocar enemigos; cuenta como su primera orden. Si falla, puede intentarlo otro turno. No sufren -1 al Mando por terreno denso."
+  ],
+  "5": [
+   "Cañón de Disformidad",
+   "Sigue las reglas del Lanzavirotes élfico (reglamento p.75), pero puede mover 20cm (10cm a media velocidad). Si al disparar saca doble uno para impactar (también al resistir una carga), queda confundido."
+  ],
+  "6": [
+   "Rueda de la Muerte",
+   "Al cargar contra objetivos al descubierto gana D6 Ataques adicionales además del +1 por cargar (no en persecuciones, avances ni si la cargan). Mueve 20cm y causa terror."
+  ],
+  "7": [
+   "Vidente Gris",
+   "Es el General del ejército, usa la magia skaven como un Brujo y puede llevar un objeto mágico de General o de Hechicero."
+  ],
+  "8": [
+   "Campana Gritona",
+   "Usa una peana de 40×60mm con el lado corto al frente. No se mueve por sí sola: solo en la fase de Mando formando brigada con infantería, 20cm a paso de infantería. No actúa por iniciativa ni puede ser rechazada por disparos. Si debe retirarse en combate queda destruida; persigue, avanza o retrocede solo si toca infantería skaven al principio y al final. Las unidades skaven en contacto con ella ignoran el terror. Los Héroes y Brujos skaven a 30cm suman +1 al Mando y los personajes enemigos a 30cm restan -1. Máximo una por ejército."
+  ],
+  "9": [
+   "Guardaespaldas Rata Ogro",
+   "El Vidente Gris, los Héroes y los Brujos pueden llevar uno: +1 Ataque."
+  ]
+ },
+ "hechizos": [
+  [
+   "Marchitar",
+   "4+",
+   "30cm",
+   "Sobre una unidad enemiga trabada, la vea o no. Durante la siguiente fase de Combate cada peana, incluidos los personajes unidos, resta -1 a sus Ataques."
+  ],
+  [
+   "Rayo de Disformidad",
+   "5+",
+   "30cm",
+   "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo que ignoran la armadura. Puede rechazar."
+  ],
+  [
+   "Plaga",
+   "6+",
+   "30cm",
+   "Sobre una unidad enemiga no trabada a su alcance, la vea o no: seis ataques. No puede ser rechazada por ella."
+  ],
+  [
+   "Frenesí Mortal",
+   "5+",
+   "30cm",
+   "Sobre una unidad amiga trabada, la vea o no. Gana ataques adicionales en la siguiente fase de Combate: tira dados de uno en uno (máximo uno por peana) y suma; puedes parar cuando quieras. Si un dado repite un valor ya sacado, esos ataques se dirigen contra la propia unidad, una sola vez en la primera ronda."
+  ]
+ ]
+}

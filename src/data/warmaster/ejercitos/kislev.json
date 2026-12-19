@@ -1,0 +1,285 @@
+{
+ "id": "kislev",
+ "nombre": "Kislev",
+ "en": "Kislev",
+ "unidades": [
+  {
+   "nombre": "Lanceros Alados",
+   "tipo": "caballeria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 3,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Arqueros a Caballo",
+   "tipo": "caballeria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 75,
+   "min": 2,
+   "max": null,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Cosacos",
+   "tipo": "caballeria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 95,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Arqueros",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 55,
+   "min": null,
+   "max": null,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Guardia Roja",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 90,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Hacheros",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 45,
+   "min": 2,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Osos",
+   "tipo": "infanteria",
+   "ataques": "5",
+   "impactos": "4",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 90,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ]
+  },
+  {
+   "nombre": "Vagón de Guerra",
+   "tipo": "artilleria",
+   "ataques": "4/4",
+   "impactos": "4",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 125,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ]
+  },
+  {
+   "nombre": "General",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "9",
+   "tamano": "1",
+   "coste": 125,
+   "min": 1,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Héroe",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Chamán",
+   "tipo": "hechicero",
+   "ataques": "+0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "7",
+   "tamano": "1",
+   "coste": 45,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Oso de Guerra",
+   "tipo": "montura-especial",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 10,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "7"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Yozhin",
+   "tipo": "montura-monstruosa",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 40,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "8"
+   ],
+   "para": [
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Tzarina",
+   "tipo": "mejora-especial",
+   "ataques": "+0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 25,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "9"
+   ],
+   "para": [
+    "General"
+   ]
+  }
+ ],
+ "reglasEjercito": [],
+ "reglas": {
+  "1": [
+   "Lanceros Alados",
+   "+1 Ataque en la primera ronda de cada combate luchando por el frente. Inmunes al terror."
+  ],
+  "2": [
+   "Arqueros a Caballo y Cosacos",
+   "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (para cargar necesitan línea de visión desde el frente)."
+  ],
+  "3": [
+   "Arqueros",
+   "Por cada 1000 puntos completos, una unidad de Arqueros puede sustituir a una de Hacheros y seguir contando para su mín./máx."
+  ],
+  "4": [
+   "Guardia Roja",
+   "Además de hachas llevan arcabuces: los enemigos cuentan su Armadura un punto peor contra sus disparos (6+ no salva)."
+  ],
+  "5": [
+   "Osos",
+   "Cuentan como infantería, pero ganan +1 Ataque al cargar contra un enemigo al descubierto, como los monstruos. Solo apoyan y son apoyados por otros Osos, deben perseguir y avanzar si pueden y solo cuentan como defendidos en terreno denso. No se aplica a personajes en Oso de Guerra ni al Chamán transformado."
+  ],
+  "6": [
+   "Vagón de Guerra",
+   "Una peana de carro y otra de tiro; siempre en columna (tiro delante) o en laager (lado a lado). No puede cargar y mueve 20cm. Si mueve más de 5cm termina en columna; si tras una orden alguna peana mueve 5cm o menos puede acabar en laager (también al evadirse). Sus ataques se reparten: 4 de cuerpo a cuerpo desde cualquiera de las peanas y 4 de disparo con visión de 360°; el enemigo cuenta su Armadura un punto peor. En columna no persigue; puede retirarse sin ser destruido. En laager cuenta como defendido sin flancos ni retaguardia, no se aparta, no es rechazado ni desbandado por disparos (sí tira para confusión), no persigue ni se retira (si debe retirarse se queda, sigue defendido y el enemigo no gana bonificaciones de persecución). Si se pierde el tiro, el carro queda en laager; si se pierde el carro, el tiro queda sin armadura ni ataques. La infantería de Kislev que toque con un lado el lado corto de un carro en laager cuenta como defendida (solo en la primera ronda de combate)."
+  ],
+  "7": [
+   "Oso de Guerra (montura)",
+   "Generales, Héroes y Chamanes pueden montarlo: +1 Ataque."
+  ],
+  "8": [
+   "Yozhin",
+   "Un solo Chamán del ejército puede contar con él. No tiene restricciones en terreno acuático o pantanoso. Una unidad con el Chamán en Yozhin causa terror. +1 Ataque."
+  ],
+  "9": [
+   "Tzarina",
+   "El General puede ser una Tzarina en trineo (no es un carro). Lanza hechizos como un Hechicero, puede llevar un objeto de Hechicero y, una vez por batalla, suma +1 a la tirada para lanzar un hechizo (anunciándolo antes)."
+  ]
+ },
+ "hechizos": [
+  [
+   "¡Oso de Guerra Monstruoso!",
+   "5+",
+   "N/A",
+   "Sobre sí mismo si se ha unido a una unidad trabada, durante la siguiente fase de Combate: la unidad causa terror y el Hechicero gana +2 Ataques más (la Tzarina suma +4: +2 como General y +2 por el hechizo)."
+  ],
+  [
+   "Escalofrío",
+   "4+",
+   "30cm",
+   "Sobre una unidad enemiga trabada, la vea o no. Durante la siguiente fase de Combate cada peana, incluidos los personajes unidos, resta -1 a sus Ataques."
+  ],
+  [
+   "Ráfaga Helada",
+   "5+",
+   "30cm",
+   "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo que ignoran la armadura. Puede rechazar."
+  ],
+  [
+   "Congelar",
+   "6+",
+   "60cm",
+   "Sobre una unidad enemiga no trabada, la vea o no. Tira 1D6: si supera los Impactos de ese tipo de tropa, se destruye una peana. No rechaza."
+  ]
+ ]
+}

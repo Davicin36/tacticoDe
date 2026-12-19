@@ -1,0 +1,266 @@
+{
+ "id": "tomb-kings",
+ "nombre": "Reyes Funerarios",
+ "en": "Tomb Kings",
+ "unidades": [
+  {
+   "nombre": "Esqueletos",
+   "tipo": "infanteria",
+   "ataques": "2",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 30,
+   "min": 2,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Arqueros Esqueletos",
+   "tipo": "infanteria",
+   "ataques": "2/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 45,
+   "min": 2,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Jinetes Esqueletos",
+   "tipo": "caballeria",
+   "ataques": "2",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": null,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Carros de Guerra",
+   "tipo": "carro",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 3,
+   "reglas": []
+  },
+  {
+   "nombre": "Carroñeros",
+   "tipo": "monstruo",
+   "ataques": "2",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 65,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Gigante de Hueso",
+   "tipo": "monstruo",
+   "ataques": "6",
+   "impactos": "4",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 110,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Esfinge de Guerra",
+   "tipo": "monstruo",
+   "ataques": "4",
+   "impactos": "6",
+   "armadura": "3+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 135,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Lanzacráneos Llameantes",
+   "tipo": "artilleria",
+   "ataques": "1/3",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 85,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Lanzahuesos",
+   "tipo": "artilleria",
+   "ataques": "1/2 + skewer",
+   "impactos": "2",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "2",
+   "coste": 65,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ]
+  },
+  {
+   "nombre": "Rey Funerario",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "9",
+   "tamano": "1",
+   "coste": 130,
+   "min": 1,
+   "max": 1,
+   "reglas": [
+    "6"
+   ]
+  },
+  {
+   "nombre": "Sacerdote Funerario",
+   "tipo": "hechicero",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 90,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Dragón Zombie",
+   "tipo": "montura-monstruosa",
+   "ataques": "+3",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 100,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "7"
+   ],
+   "para": [
+    "General",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Sacerdote en Carro",
+   "tipo": "montura-carro",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 5,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "8"
+   ],
+   "para": [
+    "General",
+    "Hechicero"
+   ]
+  }
+ ],
+ "reglasEjercito": [
+  [
+   "No Muertos",
+   "Las unidades No Muertas nunca actúan por iniciativa: solo se mueven en la fase de Mando si reciben órdenes (salvo los Carroñeros, que pueden volver junto a un personaje). No les afecta el -1 al Mando por enemigos a 20cm, ni el -1 en combate contra tropas terroríficas, ni la Confusión: nunca pueden quedar confundidas."
+  ]
+ ],
+ "reglas": {
+  "1": [
+   "Carroñeros",
+   "Vuelan. Siempre pueden volver junto a un personaje al inicio de la fase de Mando."
+  ],
+  "2": [
+   "Gigante de Hueso",
+   "Causa terror. Cuando el Rey Funerario da una orden a un Gigante de Hueso o a una brigada que lo incluya hay un -1 al Mando; no hay penalización si la da un Sacerdote Funerario."
+  ],
+  "3": [
+   "Esfinge de Guerra",
+   "Si al final de la fase de Disparo o de Combate ha acumulado 4-5 impactos y no está trabada, queda malherida: se descartan los impactos y sus Impactos y Ataques máximos se reducen a la mitad el resto de la batalla (3 Impactos y 2 Ataques). Causa terror."
+  ],
+  "4": [
+   "Lanzacráneos Llameantes",
+   "Es un Lanzapiedras (reglamento p.75) con una regla añadida: si una unidad es rechazada por sus impactos, los dados de esos impactos causan Confusión con 4, 5 o 6 (en vez de solo 6). Si la unidad ha recibido otros impactos, tira los de la Catapulta aparte."
+  ],
+  "5": [
+   "Lanzahuesos",
+   "Es un Lanzavirotes según el reglamento (p.75)."
+  ],
+  "6": [
+   "Rey Funerario",
+   "Una vez por batalla puede aumentar en +1 los Ataques de combate de todas las peanas de una unidad a 20cm o menos durante una fase de Combate."
+  ],
+  "7": [
+   "Dragón Zombie",
+   "Un Rey Funerario o un Sacerdote Funerario puede montarlo. Vuela (movimiento de 60 a 100cm) y añade +3 Ataques. Aliento corrosivo: si el jinete se ha unido a una unidad y no está trabado, ataque de disparo de 20cm con 3 Ataques. Una unidad con un jinete de Dragón causa terror."
+  ],
+  "8": [
+   "Sacerdote en Carro",
+   "Un Rey Funerario o un Sacerdote Funerario puede ir en carro: +1 a sus Ataques."
+  ]
+ },
+ "hechizos": [
+  [
+   "Levantar Muertos",
+   "5+",
+   "30cm",
+   "Sobre un combate a 30cm, lo vea o no; cada combate solo puede ser objetivo una vez por turno. Se crea una unidad de tres peanas de Esqueletos: cada peana debe colocarse con el frente en contacto con una peana enemiga de ese combate o apoyando a una amiga, sin dividir el combate. Si no caben todas, el hechizo falla. No cuentan como cargando en la primera ronda y se ignoran para el punto de ruptura y los puntos de victoria."
+  ],
+  [
+   "Toque de Muerte",
+   "4+",
+   "N/A",
+   "La unidad objetivo (en contacto con la unidad del Hechicero) sufre tres ataques; los impactos pasan a la primera ronda de combate."
+  ],
+  [
+   "Fatalidad y Desesperación",
+   "4+",
+   "60cm",
+   "Sobre una unidad enemiga a su alcance, la vea o no, hasta el final del siguiente turno del rival. No puede cargar y, si está trabada, no persigue ni avanza, aunque esté obligada. Ni siquiera los No Muertos son inmunes."
+  ],
+  [
+   "Rayo de Muerte",
+   "5+",
+   "30cm",
+   "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo que ignoran la armadura. Puede rechazar. Si el Hechicero está en una unidad trabada, puede lanzarlo contra una unidad enemiga en contacto con ella."
+  ]
+ ]
+}

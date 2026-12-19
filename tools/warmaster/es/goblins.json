@@ -1,0 +1,22 @@
+{"nombre": "Goblins", "en": "Goblins",
+"unidades": ["Goblins", "Garrapatos", "Trolls", "Jinetes de Lobo", "Carros de Lobo", "Vagoneta Snotling", "Gigante", "Katapulta de Goblins", "Lanzapinchoz", "Kaudillo Goblin", "Héroe Goblin", "Chamán Goblin", "Carro de Lobo", "Serpiente Alada"],
+"monturas": {"Carro de Lobo": ["General", "Héroe", "Hechicero"], "Serpiente Alada": ["General", "Héroe", "Hechicero"]},
+"rupturaExcluye": ["Vagoneta Snotling"],
+"reglasEjercito": [],
+"reglas": {
+"1": ["Goblins", "Disparan como si tuvieran arcos, con alcance de 15cm. Por cada 1000 puntos completos, hasta dos unidades pueden cambiarse por Garrapatos y seguir contando para el mín./máx. de Goblins."],
+"2": ["Trolls", "Al dar una orden a Trolls o a una brigada que los incluya, la penalización por distancia se duplica (a 40cm -2, a 60cm -4…). Regeneran: en cada ronda, tras retirar peanas completas, regeneran un impacto sobrante, que sigue contando para el resultado."],
+"3": ["Jinetes de Lobo", "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (para cargar necesitan línea de visión desde el frente)."],
+"4": ["Vagoneta Snotling", "No se mueve por iniciativa ni por órdenes: en la fase de Mando puede moverse una vez 1D6×10cm automáticamente (sin interrumpir órdenes ni movimientos). Al cargar, perseguir o avanzar tiene D6 Ataques, además de las bonificaciones por cargar al descubierto y por ser carro; si la cargan o se retira, D3. Tira en cada ronda. No puede ser rechazada por disparos, ignora la confusión, no va en brigada y ningún personaje puede unirse a ella. No da puntos de victoria al enemigo ni cuenta para el punto de ruptura."],
+"5": ["Gigante", "Siempre recibe órdenes por separado (solo en brigada con otros Gigantes). Si falla la orden, ignora las pifias y tira en la tabla «El Gigante se desmadra»: 1 no hace nada; 2 va hacia el borde de mesa más cercano y carga contra quien encuentre; 3 lanza algo a la unidad visible más cercana a 5×D6 cm (3 Ataques); 4 avanza recto, carga a enemigos y atraviesa a amigos confundiéndolos; 5 va hacia el enemigo visible más cercano y carga; 6 corre al doble contra él y dobla sus Ataques en la primera ronda. Si acumula 5-7 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: 4 Impactos y 4 Ataques. Causa terror."],
+"6": ["Katapulta de Goblins", "Alcance 60cm; la unidad impactada hace su tirada de Armadura normal. Dispara tan alto que no puede disparar a enemigos que cargan."],
+"7": ["Lanzapinchoz", "Es un Lanzavirotes (reglamento p.75)."],
+"8": ["Carro de Lobo", "Un General, Héroe o Hechicero puede ir en él: +1 Ataque."],
+"9": ["Serpiente Alada", "Los personajes pueden montarla. Vuela (de 60 a 100cm) y añade +2 Ataques. La unidad con su jinete causa terror."]
+},
+"hechizos": [
+["¡Mork noz zalva!", "5+", "30cm", "Sobre una unidad amiga a 30cm: gana una salvación de 5+ hasta el inicio de su siguiente turno. Si ya tenía salvación, elige cuál usar (no ambas)."],
+["Revientakabezaz", "5+", "30cm", "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo que ignoran la armadura. Puede rechazar."],
+["¡Largo!", "5+", "60cm", "Sobre una unidad enemiga no trabada, la vea o no: retrocede 1D6×5cm hacia su borde de mesa por el camino más corto, como un retroceso por disparo, pero sin desbandarse."],
+["¡Waaagh!", "4+", "30cm", "Sobre una unidad amiga de Goblins trabada (incluidos Garrapatos, Jinetes y Carros de Lobo y Vagonetas; no Trolls ni Gigantes), la vea o no. Durante la siguiente fase de Combate cada peana, incluidos los personajes unidos, suma +1 Ataque."]
+]}

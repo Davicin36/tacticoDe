@@ -1,4 +1,4 @@
-// Guardado local (sin base de datos): las bandas de Punkapocalyptic y Mordheim y los ejércitos de Epic
+// Guardado local (sin base de datos): las bandas de Punkapocalyptic y Mordheim y los ejércitos de Epic y Warmaster
 // viven en el navegador y se pueden exportar / importar como archivo JSON.
 import type { Ajustes, Banda } from '../types';
 import type { ListaEpic } from '../epic/tipos';
@@ -7,6 +7,8 @@ import { INDICE_EPIC } from '../epic/datos';
 import type { ListaMordheim } from '../mordheim/tipos';
 import { BANDAS_MORDHEIM } from '../mordheim/datos';
 import { datosDe } from '../mordheim/logica';
+import type { ListaWarmaster } from '../warmaster/tipos';
+import { EJERCITOS_WM } from '../warmaster/datos';
 import { nuevoId } from './banda';
 
 const CLAVE = 'punka-bandas-v1';
@@ -15,10 +17,11 @@ export interface Estado {
   bandas: Banda[];
   ejercitos: ListaEpic[];
   mordheim: ListaMordheim[];
+  warmaster: ListaWarmaster[];
   ajustes: Ajustes;
 }
 
-export const estadoInicial: Estado = { bandas: [], ejercitos: [], mordheim: [], ajustes: { costeBala: COMUN.costeBala } };
+export const estadoInicial: Estado = { bandas: [], ejercitos: [], mordheim: [], warmaster: [], ajustes: { costeBala: COMUN.costeBala } };
 
 export function cargar(): Estado {
   try {
@@ -30,6 +33,7 @@ export function cargar(): Estado {
       bandas: (d.bandas ?? []).filter(esBandaValida).map(normalizar),
       ejercitos: (d.ejercitos ?? []).filter(esListaEpicValida).map(migrarLista),
       mordheim: (d.mordheim ?? []).filter(esListaMordheimValida),
+      warmaster: (d.warmaster ?? []).filter(esListaWarmasterValida),
       ajustes: estadoInicial.ajustes,
     };
   } catch {
@@ -96,6 +100,16 @@ function esListaMordheimValida(l: unknown): l is ListaMordheim {
   return !!b && x.guerreros.every(g => typeof g?.tipo === 'string' && !!datosDe(b, g));
 }
 
+function esListaWarmasterValida(l: unknown): l is ListaWarmaster {
+  const x = l as ListaWarmaster;
+  return !!x && x.juego === 'warmaster' && typeof x.id === 'string' && !!EJERCITOS_WM[x.ejercito] && Array.isArray(x.unidades)
+    && x.unidades.every(e => typeof e?.unidad === 'string');
+}
+
+export function exportarListaWarmaster(l: ListaWarmaster): string {
+  return JSON.stringify({ formato: 'punka-banda', version: 1, warmaster: l }, null, 2);
+}
+
 export function exportarListaMordheim(l: ListaMordheim): string {
   return JSON.stringify({ formato: 'punka-banda', version: 1, mordheim: l }, null, 2);
 }
@@ -109,21 +123,23 @@ export function exportarListaEpic(l: ListaEpic): string {
 }
 
 export function exportarTodo(e: Estado): string {
-  return JSON.stringify({ formato: 'punka-banda', version: 1, bandas: e.bandas, ejercitos: e.ejercitos, mordheim: e.mordheim }, null, 2);
+  return JSON.stringify({ formato: 'punka-banda', version: 1, bandas: e.bandas, ejercitos: e.ejercitos, mordheim: e.mordheim, warmaster: e.warmaster }, null, 2);
 }
 
 /** Acepta cualquier JSON exportado por la app (una banda, un ejército o todo). */
-export function importar(texto: string): { bandas: Banda[]; ejercitos: ListaEpic[]; mordheim: ListaMordheim[] } {
+export function importar(texto: string): { bandas: Banda[]; ejercitos: ListaEpic[]; mordheim: ListaMordheim[]; warmaster: ListaWarmaster[] } {
   const d = JSON.parse(texto);
   const brutas: unknown[] = Array.isArray(d) ? d : [
     ...(d?.banda ? [d.banda] : []), ...(Array.isArray(d?.bandas) ? d.bandas : []),
     ...(d?.ejercito ? [d.ejercito] : []), ...(Array.isArray(d?.ejercitos) ? d.ejercitos : []),
     ...(d?.mordheim && !Array.isArray(d.mordheim) ? [d.mordheim] : []), ...(Array.isArray(d?.mordheim) ? d.mordheim : []),
+    ...(d?.warmaster && !Array.isArray(d.warmaster) ? [d.warmaster] : []), ...(Array.isArray(d?.warmaster) ? d.warmaster : []),
   ];
   if (!brutas.length) brutas.push(d);
   const bandas = brutas.filter(esBandaValida).map(b => ({ ...normalizar(b), id: nuevoId(), actualizada: Date.now() }));
   const ejercitos = brutas.filter(esListaEpicValida).map(migrarLista).map(l => ({ ...l, id: nuevoId(), actualizada: Date.now() }));
   const mordheim = brutas.filter(esListaMordheimValida).map(l => ({ ...l, id: nuevoId(), actualizada: Date.now() }));
-  if (!bandas.length && !ejercitos.length && !mordheim.length) throw new Error('El archivo no contiene ninguna banda ni ejército válido.');
-  return { bandas, ejercitos, mordheim };
+  const warmaster = brutas.filter(esListaWarmasterValida).map(l => ({ ...l, id: nuevoId(), actualizada: Date.now() }));
+  if (!bandas.length && !ejercitos.length && !mordheim.length && !warmaster.length) throw new Error('El archivo no contiene ninguna banda ni ejército válido.');
+  return { bandas, ejercitos, mordheim, warmaster };
 }

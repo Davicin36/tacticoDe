@@ -1,0 +1,21 @@
+{"nombre": "Catay", "en": "Cathay",
+"unidades": ["Abanderados", "Ballesteros", "Arcabuceros", "Guerreros de Terracota", "Devoradores de Hombres", "Carros", "Caballería Imperial", "Caballería Hu", "Lanzacohetes", "Arcos Triples", "General", "Héroe", "Hechicero", "Carro", "Dragón Celestial", "Tigre", "Qilin"],
+"monturas": {"Carro": ["General", "Héroe", "Hechicero"], "Dragón Celestial": ["Hechicero"], "Tigre": ["General", "Héroe"], "Qilin": ["Hechicero"]},
+"maxEjercito": {"Dragón Celestial": 1},
+"reglasEjercito": [["Estructura y Disciplina", "Los comandantes de Catay pueden dar órdenes a brigadas de hasta 6 unidades en vez de 4, pero esas brigadas de 6 deben incluir al menos 2 unidades de Abanderados y no pueden incluir carros, caballería ni Guerreros de Terracota."]],
+"reglas": {
+"1": ["Arcabuceros", "Cualquier unidad de Ballesteros (o todas) puede cambiarse por Arcabuceros y seguir contando para el mín./máx. de Ballesteros. El enemigo sufre -1 a sus tiradas de Armadura contra ellos."],
+"2": ["Guerreros de Terracota", "Son No Muertos: no actúan por iniciativa, no les afecta el terror ni los enemigos a 20cm y no quedan confundidos. Solo van en brigada, apoyan y son apoyados entre ellos. Solo los Hechiceros pueden darles órdenes, con +1 al Mando."],
+"3": ["Caballería Hu", "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (para cargar necesitan línea de visión desde el frente)."],
+"4": ["Lanzacohetes", "Como un Lanzapiedras (reglamento p.75), pero dispara 1D6 veces por fase y la Armadura salva con -1. Si la tirada de disparos es un 1, tira en la tabla de fallos: 1 ¡Bum! explota; 2-3 solo un ataque; 4-5 se pasa y hace D6 ataques a la primera unidad tras el objetivo, sin importar el alcance (si sale 1 no se vuelve a tirar fallo); 6 hace 2D6 ataques."],
+"5": ["Arcos Triples", "Son Lanzavirotes (reglamento p.75)."],
+"6": ["Dragón Celestial", "Un Hechicero por ejército puede convertirse en dragón: vuela, da órdenes, lanza hechizos y causa terror. No puede dar órdenes a los Guerreros de Terracota."],
+"7": ["Tigre", "Los Hechiceros no pueden montarlo."],
+"8": ["Qilin", "Solo un Hechicero puede montarlo. Una vez por batalla suma +1 a la tirada para lanzar un hechizo (anunciándolo antes)."]
+},
+"hechizos": [
+["Gloria de Catay", "4+", "30cm", "Sobre una unidad amiga no trabada de infantería con proyectiles o carros, la vea o no: puede disparar dos veces este turno (si ya disparó, otra vez de inmediato). El segundo disparo tiene -1 (impacta con 5+)."],
+["Ferocidad de los Tigres", "5+", "30cm", "Sobre una unidad amiga trabada, la vea o no, durante la siguiente fase de Combate: cada peana suma +1 Ataque y la unidad es inmune al terror."],
+["Ataque de los Perros León", "4+", "30cm", "Sobre una unidad enemiga, la vea o no, hasta el final del siguiente turno del rival: no puede cargar y, si está trabada, no persigue ni avanza, aunque estuviera obligada a hacerlo."],
+["Tranquilidad Celestial", "5+", "15cm", "Todas las unidades amigas a 15cm del Hechicero son inmunes al terror hasta el final del siguiente turno del rival."]
+]}

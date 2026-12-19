@@ -1,0 +1,31 @@
+{"objetos": [
+{"id": "estandarte-batalla", "nombre": "Estandarte de Batalla", "tipo": "estandarte", "texto": "+1 Ataque a cada peana durante su primer combate de la batalla (incluida la persecución y los combates que resulten de avanzar).",
+ "variantes": [{"id": "superior", "nombre": "superior", "coste": 30, "cond": {"ataquesMin": 4}, "nota": "unidades con 5 Ataques al cargar"}, {"id": "mayor", "nombre": "mayor", "coste": 20, "cond": {"ataques": [3]}, "nota": "unidades con 3 Ataques"}, {"id": "menor", "nombre": "menor", "coste": 15, "cond": {"ataquesMax": 2}, "nota": "unidades con 2 Ataques"}]},
+{"id": "estandarte-escudo", "nombre": "Estandarte del Escudo", "tipo": "estandarte", "texto": "+1 a la Armadura (5+ pasa a 4+, etc.; como máximo 3+) hasta que la unidad pierda una peana.",
+ "variantes": [{"id": "mayor", "nombre": "mayor", "coste": 30, "cond": {"armadura": ["5+"]}, "nota": "unidades con Armadura 5+"}, {"id": "menor", "nombre": "menor", "coste": 20, "cond": {"armadura": ["6+", "0"]}, "nota": "unidades con Armadura 6+ o 0"}]},
+{"id": "estandarte-fortaleza", "nombre": "Estandarte de la Fortaleza", "tipo": "estandarte", "texto": "+1 Impacto a cada peana durante su primer combate de la batalla. Descarta los impactos sobrantes antes de quitar el efecto.",
+ "variantes": [{"id": "unica", "nombre": "", "coste": 30, "cond": {"impactos": [3]}, "nota": "unidades con 3 Impactos"}]},
+{"id": "estandarte-firmeza", "nombre": "Estandarte de la Firmeza", "tipo": "estandarte", "texto": "Ignora un impacto de disparo por turno tras las salvaciones (también de hechizos en la fase de Disparo) hasta que la unidad pierda una peana.",
+ "variantes": [{"id": "superior", "nombre": "superior", "coste": 15, "cond": {"armadura": ["4+"]}, "nota": "unidades con Armadura 4+"}, {"id": "mayor", "nombre": "mayor", "coste": 10, "cond": {"armadura": ["5+"]}, "nota": "unidades con Armadura 5+"}, {"id": "menor", "nombre": "menor", "coste": 5, "cond": {"armadura": ["6+"]}, "nota": "unidades con Armadura 6+"}]},
+{"id": "estandarte-fortuna", "nombre": "Estandarte de la Fortuna", "tipo": "estandarte", "texto": "Una vez por partida, repite todos los dados de Ataque de una tirada en la fase de Disparo o de Combate (todos, incluidos los aciertos).",
+ "variantes": [{"id": "superior", "nombre": "superior", "coste": 15, "cond": {"ataquesMin": 4}, "nota": "unidades con 5 Ataques al cargar"}, {"id": "mayor", "nombre": "mayor", "coste": 10, "cond": {"ataques": [3]}, "nota": "unidades con 3 Ataques"}, {"id": "menor", "nombre": "menor", "coste": 5, "cond": {"ataquesMax": 2}, "nota": "unidades con 2 Ataques"}]},
+{"id": "espada-destruccion", "nombre": "Espada de la Destrucción", "tipo": "arma", "coste": 10, "texto": "Una unidad enemiga en contacto debe repetir una tirada de Armadura superada en cada ronda de combate."},
+{"id": "espada-destino", "nombre": "Espada del Destino", "tipo": "arma", "coste": 5, "texto": "+1 Ataque (en total, a una peana) en la primera ronda de su primer combate. Una sola vez por partida."},
+{"id": "espada-punzante", "nombre": "Espada Punzante", "tipo": "arma", "coste": 10, "texto": "Repite un dado de Ataque fallado en cada ronda de combate."},
+{"id": "espada-poder", "nombre": "Espada del Poder", "tipo": "arma", "coste": 10, "texto": "+1 Ataque (en total, a una peana) en la fase de Combate, como la bonificación de un personaje."},
+{"id": "corona-mando", "nombre": "Corona de Mando", "tipo": "artefacto", "coste": 70, "solo": ["General"], "texto": "La primera orden del General cada turno puede darse con Mando 10 sin modificar (sin penalizaciones). Si falla, la Corona deja de funcionar."},
+{"id": "yelmo-dominio", "nombre": "Yelmo de Dominio", "tipo": "artefacto", "coste": 40, "solo": ["General"], "texto": "+1 al Mando del General (máximo 10) durante una fase de Mando de la batalla, anunciándolo al inicio del turno."},
+{"id": "orbe-majestad", "nombre": "Orbe de Majestad", "tipo": "artefacto", "coste": 30, "solo": ["General"], "texto": "Una vez por partida, el General puede repetir una orden fallada con Mando 8 y las penalizaciones habituales."},
+{"id": "anillo-magia", "nombre": "Anillo de Magia", "tipo": "artefacto", "coste": 30, "solo": ["Hechicero"], "texto": "Una vez por partida, el Hechicero lanza un hechizo con 2+."},
+{"id": "baculo-torpor", "nombre": "Báculo de Torpor Mágico", "tipo": "artefacto", "coste": 30, "solo": ["Hechicero", "Herrero Rúnico"], "texto": "Si un Hechicero enemigo falla un hechizo, queda atado con 4+: sufre -1 para lanzar hechizos. Un solo uso con éxito."},
+{"id": "cetro-soberania", "nombre": "Cetro de Soberanía", "tipo": "artefacto", "coste": 20, "solo": ["General"], "texto": "El General puede ignorar una pifia propia o de otro personaje: la orden cuenta como superada."},
+{"id": "pergamino-dispersion", "nombre": "Pergamino de Dispersión", "tipo": "artefacto", "coste": 20, "solo": ["Hechicero", "Herrero Rúnico", "Shugenja"], "texto": "Una vez por partida, anula un hechizo enemigo con 2+ (un Herrero Rúnico puede usarlo tras fallar su antimagia)."},
+{"id": "varita-poder", "nombre": "Varita de Poder", "tipo": "artefacto", "coste": 10, "solo": ["Hechicero"], "texto": "Una vez por partida, +1 a la tirada para lanzar un hechizo (anunciándolo antes). Un 1 siempre falla."},
+{"id": "vara-repeticion", "nombre": "Vara de Repetición", "tipo": "artefacto", "coste": 10, "solo": ["Hechicero"], "texto": "Una vez por partida, tras lanzar con éxito un hechizo, puede intentar lanzar otro de inmediato."}
+],
+"reglas": [
+["Objetos mágicos", "Cada unidad o personaje puede llevar un solo objeto mágico, y cada objeto solo puede aparecer una vez en el ejército."],
+["Estandartes", "Solo para unidades de infantería, caballería o carros. No afectan a peanas agregadas (como los Hostigadores) ni a personajes. Algunos tienen rangos según la Armadura, los Impactos o los Ataques de la unidad."],
+["Armas", "Las puede llevar una unidad de infantería, caballería o carros, o un personaje."],
+["Artefactos de poder", "Solo para personajes."]
+]}

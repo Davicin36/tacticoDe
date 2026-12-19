@@ -1,0 +1,21 @@
+{"nombre": "Perros de Guerra", "en": "Dogs of War",
+"unidades": ["Piqueros", "Ballesteros", "Arcabuceros", "Espadachines", "Ogros", "Enanos", "Bárbaros del Caos", "Caballería Ligera", "Caballeros", "Artillería a Caballo", "Gigante", "Hombres Pájaro", "General", "Héroe", "Pagador", "Mago", "Grifo", "Carro de Pago"],
+"monturas": {"Grifo": ["General", "Héroe", "Hechicero"], "Carro de Pago": ["Pagador"]},
+"reglasEjercito": [],
+"reglas": {
+"1": ["Piqueros", "Se colocan de cara al lado corto de la peana, como la caballería. No pueden entrar (ni en parte) en terreno denso. Solo cuentan como defendidos luchando por el frente (en altura o tras un obstáculo bajo). El enemigo no gana bonificaciones por cargar contra su frente y ellos tampoco las ganan al cargar. Solo apoyan y son apoyados por otros Piqueros. En lo demás son infantería."],
+"2": ["Arcabuceros", "Los enemigos cuentan su Armadura un punto peor contra sus disparos. Por cada 1000 puntos completos, una unidad de Ballesteros puede cambiarse por Arcabuceros (pagando los 10 puntos de diferencia) y sigue contando para el mín./máx. de Ballesteros (y para el de Arcabuceros)."],
+"3": ["Ogros", "Deben usar su iniciativa para cargar contra una unidad de humanos (no Enanos ni Elfos) a 20cm o menos al inicio de la fase de Mando si pueden alcanzarla, automáticamente."],
+"4": ["Caballería Ligera", "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (para cargar necesita línea de visión desde el frente)."],
+"5": ["Artillería a Caballo", "Cañones ligeros: mueven 20cm (10cm a media velocidad), siguen las reglas de artillería y de disparo de cañón (rebote, sin salvación y reducción de cobertura, reglamento p.74), pero con alcance de 40cm. Pueden disparar metralla a los enemigos que cargan."],
+"6": ["Gigante", "Siempre recibe órdenes por separado (solo en brigada con otros Gigantes). Si falla la orden, ignora las pifias y tira en la tabla «El Gigante se desmadra»: 1 no hace nada; 2 va hacia el borde de mesa más cercano y carga contra quien encuentre; 3 lanza algo a la unidad visible más cercana a 5×D6 cm (3 Ataques); 4 avanza recto a toda velocidad, carga a enemigos y atraviesa a amigos confundiéndolos; 5 va hacia el enemigo visible más cercano y carga; 6 corre al doble contra el enemigo visible más cercano y dobla sus Ataques en la primera ronda. Si acumula 5-7 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: 4 Impactos y 4 Ataques. Causa terror."],
+"7": ["Hombres Pájaro", "Vuelan y siguen usando sus ballestas. Por ser voladores torpes, cualquier tropa puede perseguirlos. Se colocan de cara al lado largo, como la infantería."],
+"8": ["Pagador y Carro de Pago", "Solo puede haber un Pagador y solo él puede usar el Carro. Con el Carro puede sobornar a las tropas: +1 a todas sus tiradas de Mando durante un solo turno."],
+"9": ["Grifo", "Generales, Magos y Héroes pueden montarlo. Vuela (100cm) y añade +2 Ataques. La unidad con un Grifo causa terror."]
+},
+"hechizos": [
+["Bola de Fuego", "5+", "30cm", "Línea imaginaria de 30cm desde el Mago: cada unidad bajo ella (también las propias) sufre tres ataques de disparo. Puede rechazar a las no trabadas; en las trabadas los impactos pasan a la primera ronda de combate."],
+["Voz de Mando", "5+", "30cm", "Sobre una unidad amiga no trabada (nunca una brigada): puede moverse como si hubiera recibido una orden. Los personajes unidos no se mueven con ella."],
+["Hechizo Extraño", "4+", "30cm", "Sobre una unidad enemiga, la vea o no, hasta el final del siguiente turno del rival: mueve a media velocidad y cuenta a todos los enemigos como terroríficos aunque sea inmune; si causaba terror deja de hacerlo. No Muertos y Demonios no sufren el efecto del terror."],
+["Teletransporte", "2+", "N/A", "El Mago se coloca en cualquier lugar de la mesa (puede unirse o dejar una unidad) y después puede lanzar un segundo hechizo distinto."]
+]}
