@@ -1,0 +1,22 @@
+{"nombre": "Bretonia", "en": "Bretonnia",
+"unidades": ["Hombres de Armas", "Arqueros", "Campesinos", "Escuderos", "Caballeros", "Caballeros del Grial", "Caballeros del Pegaso", "Trebuchet", "General", "Héroe", "Sacerdotisa", "Unicornio", "Pegaso", "Hipogrifo", "Reliquia del Grial"],
+"monturas": {"Unicornio": ["Hechicero"], "Pegaso": ["General", "Héroe", "Hechicero"], "Hipogrifo": ["General", "Héroe"], "Reliquia del Grial": ["Campesinos"]},
+"rupturaSolo": ["Caballeros", "Caballeros del Grial", "Caballeros del Pegaso"],
+"reglasEjercito": [["Sociedad Feudal", "Para la retirada solo se cuentan las unidades de Caballeros, Caballeros del Grial y Caballeros del Pegaso: el ejército se retira al perder la mitad o más de ellas."]],
+"reglas": {
+"1": ["Campesinos", "Sufren un -1 adicional al Mando al recibir órdenes, salvo en una brigada con al menos una unidad que no sea de Campesinos. No cargan por iniciativa (sí se evaden). Pueden hacer cargas de apoyo, pero no ganan bonificación de ataque al cargar."],
+"2": ["Caballeros", "Siempre usan su iniciativa para cargar si pueden y no reciben órdenes en su lugar; nunca se evaden. No les afecta el terror en combate."],
+"3": ["Caballeros del Grial", "Al cargar contra un enemigo al descubierto ganan +1 Ataque adicional, como los carros y los monstruos."],
+"4": ["Caballeros del Pegaso", "Vuelan."],
+"5": ["Trebuchet", "Peana de 40×60mm con el lado corto al frente. No puede disparar el turno en que se mueve. Si es rechazado más de 10cm por disparos queda destruido (menos de 10cm se ignora) y también si debe retirarse de un combate. No le afecta «¡Largo!». Alcance 80cm; los fortificados cuentan como defendidos y los defendidos como al descubierto; no hay tirada de Armadura. No dispara a enemigos que cargan. Puede disparar por encima de amigos y obstáculos más bajos. Disparo a ciegas: si no ve objetivo, puede disparar al enemigo más cercano a su alcance, impactando siempre con 6+."],
+"6": ["Unicornio", "Solo una Sacerdotisa puede montarlo: +1 Ataque y, una vez por batalla, +1 a la tirada para lanzar un hechizo (anunciándolo antes)."],
+"7": ["Pegaso", "Lo pueden montar un General, un Héroe o una Sacerdotisa: +1 Ataque y el personaje vuela."],
+"8": ["Hipogrifo", "Un solo General o Héroe puede montarlo. Vuela (de 60 a 100cm) y añade +2 Ataques. Una unidad con un jinete de Hipogrifo causa terror."],
+"9": ["Reliquia del Grial", "Solo una unidad de Campesinos del ejército. Esa unidad y las de Campesinos en contacto con ella se vuelven Peregrinos del Grial mientras sigan en contacto: inmunes al terror, sin el -1 al Mando y con +1 Ataque (siguen sin bonificación por cargar al descubierto); deben atacar por iniciativa si pueden y no pueden ser rechazados ni confundidos."]
+},
+"hechizos": [
+["Escudo de Combate", "4+", "N/A", "Sobre la unidad a la que se ha unido la Sacerdotisa, hasta el final del siguiente turno del rival: puede repetir las tiradas de Armadura falladas en la fase de Combate (no contra disparos al cargar). Nunca se repite una repetición."],
+["Niebla Misteriosa", "4+", "30cm", "Sobre una unidad enemiga a su alcance, la vea o no, hasta el final del siguiente turno del rival: no puede usar la iniciativa y cualquier orden a ella o a su brigada tiene -1 al Mando."],
+["Escudo Aéreo", "5+", "30cm", "Sobre una unidad amiga, la vea o no, hasta el inicio de la siguiente fase de Disparo bretoniana: quien le dispare tiene -1 para impactar, aunque nunca peor que 6+."],
+["Favor de la Dama", "5+", "30cm", "Sobre una unidad amiga no trabada (nunca una brigada): puede moverse como si hubiera recibido una orden. Los personajes unidos no se mueven con ella."]
+]}

@@ -1,0 +1,21 @@
+{"nombre": "Reinos Ogros", "en": "Ogre Kingdoms",
+"unidades": ["Ogros Toro", "Escupehierros", "Tripasduras", "Yhetis", "Gnoblars", "Gargantúas", "Jinetes de Rinobuey", "Dientes de Sable", "Gigante Sometido", "Tirasobras", "Déspota", "Matarife", "Carnicero", "Rinobuey Toro"],
+"monturas": {"Rinobuey Toro": ["General", "Héroe", "Hechicero"]},
+"reglasEjercito": [],
+"reglas": {
+"1": ["Ogros Toro", "Si al inicio de la fase de Mando pueden usar su iniciativa para cargar contra humanos, deben hacerlo automáticamente («humanos» incluye Guerreros y Bárbaros del Caos, no Enanos ni Elfos)."],
+"2": ["Escupehierros", "Sus cañones tienen 15cm de alcance; la unidad tiene 2 ataques de disparo y el enemigo sufre -1 a sus tiradas de Armadura."],
+"3": ["Yhetis", "Al cargar contra un enemigo al descubierto ganan +1 Ataque adicional, como carros y monstruos. Solo apoyan y son apoyados por otros Yhetis, y deben perseguir y avanzar si pueden."],
+"4": ["Gnoblars", "Disparan como si tuvieran arcos, con alcance de 15cm. Solo pueden ser apoyados por otros Gnoblars (ellos sí apoyan a otra infantería). No pueden llevar objetos mágicos ni unirse a ellos personajes."],
+"5": ["Gargantúas", "Siempre -1 al Mando al darles órdenes a ellos o a una brigada que los incluya, pero ignoran la distancia y pueden perseguir a cualquier enemigo. Pueden no desplegarse e infiltrarse: elige un punto en terreno denso o en cualquier borde salvo el del rival y da una orden de infiltración desde cualquier personaje (alcance en toda la mesa; aplica su -1 y enemigos cercanos). Si sale bien, coloca una peana y el resto alrededor sin tocar enemigos; cuenta como su primera orden. Si falla, puede intentarlo otro turno. No sufren -1 por terreno denso."],
+"6": ["Jinetes de Rinobuey", "Inmunes al terror. +1 Ataque al cargar contra un enemigo al descubierto, como carros y monstruos."],
+"7": ["Gigante Sometido", "Siempre recibe órdenes por separado (solo en brigada con otros Gigantes). Si falla la orden, ignora las pifias y tira en la tabla «El Gigante se desmadra»: 1 no hace nada; 2 va hacia el borde de mesa más cercano y carga contra quien encuentre; 3 lanza algo a la unidad visible más cercana a 5×D6 cm (3 Ataques); 4 avanza recto, carga a enemigos y atraviesa a amigos confundiéndolos; 5 va hacia el enemigo visible más cercano y carga; 6 corre al doble contra él y dobla sus Ataques en la primera ronda. Si acumula 5-7 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: 4 Impactos y 4 Ataques. Causa terror."],
+"8": ["Tirasobras", "Es un Lanzapiedras según el reglamento (p.75)."],
+"9": ["Rinobuey Toro", "El Déspota, los Matarifes y los Carniceros pueden montarlo. La unidad a la que se une causa terror."]
+},
+"hechizos": [
+["Rompedientes", "3+", "30cm", "Sobre una unidad amiga no trabada, la vea o no: no puede ser rechazada por disparos hasta tu siguiente turno ni quedar confundida hasta el final de tu siguiente fase de Mando."],
+["Atracón de Toro", "4+", "N/A", "Si el Carnicero se ha unido a una unidad en combate. Durante la siguiente fase de Combate cada peana, incluidos los personajes unidos, suma +1 Ataque."],
+["Trituradora de Huesos", "5+", "30cm", "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo que ignoran la armadura. Puede rechazar."],
+["Tripas de Troll", "5+", "30cm", "Sobre una unidad amiga trabada: +1 a sus Impactos hasta el final de la siguiente fase de Combate. Al terminar vuelve a su valor normal y se aplican los impactos pendientes."]
+]}

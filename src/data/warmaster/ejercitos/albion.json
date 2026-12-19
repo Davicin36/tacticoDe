@@ -1,0 +1,263 @@
+{
+ "id": "albion",
+ "nombre": "Albión",
+ "en": "Albion",
+ "unidades": [
+  {
+   "nombre": "Guerreros",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": 2,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Honderos",
+   "tipo": "infanteria",
+   "ataques": "2/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 40,
+   "min": 1,
+   "max": 6,
+   "reglas": []
+  },
+  {
+   "nombre": "Ogros",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "4",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 105,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Perros Lobo",
+   "tipo": "caballeria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 40,
+   "min": null,
+   "max": 6,
+   "reglas": []
+  },
+  {
+   "nombre": "Jinetes",
+   "tipo": "caballeria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 90,
+   "min": null,
+   "max": 4,
+   "reglas": []
+  },
+  {
+   "nombre": "Carros",
+   "tipo": "carro",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 95,
+   "min": 1,
+   "max": 4,
+   "reglas": []
+  },
+  {
+   "nombre": "Gigante",
+   "tipo": "monstruo",
+   "ataques": "8",
+   "impactos": "8",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 135,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Águilas Gigantes",
+   "tipo": "monstruo",
+   "ataques": "2",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 70,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "General",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "9",
+   "tamano": "1",
+   "coste": 125,
+   "min": 1,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Héroe",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Druida",
+   "tipo": "hechicero",
+   "ataques": "+0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "7",
+   "tamano": "1",
+   "coste": 45,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Águila Gigante",
+   "tipo": "montura-monstruosa",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 20,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "4"
+   ],
+   "para": [
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Carro",
+   "tipo": "montura-carro",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 5,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Bestia del Cieno",
+   "tipo": "monstruo",
+   "ataques": "6",
+   "impactos": "4",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": null,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ],
+   "invocada": true
+  }
+ ],
+ "reglasEjercito": [],
+ "reglas": {
+  "1": [
+   "Ogros",
+   "Si al inicio de la fase de Mando pueden usar su iniciativa para cargar contra humanos, deben hacerlo automáticamente («humanos» incluye Guerreros y Bárbaros del Caos, no Enanos ni Elfos)."
+  ],
+  "2": [
+   "Gigante",
+   "Siempre recibe órdenes por separado (solo en brigada con otros Gigantes). Si falla la orden, ignora las pifias y tira en la tabla «El Gigante se desmadra»: 1 no hace nada; 2 va hacia el borde de mesa más cercano y carga contra quien encuentre; 3 lanza algo a la unidad visible más cercana a 5×D6 cm (3 Ataques); 4 avanza recto, carga a enemigos y atraviesa a amigos confundiéndolos; 5 va hacia el enemigo visible más cercano y carga; 6 corre al doble contra él y dobla sus Ataques en la primera ronda. Si acumula 5-7 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: 4 Impactos y 4 Ataques. Causa terror."
+  ],
+  "3": [
+   "Águilas Gigantes",
+   "Vuelan."
+  ],
+  "4": [
+   "Águila Gigante (montura)",
+   "Solo los Druidas pueden montarla. Vuela (de 60 a 100cm) y añade +2 Ataques."
+  ],
+  "5": [
+   "Carro (montura)",
+   "Generales, Druidas y Héroes pueden ir en carro: +1 Ataque."
+  ],
+  "6": [
+   "Bestia del Cieno",
+   "No se compra: solo aparece con el hechizo «Invocar Bestia del Cieno». No puede ir en brigada, ni con otras Bestias. Nunca usa la iniciativa. El Druida que la invocó tiene +1 al Mando al darle órdenes (8 en vez de 7). Atraviesa pantanos como terreno abierto y se aparta para tropas amigas. Causa terror."
+  ]
+ },
+ "hechizos": [
+  [
+   "Aguacero",
+   "4+",
+   "30cm",
+   "Se lanza sobre el propio Druida hasta el final del siguiente turno del rival: todas las unidades enemigas a 30cm sufren -1 al Mando (se comprueba con cada orden)."
+  ],
+  [
+   "Tormenta de Granizo",
+   "5+",
+   "30cm",
+   "Sobre una unidad enemiga visible: tres ataques de disparo que ignoran la armadura. Puede rechazar."
+  ],
+  [
+   "Brumas de Albión",
+   "5+",
+   "30cm",
+   "Sobre una unidad amiga de infantería no trabada, la vea o no, hasta el inicio del siguiente turno del Druida o hasta que se mueva: cuenta como defendida aunque esté al descubierto."
+  ],
+  [
+   "Invocar Bestia del Cieno",
+   "6+",
+   "30cm",
+   "Aparece una Bestia del Cieno bajo tu control; como se invoca en la fase de Disparo no recibe órdenes hasta el turno siguiente. Solo puede aparecer en contacto con un enemigo si este ya está en combate. Se retira si la destruyen o si al perder Druidas hay más Bestias que Druidas. No cuenta para la retirada ni tiene valor en puntos. Solo los Druidas pueden darle órdenes. No puede haber más Bestias en juego que Druidas."
+  ]
+ ]
+}

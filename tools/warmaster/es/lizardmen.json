@@ -1,0 +1,21 @@
+{"nombre": "Hombres Lagarto", "en": "Lizardmen",
+"unidades": ["Eslizones", "Saurios", "Guardia del Templo", "Salamandras", "Kroxigors", "Gélidos", "Jinetes de Terradón", "Estegadón", "Mago Sacerdote Slann", "Héroe Saurio", "Héroe Eslizón", "Chamán Eslizón", "Estegadón (montura)", "Carnosaurio"],
+"monturas": {"Estegadón (montura)": ["Mago Sacerdote Slann"], "Carnosaurio": ["Héroe Saurio"]},
+"agregados": {"Salamandras": "Eslizones"},
+"reglasEjercito": [["Nacidos en la Jungla", "Ninguna unidad hombre lagarto sufre penalización de Mando por terreno denso."]],
+"reglas": {
+"1": ["Eslizones", "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (para cargar necesitan línea de visión desde el frente)."],
+"2": ["Reptilianos", "Solo pueden recibir órdenes de un personaje a 20cm o menos. En brigada, todas las unidades reptilianas deben estar a 20cm del personaje que da la orden."],
+"3": ["Salamandras", "No se despliega como unidad independiente: cualquier unidad de Eslizones puede añadir una peana de Salamandras (4 peanas). Tiene la misma Armadura que su unidad, combate con ella y puede retirarse como baja; sus bajas no cuentan para el Mando ni para la formación irregular. Con Salamandras, toda la unidad dispara «Veneno de Salamandras»: -1 a la salvación del enemigo. La Salamandras tiene 2 ataques de disparo, alcance 15cm y visión de 360°, y dispara si cargan a su unidad."],
+"4": ["Jinetes de Terradón", "Vuelan. Alcance de disparo de 15cm y visión de 360° (para cargar necesitan línea de visión desde el frente)."],
+"5": ["Estegadón", "Peana de 40×60mm con el lado corto al frente. Causa terror. Solo puede ir en brigada con Eslizones sin Salamandras (nunca con otras unidades ni otros Estegadones). Su tripulación dispara a 15cm con visión de 360°. Si acumula 6-9 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: se descartan los impactos y queda en 5/2 Ataques y 5 Impactos."],
+"6": ["Mago Slann", "Va en palanquín con su guardia de Saurios (de ahí su bonificación de combate). Es el General, pero no da órdenes: cualquier personaje Eslizón a 20cm puede usar su Guía Divina restando -1 a su tirada; así no puede pifiar (un doble seis es solo un fallo). Si falla, los personajes que aún no han dado órdenes no pueden usarla ese turno y suman +1 a su primera tirada. Además lanza hechizos como un Hechicero, puede llevar un objeto de General o de Hechicero, repite un hechizo fallido salvo con un 1, y puede lanzar a través de un Chamán Eslizón (alcance y visión desde el Chamán) sin afectar a los hechizos de este."],
+"7": ["Estegadón (montura)", "Solo el Mago Slann puede montarlo: +3 Ataques y la unidad a la que se une causa terror."],
+"8": ["Carnosaurio", "Solo un Héroe Saurio puede montarlo; la unidad a la que se une causa terror."]
+},
+"hechizos": [
+["Mirada de Sotek", "5+", "30cm", "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo que ignoran la armadura. Puede rechazar."],
+["Alas de la Jungla", "5+", "N/A", "Sobre la unidad amiga no trabada a la que se ha unido (nunca una brigada): puede moverse como si hubiera recibido una orden. El Hechicero se mueve con ella; otros personajes no."],
+["Venganza de Mazdamundi", "4+", "60cm", "Sobre una unidad enemiga a su alcance, la vea o no, hasta el final del siguiente turno del rival: no puede cargar y, si está trabada, no persigue ni avanza, aunque esté obligada."],
+["Escudo de los Ancestrales", "5+", "30cm", "Sobre una unidad amiga trabada, la vea o no. Durante la siguiente fase de Combate su Armadura mejora en 1 hasta un máximo de 4+ (0 pasa a 6+, 6+ a 5+, 5+ a 4+)."]
+]}

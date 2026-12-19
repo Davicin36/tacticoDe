@@ -1,0 +1,5708 @@
+[
+ {
+  "ejercito": "Empire",
+  "unidades": [
+   {
+    "nombre": "Halberdiers",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 45,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Crossbowmen",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 55,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Handgunners",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 65,
+    "min": null,
+    "max": 3,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Flagellants",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 1,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Skirmishers",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "0 or 6+",
+    "mando": "-",
+    "tamano": "+1",
+    "coste": 20,
+    "min": null,
+    "max": null,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Knights",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Pistoliers",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 95,
+    "min": null,
+    "max": 4,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Helblaster",
+    "tipo": "Artillery",
+    "ataques": "1/8-4-2",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 50,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Cannon",
+    "tipo": "Artillery",
+    "ataques": "1/2+ bounce",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Steam Tank",
+    "tipo": "Machine",
+    "ataques": "3/3",
+    "impactos": "4",
+    "armadura": "3+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 130,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Wizard",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Griffon",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "War Altar",
+    "tipo": "Chariot Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 15,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Tomb King",
+  "unidades": [
+   {
+    "nombre": "Skeletons",
+    "tipo": "Infantry",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 30,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Skeleton Bowmen",
+    "tipo": "Infantry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 45,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Skeleton Cavalry",
+    "tipo": "Cavalry",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Skeletal Chariots",
+    "tipo": "Chariot",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 3,
+    "especial": null
+   },
+   {
+    "nombre": "Carrion",
+    "tipo": "Monster",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 65,
+    "min": null,
+    "max": 1,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Bone Giant",
+    "tipo": "Monster",
+    "ataques": "6",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 110,
+    "min": null,
+    "max": 1,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Sphinx",
+    "tipo": "Monster",
+    "ataques": "4",
+    "impactos": "6",
+    "armadura": "3+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 135,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Skull Chukka",
+    "tipo": "Artillery",
+    "ataques": "1/3",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Bone Thrower",
+    "tipo": "Artillery",
+    "ataques": "1/2 + skewer",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 65,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Tomb King",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 130,
+    "min": 1,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Liche Priest",
+    "tipo": "Wizard",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Zombie Dragon",
+    "tipo": "Monstrous Mount",
+    "ataques": "+3",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 100,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Liche Chariot",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 5,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Chaos",
+  "unidades": [
+   {
+    "nombre": "Chaos Warriors",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 140,
+    "min": 1,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Chaos Marauders",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": 1,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Ogres",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 105,
+    "min": null,
+    "max": 1,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Trolls",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 3,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Marauder Horsemen",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Chaos Knights",
+    "tipo": "Cavalry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 180,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Chaos Hounds",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 40,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Chaos Chariots",
+    "tipo": "Chariot",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 95,
+    "min": null,
+    "max": 3,
+    "especial": null
+   },
+   {
+    "nombre": "Harpies",
+    "tipo": "Monster",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 65,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Dragon Ogres",
+    "tipo": "Monster",
+    "ataques": "6",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 230,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Chaos Spawn",
+    "tipo": "Monster",
+    "ataques": "3/3",
+    "impactos": "4",
+    "armadura": "3+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 110,
+    "min": null,
+    "max": 2,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Sorcerer",
+    "tipo": "Wizard",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Chaos Dragon",
+    "tipo": "Monstrous Mount",
+    "ataques": "+3",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 100,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Chariot",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 5,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Orc",
+  "unidades": [
+   {
+    "nombre": "Orc Warriors",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Goblins",
+    "tipo": "Infantry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 30,
+    "min": 2,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Black Orcs",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Trolls",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 3,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Ogres",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 105,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Boar Riders",
+    "tipo": "Cavalry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Wolf Riders",
+    "tipo": "Cavalry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": null,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Wolf Chariots",
+    "tipo": "Chariot",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": null,
+    "max": 3,
+    "especial": null
+   },
+   {
+    "nombre": "Giant",
+    "tipo": "Monster",
+    "ataques": "8",
+    "impactos": "8",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 135,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Rock Lobber",
+    "tipo": "Artillery",
+    "ataques": "1/3",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 75,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Orc General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 95,
+    "min": 1,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Orc Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Orc Shaman",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Goblin Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Goblin Shaman",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "6",
+    "tamano": "1",
+    "coste": 30,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Wyvern",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Chariot",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 5,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "High Elf",
+  "unidades": [
+   {
+    "nombre": "Spearmen",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Archers",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": 1,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Silver Helms",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 3,
+    "especial": null
+   },
+   {
+    "nombre": "Reavers",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 3,
+    "especial": null
+   },
+   {
+    "nombre": "Chariots",
+    "tipo": "Chariot",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 95,
+    "min": null,
+    "max": 3,
+    "especial": null
+   },
+   {
+    "nombre": "Giant Eagles",
+    "tipo": "Monster",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 1,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Dragon Rider",
+    "tipo": "Monster",
+    "ataques": "6/3",
+    "impactos": "6",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 270,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Elven Bolt Thrower",
+    "tipo": "Artillery",
+    "ataques": "1/3",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 55,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "10",
+    "tamano": "1",
+    "coste": 180,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Mage",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Giant Eagle",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 20,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Dragon",
+    "tipo": "Monstrous Mount",
+    "ataques": "+3",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 100,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Chariot",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 5,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Dwarf",
+  "unidades": [
+   {
+    "nombre": "Warriors",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Miners",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "4",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Handgunners",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "4",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Rangers",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 2,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Troll Slayers",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "4",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Cannon",
+    "tipo": "Artillery",
+    "ataques": "1/2+bounce",
+    "impactos": "2",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Flame Cannon",
+    "tipo": "Artillery",
+    "ataques": "1/2D6",
+    "impactos": "2",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 50,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Gyrocopter",
+    "tipo": "Machine",
+    "ataques": "1/3",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 75,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "10",
+    "tamano": "1",
+    "coste": 155,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Runesmith",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Anvil",
+    "tipo": "Special Bonus",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 30,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Skaven",
+  "unidades": [
+   {
+    "nombre": "Clanrats",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 40,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Stormvermin",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 55,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Jezzails",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 2,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Plague Monks",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 2,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Rat Swarms",
+    "tipo": "Infantry",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 25,
+    "min": 2,
+    "max": null,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Gutter Runners",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": 2,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Rat Ogres",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Warp Lightning Cannon",
+    "tipo": "Artillery",
+    "ataques": "1/3",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 60,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Doom Wheel",
+    "tipo": "Machine",
+    "ataques": "5",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 125,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Grey Seer",
+    "tipo": "General",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 130,
+    "min": 1,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 70,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Warlock",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "6",
+    "tamano": "1",
+    "coste": 30,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Screaming Bell",
+    "tipo": "Machine",
+    "ataques": "0",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 125,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Rat Ogre Bodyguard",
+    "tipo": "Special Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 10,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Lizardmen",
+  "unidades": [
+   {
+    "nombre": "Skinks",
+    "tipo": "Infantry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 35,
+    "min": 2,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Saurus",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 80,
+    "min": 2,
+    "max": null,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Temple Guard",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 1,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Salamander",
+    "tipo": "Infantry",
+    "ataques": "2/2",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "+1",
+    "coste": 20,
+    "min": null,
+    "max": 2,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Kroxigor",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 135,
+    "min": null,
+    "max": 2,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Cold One Riders",
+    "tipo": "Cavalry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 140,
+    "min": null,
+    "max": 2,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Terradons",
+    "tipo": "Monster",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Stegadon",
+    "tipo": "Monster",
+    "ataques": "10/3",
+    "impactos": "10",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 225,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Slann Mage Palanquin",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "0",
+    "tamano": "1",
+    "coste": 95,
+    "min": 1,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Saurus Hero",
+    "tipo": "Hero",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "6",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Skink Hero",
+    "tipo": "Hero",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 70,
+    "min": null,
+    "max": 3,
+    "especial": null
+   },
+   {
+    "nombre": "Skink Shaman",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "6",
+    "tamano": "1",
+    "coste": 30,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Stegadon",
+    "tipo": "Monstrous Mount",
+    "ataques": "+3",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Carnosaur",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 65,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Bretonnian",
+  "unidades": [
+   {
+    "nombre": "Men-at-Arms",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 45,
+    "min": 1,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Bowmen",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 55,
+    "min": null,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Peasants",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 30,
+    "min": null,
+    "max": 4,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Squires",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": 1,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Knights",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": 1,
+    "max": null,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Grail Knights",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 120,
+    "min": null,
+    "max": 1,
+    "especial": [
+     2,
+     3
+    ]
+   },
+   {
+    "nombre": "Pegasus Knights",
+    "tipo": "Monster",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     2,
+     4
+    ]
+   },
+   {
+    "nombre": "Trebuchet",
+    "tipo": "Artillery",
+    "ataques": "1/4",
+    "impactos": "4",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 100,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Enchantress",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Unicorn",
+    "tipo": "Special Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 15,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Pegasus",
+    "tipo": "Monstrous Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 15,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Hippogriff",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Grail Reliquae",
+    "tipo": "Special Bonus",
+    "ataques": "-",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 60,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Kislev",
+  "unidades": [
+   {
+    "nombre": "Winged Lancers",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 3,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Horse Archers",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": 2,
+    "max": null,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Cossacks",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 95,
+    "min": null,
+    "max": 2,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Bowmen",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 55,
+    "min": null,
+    "max": null,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Red Guard",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Axemen",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 45,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Bears",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "4",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "War Wagon",
+    "tipo": "Artillery",
+    "ataques": "4/4",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 125,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Shaman",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Bear",
+    "tipo": "Special Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 10,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Yozhin",
+    "tipo": "Monstrous Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 40,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Tzarina",
+    "tipo": "Special Bonus",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 25,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Dark Elf",
+  "unidades": [
+   {
+    "nombre": "Spearmen",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Crossbowmen",
+    "tipo": "Infantry",
+    "ataques": "3/2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": 1,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Witch Elves",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 2,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Dark Riders",
+    "tipo": "Cavalry",
+    "ataques": "3/2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 95,
+    "min": null,
+    "max": 3,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Cold One Knights",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 130,
+    "min": null,
+    "max": 3,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Harpies",
+    "tipo": "Monster",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 65,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "War Hydra",
+    "tipo": "Monster",
+    "ataques": "6/2",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 125,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Bolt Thrower",
+    "tipo": "Artillery",
+    "ataques": "1/3",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 55,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "10",
+    "tamano": "1",
+    "coste": 155,
+    "min": 1,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Sorceress",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Manticore",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Chariot",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 5,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Cauldron of Blood",
+    "tipo": "Chariot Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 15,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Daemon",
+  "unidades": [
+   {
+    "nombre": "Daemon Horde",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": 3,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Daemon Swarm",
+    "tipo": "Infantry",
+    "ataques": "2",
+    "impactos": "4",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 45,
+    "min": null,
+    "max": 4,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Daemon Cavalry",
+    "tipo": "Cavalry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 3,
+    "especial": null
+   },
+   {
+    "nombre": "Daemon Hounds",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Daemon Chariots",
+    "tipo": "Chariot",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 95,
+    "min": null,
+    "max": 3,
+    "especial": null
+   },
+   {
+    "nombre": "Daemon Beasts",
+    "tipo": "Monster",
+    "ataques": "5",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 200,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Daemon Flyers",
+    "tipo": "Monster",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Greater Daemon",
+    "tipo": "Monster",
+    "ataques": "8",
+    "impactos": "6",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 280,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Daemon Overlord",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Daemon Lord Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Daemon Sorcerer",
+    "tipo": "Wizard",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Daemonic Wings",
+    "tipo": "Special Bonus",
+    "ataques": "-",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 10,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Favour of the Gods",
+    "tipo": "Special Bonus",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 50,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Chariot",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 5,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Vampire Counts",
+  "unidades": [
+   {
+    "nombre": "Skeletons",
+    "tipo": "Infantry",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 30,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Zombies",
+    "tipo": "Infantry",
+    "ataques": "2",
+    "impactos": "4",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 35,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Ghouls",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 55,
+    "min": null,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Grave Guard",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Ethereal Host",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "4",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 2,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Black Knights",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Dire Wolves",
+    "tipo": "Cavalry",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 40,
+    "min": null,
+    "max": 4,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Fell Bats",
+    "tipo": "Monster",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 65,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Vampire Lord",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 150,
+    "min": 1,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Vampire",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Necromancer",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Winged Nightmare",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Black Coach",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 40,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Araby",
+  "unidades": [
+   {
+    "nombre": "Spearmen",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 45,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Bowmen",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 55,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Guards",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 65,
+    "min": null,
+    "max": 4,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Knights",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Desert Riders",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": null,
+    "max": null,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Camel Riders",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 100,
+    "min": null,
+    "max": 2,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Magic Carpets",
+    "tipo": "Cavalry",
+    "ataques": "1/2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Elephants",
+    "tipo": "Monster",
+    "ataques": "5",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 200,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Wizard",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Flying Carpet",
+    "tipo": "Chariot Mount",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 10,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Elephant",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 65,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Djinn",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2/+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Dogs of War",
+  "unidades": [
+   {
+    "nombre": "Pikemen",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 50,
+    "min": 2,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Crossbowmen",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 55,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Handgunners",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 65,
+    "min": null,
+    "max": 2,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Swordsmen",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 45,
+    "min": null,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Ogres",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 105,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Dwarfs",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Marauders",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Light Cavalry",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": null,
+    "max": 4,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Knights",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Galloper Guns",
+    "tipo": "Artillery",
+    "ataques": "1/2+ bounce",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Giant",
+    "tipo": "Monster",
+    "ataques": "8",
+    "impactos": "8",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 135,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Birdmen",
+    "tipo": "Infantry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Paymaster",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Wizard",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Griffon",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   },
+   {
+    "nombre": "Pay Wagon",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 20,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Ogre Kingdoms",
+  "unidades": [
+   {
+    "nombre": "Bull Ogres",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 105,
+    "min": 2,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Leadbelchers",
+    "tipo": "Infantry",
+    "ataques": "3/2",
+    "impactos": "4",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 2,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Ironguts",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 140,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Yhetees",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "4",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 2,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Gnoblars",
+    "tipo": "Infantry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 30,
+    "min": null,
+    "max": 4,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Gorgers",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Rhinox Riders",
+    "tipo": "Cavalry",
+    "ataques": "5",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 200,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Sabretusks",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 40,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Slave Giant",
+    "tipo": "Monster",
+    "ataques": "8",
+    "impactos": "8",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 135,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Scrap Launcher",
+    "tipo": "Artillery",
+    "ataques": "1/3",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 75,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Tyrant",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Bruiser",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Butcher",
+    "tipo": "Wizard",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Bull Rhinox",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 65,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Albion",
+  "unidades": [
+   {
+    "nombre": "Warriors",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Slingers",
+    "tipo": "Infantry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 40,
+    "min": 1,
+    "max": 6,
+    "especial": null
+   },
+   {
+    "nombre": "Ogres",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 105,
+    "min": null,
+    "max": 2,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Wolfhounds",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 40,
+    "min": null,
+    "max": 6,
+    "especial": null
+   },
+   {
+    "nombre": "Riders",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Chariots",
+    "tipo": "Chariot",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 95,
+    "min": 1,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Giant",
+    "tipo": "Monster",
+    "ataques": "8",
+    "impactos": "8",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 135,
+    "min": null,
+    "max": 1,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Giant Eagles",
+    "tipo": "Monster",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Druid",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Giant Eagle",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 20,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Chariot",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 5,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Fenbeast",
+    "tipo": "Monster",
+    "ataques": "6",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": null,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Goblin",
+  "unidades": [
+   {
+    "nombre": "Goblins",
+    "tipo": "Infantry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 30,
+    "min": 4,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Squig Herd",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 30,
+    "min": null,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Trolls",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 4,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Wolf Riders",
+    "tipo": "Cavalry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": 2,
+    "max": null,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Wolf Chariots",
+    "tipo": "Chariot",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": null,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Pump Wagon",
+    "tipo": "Chariot",
+    "ataques": "D6",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 50,
+    "min": null,
+    "max": 2,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Giant",
+    "tipo": "Monster",
+    "ataques": "8",
+    "impactos": "8",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 135,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Doom Diver",
+    "tipo": "Artillery",
+    "ataques": "1/3",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Spear Chukka",
+    "tipo": "Artillery",
+    "ataques": "1/2 + skewer",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 65,
+    "min": null,
+    "max": 2,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Goblin Warboss",
+    "tipo": "General",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Goblin Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Goblin Shaman",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "6",
+    "tamano": "1",
+    "coste": 30,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Chariot",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 5,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Wyvern",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Witch Hunter",
+  "unidades": [
+   {
+    "nombre": "Zealots",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 35,
+    "min": 3,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Halberdiers",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 45,
+    "min": null,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Crossbowmen",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 55,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Handgunners",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 65,
+    "min": null,
+    "max": 4,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Flagellants",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 4,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Warhounds",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "0 or 6+",
+    "mando": "-",
+    "tamano": "+1",
+    "coste": 20,
+    "min": null,
+    "max": null,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Knights",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Pistoliers",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 95,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Cannon",
+    "tipo": "Artillery",
+    "ataques": "1/2+ bounce",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Warrior Priest",
+    "tipo": "Wizard",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 55,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "War Altar",
+    "tipo": "Chariot Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 15,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Chaos Dwarf",
+  "unidades": [
+   {
+    "nombre": "Chaos Dwarfs",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": 2,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Blunderbusses",
+    "tipo": "Infantry",
+    "ataques": "3/2",
+    "impactos": "4",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 2,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Hobgoblins",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 45,
+    "min": null,
+    "max": null,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Black Orcs",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Orc Slaves",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 40,
+    "min": null,
+    "max": 2,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Hobgoblin Wolf Riders",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": null,
+    "max": null,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Bull Centaurs",
+    "tipo": "Cavalry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 140,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Earthshaker Cannon",
+    "tipo": "Artillery",
+    "ataques": "1/3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Death Rocket",
+    "tipo": "Artillery",
+    "ataques": "1/1D6",
+    "impactos": "2",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 60,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Bolt Thrower",
+    "tipo": "Artillery",
+    "ataques": "1/2+skewer",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 65,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Sorcerer",
+    "tipo": "Wizard",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Great Taurus",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Lammasu",
+    "tipo": "Monstrous Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 35,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Sorcerer Lord",
+    "tipo": "Special Bonus",
+    "ataques": "-",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 25,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Wood Elf",
+  "unidades": [
+   {
+    "nombre": "Glade Guard",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 65,
+    "min": 2,
+    "max": 4,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Eternal Guard",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": 3,
+    "especial": null
+   },
+   {
+    "nombre": "Wardancers",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "0 or 5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 25,
+    "min": null,
+    "max": 4,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Waywatchers",
+    "tipo": "Infantry",
+    "ataques": "1/2",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 60,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Dryads",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": 1,
+    "max": null,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Treekin",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 2,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Glade Riders",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 3,
+    "especial": null
+   },
+   {
+    "nombre": "Wild Riders",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 2,
+    "especial": [
+     4,
+     5
+    ]
+   },
+   {
+    "nombre": "Warhawk Riders",
+    "tipo": "Monster",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Treeman",
+    "tipo": "Monster",
+    "ataques": "6",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 130,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4,
+     7
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "10",
+    "tamano": "1",
+    "coste": 155,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Noble",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Treeman Ancient",
+    "tipo": "Hero",
+    "ataques": "+3",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 130,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Branchwraith",
+    "tipo": "Hero",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   },
+   {
+    "nombre": "Spellweaver",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Giant Stag",
+    "tipo": "Special Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 10,
+    "min": null,
+    "max": 1,
+    "especial": [
+     10
+    ]
+   },
+   {
+    "nombre": "Unicorn",
+    "tipo": "Special Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 15,
+    "min": null,
+    "max": 1,
+    "especial": [
+     11
+    ]
+   },
+   {
+    "nombre": "Warhawk",
+    "tipo": "Monstrous Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 15,
+    "min": null,
+    "max": 1,
+    "especial": [
+     12
+    ]
+   },
+   {
+    "nombre": "Forest Dragon",
+    "tipo": "Monstrous Mount",
+    "ataques": "+3",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 100,
+    "min": null,
+    "max": 1,
+    "especial": [
+     13
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Beastmen",
+  "unidades": [
+   {
+    "nombre": "Gor",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": 2,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Ungor",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 45,
+    "min": 2,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Bestigors",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Minotaurs",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "4",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Centigors",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": null,
+    "max": 2,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Chaos Hounds",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 40,
+    "min": null,
+    "max": 6,
+    "especial": null
+   },
+   {
+    "nombre": "Tuskgore Chariots",
+    "tipo": "Chariot",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 95,
+    "min": null,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Dragon Ogres",
+    "tipo": "Monster",
+    "ataques": "6",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 230,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Chaos Spawn",
+    "tipo": "Monster",
+    "ataques": "3/3",
+    "impactos": "4",
+    "armadura": "3+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 110,
+    "min": null,
+    "max": 2,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Dragon Ogre Shaggoth",
+    "tipo": "Monster",
+    "ataques": "8",
+    "impactos": "8",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 160,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Beastlord",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Doombull",
+    "tipo": "Hero",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "6",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Wargor",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Bray Shaman",
+    "tipo": "Wizard",
+    "ataques": "+0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Tuskgor Chariot",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 5,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Norse",
+  "unidades": [
+   {
+    "nombre": "Bondsmen",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": 2,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Huscarls",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": 1,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Huntsmen",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 55,
+    "min": null,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Berserkers",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 1,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Ulfwerener",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 1,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Hird Horsemen",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 4,
+    "especial": null
+   },
+   {
+    "nombre": "Storm Giant",
+    "tipo": "Monster",
+    "ataques": "8",
+    "impactos": "8",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 135,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "War Mammoth",
+    "tipo": "Monster",
+    "ataques": "8",
+    "impactos": "10",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 180,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Valkyries",
+    "tipo": "Monster",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Jarl",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Shaman",
+    "tipo": "Wizard",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Were Kin",
+    "tipo": "Special Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 40,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Horn of Resounding",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 20,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Cathay",
+  "unidades": [
+   {
+    "nombre": "Bannermen",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 50,
+    "min": 3,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Crossbows",
+    "tipo": "Infantry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 40,
+    "min": 1,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Handguns",
+    "tipo": "Infantry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 50,
+    "min": null,
+    "max": null,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Terracotta Warriors",
+    "tipo": "Infantry",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 30,
+    "min": null,
+    "max": 6,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Maneaters",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 140,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Chariots",
+    "tipo": "Chariot",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Imperial Cavalry",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Hu Cavalry",
+    "tipo": "Cavalry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": 3,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Rocket Launcher",
+    "tipo": "Artillery",
+    "ataques": "1/1D6",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "1",
+    "coste": 55,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Triple Bows",
+    "tipo": "Artillery",
+    "ataques": "1/2+skewer",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 65,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "General",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Hero",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 2,
+    "especial": null
+   },
+   {
+    "nombre": "Sorcerer",
+    "tipo": "Wizard",
+    "ataques": "0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "7",
+    "tamano": "1",
+    "coste": 45,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Chariot",
+    "tipo": "Chariot Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 5,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Celestial Dragon",
+    "tipo": "Monstrous Mount",
+    "ataques": "+3",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "+1",
+    "tamano": "-",
+    "coste": 100,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Tiger",
+    "tipo": "Special Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 20,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Qilin",
+    "tipo": "Special Mount",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 15,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Nippon",
+  "unidades": [
+   {
+    "nombre": "Ashigaru",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 45,
+    "min": 1,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Ashigaru Bowmen",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 55,
+    "min": null,
+    "max": null,
+    "especial": null
+   },
+   {
+    "nombre": "Ashigaru Teppo",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 65,
+    "min": null,
+    "max": 2,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Samurai",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 80,
+    "min": 2,
+    "max": 4,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Mikata (Ronin & Monks)",
+    "tipo": "Infantry",
+    "ataques": "5",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 2,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Ninja",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": 2,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Oni",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Samurai Cavalry",
+    "tipo": "Cavalry",
+    "ataques": "4",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 110,
+    "min": null,
+    "max": 3,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Komainu",
+    "tipo": "Cavalry",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 40,
+    "min": null,
+    "max": 3,
+    "especial": [
+     5,
+     6
+    ]
+   },
+   {
+    "nombre": "Tengu",
+    "tipo": "Monster",
+    "ataques": "2",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5,
+     7
+    ]
+   },
+   {
+    "nombre": "Shogun",
+    "tipo": "General",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "9",
+    "tamano": "1",
+    "coste": 125,
+    "min": 1,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Daimyo",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Shugenja",
+    "tipo": "Hero",
+    "ataques": "0",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   },
+   {
+    "nombre": "Tatsu",
+    "tipo": "Monstrous Mount",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 80,
+    "min": null,
+    "max": 1,
+    "especial": [
+     10
+    ]
+   },
+   {
+    "nombre": "Shrine",
+    "tipo": "Special Bonus",
+    "ataques": "-",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "-",
+    "tamano": "-",
+    "coste": 30,
+    "min": 1,
+    "max": 1,
+    "especial": [
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "ejercito": "Regiments of Renown",
+  "unidades": [
+   {
+    "nombre": "Pirazzo‘s Lost Legion",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Alcatani Fellowship",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": 1,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Ricco‘s Republican Guard",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": null,
+    "max": 1,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Leopold‘s Leopard Company",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": 1,
+    "especial": [
+     1
+    ]
+   },
+   {
+    "nombre": "Marksmen of Miragliano",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 65,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Braganza‘s Besiegers",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Lumpin Croop‘s Cocks",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 1,
+    "especial": [
+     2
+    ]
+   },
+   {
+    "nombre": "Vespero‘s Vendetta",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 60,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "The Cursed Company",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 1,
+    "especial": [
+     4
+    ]
+   },
+   {
+    "nombre": "Mengil‘s Manflyers",
+    "tipo": "Infantry",
+    "ataques": "3/2",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": [
+     5
+    ]
+   },
+   {
+    "nombre": "Anakonda‘s Amazons",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 75,
+    "min": null,
+    "max": 1,
+    "especial": [
+     3
+    ]
+   },
+   {
+    "nombre": "Bearmen of Urslo",
+    "tipo": "Infantry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Ruglud‘s Armoured Orcs",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Long Drong‘s Slayer Pirates",
+    "tipo": "Infantry",
+    "ataques": "3/1",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 120,
+    "min": null,
+    "max": 1,
+    "especial": [
+     6
+    ]
+   },
+   {
+    "nombre": "Golgfag‘s Mercenary Ogres",
+    "tipo": "Infantry",
+    "ataques": "4",
+    "impactos": "4",
+    "armadura": "5+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 115,
+    "min": null,
+    "max": 1,
+    "especial": [
+     7
+    ]
+   },
+   {
+    "nombre": "Voland‘s Venators",
+    "tipo": "Cavalry",
+    "ataques": "3",
+    "impactos": "3",
+    "armadura": "4+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 120,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "Al Muktar‘s Desert Dogs",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Oglah Khan‘s Wolfboyz",
+    "tipo": "Cavalry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 70,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Tichi-Huichi‘s Raiders",
+    "tipo": "Cavalry",
+    "ataques": "3/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 85,
+    "min": null,
+    "max": 1,
+    "especial": [
+     8
+    ]
+   },
+   {
+    "nombre": "Birdmen of Catrazza",
+    "tipo": "Infantry",
+    "ataques": "2/1",
+    "impactos": "3",
+    "armadura": "6+",
+    "mando": "-",
+    "tamano": "3",
+    "coste": 95,
+    "min": null,
+    "max": 1,
+    "especial": [
+     9
+    ]
+   },
+   {
+    "nombre": "Bronzino‘s Galloper Guns",
+    "tipo": "Artillery",
+    "ataques": "1/2 + bounce",
+    "impactos": "2",
+    "armadura": "0",
+    "mando": "-",
+    "tamano": "2",
+    "coste": 95,
+    "min": null,
+    "max": 1,
+    "especial": [
+     10
+    ]
+   },
+   {
+    "nombre": "Asarnil The Dragonlord",
+    "tipo": "Hero",
+    "ataques": "+4",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 190,
+    "min": null,
+    "max": 1,
+    "especial": [
+     11
+    ]
+   },
+   {
+    "nombre": "Gotrek and Felix",
+    "tipo": "Hero",
+    "ataques": "+2",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 100,
+    "min": null,
+    "max": 1,
+    "especial": null
+   },
+   {
+    "nombre": "The Witch Hunters",
+    "tipo": "Hero",
+    "ataques": "+1",
+    "impactos": "-",
+    "armadura": "-",
+    "mando": "8",
+    "tamano": "1",
+    "coste": 90,
+    "min": null,
+    "max": 1,
+    "especial": null
+   }
+  ]
+ }
+]

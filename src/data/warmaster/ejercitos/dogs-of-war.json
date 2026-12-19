@@ -1,0 +1,334 @@
+{
+ "id": "dogs-of-war",
+ "nombre": "Perros de Guerra",
+ "en": "Dogs of War",
+ "unidades": [
+  {
+   "nombre": "Piqueros",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 50,
+   "min": 2,
+   "max": null,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Ballesteros",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 55,
+   "min": 2,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Arcabuceros",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 65,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Espadachines",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 45,
+   "min": null,
+   "max": 4,
+   "reglas": []
+  },
+  {
+   "nombre": "Ogros",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "4",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 105,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Enanos",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "4",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Bárbaros del Caos",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Caballería Ligera",
+   "tipo": "caballeria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 75,
+   "min": null,
+   "max": 4,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Caballeros",
+   "tipo": "caballeria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Artillería a Caballo",
+   "tipo": "artilleria",
+   "ataques": "1/2+ bounce",
+   "impactos": "2",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "2",
+   "coste": 85,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ]
+  },
+  {
+   "nombre": "Gigante",
+   "tipo": "monstruo",
+   "ataques": "8",
+   "impactos": "8",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 135,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ]
+  },
+  {
+   "nombre": "Hombres Pájaro",
+   "tipo": "infanteria",
+   "ataques": "2/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 85,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "7"
+   ]
+  },
+  {
+   "nombre": "General",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "9",
+   "tamano": "1",
+   "coste": 125,
+   "min": 1,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Héroe",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 2,
+   "reglas": []
+  },
+  {
+   "nombre": "Pagador",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "8"
+   ]
+  },
+  {
+   "nombre": "Mago",
+   "tipo": "hechicero",
+   "ataques": "+0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "7",
+   "tamano": "1",
+   "coste": 45,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Grifo",
+   "tipo": "montura-monstruosa",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "9"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Carro de Pago",
+   "tipo": "montura-carro",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 20,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "8"
+   ],
+   "para": [
+    "Pagador"
+   ]
+  }
+ ],
+ "reglasEjercito": [],
+ "reglas": {
+  "1": [
+   "Piqueros",
+   "Se colocan de cara al lado corto de la peana, como la caballería. No pueden entrar (ni en parte) en terreno denso. Solo cuentan como defendidos luchando por el frente (en altura o tras un obstáculo bajo). El enemigo no gana bonificaciones por cargar contra su frente y ellos tampoco las ganan al cargar. Solo apoyan y son apoyados por otros Piqueros. En lo demás son infantería."
+  ],
+  "2": [
+   "Arcabuceros",
+   "Los enemigos cuentan su Armadura un punto peor contra sus disparos. Por cada 1000 puntos completos, una unidad de Ballesteros puede cambiarse por Arcabuceros (pagando los 10 puntos de diferencia) y sigue contando para el mín./máx. de Ballesteros (y para el de Arcabuceros)."
+  ],
+  "3": [
+   "Ogros",
+   "Deben usar su iniciativa para cargar contra una unidad de humanos (no Enanos ni Elfos) a 20cm o menos al inicio de la fase de Mando si pueden alcanzarla, automáticamente."
+  ],
+  "4": [
+   "Caballería Ligera",
+   "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (para cargar necesita línea de visión desde el frente)."
+  ],
+  "5": [
+   "Artillería a Caballo",
+   "Cañones ligeros: mueven 20cm (10cm a media velocidad), siguen las reglas de artillería y de disparo de cañón (rebote, sin salvación y reducción de cobertura, reglamento p.74), pero con alcance de 40cm. Pueden disparar metralla a los enemigos que cargan."
+  ],
+  "6": [
+   "Gigante",
+   "Siempre recibe órdenes por separado (solo en brigada con otros Gigantes). Si falla la orden, ignora las pifias y tira en la tabla «El Gigante se desmadra»: 1 no hace nada; 2 va hacia el borde de mesa más cercano y carga contra quien encuentre; 3 lanza algo a la unidad visible más cercana a 5×D6 cm (3 Ataques); 4 avanza recto a toda velocidad, carga a enemigos y atraviesa a amigos confundiéndolos; 5 va hacia el enemigo visible más cercano y carga; 6 corre al doble contra el enemigo visible más cercano y dobla sus Ataques en la primera ronda. Si acumula 5-7 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: 4 Impactos y 4 Ataques. Causa terror."
+  ],
+  "7": [
+   "Hombres Pájaro",
+   "Vuelan y siguen usando sus ballestas. Por ser voladores torpes, cualquier tropa puede perseguirlos. Se colocan de cara al lado largo, como la infantería."
+  ],
+  "8": [
+   "Pagador y Carro de Pago",
+   "Solo puede haber un Pagador y solo él puede usar el Carro. Con el Carro puede sobornar a las tropas: +1 a todas sus tiradas de Mando durante un solo turno."
+  ],
+  "9": [
+   "Grifo",
+   "Generales, Magos y Héroes pueden montarlo. Vuela (100cm) y añade +2 Ataques. La unidad con un Grifo causa terror."
+  ]
+ },
+ "hechizos": [
+  [
+   "Bola de Fuego",
+   "5+",
+   "30cm",
+   "Línea imaginaria de 30cm desde el Mago: cada unidad bajo ella (también las propias) sufre tres ataques de disparo. Puede rechazar a las no trabadas; en las trabadas los impactos pasan a la primera ronda de combate."
+  ],
+  [
+   "Voz de Mando",
+   "5+",
+   "30cm",
+   "Sobre una unidad amiga no trabada (nunca una brigada): puede moverse como si hubiera recibido una orden. Los personajes unidos no se mueven con ella."
+  ],
+  [
+   "Hechizo Extraño",
+   "4+",
+   "30cm",
+   "Sobre una unidad enemiga, la vea o no, hasta el final del siguiente turno del rival: mueve a media velocidad y cuenta a todos los enemigos como terroríficos aunque sea inmune; si causaba terror deja de hacerlo. No Muertos y Demonios no sufren el efecto del terror."
+  ],
+  [
+   "Teletransporte",
+   "2+",
+   "N/A",
+   "El Mago se coloca en cualquier lugar de la mesa (puede unirse o dejar una unidad) y después puede lanzar un segundo hechizo distinto."
+  ]
+ ]
+}

@@ -1,0 +1,293 @@
+{
+ "id": "nippon",
+ "nombre": "Nippon",
+ "en": "Nippon",
+ "unidades": [
+  {
+   "nombre": "Ashigaru",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 45,
+   "min": 1,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Arqueros Ashigaru",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 55,
+   "min": null,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Ashigaru Teppo",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 65,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Samurái",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 80,
+   "min": 2,
+   "max": 4,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Mikata",
+   "tipo": "infanteria",
+   "ataques": "5",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 70,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Ninja",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": null,
+   "max": 2,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "Oni",
+   "tipo": "infanteria",
+   "ataques": "4",
+   "impactos": "4",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ],
+   "sinObjetos": true
+  },
+  {
+   "nombre": "Caballería Samurái",
+   "tipo": "caballeria",
+   "ataques": "4",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 3,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Komainu",
+   "tipo": "caballeria",
+   "ataques": "2",
+   "impactos": "3",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 40,
+   "min": null,
+   "max": 3,
+   "reglas": [
+    "5",
+    "6"
+   ],
+   "sinObjetos": true
+  },
+  {
+   "nombre": "Tengu",
+   "tipo": "monstruo",
+   "ataques": "2",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5",
+    "7"
+   ],
+   "sinObjetos": true
+  },
+  {
+   "nombre": "Shogun",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "9",
+   "tamano": "1",
+   "coste": 125,
+   "min": 1,
+   "max": 1,
+   "reglas": [
+    "8"
+   ]
+  },
+  {
+   "nombre": "Daimyo",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Shugenja",
+   "tipo": "heroe",
+   "ataques": "0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 90,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "9"
+   ]
+  },
+  {
+   "nombre": "Tatsu",
+   "tipo": "montura-monstruosa",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "10"
+   ],
+   "para": [
+    "General",
+    "Héroe"
+   ]
+  },
+  {
+   "nombre": "Santuario",
+   "tipo": "mejora-especial",
+   "ataques": "-",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 30,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "11"
+   ],
+   "para": [
+    "Shugenja"
+   ],
+   "maxEjercito": 1
+  }
+ ],
+ "reglasEjercito": [
+  [
+   "Honor y Deber",
+   "El ejército de Nippon suma 1 al número de unidades que debe perder para retirarse (16 unidades: se retira con 9 bajas en vez de 8)."
+  ]
+ ],
+ "reglas": {
+  "1": [
+   "Ashigaru Teppo",
+   "Arcabuces de pólvora: el enemigo sufre -1 a sus tiradas de Armadura contra ellos."
+  ],
+  "2": [
+   "Bushido",
+   "Los Samuráis no pueden usar la iniciativa para evadirse y tiran un dado menos por retroceso."
+  ],
+  "3": [
+   "Mikata",
+   "Siempre usan su iniciativa para cargar si pueden y no reciben órdenes en su lugar; nunca se evaden. No pueden ser rechazados por disparos ni tiran por retroceso, y deben perseguir o avanzar si vencen. No les afecta el terror en combate."
+  ],
+  "4": [
+   "Ninja",
+   "Alcance de disparo de 15cm y visión de 360° (para cargar necesitan línea de visión desde el frente). Pueden infiltrarse una vez empezada la partida: elige un punto en terreno denso o en cualquier borde salvo el del rival y da una orden de infiltración desde cualquier personaje (alcance en toda la mesa; aplica distancia y enemigos cercanos, no terreno denso). Si sale bien, coloca una peana y el resto alrededor sin tocar enemigos; cuenta como su primera orden. Si falla, puede intentarlo otro turno. Ignoran las penalizaciones de terreno denso. Cuentan como Corredores de Alcantarilla con las reglas de exploradores."
+  ],
+  "5": [
+   "Demonios del Templo",
+   "Inmunes al terror y no pueden llevar objetos mágicos. Inestabilidad demoníaca: al inicio de tu fase de Mando, cada unidad de Demonios que haya perdido al menos una peana tira 1D6 (-1 si solo le queda una): 0-1 pierde una peana (y el personaje unido si era la última); 2-3 queda confundida; 4-5 sin efecto, o deja de estar confundida; 6 recupera una peana en formación."
+  ],
+  "6": [
+   "Komainu",
+   "+1 Ataque al cargar contra un enemigo al descubierto, como carros y monstruos. Sufren inestabilidad y son inmunes al terror como Demonios del Templo."
+  ],
+  "7": [
+   "Tengu",
+   "Vuelan. Se colocan de cara al lado largo, como la infantería. Sufren inestabilidad y son inmunes al terror como Demonios del Templo."
+  ],
+  "8": [
+   "Shogun",
+   "Si un Héroe de Nippon (Daimyo o Shugenja) saca un doble 6 al dar órdenes, tira en la tabla de pifias con -1. Si sale «Debes estar loco», el -1 al Mando se aplica a una unidad de Samuráis o Caballería Samurái de la orden o brigada, si la hay (eliges cuál)."
+  ],
+  "9": [
+   "Shugenja",
+   "Si un Hechicero enemigo a 50cm lanza un hechizo, puede anularlo con 4+ en 1D6 (un intento por hechizo aunque haya varios Shugenja). Suma +1 a las tiradas de inestabilidad demoníaca de unidades amigas a 20cm. Puede llevar un Pergamino de Disipación."
+  ],
+  "10": [
+   "Tatsu",
+   "El General y los Héroes pueden montarlo. Vuela, causa terror y añade +2 Ataques."
+  ],
+  "11": [
+   "Santuario",
+   "Solo uno en el ejército, en la peana de un Shugenja. Una vez por batalla suma +1 a su intento de anular un hechizo. Además, en tu fase de Disparo puede invocar a los dioses: con 4+ en 1D6, todas las unidades de Nippon a 20cm no sufren el terror hasta el inicio de tu siguiente turno."
+  ]
+ },
+ "hechizos": [],
+ "rupturaExtra": 1
+}

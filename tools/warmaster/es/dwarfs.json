@@ -1,0 +1,72 @@
+{
+ "nombre": "Enanos",
+ "en": "Dwarfs",
+ "unidades": [
+  "Guerreros",
+  "Mineros",
+  "Arcabuceros",
+  "Montaraces",
+  "Matadores",
+  "Cañón",
+  "Cañón lanzallamas",
+  "Girocóptero",
+  "General",
+  "Héroe",
+  "Herrero Rúnico",
+  "Yunque"
+ ],
+ "monturas": {
+  "Yunque": [
+   "Herrero Rúnico"
+  ]
+ },
+ "mejoras": [
+  {
+   "nombre": "Piedra del Juramento",
+   "coste": 15,
+   "para": "Héroe",
+   "max": 1,
+   "texto": "Un Héroe del ejército puede llevarla. Una vez por partida inspira a la unidad a la que se ha unido (salvo Matadores): el Héroe y la unidad ganan +1 Ataque por peana y son inmunes al terror hasta el final de la fase de Combate."
+  }
+ ],
+ "reglasEjercito": [],
+ "reglas": {
+  "1": [
+   "Arcabuceros",
+   "Los enemigos cuentan su Armadura un punto peor contra sus disparos. Por cada 1000 puntos completos, una unidad de Arcabuceros puede sustituir a una de Guerreros y sigue contando para el mín./máx. de Guerreros (y para el máximo de Arcabuceros)."
+  ],
+  "2": [
+   "Montaraces",
+   "Por cada 1000 puntos completos, una unidad puede no desplegarse e infiltrarse durante la partida: elige un punto en terreno denso o en cualquier borde salvo el del rival y da una orden de infiltración desde cualquier personaje (su alcance cubre toda la mesa; aplica distancia y enemigos cercanos, no terreno denso). Si sale bien, coloca una peana allí y el resto en formación alrededor, sin tocar enemigos; esa orden cuenta como su primera. Si falla, puede intentarlo en otro turno. No sufren -1 al Mando por terreno denso y pueden perseguir a cualquier tipo de enemigo."
+  ],
+  "3": [
+   "Matadores",
+   "Siempre usan su iniciativa para cargar si pueden y no reciben órdenes en su lugar; nunca se evaden. No pueden ser rechazados por disparos ni tiran por retroceso, y deben perseguir o avanzar si vencen. No les afecta el terror y tienen +1 Ataque contra peanas de Monstruo. Puntos de victoria: si al final les queda alguna peana, el rival gana su valor completo; si son destruidos, nadie gana puntos (pero cuentan como pérdida para la retirada)."
+  ],
+  "4": [
+   "Cañones",
+   "Reglas completas en el reglamento (p.74)."
+  ],
+  "5": [
+   "Cañón lanzallamas",
+   "Alcance 30cm y 2D6 Ataques. Si sale un doble, tira en la tabla de fallos: 1 explota sin atacar; 2 lanza 4+2D6 Ataques y explota; 3 seis Ataques y en adelante solo 1D6; 4 se apaga y no dispara este turno; 5 diez Ataques este turno; 6 12+D6 Ataques. Puede disparar a enemigos que cargan."
+  ],
+  "6": [
+   "Girocóptero",
+   "Máquina voladora: siempre es una unidad sola, recibe órdenes por separado, no va en brigada y ningún personaje puede unirse a ella en combate. Su arma hace que el enemigo cuente su Armadura un punto peor. Visión de 360° para evadirse y disparar; para cargar necesita línea de visión desde el frente."
+  ],
+  "7": [
+   "Héroe",
+   "Un Héroe del ejército puede llevar una Piedra del Juramento por +15 puntos (ver mejoras)."
+  ],
+  "8": [
+   "Herrero Rúnico",
+   "No lanza hechizos, pero si un Hechicero enemigo a 50cm lanza uno, puede intentar anularlo con 4+ en 1D6. Puede intentarlo con cualquier número de hechizos por turno, pero solo una vez por hechizo aunque haya varios Herreros."
+  ],
+  "9": [
+   "Yunque",
+   "Solo uno en el ejército, en la peana de un Herrero Rúnico. Una vez por batalla suma +1 a su tirada de antimagia. Además, en su fase de Disparo puede golpearlo: con 4+ en 1D6, todas las unidades enanas a 20cm son inmunes al terror hasta el inicio del siguiente turno enano."
+  ]
+ },
+ "hechizos": []
+}

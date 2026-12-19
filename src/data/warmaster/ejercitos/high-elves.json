@@ -1,0 +1,277 @@
+{
+ "id": "high-elves",
+ "nombre": "Altos Elfos",
+ "en": "High Elves",
+ "unidades": [
+  {
+   "nombre": "Lanceros",
+   "tipo": "infanteria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 60,
+   "min": 2,
+   "max": null,
+   "reglas": []
+  },
+  {
+   "nombre": "Arqueros",
+   "tipo": "infanteria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 75,
+   "min": 1,
+   "max": null,
+   "reglas": [
+    "1"
+   ]
+  },
+  {
+   "nombre": "Yelmos Plateados",
+   "tipo": "caballeria",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 110,
+   "min": null,
+   "max": 3,
+   "reglas": []
+  },
+  {
+   "nombre": "Segadores",
+   "tipo": "caballeria",
+   "ataques": "3/1",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 90,
+   "min": null,
+   "max": 3,
+   "reglas": []
+  },
+  {
+   "nombre": "Carros",
+   "tipo": "carro",
+   "ataques": "3",
+   "impactos": "3",
+   "armadura": "5+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 95,
+   "min": null,
+   "max": 3,
+   "reglas": []
+  },
+  {
+   "nombre": "Águilas Gigantes",
+   "tipo": "monstruo",
+   "ataques": "2",
+   "impactos": "3",
+   "armadura": "6+",
+   "mando": "-",
+   "tamano": "3",
+   "coste": 70,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "2"
+   ]
+  },
+  {
+   "nombre": "Jinete de Dragón",
+   "tipo": "monstruo",
+   "ataques": "6/3",
+   "impactos": "6",
+   "armadura": "4+",
+   "mando": "-",
+   "tamano": "1",
+   "coste": 270,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "3"
+   ]
+  },
+  {
+   "nombre": "Lanzavirotes",
+   "tipo": "artilleria",
+   "ataques": "1/3",
+   "impactos": "2",
+   "armadura": "0",
+   "mando": "-",
+   "tamano": "2",
+   "coste": 55,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "4"
+   ]
+  },
+  {
+   "nombre": "General",
+   "tipo": "general",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "10",
+   "tamano": "1",
+   "coste": 180,
+   "min": 1,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Héroe",
+   "tipo": "heroe",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 80,
+   "min": null,
+   "max": 1,
+   "reglas": []
+  },
+  {
+   "nombre": "Mago Alto Elfo",
+   "tipo": "hechicero",
+   "ataques": "+0",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "8",
+   "tamano": "1",
+   "coste": 90,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "5"
+   ]
+  },
+  {
+   "nombre": "Águila Gigante",
+   "tipo": "montura-monstruosa",
+   "ataques": "+2",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 20,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "6"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Dragón",
+   "tipo": "montura-monstruosa",
+   "ataques": "+3",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 100,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "3"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Carro",
+   "tipo": "montura-carro",
+   "ataques": "+1",
+   "impactos": "-",
+   "armadura": "-",
+   "mando": "-",
+   "tamano": "-",
+   "coste": 5,
+   "min": null,
+   "max": 1,
+   "reglas": [
+    "7"
+   ],
+   "para": [
+    "General",
+    "Héroe",
+    "Hechicero"
+   ]
+  }
+ ],
+ "reglasEjercito": [],
+ "reglas": {
+  "1": [
+   "Arqueros",
+   "Suman +1 a sus tiradas de disparo: impactan con 3+ a objetivos al descubierto, 4+ a defendidos y 5+ a fortificados."
+  ],
+  "2": [
+   "Águilas Gigantes",
+   "Vuelan."
+  ],
+  "3": [
+   "Dragones",
+   "Vuelan. Los Jinetes de Dragón y cualquier unidad con un personaje en Dragón causan terror. Si un Jinete de Dragón acumula 4-5 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: se descartan los impactos y queda en 3 Impactos y 3/2 Ataques. Aliento de fuego: 20cm, 3 Ataques que impactan con 4+ (también el Dragón de un personaje unido a una unidad no trabada). Generales, Hechiceros y Héroes pueden montar un Dragón: vuela (de 60 a 100cm) y añade +3 Ataques; si el personaje no está en una unidad no puede usar el aliento."
+  ],
+  "4": [
+   "Lanzavirotes",
+   "Reglas en la sección de Artillería y Máquinas del reglamento (p.75)."
+  ],
+  "5": [
+   "Mago Alto Elfo",
+   "Puede repetir un hechizo fallido con cualquier resultado salvo un 1."
+  ],
+  "6": [
+   "Águila Gigante (montura)",
+   "Generales, Hechiceros y Héroes pueden montarla. Vuela (de 60 a 100cm) y añade +2 Ataques."
+  ],
+  "7": [
+   "Carro (montura)",
+   "Generales, Hechiceros y Héroes pueden ir en carro: +1 Ataque."
+  ]
+ },
+ "hechizos": [
+  [
+   "Tormenta de Piedra",
+   "6+",
+   "30cm",
+   "Afecta a todas las unidades enemigas a su alcance: cada una sufre 3 Ataques. No rechaza a las no trabadas; en las trabadas los impactos pasan a la primera ronda de combate."
+  ],
+  [
+   "Fuego Celestial",
+   "4+",
+   "30cm",
+   "Sobre una unidad amiga no trabada de infantería o caballería con armas de proyectiles (no artillería), sin necesidad de verla. Puede disparar dos veces este turno (si ya disparó, otra vez); el segundo disparo tiene -1 para impactar."
+  ],
+  [
+   "Luz de Batalla",
+   "5+",
+   "30cm",
+   "Afecta a todas las unidades amigas a su alcance durante la siguiente fase de Combate: cada unidad y cada personaje unido a una unidad gana +1 Ataque, que puede asignarse a cualquier peana (y cambiar en cada ronda)."
+  ],
+  [
+   "Lluvia de Destrucción",
+   "5+",
+   "30cm",
+   "Sobre una unidad enemiga visible y no trabada: tres ataques de disparo (4+ para impactar) que ignoran la armadura. Puede rechazar."
+  ]
+ ]
+}

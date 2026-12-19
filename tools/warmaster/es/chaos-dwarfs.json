@@ -1,0 +1,23 @@
+{"nombre": "Enanos del Caos", "en": "Chaos Dwarfs",
+"unidades": ["Enanos del Caos", "Trabucos", "Hobgoblins", "Orcos Negros", "Esclavos Orcos", "Jinetes de Lobo Hobgoblin", "Centauros Toro", "Cañón Estremecedor", "Lanzacohetes de la Muerte", "Lanzavirotes", "General", "Héroe", "Hechicero", "Gran Tauro", "Lammasu", "Señor Hechicero"],
+"monturas": {"Gran Tauro": ["General", "Héroe", "Hechicero"], "Lammasu": ["Hechicero"], "Señor Hechicero": ["General"]},
+"maxEjercito": {"Lammasu": 1},
+"maxConjunto": [{"unidades": ["Cañón Estremecedor", "Lanzacohetes de la Muerte"], "max": 1, "texto": "Solo una pieza entre Cañones Estremecedores y Lanzacohetes de la Muerte por cada 1000 puntos."}],
+"reglasEjercito": [],
+"reglas": {
+"1": ["Trabucos", "Alcance de disparo de 15cm y 2 ataques de disparo; el enemigo sufre -1 a sus tiradas de Armadura. Por cada 1000 puntos completos, una unidad de Trabucos puede sustituir a una de Enanos del Caos y seguir contando para su mín./máx. (y para el máximo de Trabucos)."],
+"2": ["Hobgoblins", "Hobgoblins y Jinetes de Lobo Hobgoblin disparan solo hasta 15cm y tienen visión de 360° (para cargar necesitan línea de visión desde el frente). No pueden ir en brigada con Orcos Negros ni Esclavos Orcos salvo que la brigada incluya Enanos del Caos o Trabucos."],
+"3": ["Esclavos Orcos", "Sufren un -1 adicional al Mando al recibir órdenes, salvo en brigada con Orcos Negros, Enanos del Caos o Trabucos."],
+"4": ["Cañón Estremecedor", "Es un Lanzapiedras (reglamento p.75), pero su retroceso causa confusión con 4+ en vez de 6, y las unidades en contacto con la víctima quedan confundidas con un 6 en 1D6 (tira por cada una). Solo una pieza entre Cañones Estremecedores y Lanzacohetes por cada 1000 puntos."],
+"5": ["Lanzacohetes de la Muerte", "Como un Lanzapiedras (reglamento p.75), pero dispara 1D6 veces por fase y la Armadura salva con -1. Si la tirada de disparos es un 1, tira en la tabla de fallos: 1 ¡Bum! explota; 2-3 solo un ataque; 4-5 se pasa y hace D6 ataques a la primera unidad tras el objetivo, sin importar el alcance (si sale 1 no se vuelve a tirar fallo); 6 hace 2D6 ataques. Solo una pieza entre Lanzacohetes y Cañones Estremecedores por cada 1000 puntos."],
+"6": ["Lanzavirotes", "Es un Lanzavirotes hobgoblin (reglamento p.75)."],
+"7": ["Gran Tauro", "Cualquier personaje puede montarlo. Causa terror y vuela."],
+"8": ["Lammasu", "Un Hechicero enano del Caos puede montarlo. Vuela y, una vez por turno, puede intentar anular con 4+ un hechizo enemigo lanzado sobre una unidad amiga a 30cm. Solo uno en el ejército."],
+"9": ["Señor Hechicero", "El General puede ser un Señor Hechicero: lanza hechizos como un Hechicero, puede llevar un objeto de Hechicero y, una vez por batalla, suma +1 a la tirada para lanzar un hechizo (anunciándolo antes)."]
+},
+"hechizos": [
+["Mano Llameante", "4+", "N/A", "Si el Hechicero está en una unidad trabada: tres ataques contra una unidad enemiga en contacto con ella; los impactos pasan a la primera ronda de combate."],
+["Palabra de Miedo", "4+", "30cm", "Sobre una unidad amiga, la vea o no: causa terror durante la fase de Combate."],
+["Erupción Volcánica", "6+", "30cm", "Cada unidad enemiga a 30cm del Hechicero sufre 3 Ataques. No rechaza; en las trabadas los impactos pasan a la primera ronda de combate."],
+["Lluvia de Meteoritos", "5+", "30cm", "Línea imaginaria de 30cm desde el Hechicero: cada unidad bajo ella (también las propias) sufre tres ataques de disparo. Puede rechazar a las no trabadas; en las trabadas los impactos pasan a la primera ronda de combate."]
+]}

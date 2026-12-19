@@ -1,0 +1,102 @@
+[
+ {
+  "id": "albion",
+  "nombre": "Albión"
+ },
+ {
+  "id": "high-elves",
+  "nombre": "Altos Elfos"
+ },
+ {
+  "id": "araby",
+  "nombre": "Arabia"
+ },
+ {
+  "id": "bretonnia",
+  "nombre": "Bretonia"
+ },
+ {
+  "id": "chaos",
+  "nombre": "Caos"
+ },
+ {
+  "id": "cathay",
+  "nombre": "Catay"
+ },
+ {
+  "id": "witch-hunters",
+  "nombre": "Cazadores de Brujas"
+ },
+ {
+  "id": "vampire-counts",
+  "nombre": "Condes Vampiro"
+ },
+ {
+  "id": "daemons",
+  "nombre": "Demonios"
+ },
+ {
+  "id": "dark-elves",
+  "nombre": "Elfos Oscuros"
+ },
+ {
+  "id": "wood-elves",
+  "nombre": "Elfos Silvanos"
+ },
+ {
+  "id": "dwarfs",
+  "nombre": "Enanos"
+ },
+ {
+  "id": "chaos-dwarfs",
+  "nombre": "Enanos del Caos"
+ },
+ {
+  "id": "goblins",
+  "nombre": "Goblins"
+ },
+ {
+  "id": "beastmen",
+  "nombre": "Hombres Bestia"
+ },
+ {
+  "id": "lizardmen",
+  "nombre": "Hombres Lagarto"
+ },
+ {
+  "id": "empire",
+  "nombre": "Imperio"
+ },
+ {
+  "id": "kislev",
+  "nombre": "Kislev"
+ },
+ {
+  "id": "nippon",
+  "nombre": "Nippon"
+ },
+ {
+  "id": "norse",
+  "nombre": "Nórdicos"
+ },
+ {
+  "id": "orcs",
+  "nombre": "Orcos"
+ },
+ {
+  "id": "dogs-of-war",
+  "nombre": "Perros de Guerra"
+ },
+ {
+  "id": "ogre-kingdoms",
+  "nombre": "Reinos Ogros"
+ },
+ {
+  "id": "tomb-kings",
+  "nombre": "Reyes Funerarios"
+ },
+ {
+  "id": "skaven",
+  "nombre": "Skaven"
+ }
+]

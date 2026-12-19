@@ -1,0 +1,21 @@
+{"nombre": "Orcos", "en": "Orcs",
+"unidades": ["Guerreros Orcos", "Goblins", "Orcos Negros", "Trolls", "Ogros", "Jinetes de Jabalí", "Jinetes de Lobo", "Carros de Lobos", "Gigante", "Lanzapiedroz", "General Orco", "Héroe Orco", "Chamán Orco", "Héroe Goblin", "Chamán Goblin", "Serpiente Alada", "Carro"],
+"monturas": {"Serpiente Alada": ["General", "Héroe", "Hechicero"], "Carro": ["General", "Héroe", "Hechicero"]},
+"reglasEjercito": [],
+"reglas": {
+"1": ["Goblins", "Pueden disparar como si tuvieran arcos, pero con alcance de 15cm."],
+"2": ["Trolls", "Al dar una orden a una unidad de Trolls o a una brigada que la incluya, la penalización de Mando por distancia se duplica (a 40cm -2, a 60cm -4…). Regeneran: en cada ronda de combate, tras retirar las peanas completas, regeneran un impacto sobrante, que sigue contando para el resultado."],
+"3": ["Ogros", "Si al inicio de la fase de Mando pueden usar su iniciativa para cargar contra humanos, deben hacerlo automáticamente («humanos» incluye Guerreros y Bárbaros del Caos, no Enanos ni Elfos)."],
+"4": ["Jinetes de Lobo", "Alcance de disparo de 15cm y visión de 360° para evadirse y disparar (también a enemigos que cargan); para cargar necesitan línea de visión desde el frente."],
+"5": ["Gigantes", "Siempre reciben órdenes por separado (solo pueden ir en brigada con otros Gigantes). Si falla la orden, ignora las pifias y tira en la tabla «El Gigante se desmadra»: 1 no hace nada; 2 va hacia el borde de mesa más cercano y carga contra quien encuentre; 3 lanza algo a la unidad visible más cercana a 5×D6 cm (3 Ataques); 4 avanza recto a toda velocidad, carga a enemigos y atraviesa a amigos confundiéndolos; 5 va hacia el enemigo visible más cercano y carga; 6 corre al doble contra el enemigo visible más cercano y dobla sus Ataques en la primera ronda. Si acumula 5-7 impactos al final de la fase de Disparo o Combate y no está trabado, queda malherido: se descartan los impactos y queda en 4 Impactos y 4 Ataques. Causa terror."],
+"6": ["Lanzapiedroz", "Es un Lanzapiedras según el reglamento (p.75)."],
+"7": ["General Orco", "Una vez por partida, en la fase de Mando, ignora durante esa fase la penalización por tener un enemigo a 20cm de una unidad."],
+"8": ["Serpiente Alada", "Generales, Hechiceros y Héroes pueden montarlo. Vuela (de 60 a 100cm) y añade +2 Ataques. Una unidad con un jinete de Serpiente Alada causa terror."],
+"9": ["Carro", "Un General, Hechicero o Héroe puede ir en carro: +1 Ataque."]
+},
+"hechizos": [
+["Pie de Gork", "6+", "50cm", "Sobre una unidad enemiga no trabada a su alcance, la vea o no: seis ataques. No puede ser rechazada por él."],
+["¡Te pillé!", "5+", "30cm", "Línea imaginaria de 30cm desde el Chamán: cada unidad bajo ella (también las propias) sufre tres ataques de disparo. Puede rechazar a las no trabadas; en las trabadas, los impactos pasan a la primera ronda de combate."],
+["¡Largo!", "5+", "60cm", "Sobre una unidad enemiga no trabada a su alcance, la vea o no: retrocede 1D6×5cm hacia su borde de mesa por el camino más corto, como un retroceso por disparo, pero sin desbandarse."],
+["¡Waaagh!", "4+", "30cm", "Sobre una unidad amiga de Orcos o Goblins trabada (no Trolls, Ogros ni Gigantes), la vea o no. Durante la siguiente fase de Combate cada peana, incluidos los personajes unidos, suma +1 Ataque."]
+]}
