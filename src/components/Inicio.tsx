@@ -12,8 +12,18 @@ import type { ListaMordheim } from '../mordheim/tipos';
 import { INDICE_MORDHEIM, BANDAS_MORDHEIM } from '../mordheim/datos';
 import { costeTotal as costeMordheim, numGuerreros, oroDisponible, problemasListaM } from '../mordheim/logica';
 import logo from '../assets/logoTacticode.webp';
+import logoMordheim from '../assets/logo-mordheim.webp';
+import logoEpic from '../assets/logo-epic.webp';
+import logoPunka from '../assets/logo-punka.webp';
+import logoWarmaster from '../assets/logo-warmaster.webp';
 
 type Juego = 'punka' | 'epic' | 'mordheim';
+
+const JUEGOS: { id: Juego; nombre: string; logo: string; clase: string }[] = [
+  { id: 'mordheim', nombre: 'Mordheim', logo: logoMordheim, clase: 'mordheim' },
+  { id: 'epic', nombre: 'Epic Armageddon', logo: logoEpic, clase: 'epic' },
+  { id: 'punka', nombre: 'Punkapocalyptic', logo: logoPunka, clase: '' },
+];
 
 interface Props {
   bandas: Banda[]; ejercitos: ListaEpic[]; mordheim: ListaMordheim[]; ajustes: Ajustes; estado: Estado;
@@ -72,12 +82,21 @@ export function Inicio({ bandas, ejercitos, mordheim, ajustes, estado, onAbrir, 
         </div>
       </header>
       <main className="wrap">
-        <button className="big" onClick={() => setNueva(true)}>+ Nueva lista</button>
+        <h2 className="sec">Crear una lista</h2>
+        <div className="lists">
+          {JUEGOS.map(j => (
+            <button key={j.id} className={`lcard logo-juego ${j.clase}`} onClick={() => { setJuego(j.id); setNueva(true); }} aria-label={`Nueva lista de ${j.nombre}`}>
+              <img src={j.logo} alt={j.nombre} />
+              <span className="meta">+ Nueva lista de {j.nombre}</span>
+            </button>
+          ))}
+        </div>
 
-        {todas.length ? <>
-          <h2 className="sec">Tus listas</h2>
-          <div className="lists">
-            {todas.map(x => {
+        {todas.length ? JUEGOS.filter(j => todas.some(x => x.tipo === j.id)).map(j => (
+          <section key={j.id}>
+            <h2 className="sec">Tus listas<small>{j.nombre}</small></h2>
+            <div className="lists">
+              {todas.filter(x => x.tipo === j.id).map(x => {
               if (x.tipo === 'punka') {
                 const b = x.b, p = costeBanda(b, ajustes), mal = problemasBanda(b, ajustes).length;
                 return (
@@ -119,9 +138,10 @@ export function Inicio({ bandas, ejercitos, mordheim, ajustes, estado, onAbrir, 
                 <button className="lcdel" aria-label={`Borrar ${l.nombre}`} title="Borrar lista" onClick={() => setBorrar({ id: l.id, nombre: l.nombre })}>✕</button>
                 </div>
               );
-            })}
-          </div>
-        </> : <p className="empty">Aún no tienes ninguna lista. Crea una para empezar.</p>}
+              })}
+            </div>
+          </section>
+        )) : <p className="empty">Aún no tienes ninguna lista. Pulsa un juego para crear la primera.</p>}
 
         <div className="actions">
           <button className="ghost" onClick={() => fichero.current?.click()}>Importar JSON</button>
@@ -129,6 +149,19 @@ export function Inicio({ bandas, ejercitos, mordheim, ajustes, estado, onAbrir, 
           <input ref={fichero} type="file" accept="application/json,.json" hidden onChange={e => leerArchivo(e.target.files?.[0])} />
         </div>
         {aviso && <p className="hint">{aviso}</p>}
+
+        <h2 className="sec">Enlaces</h2>
+        <div className="lists">
+          <a className="lcard logo-juego" href="https://www.gestionatustorneos.es" target="_blank" rel="noopener noreferrer">
+            <img src={logoWarmaster} alt="Warmaster Revolution" />
+            <b>Gestiona tus torneos</b>
+            <span className="meta">Torneos de Warmaster · gestionatustorneos.es ↗</span>
+          </a>
+          <a className="lcard" href="https://plantillastow.netlify.app" target="_blank" rel="noopener noreferrer">
+            <b>Calculadora de plantillas</b>
+            <span className="meta">plantillastow.netlify.app ↗</span>
+          </a>
+        </div>
 
         <p className="hint foot">Las listas se guardan en este navegador. Usa «Exportar» para pasarlas a otro dispositivo.</p>
       </main>
@@ -144,7 +177,7 @@ export function Inicio({ bandas, ejercitos, mordheim, ajustes, estado, onAbrir, 
       )}
 
       {nueva && (
-        <Modal titulo="Nueva lista" onClose={() => setNueva(false)}>
+        <Modal titulo={`Nueva lista · ${JUEGOS.find(j => j.id === juego)?.nombre}`} onClose={() => setNueva(false)}>
           <form key={juego} onSubmit={e => {
             e.preventDefault();
             const fd = new FormData(e.currentTarget);
@@ -153,11 +186,6 @@ export function Inicio({ bandas, ejercitos, mordheim, ajustes, estado, onAbrir, 
             else if (juego === 'mordheim') onCrearMordheim(nombre, String(fd.get('banda')), Math.max(100, Number(fd.get('puntos')) || 500));
             else onCrearEpic(nombre, String(fd.get('ejercito')), Math.max(250, Number(fd.get('puntos')) || 3000));
           }}>
-            <div className="seg" role="radiogroup" aria-label="Juego">
-              <button type="button" className={juego === 'punka' ? 'on' : ''} onClick={() => setJuego('punka')}>Punkapocalyptic</button>
-              <button type="button" className={juego === 'epic' ? 'on' : ''} onClick={() => setJuego('epic')}>Epic Armageddon</button>
-              <button type="button" className={juego === 'mordheim' ? 'on' : ''} onClick={() => setJuego('mordheim')}>Mordheim</button>
-            </div>
             <label>Nombre<input name="nombre" required maxLength={60} placeholder={juego === 'punka' ? 'Los Oxidados' : juego === 'mordheim' ? 'Los Perros de Reikland' : 'Cruzada de Armageddon'} autoFocus /></label>
             {juego === 'punka' ? (
               <label>Facción
