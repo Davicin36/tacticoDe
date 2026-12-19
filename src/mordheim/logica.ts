@@ -1,7 +1,7 @@
-// Mordheim: coste en coronas de oro, valor de banda, comprobaciones y campaña.
+// Mordheim: coste en coronas de oro, valor de banda y comprobaciones de la banda.
 import type { Atributo, BandaMordheimDatos, GuerreroM, ItemLista, ListaMordheim, ObjetoMisc, TipoGuerrero } from './tipos';
 import { ATRIBUTOS } from './tipos';
-import { BANDAS_MORDHEIM, CATALOGO_M, ESPADAS_M, LESIONES_M, MAXIMOS_M, MISC_M, UMBRALES_M } from './datos';
+import { BANDAS_MORDHEIM, CATALOGO_M, ESPADAS_M, MAXIMOS_M, MISC_M } from './datos';
 import { nuevoId } from '../logic/banda';
 
 export const bandaDe = (l: ListaMordheim): BandaMordheimDatos => BANDAS_MORDHEIM[l.banda];
@@ -90,11 +90,6 @@ export const costeGuerrero = (b: BandaMordheimDatos, g: GuerreroM) => costeUnida
 export const costeTotal = (l: ListaMordheim) => {
   const b = bandaDe(l);
   return b ? vivos(l).reduce((s, g) => s + costeGuerrero(b, g), 0) : 0;
-};
-/** Coste de todo lo comprado, vivo o muerto (para cobrar del tesoro en campaña). */
-export const costeComprado = (l: ListaMordheim) => {
-  const b = bandaDe(l);
-  return b ? l.guerreros.reduce((s, g) => s + costeGuerrero(b, g), 0) : 0;
 };
 
 /** Guerreros que cuentan para el máximo (las Espadas de Alquiler no). */
@@ -203,17 +198,13 @@ export function problemasListaM(l: ListaMordheim): string[] {
   if (!b) return ['Banda desconocida.'];
   const out: string[] = [];
   const n = numGuerreros(l), max = maxGuerreros(l);
-  if (n < 3 && !l.campana) out.push('La banda debe tener al menos 3 guerreros.');
+  if (n < 3) out.push('La banda debe tener al menos 3 guerreros.');
   if (n > max) out.push(`Máximo ${max} guerreros en la banda (tienes ${n}).`);
-  if (l.campana) {
-    if (l.campana.tesoro < 0) out.push(`El tesoro está en negativo (${l.campana.tesoro} co).`);
-  } else {
-    const gastado = costeTotal(l), oro = oroDisponible(l);
-    if (gastado > oro) out.push(`Te has pasado ${gastado - oro} coronas de oro.`);
-  }
+  const gastado = costeTotal(l), oro = oroDisponible(l);
+  if (gastado > oro) out.push(`Te has pasado ${gastado - oro} coronas de oro.`);
   for (const [t, heroe] of [...b.heroes.map(x => [x, true] as const), ...b.secuaces.map(x => [x, false] as const)]) {
     const q = vivos(l).filter(g => g.tipo === t.id && !g.promovido).reduce((s, g) => s + g.cantidad, 0);
-    if (q < t.min && !l.campana) out.push(`Falta ${t.jefe ? 'el jefe: ' : ''}${t.nombre}.`);
+    if (q < t.min) out.push(`Falta ${t.jefe ? 'el jefe: ' : ''}${t.nombre}.`);
     if (t.max !== null && q > t.max) out.push(`Máximo ${t.max} ${t.nombre}${heroe ? '' : ' en la banda'} (tienes ${q}).`);
   }
   const heroes = vivos(l).filter(g => datosDe(b, g)?.heroe).length;
@@ -240,9 +231,7 @@ export const deClase = (l: ListaMordheim, c: Clase) => {
 /** Texto plano para copiar la banda. */
 export function listaComoTexto(l: ListaMordheim): string {
   const b = bandaDe(l);
-  const cab = l.campana
-    ? `Tesoro ${l.campana.tesoro} co · Piedra bruja ${l.campana.piedra} · ${l.campana.partidas.length} partidas`
-    : `${costeTotal(l)}/${oroDisponible(l)} coronas de oro`;
+  const cab = `${costeTotal(l)}/${oroDisponible(l)} coronas de oro`;
   const lineas = [`${l.nombre} — ${b.nombre}`, `${cab} · ${numGuerreros(l)} guerreros · Valor de banda ${valorBanda(l)}`, ''];
   for (const [titulo, c] of [['HÉROES', 'heroe'], ['SECUACES', 'secuaz'], ['ESPADAS DE ALQUILER', 'espada']] as const) {
     const gs = deClase(l, c).filter(g => !g.muerto);
@@ -250,19 +239,15 @@ export function listaComoTexto(l: ListaMordheim): string {
     lineas.push(titulo);
     for (const g of gs) {
       const t = datosDe(b, g)!.t;
-      const eq = [...equipoTexto(b, g), ...g.mutaciones, ...(g.habilidades ?? []), ...(g.hechizos ?? []), ...(g.lesiones ?? [])];
-      const exp = l.campana && ganaExp(t) ? ` · Exp ${expDe(b, g)}` : '';
-      lineas.push(`- ${g.cantidad > 1 ? `${g.cantidad}x ` : ''}${g.nombre ? `${g.nombre} (${t.nombre})` : t.nombre}: ${costeGuerrero(b, g)} co${exp}${eq.length ? ` · ${eq.join(', ')}` : ''}`);
+      const eq = [...equipoTexto(b, g), ...g.mutaciones];
+      lineas.push(`- ${g.cantidad > 1 ? `${g.cantidad}x ` : ''}${g.nombre ? `${g.nombre} (${t.nombre})` : t.nombre}: ${costeGuerrero(b, g)} co${eq.length ? ` · ${eq.join(', ')}` : ''}`);
     }
     lineas.push('');
   }
-  if (l.campana?.almacen.length) lineas.push(`Almacén: ${l.campana.almacen.join(', ')}`);
   return lineas.join('\n').trim();
 }
 
-// ===================== Campaña =====================
-
-/** Experiencia actual; si no se ha anotado, la inicial de la lista de la banda (Héroes) o 0. */
+/** Experiencia inicial: la de la lista de la banda para los Héroes, 0 para el resto. */
 export function expDe(b: BandaMordheimDatos, g: GuerreroM): number {
   if (g.exp !== undefined) return g.exp;
   const d = datosDe(b, g);
@@ -272,65 +257,13 @@ export function expDe(b: BandaMordheimDatos, g: GuerreroM): number {
 /** ¿Este guerrero gana experiencia? (los animales, Zombis, Ratas Ogro… no) */
 export const ganaExp = (t: TipoGuerrero) => !t.animal && t.raza !== null;
 
-/** Desarrollos ganados con la experiencia, los ya anotados y la siguiente casilla gruesa. */
-export function desarrollos(b: BandaMordheimDatos, g: GuerreroM) {
-  const d = datosDe(b, g)!;
-  const exp = expDe(b, g);
-  const base = g.expBase ?? (d.clase === 'heroe' && !g.promovido ? d.t.exp : 0);
-  // Las Espadas de Alquiler ganan experiencia como los Secuaces (y tiran en la tabla de Héroes)
-  const u = d.clase === 'heroe' ? UMBRALES_M.heroe : UMBRALES_M.secuaz;
-  const ganados = u.filter(x => x > base && x <= exp).length;
-  const iniciales = d.clase === 'espada' && d.t.id === 'hechicero' ? 2 : d.t.hechicero ? 1 : 0;
-  const hechizosExtra = Math.max(0, (g.hechizos?.length ?? 0) - iniciales);
-  const hechos = Object.values(g.avances ?? {}).reduce((s, v) => s + (v ?? 0), 0) + (g.habilidades?.length ?? 0) + hechizosExtra;
-  return { ganados, hechos, pendientes: Math.max(0, ganados - hechos), siguiente: u.find(x => x > exp) ?? null };
-}
-
-/** Perfil con los desarrollos y las heridas graves aplicados. */
+/** Perfil del guerrero (valor final y base, por si algo lo modifica). */
 export function perfilEfectivo(b: BandaMordheimDatos, g: GuerreroM): Record<Atributo, { valor: number; base: number; cambia: boolean }> {
   const t = datosDe(b, g)!.t;
   const out = {} as Record<Atributo, { valor: number; base: number; cambia: boolean }>;
   for (const a of ATRIBUTOS) {
-    let v = t.perfil[a.clave] + (g.avances?.[a.clave] ?? 0);
-    for (const n of g.lesiones ?? []) v += LESIONES_M.find(x => x.nombre === n)?.mod?.[a.clave] ?? 0;
-    out[a.clave] = { valor: Math.max(0, v), base: t.perfil[a.clave], cambia: v !== t.perfil[a.clave] };
+    const v = t.perfil[a.clave] + (g.avances?.[a.clave] ?? 0);
+    out[a.clave] = { valor: v, base: t.perfil[a.clave], cambia: v !== t.perfil[a.clave] };
   }
   return out;
-}
-
-/** Listas de habilidades a las que tiene acceso (las del tipo o las elegidas al ascender). */
-export function listasHabilidades(b: BandaMordheimDatos, g: GuerreroM): string[] {
-  const d = datosDe(b, g);
-  if (!d || d.clase === 'secuaz') return [];
-  return g.promovido ? g.listasHab ?? [] : d.t.habilidades ?? [];
-}
-
-/** Listas de habilidades de Héroe que existen en la banda (para elegir dos al ascender a un Secuaz). */
-export const listasDeLaBanda = (b: BandaMordheimDatos) => [...new Set(b.heroes.flatMap(h => h.habilidades ?? []))];
-
-/** Empieza la campaña: el oro sobrante pasa al tesoro y se fija la experiencia de cada guerrero. */
-export function empezarCampana(l: ListaMordheim) {
-  const b = bandaDe(l);
-  l.campana = { tesoro: oroDisponible(l) - costeTotal(l), piedra: 0, partidas: [], almacen: [], inicio: Date.now() };
-  for (const g of l.guerreros) g.exp = expDe(b, g);
-}
-
-/** «El chaval tiene talento»: una miniatura del grupo pasa a ser un Héroe nuevo. */
-export function ascender(l: ListaMordheim, uid: string, listas: string[]): GuerreroM | null {
-  const g = l.guerreros.find(x => x.uid === uid);
-  if (!g) return null;
-  const b = bandaDe(l);
-  const exp = expDe(b, g);
-  const h: GuerreroM = { ...structuredClone(g), uid: nuevoId(), cantidad: 1, promovido: true, listasHab: listas, exp, expBase: exp, habilidades: [], nombre: '' };
-  g.cantidad -= 1;
-  if (g.cantidad <= 0) l.guerreros = l.guerreros.filter(x => x.uid !== uid);
-  l.guerreros.push(h);
-  return h;
-}
-
-/** Experiencia extra por peleas desiguales según la diferencia de valor de banda. */
-export function bonusPeleaDesigual(valorPropio: number, valorRival: number, tabla: { hasta: number | null; mod: number }[]): number {
-  const dif = valorRival - valorPropio;
-  if (dif <= 0) return 0;
-  return tabla.find(f => f.hasta === null || dif <= f.hasta)?.mod ?? 0;
 }

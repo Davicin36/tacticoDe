@@ -112,44 +112,14 @@ export interface GuerreroM {
   /** Equipo comprado POR miniatura: nombre -> cantidad */
   equipo: Record<string, number>;
   mutaciones: string[];
-  // --- Campaña ---
-  /** Experiencia actual (si falta, la inicial del tipo) */
-  exp?: number;
-  /** Experiencia a partir de la cual cuentan los desarrollos (la inicial, o la que tenía al ascender) */
-  expBase?: number;
-  /** Incrementos de atributos ganados con la experiencia */
-  avances?: Partial<Record<Atributo, number>>;
-  habilidades?: string[];
-  hechizos?: string[];
-  lesiones?: string[];
-  /** Objetos conseguidos en la campaña que no están en su lista */
-  otros?: string[];
-  notas?: string;
-  muerto?: boolean;
   /** Espada de Alquiler: armas elegidas (Ogro, Matatrolls) */
   eleccion?: string;
-  /** Secuaz ascendido a Héroe («El chaval tiene talento») */
+  // Reservado para las campañas (rama mordheim-campanas)
+  exp?: number;
+  avances?: Partial<Record<Atributo, number>>;
+  otros?: string[];
+  muerto?: boolean;
   promovido?: boolean;
-  /** Listas de habilidades elegidas por un Secuaz ascendido */
-  listasHab?: string[];
-}
-
-export interface PartidaM {
-  id: string;
-  fecha: string;
-  rival: string;
-  escenario: string;
-  resultado: 'victoria' | 'derrota' | 'empate';
-  notas: string;
-}
-
-export interface CampanaM {
-  tesoro: number;
-  piedra: number;
-  partidas: PartidaM[];
-  /** Equipo guardado en el almacén de la banda */
-  almacen: string[];
-  inicio: number;
 }
 
 export interface ListaMordheim {
@@ -160,7 +130,5 @@ export interface ListaMordheim {
   /** Coronas de oro para reclutar (500 en campaña) */
   oro: number;
   guerreros: GuerreroM[];
-  /** Presente cuando la banda está en campaña */
-  campana?: CampanaM;
   actualizada: number;
 }
