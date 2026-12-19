@@ -47,8 +47,36 @@ export interface TipoGuerrero {
   /** Criatura grande: vale 20 en el valor de banda */
   grande?: boolean;
   sinArmadura?: boolean;
+  /** Raza para los atributos máximos (null = no gana experiencia) */
+  raza?: string | null;
   /** Tamaño máximo del grupo de Secuaces (null = sin límite) */
   grupo: number | null;
+  // --- Espadas de Alquiler ---
+  mantenimiento?: number;
+  /** Lo que suma al valor de banda (más su experiencia) */
+  valor?: number;
+  equipoFijo?: string[];
+  /** Bandas que pueden contratarlo (null = todas salvo las excluidas) */
+  patrones?: string[] | null;
+  excluye?: string[];
+  opciones?: { nombre: string; armas: string[] }[];
+  habilidadesPropias?: ReglaM[];
+  nota?: string;
+  /** Suma al máximo de guerreros (Halfling, Libro de Cocina) */
+  maxGuerreros?: number;
+}
+
+export interface ObjetoMisc {
+  nombre: string;
+  coste: number;
+  /** Parte variable del precio por rareza (+3D6…) */
+  variable: string;
+  rareza: string;
+  texto: string;
+  excluye?: string[];
+  solo?: string[];
+  humanos?: boolean;
+  maxGuerreros?: number;
 }
 
 export interface Mutacion { nombre: string; coste: number; texto: string }
@@ -64,9 +92,13 @@ export interface BandaMordheimDatos {
   reglas: ReglaM[];
   listas: Record<string, { nombre: string; items: ItemLista[] }>;
   mutaciones?: Mutacion[];
+  /** Lista de habilidades propia de la banda (Hermanas, Skavens) */
+  habilidadesEspeciales?: ReglaM[];
   heroes: TipoGuerrero[];
   secuaces: TipoGuerrero[];
 }
+
+export interface LesionM { nombre: string; texto: string; mod?: Partial<Record<Atributo, number>> }
 
 export interface IndiceMordheim { id: string; nombre: string; familia: string; oro: number; maxGuerreros: number }
 
@@ -80,6 +112,44 @@ export interface GuerreroM {
   /** Equipo comprado POR miniatura: nombre -> cantidad */
   equipo: Record<string, number>;
   mutaciones: string[];
+  // --- Campaña ---
+  /** Experiencia actual (si falta, la inicial del tipo) */
+  exp?: number;
+  /** Experiencia a partir de la cual cuentan los desarrollos (la inicial, o la que tenía al ascender) */
+  expBase?: number;
+  /** Incrementos de atributos ganados con la experiencia */
+  avances?: Partial<Record<Atributo, number>>;
+  habilidades?: string[];
+  hechizos?: string[];
+  lesiones?: string[];
+  /** Objetos conseguidos en la campaña que no están en su lista */
+  otros?: string[];
+  notas?: string;
+  muerto?: boolean;
+  /** Espada de Alquiler: armas elegidas (Ogro, Matatrolls) */
+  eleccion?: string;
+  /** Secuaz ascendido a Héroe («El chaval tiene talento») */
+  promovido?: boolean;
+  /** Listas de habilidades elegidas por un Secuaz ascendido */
+  listasHab?: string[];
+}
+
+export interface PartidaM {
+  id: string;
+  fecha: string;
+  rival: string;
+  escenario: string;
+  resultado: 'victoria' | 'derrota' | 'empate';
+  notas: string;
+}
+
+export interface CampanaM {
+  tesoro: number;
+  piedra: number;
+  partidas: PartidaM[];
+  /** Equipo guardado en el almacén de la banda */
+  almacen: string[];
+  inicio: number;
 }
 
 export interface ListaMordheim {
@@ -90,5 +160,7 @@ export interface ListaMordheim {
   /** Coronas de oro para reclutar (500 en campaña) */
   oro: number;
   guerreros: GuerreroM[];
+  /** Presente cuando la banda está en campaña */
+  campana?: CampanaM;
   actualizada: number;
 }

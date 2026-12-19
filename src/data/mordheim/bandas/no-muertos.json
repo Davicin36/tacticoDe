@@ -115,7 +115,8 @@
     "Fuerza",
     "Velocidad"
    ],
-   "jefe": true
+   "jefe": true,
+   "raza": "vampiro"
   },
   {
    "id": "nigromante",
@@ -147,7 +148,8 @@
     "Académicas",
     "Velocidad"
    ],
-   "hechicero": "Nigromancia"
+   "hechicero": "Nigromancia",
+   "raza": "humano"
   },
   {
    "id": "desecho",
@@ -173,7 +175,8 @@
    "habilidades": [
     "Combate",
     "Fuerza"
-   ]
+   ],
+   "raza": "humano"
   }
  ],
  "secuaces": [
@@ -227,7 +230,8 @@
     }
    ],
    "grupo": 5,
-   "animal": true
+   "animal": true,
+   "raza": null
   },
   {
    "id": "necrofago",
@@ -258,7 +262,8 @@
      "texto": "Causa miedo (consulta la sección de Psicología)."
     }
    ],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "necrofago"
   },
   {
    "id": "lobo-espectral",
@@ -314,7 +319,8 @@
     }
    ],
    "grupo": 5,
-   "animal": true
+   "animal": true,
+   "raza": null
   }
  ],
  "id": "no-muertos",

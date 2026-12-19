@@ -199,7 +199,8 @@
     "Fuerza",
     "Velocidad"
    ],
-   "jefe": true
+   "jefe": true,
+   "raza": "humano"
   },
   {
    "id": "campeon",
@@ -226,7 +227,8 @@
     "Combate",
     "Fuerza",
     "Velocidad"
-   ]
+   ],
+   "raza": "humano"
   },
   {
    "id": "recluta",
@@ -253,7 +255,8 @@
     "Combate",
     "Fuerza",
     "Velocidad"
-   ]
+   ],
+   "raza": "humano"
   }
  ],
  "secuaces": [
@@ -277,7 +280,8 @@
    "lista": "mercenarios",
    "exp": 0,
    "reglas": [],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "humano"
   },
   {
    "id": "tirador",
@@ -299,7 +303,8 @@
    "lista": "tiradores",
    "exp": 0,
    "reglas": [],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "humano"
   },
   {
    "id": "espadachin",
@@ -326,7 +331,8 @@
      "texto": "Pueden repetir cualquier tirada para impactar fallada cuando cargan. Sólo con Espadas normales, no con Espadas a Dos Manos ni otras armas."
     }
    ],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "humano"
   }
  ],
  "id": "mercenarios-middenheim"

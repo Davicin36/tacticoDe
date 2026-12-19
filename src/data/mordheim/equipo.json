@@ -399,6 +399,241 @@
    "reglas": [
     "Reliquia Sagrada"
    ]
+  },
+  {
+   "nombre": "Ajo",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Ajo"
+   ]
+  },
+  {
+   "nombre": "Amuleto de Buena Suerte",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Amuleto de Buena Suerte"
+   ]
+  },
+  {
+   "nombre": "Capa de Seda de Catai",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Capa de Seda de Catai"
+   ]
+  },
+  {
+   "nombre": "Capa Élfica",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Capa Élfica"
+   ]
+  },
+  {
+   "nombre": "Cerveza Bugman",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Cerveza Bugman"
+   ]
+  },
+  {
+   "nombre": "Cuerda y Garfio",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Cuerda y Garfio"
+   ]
+  },
+  {
+   "nombre": "Flechas de Caza",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Flechas de Caza"
+   ]
+  },
+  {
+   "nombre": "Hierbas Curativas",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Hierbas Curativas"
+   ]
+  },
+  {
+   "nombre": "Hongos Sombrero Loco",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Hongos Sombrero Loco"
+   ]
+  },
+  {
+   "nombre": "Lágrimas de Shallaya",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Lágrimas de Shallaya"
+   ]
+  },
+  {
+   "nombre": "Lámpara",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Lámpara"
+   ]
+  },
+  {
+   "nombre": "Libro de Cocina Halfling",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Libro de Cocina Halfling"
+   ]
+  },
+  {
+   "nombre": "Loto Negro",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Loto Negro"
+   ]
+  },
+  {
+   "nombre": "Mapa de Mordheim",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Mapa de Mordheim"
+   ]
+  },
+  {
+   "nombre": "Pólvora Refinada",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Pólvora Refinada"
+   ]
+  },
+  {
+   "nombre": "Raíz de Mandrágora",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Raíz de Mandrágora"
+   ]
+  },
+  {
+   "nombre": "Red",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Red"
+   ]
+  },
+  {
+   "nombre": "Sombra Carmesí",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Sombra Carmesí"
+   ]
+  },
+  {
+   "nombre": "Tomo de Magia",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Tomo de Magia"
+   ]
+  },
+  {
+   "nombre": "Veneno Negro",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Veneno Negro"
+   ]
+  },
+  {
+   "nombre": "Caballo",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Caballo"
+   ]
+  },
+  {
+   "nombre": "Caballo de Guerra",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Caballo de Guerra"
+   ]
+  },
+  {
+   "nombre": "Báculo",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "Conmoción"
+   ]
+  },
+  {
+   "nombre": "Lanza de Caballería",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario +2",
+   "reglas": [
+    "Arma de Caballería",
+    "Modificador a la Caballería"
+   ]
+  },
+  {
+   "nombre": "Guantelete con Pincho",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "Guantelete con Pincho"
+   ]
+  },
+  {
+   "nombre": "Arco Élfico",
+   "tipo": "proyectil",
+   "alcance": "36\"",
+   "fuerza": "3",
+   "reglas": [
+    "Salvación -1"
+   ]
   }
  ],
  "reglas": {
@@ -439,8 +674,1118 @@
   "Parada (garras)": "Puede parar como con una Espada y repetir una parada fallada, como con Espada y Rodela.",
   "Estorbo": "No puede utilizar otras armas durante la batalla.",
   "Venenosas": "Se consideran siempre cubiertas de Loto Negro. No se les pueden aplicar más venenos.",
-  "Agua Bendita": "Un solo uso; alcance 2 × Fuerza en pulgadas, impacta con la HP sin modificadores. Causa 1 herida automática a No Muertos, Demonios y Poseídos sin salvación por armadura.",
-  "Libro Sagrado": "Un Sacerdote Guerrero o una Hermana Sigmarita con Libro Sagrado suma +1 a la tirada para recitar una plegaria.",
-  "Reliquia Sagrada": "Supera automáticamente el primer chequeo de Liderazgo de la partida. Si es el jefe, supera automáticamente el primer chequeo de Retirada si no ha hecho antes ninguno de Liderazgo."
- }
+  "Agua Bendita": "Un solo uso; alcance 2 × Fuerza en pulgadas, impacta con la HP sin modificadores. Causa 1 herida automática a No Muertos, Demonios y Poseídos sin salvación.",
+  "Libro Sagrado": "Un Sacerdote Guerrero o una Hermana Sigmarita suma +1 a la tirada para recitar una plegaria.",
+  "Reliquia Sagrada": "Supera automáticamente el primer chequeo de Liderazgo de la partida; si es el jefe, el primer chequeo de Retirada si no ha hecho antes ninguno de Liderazgo.",
+  "Arma de Caballería": "Sólo se puede usar a caballo; sin montura se considera una Lanza normal.",
+  "Guantelete con Pincho": "Cuenta como un arma de mano adicional y como una Rodela.",
+  "Salvación -1": "La miniatura herida efectúa su salvación por armadura con -1 adicional.",
+  "Ajo": "Un Vampiro debe superar un chequeo de Liderazgo para cargar contra quien lo lleve. Sólo dura una batalla.",
+  "Amuleto de Buena Suerte": "La primera vez que le impacten en la batalla, con 4+ en 1D6 ignora el impacto. Varios amuletos no se suman.",
+  "Capa de Seda de Catai": "Si el jefe de una banda Mercenaria la lleva, repite su primer chequeo de Retirada fallido. Si el jefe queda fuera de combate, con 1-3 en 1D6 la capa se estropea.",
+  "Capa Élfica": "Quien le dispare con un arma de proyectiles sufre -1 para impactar.",
+  "Cerveza Bugman": "Toda la banda es inmune al miedo durante la batalla siguiente. Los Elfos no pueden beberla.",
+  "Cuerda y Garfio": "Repite los chequeos de Iniciativa fallados al trepar o bajar.",
+  "Flechas de Caza": "Con Arco Corto, Arco, Arco Largo o Arco Élfico: +1 a las tiradas en la Tabla de Heridas.",
+  "Hierbas Curativas": "Al inicio de una fase de recuperación, si no está trabado, recupera todas las heridas perdidas en la partida.",
+  "Hongos Sombrero Loco": "Antes de la batalla: entra en furia asesina. Sin efecto en No Muertos ni Poseídos. Después, con un 1 en 1D6 queda estúpido para siempre.",
+  "Lágrimas de Shallaya": "Inmune a todos los venenos durante la batalla.",
+  "Lámpara": "+4\" a la distancia a la que detecta enemigos ocultos.",
+  "Libro de Cocina Halfling": "+1 al número máximo de guerreros de la banda (+2 si ya hay un Explorador Halfling).",
+  "Loto Negro": "Un arma cubierta de Loto Negro hiere automáticamente con un 6 para impactar (tira otro dado para ver si es crítico). Dura una batalla.",
+  "Mapa de Mordheim": "Al comprarlo tira 1D6: 1 falso (el rival elige el siguiente escenario); 2-3 inexacto (repites un dado de la siguiente exploración); 4+ mejores resultados según el reglamento.",
+  "Pólvora Refinada": "+1 a la Fuerza de todas sus armas de pólvora durante una batalla.",
+  "Raíz de Mandrágora": "+1 R durante la batalla y trata aturdido como derribado. Sin efecto en No Muertos ni Poseídos. Después, con 2-3 en 2D6 pierde 1 R para siempre.",
+  "Red": "Una vez por partida, en lugar de disparar: alcance 8\" con la HP. Si impacta, el objetivo tira 1D6; si supera su Fuerza no puede moverse, disparar ni lanzar hechizos su siguiente turno. La Red se pierde.",
+  "Sombra Carmesí": "+1D3 I, +1 M y +1 F durante la batalla. Sin efecto en No Muertos ni Poseídos. Después tira 2D6: 2-3 adicto; 12 +1 I permanente.",
+  "Tomo de Magia": "Un hechicero de la banda gana un hechizo adicional permanente de su lista o de Magia Menor.",
+  "Veneno Negro": "Los impactos del arma envenenada tienen +1 a la Fuerza. Dura una batalla.",
+  "Caballo": "Montura (M8 HA0 HP0 F3 R3 H1 I3 A0 L5). Sólo con las reglas opcionales de miniaturas a caballo. Sólo Humanos.",
+  "Caballo de Guerra": "Montura (M8 HA3 HP0 F3 R3 H1 I3 A1 L5). Sólo con las reglas opcionales de miniaturas a caballo. Sólo Humanos."
+ },
+ "habilidades": {
+  "Combate": [
+   {
+    "nombre": "Combatiente Experto",
+    "texto": "+1 a todas las tiradas para herir en combate cuerpo a cuerpo."
+   },
+   {
+    "nombre": "Maestro en Combate",
+    "texto": "+1 Ataque mientras luche contra dos o más enemigos. Inmune a «Solo ante el Peligro»."
+   },
+   {
+    "nombre": "Entrenamiento Extensivo",
+    "texto": "Puede usar cualquier arma de cuerpo a cuerpo, no sólo las de su lista de equipo."
+   },
+   {
+    "nombre": "A Fondo",
+    "texto": "+1 a sus tiradas en la Tabla de Impactos Críticos en cuerpo a cuerpo."
+   },
+   {
+    "nombre": "Experto en Esgrima",
+    "texto": "Repite los ataques fallados con Espada (o Espadas Supurantes) el turno en que carga."
+   },
+   {
+    "nombre": "Echarse a un Lado",
+    "texto": "Tirada de salvación adicional de 5+ sin modificar cada vez que le hieren en cuerpo a cuerpo."
+   }
+  ],
+  "Disparo": [
+   {
+    "nombre": "Tiro Rápido",
+    "texto": "Dispara 2 veces por turno con Arco o Ballesta (no Pistola Ballesta)."
+   },
+   {
+    "nombre": "Pistolero",
+    "texto": "Con una Ristra de Pistolas dispara 2 veces; con una sola Pistola puede disparar el turno que recarga."
+   },
+   {
+    "nombre": "Vista de Águila",
+    "texto": "+6\" al alcance de cualquier arma de proyectiles."
+   },
+   {
+    "nombre": "Experto en Armas",
+    "texto": "Puede usar cualquier arma de proyectiles, no sólo las de su lista."
+   },
+   {
+    "nombre": "Ágil",
+    "texto": "Puede moverse y disparar con armas que no lo permiten. No se combina con Tiro Rápido."
+   },
+   {
+    "nombre": "Tirador Experto",
+    "texto": "Ignora los modificadores por cobertura con armas de proyectiles."
+   },
+   {
+    "nombre": "Cazador",
+    "texto": "Dispara cada turno con Arcabuz o Rifle de Caza de Hochland."
+   },
+   {
+    "nombre": "Lanzador Experto",
+    "texto": "Lanza hasta 3 Cuchillos o Estrellas por turno contra objetivos a su alcance. No se combina con Tiro Rápido."
+   }
+  ],
+  "Académicas": [
+   {
+    "nombre": "Lenguaje de Batalla",
+    "texto": "Sólo el jefe: +6\" al alcance de su regla de Jefe. Los jefes No Muertos no pueden usarla."
+   },
+   {
+    "nombre": "Hechicería",
+    "texto": "Sólo lanzadores de hechizos (no Hermanas ni Sacerdotes): +1 para lanzar hechizos."
+   },
+   {
+    "nombre": "Contactos",
+    "texto": "+2 a la tirada para encontrar objetos raros."
+   },
+   {
+    "nombre": "Regatear",
+    "texto": "Descuenta 2D6 co del precio de un objeto una vez por secuencia posterior a la batalla."
+   },
+   {
+    "nombre": "Conocimientos Arcanos",
+    "texto": "Puede aprender Magia Menor si tiene un Tomo de Magia. No para Cazadores de Brujas, Hermanas ni Sacerdotes."
+   },
+   {
+    "nombre": "Buscador de Piedra Bruja",
+    "texto": "En la exploración puede repetir uno de los dados."
+   },
+   {
+    "nombre": "Hechicero Guerrero",
+    "texto": "Sólo lanzadores de hechizos: puede llevar armadura y lanzar hechizos."
+   },
+   {
+    "nombre": "Escriba",
+    "texto": "Sólo hechiceros o sacerdotes: un pergamino por batalla con un hechizo o plegaria que da +2 a la Dificultad."
+   },
+   {
+    "nombre": "Enfoque Mental",
+    "texto": "Sólo hechiceros o sacerdotes: repite un dado del chequeo de Dificultad."
+   },
+   {
+    "nombre": "Táctico",
+    "texto": "Sólo el jefe: recoloca guerreros tras el despliegue rival y amplía su zona de despliegue a 12\"."
+   },
+   {
+    "nombre": "Presentimiento",
+    "texto": "Sólo el jefe: hasta 3 guerreros despliegan en edificios a 12\" o más del enemigo."
+   },
+   {
+    "nombre": "Aptitud Mágica",
+    "texto": "Sólo hechiceros (no Hermanas ni Sacerdotes): puede intentar dos hechizos por turno superando un chequeo de Resistencia."
+   }
+  ],
+  "Fuerza": [
+   {
+    "nombre": "Golpe Poderoso",
+    "texto": "+1 a la Fuerza en cuerpo a cuerpo (no con Pistolas)."
+   },
+   {
+    "nombre": "Luchador de Pozo",
+    "texto": "+1 HA y +1 Ataque combatiendo dentro de edificios o ruinas."
+   },
+   {
+    "nombre": "Curtido",
+    "texto": "-1 a la Fuerza de los impactos que sufra en cuerpo a cuerpo."
+   },
+   {
+    "nombre": "Temible",
+    "texto": "Causa miedo."
+   },
+   {
+    "nombre": "Fortachón",
+    "texto": "Usa un Arma a Dos Manos sin atacar en último lugar."
+   },
+   {
+    "nombre": "Carga Imparable",
+    "texto": "+1 HA cuando carga."
+   }
+  ],
+  "Velocidad": [
+   {
+    "nombre": "Salto",
+    "texto": "Salta 1D6\" además de su movimiento, por encima de miniaturas y obstáculos de 1\"."
+   },
+   {
+    "nombre": "Carrera",
+    "texto": "Triplica su Movimiento al correr o cargar."
+   },
+   {
+    "nombre": "Acróbata",
+    "texto": "Cae o salta desde 12\" sin daño superando un chequeo de Iniciativa; repite las cargas de un salto falladas."
+   },
+   {
+    "nombre": "Reflejos Felinos",
+    "texto": "Si le cargan, ataca primero contra quienes le cargaron (desempata la Iniciativa)."
+   },
+   {
+    "nombre": "En Pie de un Salto",
+    "texto": "Ignora los resultados de derribado salvo por Casco o Insensible al Dolor."
+   },
+   {
+    "nombre": "Esquivar",
+    "texto": "Esquiva con 5+ los impactos de proyectiles."
+   },
+   {
+    "nombre": "Escalar Superficies Verticales",
+    "texto": "Trepa o baja el doble de su Movimiento sin chequeos de Iniciativa."
+   }
+  ]
+ },
+ "lesiones": [
+  {
+   "nombre": "Herida en la Pierna",
+   "texto": "-1 al Movimiento.",
+   "mod": {
+    "M": -1
+   }
+  },
+  {
+   "nombre": "Brazo Amputado",
+   "texto": "Sólo puede utilizar armas a una mano."
+  },
+  {
+   "nombre": "Estupidez",
+   "texto": "Locura: sufre de estupidez."
+  },
+  {
+   "nombre": "Furia Asesina",
+   "texto": "Locura: sufre de furia asesina."
+  },
+  {
+   "nombre": "Pierna Aplastada",
+   "texto": "No puede correr nunca más, pero puede cargar."
+  },
+  {
+   "nombre": "Herida en el Pecho",
+   "texto": "-1 a la Resistencia.",
+   "mod": {
+    "R": -1
+   }
+  },
+  {
+   "nombre": "Tuerto",
+   "texto": "-1 a la HP. Si pierde el otro ojo debe retirarse.",
+   "mod": {
+    "HP": -1
+   }
+  },
+  {
+   "nombre": "Vieja Herida de Guerra",
+   "texto": "Con un 1 en 1D6 al inicio de cada batalla no puede combatir."
+  },
+  {
+   "nombre": "Nervios Dañados",
+   "texto": "-1 a la Iniciativa.",
+   "mod": {
+    "I": -1
+   }
+  },
+  {
+   "nombre": "Herida en la Mano",
+   "texto": "-1 a la HA.",
+   "mod": {
+    "HA": -1
+   }
+  },
+  {
+   "nombre": "Feroz Enemistad",
+   "texto": "Odia a quien le hirió (o a su jefe, su banda o ese tipo de banda, según la tirada)."
+  },
+  {
+   "nombre": "Endurecido",
+   "texto": "Inmune al miedo."
+  },
+  {
+   "nombre": "Horribles Cicatrices",
+   "texto": "Causa miedo."
+  }
+ ],
+ "hechizos": {
+  "Plegarias de Sigmar": [
+   "El Martillo de Sigmar",
+   "Corazones de Acero",
+   "Fuego Espiritual",
+   "Escudo de Fe",
+   "Oración Curativa",
+   "Armadura de la Justicia"
+  ],
+  "Nigromancia": [
+   "Absorción de Vida",
+   "Reanimación",
+   "Visión de la Muerte",
+   "Condenación",
+   "La Llamada de Vanhel",
+   "El Despertar"
+  ],
+  "Rituales del Caos": [
+   "Visiones Horroríficas",
+   "Ojo Divino",
+   "Sangre Demoníaca",
+   "Tentación del Caos",
+   "Alas de Oscuridad",
+   "Palabra de Dolor"
+  ],
+  "Magia de la Rata Cornuda": [
+   "Fuego de Disformidad",
+   "Hijos de la Rata Cornuda",
+   "Oleada de Ratas",
+   "Furia Negra",
+   "Ojo de la Disformidad",
+   "La Maldición del Brujo"
+  ],
+  "Magia Menor": [
+   "Fuegos de U’Zhul",
+   "Vuelo de Zimmeran",
+   "Horror de Aramar",
+   "Flechas Plateadas de Arha",
+   "Suerte de Shemtek",
+   "Espada de Rezhebel"
+  ]
+ },
+ "maximos": {
+  "humano": {
+   "M": 4,
+   "HA": 6,
+   "HP": 6,
+   "F": 4,
+   "R": 4,
+   "H": 3,
+   "I": 6,
+   "A": 4,
+   "L": 9
+  },
+  "gor": {
+   "M": 5,
+   "HA": 7,
+   "HP": 6,
+   "F": 4,
+   "R": 5,
+   "H": 4,
+   "I": 6,
+   "A": 4,
+   "L": 9
+  },
+  "poseido": {
+   "M": 6,
+   "HA": 8,
+   "HP": 0,
+   "F": 6,
+   "R": 6,
+   "H": 4,
+   "I": 7,
+   "A": 5,
+   "L": 10
+  },
+  "vampiro": {
+   "M": 6,
+   "HA": 8,
+   "HP": 6,
+   "F": 7,
+   "R": 6,
+   "H": 4,
+   "I": 9,
+   "A": 4,
+   "L": 10
+  },
+  "skaven": {
+   "M": 6,
+   "HA": 6,
+   "HP": 6,
+   "F": 4,
+   "R": 4,
+   "H": 3,
+   "I": 7,
+   "A": 4,
+   "L": 7
+  },
+  "necrofago": {
+   "M": 5,
+   "HA": 5,
+   "HP": 2,
+   "F": 4,
+   "R": 5,
+   "H": 3,
+   "I": 5,
+   "A": 5,
+   "L": 7
+  },
+  "elfo": {
+   "M": 5,
+   "HA": 7,
+   "HP": 7,
+   "F": 4,
+   "R": 4,
+   "H": 3,
+   "I": 9,
+   "A": 4,
+   "L": 10
+  },
+  "enano": {
+   "M": 3,
+   "HA": 7,
+   "HP": 6,
+   "F": 4,
+   "R": 5,
+   "H": 3,
+   "I": 5,
+   "A": 4,
+   "L": 10
+  },
+  "ogro": {
+   "M": 6,
+   "HA": 6,
+   "HP": 5,
+   "F": 5,
+   "R": 5,
+   "H": 5,
+   "I": 6,
+   "A": 5,
+   "L": 9
+  },
+  "halfling": {
+   "M": 4,
+   "HA": 5,
+   "HP": 7,
+   "F": 3,
+   "R": 3,
+   "H": 3,
+   "I": 9,
+   "A": 4,
+   "L": 10
+  }
+ },
+ "umbrales": {
+  "heroe": [
+   2,
+   4,
+   6,
+   8,
+   11,
+   14,
+   17,
+   20,
+   24,
+   28,
+   32,
+   36,
+   41,
+   46,
+   51,
+   57,
+   63,
+   69,
+   76,
+   83,
+   90
+  ],
+  "secuaz": [
+   2,
+   5,
+   9,
+   14
+  ]
+ },
+ "pelesDesiguales": [
+  {
+   "hasta": 50,
+   "mod": 0
+  },
+  {
+   "hasta": 75,
+   "mod": 1
+  },
+  {
+   "hasta": 100,
+   "mod": 2
+  },
+  {
+   "hasta": 150,
+   "mod": 3
+  },
+  {
+   "hasta": 300,
+   "mod": 4
+  },
+  {
+   "hasta": null,
+   "mod": 5
+  }
+ ],
+ "miscelanea": [
+  {
+   "nombre": "Ajo",
+   "coste": 1,
+   "variable": "",
+   "rareza": "Común",
+   "texto": "Un Vampiro debe superar un chequeo de Liderazgo para cargar contra quien lo lleve. Sólo dura una batalla.",
+   "excluye": [
+    "no-muertos"
+   ]
+  },
+  {
+   "nombre": "Agua Bendita",
+   "coste": 10,
+   "variable": "+3D6",
+   "rareza": "Raro 6",
+   "texto": "Un solo uso; alcance 2 × Fuerza en pulgadas, impacta con la HP sin modificadores. Causa 1 herida automática a No Muertos, Demonios y Poseídos sin salvación.",
+   "excluye": [
+    "no-muertos",
+    "culto-poseidos"
+   ]
+  },
+  {
+   "nombre": "Amuleto de Buena Suerte",
+   "coste": 10,
+   "variable": "",
+   "rareza": "Raro 6",
+   "texto": "La primera vez que le impacten en la batalla, con 4+ en 1D6 ignora el impacto. Varios amuletos no se suman."
+  },
+  {
+   "nombre": "Capa de Seda de Catai",
+   "coste": 50,
+   "variable": "+2D6",
+   "rareza": "Raro 9",
+   "texto": "Si el jefe de una banda Mercenaria la lleva, repite su primer chequeo de Retirada fallido. Si el jefe queda fuera de combate, con 1-3 en 1D6 la capa se estropea."
+  },
+  {
+   "nombre": "Capa Élfica",
+   "coste": 100,
+   "variable": "+1D6×10",
+   "rareza": "Raro 12",
+   "texto": "Quien le dispare con un arma de proyectiles sufre -1 para impactar."
+  },
+  {
+   "nombre": "Cerveza Bugman",
+   "coste": 50,
+   "variable": "+3D6",
+   "rareza": "Raro 9",
+   "texto": "Toda la banda es inmune al miedo durante la batalla siguiente. Los Elfos no pueden beberla."
+  },
+  {
+   "nombre": "Cuerda y Garfio",
+   "coste": 5,
+   "variable": "",
+   "rareza": "Común",
+   "texto": "Repite los chequeos de Iniciativa fallados al trepar o bajar."
+  },
+  {
+   "nombre": "Flechas de Caza",
+   "coste": 25,
+   "variable": "+1D6",
+   "rareza": "Raro 8",
+   "texto": "Con Arco Corto, Arco, Arco Largo o Arco Élfico: +1 a las tiradas en la Tabla de Heridas."
+  },
+  {
+   "nombre": "Hierbas Curativas",
+   "coste": 20,
+   "variable": "+2D6",
+   "rareza": "Raro 8",
+   "texto": "Al inicio de una fase de recuperación, si no está trabado, recupera todas las heridas perdidas en la partida."
+  },
+  {
+   "nombre": "Hongos Sombrero Loco",
+   "coste": 30,
+   "variable": "+3D6",
+   "rareza": "Raro 9",
+   "texto": "Antes de la batalla: entra en furia asesina. Sin efecto en No Muertos ni Poseídos. Después, con un 1 en 1D6 queda estúpido para siempre."
+  },
+  {
+   "nombre": "Lágrimas de Shallaya",
+   "coste": 10,
+   "variable": "+2D6",
+   "rareza": "Raro 7",
+   "texto": "Inmune a todos los venenos durante la batalla.",
+   "excluye": [
+    "no-muertos",
+    "culto-poseidos"
+   ]
+  },
+  {
+   "nombre": "Lámpara",
+   "coste": 10,
+   "variable": "",
+   "rareza": "Común",
+   "texto": "+4\" a la distancia a la que detecta enemigos ocultos."
+  },
+  {
+   "nombre": "Libro de Cocina Halfling",
+   "coste": 30,
+   "variable": "+3D6",
+   "rareza": "Raro 7",
+   "texto": "+1 al número máximo de guerreros de la banda (+2 si ya hay un Explorador Halfling).",
+   "excluye": [
+    "no-muertos"
+   ],
+   "maxGuerreros": 1
+  },
+  {
+   "nombre": "Libro Sagrado",
+   "coste": 100,
+   "variable": "+1D6×10",
+   "rareza": "Raro 8",
+   "texto": "Un Sacerdote Guerrero o una Hermana Sigmarita suma +1 a la tirada para recitar una plegaria.",
+   "solo": [
+    "cazadores-brujas",
+    "hermanas-sigmar"
+   ]
+  },
+  {
+   "nombre": "Loto Negro",
+   "coste": 10,
+   "variable": "+1D6",
+   "rareza": "Raro 9",
+   "texto": "Un arma cubierta de Loto Negro hiere automáticamente con un 6 para impactar (tira otro dado para ver si es crítico). Dura una batalla.",
+   "excluye": [
+    "cazadores-brujas",
+    "hermanas-sigmar"
+   ]
+  },
+  {
+   "nombre": "Mapa de Mordheim",
+   "coste": 20,
+   "variable": "+4D6",
+   "rareza": "Raro 9",
+   "texto": "Al comprarlo tira 1D6: 1 falso (el rival elige el siguiente escenario); 2-3 inexacto (repites un dado de la siguiente exploración); 4+ mejores resultados según el reglamento."
+  },
+  {
+   "nombre": "Pólvora Refinada",
+   "coste": 30,
+   "variable": "",
+   "rareza": "Raro 11",
+   "texto": "+1 a la Fuerza de todas sus armas de pólvora durante una batalla."
+  },
+  {
+   "nombre": "Raíz de Mandrágora",
+   "coste": 25,
+   "variable": "+1D6",
+   "rareza": "Raro 8",
+   "texto": "+1 R durante la batalla y trata aturdido como derribado. Sin efecto en No Muertos ni Poseídos. Después, con 2-3 en 2D6 pierde 1 R para siempre."
+  },
+  {
+   "nombre": "Red",
+   "coste": 5,
+   "variable": "",
+   "rareza": "Común",
+   "texto": "Una vez por partida, en lugar de disparar: alcance 8\" con la HP. Si impacta, el objetivo tira 1D6; si supera su Fuerza no puede moverse, disparar ni lanzar hechizos su siguiente turno. La Red se pierde."
+  },
+  {
+   "nombre": "Reliquia Sagrada",
+   "coste": 15,
+   "variable": "+3D6",
+   "rareza": "Raro 8",
+   "texto": "Supera automáticamente el primer chequeo de Liderazgo de la partida; si es el jefe, el primer chequeo de Retirada si no ha hecho antes ninguno de Liderazgo."
+  },
+  {
+   "nombre": "Sombra Carmesí",
+   "coste": 35,
+   "variable": "+1D6",
+   "rareza": "Raro 8",
+   "texto": "+1D3 I, +1 M y +1 F durante la batalla. Sin efecto en No Muertos ni Poseídos. Después tira 2D6: 2-3 adicto; 12 +1 I permanente."
+  },
+  {
+   "nombre": "Tomo de Magia",
+   "coste": 200,
+   "variable": "+1D6×25",
+   "rareza": "Raro 12",
+   "texto": "Un hechicero de la banda gana un hechizo adicional permanente de su lista o de Magia Menor.",
+   "excluye": [
+    "cazadores-brujas",
+    "hermanas-sigmar"
+   ]
+  },
+  {
+   "nombre": "Veneno Negro",
+   "coste": 30,
+   "variable": "+2D6",
+   "rareza": "Raro 8",
+   "texto": "Los impactos del arma envenenada tienen +1 a la Fuerza. Dura una batalla.",
+   "excluye": [
+    "cazadores-brujas",
+    "hermanas-sigmar"
+   ]
+  },
+  {
+   "nombre": "Caballo",
+   "coste": 40,
+   "variable": "",
+   "rareza": "Raro 8",
+   "texto": "Montura (M8 HA0 HP0 F3 R3 H1 I3 A0 L5). Sólo con las reglas opcionales de miniaturas a caballo. Sólo Humanos.",
+   "humanos": true,
+   "excluye": [
+    "skavens",
+    "no-muertos"
+   ]
+  },
+  {
+   "nombre": "Caballo de Guerra",
+   "coste": 80,
+   "variable": "",
+   "rareza": "Raro 11",
+   "texto": "Montura (M8 HA3 HP0 F3 R3 H1 I3 A1 L5). Sólo con las reglas opcionales de miniaturas a caballo. Sólo Humanos.",
+   "humanos": true,
+   "excluye": [
+    "skavens",
+    "no-muertos"
+   ]
+  }
+ ],
+ "espadas": [
+  {
+   "id": "luchador-pozo",
+   "nombre": "Luchador de Pozo",
+   "coste": 30,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 4,
+    "HA": 4,
+    "HP": 3,
+    "F": 4,
+    "R": 4,
+    "H": 1,
+    "I": 4,
+    "A": 2,
+    "L": 7
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [],
+   "grupo": 1,
+   "habilidades": [
+    "Combate",
+    "Velocidad",
+    "Fuerza"
+   ],
+   "raza": "humano",
+   "mantenimiento": 15,
+   "valor": 22,
+   "equipoFijo": [
+    "Mangual",
+    "Guantelete con Pincho",
+    "Casco"
+   ],
+   "patrones": null,
+   "excluye": [
+    "no-muertos",
+    "skavens"
+   ],
+   "habilidadesPropias": [],
+   "nota": "El Guantelete con Pincho cuenta como arma de mano adicional y Rodela."
+  },
+  {
+   "id": "ogro",
+   "nombre": "Guardaespaldas Ogro",
+   "coste": 80,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 6,
+    "HA": 3,
+    "HP": 2,
+    "F": 4,
+    "R": 4,
+    "H": 3,
+    "I": 3,
+    "A": 2,
+    "L": 7
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Miedo",
+     "texto": "Causa miedo."
+    },
+    {
+     "nombre": "Objetivo Grande",
+     "texto": "Es un Objetivo Grande según las reglas de disparo."
+    }
+   ],
+   "grupo": 1,
+   "habilidades": [
+    "Combate",
+    "Fuerza"
+   ],
+   "raza": "ogro",
+   "grande": true,
+   "mantenimiento": 30,
+   "valor": 25,
+   "equipoFijo": [
+    "Armadura Ligera"
+   ],
+   "patrones": null,
+   "excluye": [
+    "skavens"
+   ],
+   "habilidadesPropias": [],
+   "nota": "",
+   "opciones": [
+    {
+     "nombre": "Dos Espadas",
+     "armas": [
+      "Espada",
+      "Espada"
+     ]
+    },
+    {
+     "nombre": "Dos Hachas",
+     "armas": [
+      "Hacha",
+      "Hacha"
+     ]
+    },
+    {
+     "nombre": "Dos Garrotes",
+     "armas": [
+      "Garrote",
+      "Garrote"
+     ]
+    },
+    {
+     "nombre": "Espada y Hacha",
+     "armas": [
+      "Espada",
+      "Hacha"
+     ]
+    },
+    {
+     "nombre": "Espada y Garrote",
+     "armas": [
+      "Espada",
+      "Garrote"
+     ]
+    },
+    {
+     "nombre": "Hacha y Garrote",
+     "armas": [
+      "Hacha",
+      "Garrote"
+     ]
+    },
+    {
+     "nombre": "Arma a Dos Manos",
+     "armas": [
+      "Arma a Dos Manos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "halfling",
+   "nombre": "Explorador Halfling",
+   "coste": 15,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 4,
+    "HA": 2,
+    "HP": 4,
+    "F": 2,
+    "R": 2,
+    "H": 1,
+    "I": 4,
+    "A": 1,
+    "L": 8
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Cocinero",
+     "texto": "La banda puede tener un guerrero más de su máximo (no aumenta el máximo de Héroes)."
+    }
+   ],
+   "grupo": 1,
+   "habilidades": [
+    "Velocidad",
+    "Disparo"
+   ],
+   "raza": "halfling",
+   "maxGuerreros": 1,
+   "mantenimiento": 5,
+   "valor": 5,
+   "equipoFijo": [
+    "Arco",
+    "Daga",
+    "Olla de Cocina (cuenta como Casco)"
+   ],
+   "patrones": null,
+   "excluye": [
+    "skavens",
+    "no-muertos",
+    "culto-poseidos"
+   ],
+   "habilidadesPropias": [],
+   "nota": ""
+  },
+  {
+   "id": "hechicero",
+   "nombre": "Hechicero",
+   "coste": 30,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 4,
+    "HA": 2,
+    "HP": 2,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 4,
+    "A": 1,
+    "L": 8
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Brujo",
+     "texto": "Es un mago y tiene dos hechizos al azar de Magia Menor. Al ganar una habilidad puede elegir un hechizo nuevo de Magia Menor."
+    }
+   ],
+   "grupo": 1,
+   "habilidades": [
+    "Académicas"
+   ],
+   "raza": "humano",
+   "mantenimiento": 15,
+   "valor": 16,
+   "equipoFijo": [
+    "Báculo"
+   ],
+   "patrones": null,
+   "excluye": [
+    "cazadores-brujas",
+    "hermanas-sigmar"
+   ],
+   "habilidadesPropias": [],
+   "nota": "",
+   "hechicero": "Magia Menor"
+  },
+  {
+   "id": "aventurero",
+   "nombre": "Aventurero",
+   "coste": 50,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 4,
+    "HA": 4,
+    "HP": 3,
+    "F": 4,
+    "R": 3,
+    "H": 1,
+    "I": 4,
+    "A": 1,
+    "L": 7
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [],
+   "grupo": 1,
+   "habilidades": [
+    "Combate",
+    "Fuerza"
+   ],
+   "raza": "humano",
+   "mantenimiento": 20,
+   "valor": 21,
+   "equipoFijo": [
+    "Armadura Pesada",
+    "Escudo",
+    "Lanza de Caballería",
+    "Espada"
+   ],
+   "patrones": [
+    "mercenarios-reikland",
+    "mercenarios-middenheim",
+    "mercenarios-marienburgo",
+    "cazadores-brujas"
+   ],
+   "excluye": [],
+   "habilidadesPropias": [],
+   "nota": "Con las reglas de caballería va en Caballo de Guerra (salvación 3+; a pie 4+)."
+  },
+  {
+   "id": "elfo",
+   "nombre": "Explorador Elfo",
+   "coste": 40,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 5,
+    "HA": 4,
+    "HP": 5,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 6,
+    "A": 1,
+    "L": 8
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Buscador",
+     "texto": "En la tabla de exploración puede modificar un dado en -1/+1."
+    },
+    {
+     "nombre": "Vista Excelente",
+     "texto": "Detecta enemigos ocultos al doble de su Iniciativa en pulgadas."
+    }
+   ],
+   "grupo": 1,
+   "habilidades": [
+    "Disparo",
+    "Velocidad"
+   ],
+   "raza": "elfo",
+   "mantenimiento": 20,
+   "valor": 12,
+   "equipoFijo": [
+    "Arco Élfico",
+    "Espada",
+    "Capa Élfica"
+   ],
+   "patrones": [
+    "mercenarios-reikland",
+    "mercenarios-middenheim",
+    "mercenarios-marienburgo",
+    "cazadores-brujas"
+   ],
+   "excluye": [],
+   "habilidadesPropias": [
+    {
+     "nombre": "Faérico",
+     "texto": "Los hechizos hostiles no le afectan con 4+ en 1D6."
+    },
+    {
+     "nombre": "Suerte",
+     "texto": "Una vez por partida repite cualquier tirada propia."
+    }
+   ],
+   "nota": "Si la banda tiene un Enano Matatrolls, el mantenimiento es de 40 co."
+  },
+  {
+   "id": "matatrolls",
+   "nombre": "Enano Matatrolls",
+   "coste": 25,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 3,
+    "HA": 4,
+    "HP": 3,
+    "F": 3,
+    "R": 4,
+    "H": 1,
+    "I": 2,
+    "A": 1,
+    "L": 9
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Juramento de Muerte",
+     "texto": "Inmune a la psicología y no chequea por combatir solo."
+    },
+    {
+     "nombre": "Difícil de Matar",
+     "texto": "Sólo queda fuera de combate con un 6 en la Tabla de Heridas; un 5 es aturdido."
+    },
+    {
+     "nombre": "Cabeza Dura",
+     "texto": "Ignora las reglas especiales de Mazas, Garrotes, etc."
+    }
+   ],
+   "grupo": 1,
+   "habilidades": [
+    "Combate",
+    "Fuerza"
+   ],
+   "raza": "enano",
+   "mantenimiento": 10,
+   "valor": 12,
+   "equipoFijo": [],
+   "patrones": [
+    "mercenarios-reikland",
+    "mercenarios-middenheim",
+    "mercenarios-marienburgo",
+    "cazadores-brujas"
+   ],
+   "excluye": [],
+   "habilidadesPropias": [
+    {
+     "nombre": "Carga Feroz",
+     "texto": "Dobla sus ataques el turno en que carga, con -1 para impactar."
+    },
+    {
+     "nombre": "Matador de Monstruos",
+     "texto": "Siempre hiere con 4+ salvo que su Fuerza necesite menos."
+    },
+    {
+     "nombre": "Enloquecido",
+     "texto": "+1 para impactar el turno en que carga."
+    }
+   ],
+   "nota": "Si la banda tiene un Explorador Elfo, el mantenimiento es de 20 co.",
+   "opciones": [
+    {
+     "nombre": "Dos Hachas",
+     "armas": [
+      "Hacha",
+      "Hacha"
+     ]
+    },
+    {
+     "nombre": "Hacha a Dos Manos",
+     "armas": [
+      "Arma a Dos Manos"
+     ]
+    }
+   ]
+  }
+ ]
 }

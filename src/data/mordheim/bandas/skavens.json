@@ -151,7 +151,8 @@
     "Velocidad",
     "Especial"
    ],
-   "jefe": true
+   "jefe": true,
+   "raza": "skaven"
   },
   {
    "id": "brujo",
@@ -184,7 +185,8 @@
     "Velocidad",
     "Especial"
    ],
-   "hechicero": "Magia de la Rata Cornuda"
+   "hechicero": "Magia de la Rata Cornuda",
+   "raza": "skaven"
   },
   {
    "id": "skaven-negro",
@@ -213,7 +215,8 @@
     "Fuerza",
     "Velocidad",
     "Especial"
-   ]
+   ],
+   "raza": "skaven"
   },
   {
    "id": "acechante",
@@ -240,7 +243,8 @@
     "Combate",
     "Disparo",
     "Especial"
-   ]
+   ],
+   "raza": "skaven"
   }
  ],
  "secuaces": [
@@ -264,7 +268,8 @@
    "lista": "secuaces",
    "exp": 0,
    "reglas": [],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "skaven"
   },
   {
    "id": "rata-gigante",
@@ -296,7 +301,8 @@
     }
    ],
    "grupo": null,
-   "animal": true
+   "animal": true,
+   "raza": null
   },
   {
    "id": "rata-ogro",
@@ -341,9 +347,32 @@
    ],
    "grupo": 1,
    "animal": true,
-   "grande": true
+   "grande": true,
+   "raza": null
   }
  ],
  "id": "skavens",
- "oro": 500
+ "oro": 500,
+ "habilidadesEspeciales": [
+  {
+   "nombre": "Hambre Negra",
+   "texto": "Al inicio de su turno: +1 Ataque y +1D3\" de Movimiento, pero sufre 1D3 impactos de F3 sin salvación al final del turno."
+  },
+  {
+   "nombre": "Combate con la Cola",
+   "texto": "Blande un Cuchillo, Escudo o Espada con la cola: +1 Ataque con esa arma o +1 a la salvación."
+  },
+  {
+   "nombre": "Trepador Nato",
+   "texto": "No necesita chequeos de Iniciativa para trepar."
+  },
+  {
+   "nombre": "Infiltración",
+   "texto": "Despliega después del rival en cualquier lugar fuera de su visión y a más de 12\" del enemigo."
+  },
+  {
+   "nombre": "El Arte de la Muerte Silenciosa",
+   "texto": "Combate sin armas sin penalización como si tuviera dos armas (+1 A) y causa críticos con 5-6. Con Garras de Combate, +2 A."
+  }
+ ]
 }

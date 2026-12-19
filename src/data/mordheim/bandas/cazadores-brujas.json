@@ -178,7 +178,8 @@
     "Fuerza",
     "Velocidad"
    ],
-   "jefe": true
+   "jefe": true,
+   "raza": "humano"
   },
   {
    "id": "cazador",
@@ -211,7 +212,8 @@
     "Disparo",
     "Académicas",
     "Velocidad"
-   ]
+   ],
+   "raza": "humano"
   },
   {
    "id": "sacerdote",
@@ -244,7 +246,8 @@
     "Académicas",
     "Fuerza"
    ],
-   "hechicero": "Plegarias de Sigmar"
+   "hechicero": "Plegarias de Sigmar",
+   "raza": "humano"
   }
  ],
  "secuaces": [
@@ -277,7 +280,8 @@
      "texto": "Nunca utilizan armas de proyectiles."
     }
    ],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "humano"
   },
   {
    "id": "zelote",
@@ -299,7 +303,8 @@
    "lista": "zelotes",
    "exp": 0,
    "reglas": [],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "humano"
   },
   {
    "id": "mastin",
@@ -327,7 +332,8 @@
     }
    ],
    "grupo": 5,
-   "animal": true
+   "animal": true,
+   "raza": null
   }
  ],
  "id": "cazadores-brujas",

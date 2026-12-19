@@ -121,7 +121,8 @@
     "Especial"
    ],
    "jefe": true,
-   "hechicero": "Plegarias de Sigmar"
+   "hechicero": "Plegarias de Sigmar",
+   "raza": "humano"
   },
   {
    "id": "superiora",
@@ -150,7 +151,8 @@
     "Fuerza",
     "Velocidad",
     "Especial"
-   ]
+   ],
+   "raza": "humano"
   },
   {
    "id": "augur",
@@ -187,7 +189,8 @@
     "Velocidad",
     "Especial"
    ],
-   "sinArmadura": true
+   "sinArmadura": true,
+   "raza": "humano"
   }
  ],
  "secuaces": [
@@ -211,7 +214,8 @@
    "lista": "hermanas",
    "exp": 0,
    "reglas": [],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "humano"
   },
   {
    "id": "novicia",
@@ -233,9 +237,32 @@
    "lista": "hermanas",
    "exp": 0,
    "reglas": [],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "humano"
   }
  ],
  "id": "hermanas-sigmar",
- "oro": 500
+ "oro": 500,
+ "habilidadesEspeciales": [
+  {
+   "nombre": "Señal de Sigmar",
+   "texto": "Los Poseídos o No Muertos pierden su primer ataque contra ella en el primer turno de cuerpo a cuerpo (mínimo 1)."
+  },
+  {
+   "nombre": "Protección de Sigmar",
+   "texto": "Anula con 4+ cualquier hechizo lanzado contra ella."
+  },
+  {
+   "nombre": "Determinación Absoluta",
+   "texto": "Sólo la Matriarca: repite los chequeos de Retirada fallidos."
+  },
+  {
+   "nombre": "Furia Justiciera",
+   "texto": "Odia a todas las miniaturas de bandas de Skavens, No Muertos o Poseídos."
+  },
+  {
+   "nombre": "Fe Absoluta",
+   "texto": "Repite los chequeos de Miedo fallidos y no chequea por luchar contra varios oponentes."
+  }
+ ]
 }

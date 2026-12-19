@@ -200,7 +200,8 @@
     "Velocidad"
    ],
    "jefe": true,
-   "hechicero": "Rituales del Caos"
+   "hechicero": "Rituales del Caos",
+   "raza": "humano"
   },
   {
    "id": "poseido",
@@ -239,7 +240,8 @@
    ],
    "mutaciones": {
     "min": 0
-   }
+   },
+   "raza": "poseido"
   },
   {
    "id": "mutante",
@@ -273,7 +275,8 @@
    ],
    "mutaciones": {
     "min": 1
-   }
+   },
+   "raza": "humano"
   }
  ],
  "secuaces": [
@@ -302,7 +305,8 @@
      "texto": "Superan automáticamente cualquier chequeo de Liderazgo que deban efectuar."
     }
    ],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "humano"
   },
   {
    "id": "hermano",
@@ -324,7 +328,8 @@
    "lista": "poseidos",
    "exp": 0,
    "reglas": [],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "humano"
   },
   {
    "id": "hombre-bestia",
@@ -346,7 +351,8 @@
    "lista": "almas",
    "exp": 0,
    "reglas": [],
-   "grupo": 5
+   "grupo": 5,
+   "raza": "gor"
   }
  ],
  "id": "culto-poseidos",

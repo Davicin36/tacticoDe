@@ -6,6 +6,7 @@ import { COMUN, faccionPorId, unidadPorId } from '../data';
 import { INDICE_EPIC } from '../epic/datos';
 import type { ListaMordheim } from '../mordheim/tipos';
 import { BANDAS_MORDHEIM } from '../mordheim/datos';
+import { datosDe } from '../mordheim/logica';
 import { nuevoId } from './banda';
 
 const CLAVE = 'punka-bandas-v1';
@@ -92,7 +93,7 @@ function esListaMordheimValida(l: unknown): l is ListaMordheim {
   const x = l as ListaMordheim;
   if (!x || x.juego !== 'mordheim' || typeof x.id !== 'string' || !Array.isArray(x.guerreros)) return false;
   const b = BANDAS_MORDHEIM[x.banda];
-  return !!b && x.guerreros.every(g => [...b.heroes, ...b.secuaces].some(t => t.id === g?.tipo));
+  return !!b && x.guerreros.every(g => typeof g?.tipo === 'string' && !!datosDe(b, g));
 }
 
 export function exportarListaMordheim(l: ListaMordheim): string {

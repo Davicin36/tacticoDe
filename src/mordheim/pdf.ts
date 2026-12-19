@@ -1,10 +1,10 @@
 // Hoja de banda de Mordheim en PDF, con el mismo estilo que las de Punkapocalyptic y Epic.
 import { jsPDF } from 'jspdf';
 import autoTable, { type RowInput } from 'jspdf-autotable';
-import type { ListaMordheim, TipoGuerrero } from './tipos';
+import type { ListaMordheim } from './tipos';
 import { ATRIBUTOS } from './tipos';
-import { CATALOGO_M, REGLAS_EQUIPO_M } from './datos';
-import { bandaDe, costeGuerrero, costeTotal, equipoTexto, numGuerreros, oroDisponible, problemasListaM, tipoDe, valorBanda } from './logica';
+import { CATALOGO_M, HABILIDADES_M, LESIONES_M, MISC_M, REGLAS_EQUIPO_M } from './datos';
+import { armasDe, bandaDe, costeGuerrero, costeTotal, datosDe, deClase, equipoConReglas, equipoTexto, expDe, ganaExp, maxGuerreros, numGuerreros, oroDisponible, perfilEfectivo, problemasListaM, valorBanda, type Clase } from './logica';
 import { nombreArchivo } from '../logic/descargar';
 import { anexoReglas, textoPdf, type ReglaPdf } from '../logic/pdfReglas';
 
@@ -32,12 +32,12 @@ export function crearPdfMordheim(l: ListaMordheim): jsPDF {
   doc.text(T(l.nombre), M + 3, M + 12.5, { maxWidth: 120 });
   doc.setFont('helvetica', 'normal'); doc.setFontSize(9.5);
   doc.text(T(b.nombre), M + 3, M + 17.5);
-  const gastado = costeTotal(l), oro = oroDisponible(l);
+  const gastado = costeTotal(l), oro = oroDisponible(l), c = l.campana;
   doc.setFont('helvetica', 'bold'); doc.setFontSize(13);
-  doc.text(`${gastado} / ${oro} co`, W - M - 3, M + 8, { align: 'right' });
+  doc.text(c ? `Tesoro: ${c.tesoro} co` : `${gastado} / ${oro} co`, W - M - 3, M + 8, { align: 'right' });
   doc.setFont('helvetica', 'normal'); doc.setFontSize(8.5); doc.setTextColor(...SUAVE);
-  doc.text(`Tesoro: ${oro - gastado} co  ·  ${numGuerreros(l)} guerreros`, W - M - 3, M + 13, { align: 'right' });
-  doc.text(`Valor de banda: ${valorBanda(l)}`, W - M - 3, M + 17.5, { align: 'right' });
+  doc.text(c ? `Piedra bruja: ${c.piedra}  ·  ${c.partidas.length} partidas` : `Tesoro: ${oro - gastado} co`, W - M - 3, M + 13, { align: 'right' });
+  doc.text(`${numGuerreros(l)}/${maxGuerreros(l)} guerreros  ·  Valor de banda: ${valorBanda(l)}`, W - M - 3, M + 17.5, { align: 'right' });
 
   const estilos = {
     theme: 'grid' as const,
@@ -47,29 +47,36 @@ export function crearPdfMordheim(l: ListaMordheim): jsPDF {
 
   let y = M + 25;
   let n = 0;
-  const seccion = (titulo: string, tipos: TipoGuerrero[], heroes: boolean) => {
-    const gs = l.guerreros.filter(g => tipos.some(t => t.id === g.tipo));
+  const seccion = (titulo: string, clase: Clase) => {
+    const gs = deClase(l, clase).filter(g => !g.muerto);
     if (!gs.length) return;
     const cuerpo: RowInput[] = gs.map(g => {
       n++;
-      const t = tipoDe(b, g.tipo)!.t;
-      const nombre = `${g.cantidad > 1 ? `${g.cantidad}x ` : ''}${g.nombre || t.nombre}${g.nombre ? `\n(${t.nombre})` : ''}`;
-      const eq = [...equipoTexto(g, !!t.lista), ...g.mutaciones].join(', ') || (t.lista ? '-' : 'Ninguno');
-      const extra = [t.reglas.map(r => r.nombre).join(', '), t.habilidades?.length ? `Habilidades: ${t.habilidades.join(', ')}` : '', t.hechicero ?? '']
-        .filter(Boolean).join('\n');
+      const t = datosDe(b, g)!.t;
+      const p = perfilEfectivo(b, g);
+      const nombre = `${g.cantidad > 1 ? `${g.cantidad}x ` : ''}${g.nombre || t.nombre}${g.nombre ? `\n(${t.nombre})` : ''}${g.promovido ? '\n[ascendido]' : ''}`;
+      const eq = [...equipoTexto(b, g), ...g.mutaciones].join(', ') || (t.lista || clase === 'espada' ? '-' : 'Ninguno');
+      const extra = [
+        t.reglas.map(r => r.nombre).join(', '),
+        g.habilidades?.length ? `Habilidades: ${g.habilidades.join(', ')}` : '',
+        g.hechizos?.length ? `${t.hechicero ?? 'Hechizos'}: ${g.hechizos.join(', ')}` : t.hechicero && !c ? t.hechicero : '',
+        g.lesiones?.length ? `Heridas: ${g.lesiones.join(', ')}` : '',
+        !c && t.habilidades?.length ? `Listas: ${t.habilidades.join(', ')}` : '',
+        clase === 'espada' ? `Mantenimiento ${t.mantenimiento} co` : '',
+      ].filter(Boolean).join('\n');
       return [
         { content: String(n), styles: { textColor: OXIDO, fontStyle: 'bold', halign: 'center' } },
         { content: T(nombre), styles: { fontStyle: 'bold' } },
-        ...ATRIBUTOS.map(a => ({ content: String(t.perfil[a.clave]), styles: { halign: 'center' as const } })),
+        ...ATRIBUTOS.map(a => ({ content: String(p[a.clave].valor), styles: { halign: 'center' as const, ...(p[a.clave].cambia ? { textColor: OXIDO, fontStyle: 'bold' as const } : {}) } })),
         T(eq), T(extra),
-        { content: heroes ? String(t.exp) : t.animal ? '-' : '0', styles: { halign: 'center' } },
+        { content: ganaExp(t) ? String(expDe(b, g)) : '-', styles: { halign: 'center' } },
         { content: String(costeGuerrero(b, g)), styles: { halign: 'right', fontStyle: 'bold' } },
       ];
     });
     autoTable(doc, {
       ...estilos, startY: y, margin: { left: M, right: M },
       head: [[{ content: titulo, colSpan: 15, styles: { halign: 'left', fontSize: 9 } }],
-        ['#', heroes ? 'Héroe' : 'Grupo', ...ATRIBUTOS.map(a => a.clave), 'Equipo', 'Reglas', 'Exp', 'co']],
+        ['#', clase === 'secuaz' ? 'Grupo' : 'Nombre', ...ATRIBUTOS.map(a => a.clave), 'Equipo', 'Reglas', 'Exp', 'co']],
       body: cuerpo,
       columnStyles: {
         0: { cellWidth: 6 }, 1: { cellWidth: 30 }, ...Object.fromEntries(ATRIBUTOS.map((_, i) => [i + 2, { cellWidth: 6.2 }])),
@@ -78,14 +85,12 @@ export function crearPdfMordheim(l: ListaMordheim): jsPDF {
     });
     y = doc.lastAutoTable!.finalY + 4;
   };
-  seccion('HÉROES', b.heroes, true);
-  seccion('SECUACES', b.secuaces, false);
+  seccion('HÉROES', 'heroe');
+  seccion('SECUACES', 'secuaz');
+  seccion('ESPADAS DE ALQUILER', 'espada');
 
   // Armas que lleva la banda
-  const armas = [...new Set(l.guerreros.flatMap(g => {
-    const t = tipoDe(b, g.tipo)?.t;
-    return [...(t?.lista ? ['Daga'] : []), ...Object.keys(g.equipo)];
-  }))].filter(nm => ['cc', 'proyectil'].includes(CATALOGO_M[nm]?.tipo ?? ''));
+  const armas = [...new Set(l.guerreros.filter(g => !g.muerto).flatMap(g => armasDe(b, g)))];
   if (armas.length) {
     autoTable(doc, {
       ...estilos, startY: y, margin: { left: M, right: M },
@@ -99,6 +104,19 @@ export function crearPdfMordheim(l: ListaMordheim): jsPDF {
     y = doc.lastAutoTable!.finalY + 4;
   }
 
+  if (c && (c.partidas.length || c.almacen.length)) {
+    autoTable(doc, {
+      ...estilos, startY: y, margin: { left: M, right: M },
+      head: [[{ content: 'CAMPAÑA', colSpan: 4, styles: { halign: 'left', fontSize: 9 } }], ['Fecha', 'Resultado', 'Rival / escenario', 'Notas']],
+      body: [
+        ...c.partidas.map(p => [p.fecha, p.resultado === 'victoria' ? 'Victoria' : p.resultado === 'derrota' ? 'Derrota' : 'Empate', T([p.rival, p.escenario].filter(Boolean).join(' · ')), T(p.notas)]),
+        ...(c.almacen.length ? [[{ content: T(`Almacén: ${c.almacen.join(', ')}`), colSpan: 4 }]] : []),
+      ],
+      columnStyles: { 0: { cellWidth: 22 }, 1: { cellWidth: 20 }, 2: { cellWidth: 50 } },
+    });
+    y = doc.lastAutoTable!.finalY + 4;
+  }
+
   const problemas = problemasListaM(l);
   if (problemas.length) {
     doc.setFont('helvetica', 'bold'); doc.setFontSize(8); doc.setTextColor(...OXIDO);
@@ -107,8 +125,9 @@ export function crearPdfMordheim(l: ListaMordheim): jsPDF {
 
   // Anexo de reglas
   const deGuerreros = new Map<string, ReglaPdf>();
-  for (const g of l.guerreros) {
-    const t = tipoDe(b, g.tipo)?.t;
+  const vivosL = l.guerreros.filter(g => !g.muerto);
+  for (const g of vivosL) {
+    const t = datosDe(b, g)?.t;
     if (!t) continue;
     for (const r of t.reglas) {
       const k = r.nombre + r.texto;
@@ -117,13 +136,18 @@ export function crearPdfMordheim(l: ListaMordheim): jsPDF {
       deGuerreros.set(k, x);
     }
   }
-  const reglasEquipo = [...new Set([...armas, ...l.guerreros.flatMap(g => Object.keys(g.equipo))].flatMap(nm => CATALOGO_M[nm]?.reglas ?? []))];
-  const mutaciones = [...new Set(l.guerreros.flatMap(g => g.mutaciones))];
+  const reglasEquipo = [...new Set(vivosL.flatMap(g => equipoConReglas(b, g)).flatMap(nm => CATALOGO_M[nm]?.reglas ?? []))];
+  const mutaciones = [...new Set(vivosL.flatMap(g => g.mutaciones))];
+  const todasHab = [...Object.values(HABILIDADES_M).flat(), ...(b.habilidadesEspeciales ?? []), ...vivosL.flatMap(g => datosDe(b, g)?.t.habilidadesPropias ?? [])];
+  const habilidades = [...new Set(vivosL.flatMap(g => g.habilidades ?? []))];
+  const lesiones = [...new Set(vivosL.flatMap(g => g.lesiones ?? []))];
   anexoReglas(doc, [
     { titulo: `Reglas de la banda · ${b.nombre}`, reglas: b.reglas.map(r => ({ nombre: r.nombre, parrafos: [r.texto] })) },
     { titulo: 'Reglas de los guerreros', reglas: [...deGuerreros.values()] },
     { titulo: 'Mutaciones', reglas: mutaciones.map(nm => ({ nombre: nm, parrafos: [b.mutaciones?.find(m => m.nombre === nm)?.texto ?? ''] })) },
-    { titulo: 'Armas y equipo', reglas: reglasEquipo.map(r => ({ nombre: r, parrafos: [REGLAS_EQUIPO_M[r] ?? ''] })) },
+    { titulo: 'Habilidades', reglas: habilidades.map(h => ({ nombre: h, parrafos: [todasHab.find(x => x.nombre === h)?.texto ?? ''] })) },
+    { titulo: 'Heridas graves', reglas: lesiones.map(h => ({ nombre: h, parrafos: [LESIONES_M.find(x => x.nombre === h)?.texto ?? ''] })) },
+    { titulo: 'Armas y equipo', reglas: reglasEquipo.map(r => ({ nombre: r, nota: MISC_M.some(m => m.nombre === r) ? 'equipo diverso' : undefined, parrafos: [REGLAS_EQUIPO_M[r] ?? ''] })) },
   ], {
     margen: M, arriba: M, abajo: H - 12, colores: { tinta: TINTA, oxido: OXIDO, suave: SUAVE, linea: LINEA },
     nuevaPagina: () => {
