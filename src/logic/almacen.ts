@@ -1,9 +1,11 @@
-// Guardado local (sin base de datos): las bandas de Punkapocalyptic y los ejércitos de Epic
+// Guardado local (sin base de datos): las bandas de Punkapocalyptic y Mordheim y los ejércitos de Epic
 // viven en el navegador y se pueden exportar / importar como archivo JSON.
 import type { Ajustes, Banda } from '../types';
 import type { ListaEpic } from '../epic/tipos';
 import { COMUN, faccionPorId, unidadPorId } from '../data';
 import { INDICE_EPIC } from '../epic/datos';
+import type { ListaMordheim } from '../mordheim/tipos';
+import { BANDAS_MORDHEIM } from '../mordheim/datos';
 import { nuevoId } from './banda';
 
 const CLAVE = 'punka-bandas-v1';
@@ -11,10 +13,11 @@ const CLAVE = 'punka-bandas-v1';
 export interface Estado {
   bandas: Banda[];
   ejercitos: ListaEpic[];
+  mordheim: ListaMordheim[];
   ajustes: Ajustes;
 }
 
-export const estadoInicial: Estado = { bandas: [], ejercitos: [], ajustes: { costeBala: COMUN.costeBala } };
+export const estadoInicial: Estado = { bandas: [], ejercitos: [], mordheim: [], ajustes: { costeBala: COMUN.costeBala } };
 
 export function cargar(): Estado {
   try {
@@ -25,6 +28,7 @@ export function cargar(): Estado {
     return {
       bandas: (d.bandas ?? []).filter(esBandaValida).map(normalizar),
       ejercitos: (d.ejercitos ?? []).filter(esListaEpicValida).map(migrarLista),
+      mordheim: (d.mordheim ?? []).filter(esListaMordheimValida),
       ajustes: estadoInicial.ajustes,
     };
   } catch {
@@ -84,6 +88,17 @@ function esListaEpicValida(l: unknown): l is ListaEpic {
   return !!x && x.juego === 'epic' && typeof x.id === 'string' && INDICE_EPIC.some(e => e.id === x.ejercito) && Array.isArray(x.formaciones);
 }
 
+function esListaMordheimValida(l: unknown): l is ListaMordheim {
+  const x = l as ListaMordheim;
+  if (!x || x.juego !== 'mordheim' || typeof x.id !== 'string' || !Array.isArray(x.guerreros)) return false;
+  const b = BANDAS_MORDHEIM[x.banda];
+  return !!b && x.guerreros.every(g => [...b.heroes, ...b.secuaces].some(t => t.id === g?.tipo));
+}
+
+export function exportarListaMordheim(l: ListaMordheim): string {
+  return JSON.stringify({ formato: 'punka-banda', version: 1, mordheim: l }, null, 2);
+}
+
 export function exportarBanda(b: Banda): string {
   return JSON.stringify({ formato: 'punka-banda', version: 1, banda: b }, null, 2);
 }
@@ -93,19 +108,21 @@ export function exportarListaEpic(l: ListaEpic): string {
 }
 
 export function exportarTodo(e: Estado): string {
-  return JSON.stringify({ formato: 'punka-banda', version: 1, bandas: e.bandas, ejercitos: e.ejercitos }, null, 2);
+  return JSON.stringify({ formato: 'punka-banda', version: 1, bandas: e.bandas, ejercitos: e.ejercitos, mordheim: e.mordheim }, null, 2);
 }
 
 /** Acepta cualquier JSON exportado por la app (una banda, un ejército o todo). */
-export function importar(texto: string): { bandas: Banda[]; ejercitos: ListaEpic[] } {
+export function importar(texto: string): { bandas: Banda[]; ejercitos: ListaEpic[]; mordheim: ListaMordheim[] } {
   const d = JSON.parse(texto);
   const brutas: unknown[] = Array.isArray(d) ? d : [
     ...(d?.banda ? [d.banda] : []), ...(Array.isArray(d?.bandas) ? d.bandas : []),
     ...(d?.ejercito ? [d.ejercito] : []), ...(Array.isArray(d?.ejercitos) ? d.ejercitos : []),
+    ...(d?.mordheim && !Array.isArray(d.mordheim) ? [d.mordheim] : []), ...(Array.isArray(d?.mordheim) ? d.mordheim : []),
   ];
   if (!brutas.length) brutas.push(d);
   const bandas = brutas.filter(esBandaValida).map(b => ({ ...normalizar(b), id: nuevoId(), actualizada: Date.now() }));
   const ejercitos = brutas.filter(esListaEpicValida).map(migrarLista).map(l => ({ ...l, id: nuevoId(), actualizada: Date.now() }));
-  if (!bandas.length && !ejercitos.length) throw new Error('El archivo no contiene ninguna banda ni ejército válido.');
-  return { bandas, ejercitos };
+  const mordheim = brutas.filter(esListaMordheimValida).map(l => ({ ...l, id: nuevoId(), actualizada: Date.now() }));
+  if (!bandas.length && !ejercitos.length && !mordheim.length) throw new Error('El archivo no contiene ninguna banda ni ejército válido.');
+  return { bandas, ejercitos, mordheim };
 }

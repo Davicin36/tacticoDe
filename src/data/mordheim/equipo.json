@@ -1,0 +1,446 @@
+{
+ "catalogo": [
+  {
+   "nombre": "Daga",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "+1 a la salvación del enemigo"
+   ]
+  },
+  {
+   "nombre": "Maza",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "Conmoción"
+   ]
+  },
+  {
+   "nombre": "Martillo",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "Conmoción"
+   ]
+  },
+  {
+   "nombre": "Garrote",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "Conmoción"
+   ]
+  },
+  {
+   "nombre": "Hacha",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "Filo Cortante"
+   ]
+  },
+  {
+   "nombre": "Espada",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "Parada"
+   ]
+  },
+  {
+   "nombre": "Mayal",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario +2",
+   "reglas": [
+    "Pesada",
+    "Arma a Dos Manos"
+   ]
+  },
+  {
+   "nombre": "Mangual",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario +1",
+   "reglas": [
+    "Pesada",
+    "Difícil de Usar"
+   ]
+  },
+  {
+   "nombre": "Alabarda",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario +1",
+   "reglas": [
+    "Arma a Dos Manos"
+   ]
+  },
+  {
+   "nombre": "Lanza",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "Ataca Primero",
+    "Difícil de Usar",
+    "Modificador a la Caballería"
+   ]
+  },
+  {
+   "nombre": "Arma a Dos Manos",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario +2",
+   "reglas": [
+    "Arma a Dos Manos",
+    "Ataca Último"
+   ]
+  },
+  {
+   "nombre": "Martillo de Guerra Sigmarita",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario +1",
+   "reglas": [
+    "Conmoción",
+    "Arma Sagrada"
+   ]
+  },
+  {
+   "nombre": "Látigo de Acero",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "No Puede Pararse",
+    "Restallido del Látigo"
+   ]
+  },
+  {
+   "nombre": "Garras de Combate",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "Par",
+    "Trepar",
+    "Parada (garras)",
+    "Estorbo"
+   ],
+   "nota": "Par"
+  },
+  {
+   "nombre": "Espadas Supurantes",
+   "tipo": "cc",
+   "alcance": "Cuerpo a cuerpo",
+   "fuerza": "Usuario",
+   "reglas": [
+    "Par",
+    "Venenosas",
+    "Parada"
+   ],
+   "nota": "Par"
+  },
+  {
+   "nombre": "Arco Corto",
+   "tipo": "proyectil",
+   "alcance": "16\"",
+   "fuerza": "3",
+   "reglas": []
+  },
+  {
+   "nombre": "Arco",
+   "tipo": "proyectil",
+   "alcance": "24\"",
+   "fuerza": "3",
+   "reglas": []
+  },
+  {
+   "nombre": "Arco Largo",
+   "tipo": "proyectil",
+   "alcance": "30\"",
+   "fuerza": "3",
+   "reglas": []
+  },
+  {
+   "nombre": "Ballesta",
+   "tipo": "proyectil",
+   "alcance": "30\"",
+   "fuerza": "4",
+   "reglas": [
+    "Mueve o Dispara"
+   ]
+  },
+  {
+   "nombre": "Honda",
+   "tipo": "proyectil",
+   "alcance": "18\"",
+   "fuerza": "3",
+   "reglas": [
+    "Dos Disparos a Corto Alcance"
+   ]
+  },
+  {
+   "nombre": "Estrellas Arrojadizas",
+   "tipo": "proyectil",
+   "alcance": "6\"",
+   "fuerza": "Usuario",
+   "reglas": [
+    "Arma Arrojadiza"
+   ]
+  },
+  {
+   "nombre": "Pistola Ballesta",
+   "tipo": "proyectil",
+   "alcance": "10\"",
+   "fuerza": "4",
+   "reglas": [
+    "Disparo en Cuerpo a Cuerpo"
+   ]
+  },
+  {
+   "nombre": "Pistola",
+   "tipo": "proyectil",
+   "alcance": "6\"",
+   "fuerza": "4",
+   "reglas": [
+    "Recarga",
+    "Salvación -2",
+    "Cuerpo a Cuerpo (pistola)"
+   ]
+  },
+  {
+   "nombre": "Ristra de Pistolas",
+   "tipo": "proyectil",
+   "alcance": "6\"",
+   "fuerza": "4",
+   "reglas": [
+    "Recarga",
+    "Salvación -2",
+    "Cuerpo a Cuerpo (pistola)"
+   ],
+   "nota": "Dos Pistolas: dispara cada turno; cuenta como una sola arma de proyectiles"
+  },
+  {
+   "nombre": "Pistola de Duelo",
+   "tipo": "proyectil",
+   "alcance": "10\"",
+   "fuerza": "4",
+   "reglas": [
+    "Precisión",
+    "Recarga",
+    "Salvación -2",
+    "Cuerpo a Cuerpo (pistola)"
+   ]
+  },
+  {
+   "nombre": "Ristra de Pistolas de Duelo",
+   "tipo": "proyectil",
+   "alcance": "10\"",
+   "fuerza": "4",
+   "reglas": [
+    "Precisión",
+    "Recarga",
+    "Salvación -2",
+    "Cuerpo a Cuerpo (pistola)"
+   ],
+   "nota": "Dos Pistolas de Duelo; cuenta como una sola arma de proyectiles"
+  },
+  {
+   "nombre": "Trabuco",
+   "tipo": "proyectil",
+   "alcance": "Especial",
+   "fuerza": "3",
+   "reglas": [
+    "Metralla",
+    "Un Disparo"
+   ]
+  },
+  {
+   "nombre": "Arcabuz",
+   "tipo": "proyectil",
+   "alcance": "24\"",
+   "fuerza": "4",
+   "reglas": [
+    "Recarga",
+    "Mueve o Dispara",
+    "Salvación -2"
+   ]
+  },
+  {
+   "nombre": "Rifle de Caza de Hochland",
+   "tipo": "proyectil",
+   "alcance": "48\"",
+   "fuerza": "4",
+   "reglas": [
+    "Recarga",
+    "Mueve o Dispara",
+    "Salvación -2",
+    "Escoger Objetivo"
+   ]
+  },
+  {
+   "nombre": "Cerbatana",
+   "tipo": "proyectil",
+   "alcance": "8\"",
+   "fuerza": "1",
+   "reglas": [
+    "Veneno (cerbatana)",
+    "Silencioso"
+   ]
+  },
+  {
+   "nombre": "Pistola Bruja",
+   "tipo": "proyectil",
+   "alcance": "8\"",
+   "fuerza": "5",
+   "reglas": [
+    "Salvación -3",
+    "Recarga",
+    "Cuerpo a Cuerpo (pistola)"
+   ],
+   "nota": "Dispara una vez cada dos turnos"
+  },
+  {
+   "nombre": "Ristra de Pistolas Brujas",
+   "tipo": "proyectil",
+   "alcance": "8\"",
+   "fuerza": "5",
+   "reglas": [
+    "Salvación -3",
+    "Recarga",
+    "Cuerpo a Cuerpo (pistola)"
+   ],
+   "nota": "Dos Pistolas Brujas; cuenta como una sola arma de proyectiles"
+  },
+  {
+   "nombre": "Armadura Ligera",
+   "tipo": "armadura",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Salvación 6+"
+   ],
+   "clase": "cuerpo"
+  },
+  {
+   "nombre": "Armadura Pesada",
+   "tipo": "armadura",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Salvación 5+",
+    "Armadura Pesada y Escudo"
+   ],
+   "clase": "cuerpo"
+  },
+  {
+   "nombre": "Escudo",
+   "tipo": "armadura",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Salvación 6+"
+   ],
+   "clase": "escudo",
+   "nota": "+1 a la salvación"
+  },
+  {
+   "nombre": "Rodela",
+   "tipo": "armadura",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Parada (rodela)"
+   ],
+   "clase": "rodela"
+  },
+  {
+   "nombre": "Casco",
+   "tipo": "armadura",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Evitar Aturdimiento"
+   ],
+   "clase": "casco"
+  },
+  {
+   "nombre": "Libro Sagrado",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Libro Sagrado"
+   ]
+  },
+  {
+   "nombre": "Agua Bendita",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Agua Bendita"
+   ]
+  },
+  {
+   "nombre": "Reliquia Sagrada",
+   "tipo": "equipo",
+   "alcance": "",
+   "fuerza": "",
+   "reglas": [
+    "Reliquia Sagrada"
+   ]
+  }
+ ],
+ "reglas": {
+  "+1 a la salvación del enemigo": "Un enemigo herido por esta arma recibe +1 a su tirada de salvación por armadura, y se salva con 6+ si no tiene ninguna.",
+  "Conmoción": "Un resultado de 2-4 se considera aturdido al determinar la gravedad de las heridas.",
+  "Filo Cortante": "Modificador adicional de -1 a la tirada de salvación por armadura (un guerrero con F4 con Hacha aplica -2).",
+  "Parada": "Cuando el oponente tire para impactar en cuerpo a cuerpo, tira 1D6: si superas su mayor resultado para impactar, has parado ese golpe y se ignora. No se pueden parar ataques con el doble o más de tu Fuerza.",
+  "Pesada": "El modificador a la Fuerza sólo se aplica en el primer turno de cada combate cuerpo a cuerpo.",
+  "Arma a Dos Manos": "No se puede usar Escudo, Rodela ni otra arma en cuerpo a cuerpo. Con Escudo sigue recibiendo el +1 a la salvación frente a disparos.",
+  "Difícil de Usar": "No se puede blandir una segunda arma. El Mangual no permite Rodela pero sí Escudo; la Lanza sólo permite Escudo o Rodela en la otra mano.",
+  "Ataca Primero": "Ataca primero en el primer turno de cada combate cuerpo a cuerpo.",
+  "Ataca Último": "Ataca el último, aunque haya cargado.",
+  "Modificador a la Caballería": "+1 a la salvación por armadura contra miniaturas montadas (reglas opcionales de caballería).",
+  "Mueve o Dispara": "No puedes moverte y disparar en el mismo turno, salvo pivotar o subir/bajar escaleras.",
+  "Dos Disparos a Corto Alcance": "Si no se mueve, puede disparar dos veces con -1 a impactar, sin superar la mitad del alcance (9\").",
+  "Arma Arrojadiza": "Sin penalización por alcance ni por moverse. No se usa en cuerpo a cuerpo.",
+  "Disparo en Cuerpo a Cuerpo": "Puede disparar en el primer turno de combate cuerpo a cuerpo, antes que cualquier otro ataque, con -2 para impactar usando su HP. Es adicional a sus ataques.",
+  "Recarga": "Se tarda un turno en recargar: dispara una vez cada dos turnos. Con una ristra (dos iguales) dispara cada turno.",
+  "Salvación -2": "La miniatura herida efectúa su salvación por armadura con -2 adicional (independiente de la Fuerza 4).",
+  "Cuerpo a Cuerpo (pistola)": "Con otra arma de cuerpo a cuerpo da +1 Ataque de F4 y -2 a la salvación, una vez por combate. Con ristra, 2 ataques en el primer turno. Usa la HA y puede pararse.",
+  "Precisión": "+1 para impactar con todos sus disparos y ataques cuerpo a cuerpo.",
+  "Metralla": "Traza una línea recta de 16\" × 1\": todas las miniaturas tocadas sufren un impacto automático de F3.",
+  "Un Disparo": "Sólo se puede disparar una vez por batalla.",
+  "Escoger Objetivo": "Puede disparar a cualquier enemigo visible, no sólo al más cercano.",
+  "Salvación 6+": "Tirada de salvación por armadura básica de 6+.",
+  "Salvación 5+": "Tirada de salvación por armadura básica de 5+.",
+  "Armadura Pesada y Escudo": "Con Armadura Pesada y Escudo se sufre -1\" de Movimiento.",
+  "Parada (rodela)": "Puede intentar parar el primer impacto de cada turno de cuerpo a cuerpo: tira 1D6 y si supera el resultado para impactar del oponente, lo para. No se paran ataques con el doble o más de su Fuerza básica.",
+  "Evitar Aturdimiento": "Tirada especial de 4+ frente a un resultado de aturdido: si la supera, se considera derribado. No se modifica por la Fuerza.",
+  "Arma Sagrada": "+1 en las tiradas para herir contra Poseídos y No Muertos (para el crítico sigue haciendo falta un 6). Sólo Matriarcas y Hermanas Superioras pueden llevar dos.",
+  "No Puede Pararse": "Las miniaturas atacadas con un Látigo de Acero no pueden parar con Espadas ni Rodelas.",
+  "Restallido del Látigo": "+1 Ataque el turno en que carga; si le cargan, +1 Ataque contra quien le cargó, que ataca primero. Con dos Látigos sólo el primero tiene esta regla.",
+  "Veneno (cerbatana)": "Con un 6 para impactar la víctima queda herida automáticamente. No causa críticos. Tiene +1 a la salvación del enemigo (sin armadura se salva a 6+).",
+  "Silencioso": "Puede disparar estando oculto sin revelar su posición. El objetivo puede intentar detectarlo con un chequeo de Iniciativa.",
+  "Salvación -3": "La miniatura herida efectúa su salvación por armadura con -3.",
+  "Par": "Se usan por pares, una en cada mano: +1 Ataque.",
+  "Trepar": "+1 a la Iniciativa en los chequeos para Trepar.",
+  "Parada (garras)": "Puede parar como con una Espada y repetir una parada fallada, como con Espada y Rodela.",
+  "Estorbo": "No puede utilizar otras armas durante la batalla.",
+  "Venenosas": "Se consideran siempre cubiertas de Loto Negro. No se les pueden aplicar más venenos.",
+  "Agua Bendita": "Un solo uso; alcance 2 × Fuerza en pulgadas, impacta con la HP sin modificadores. Causa 1 herida automática a No Muertos, Demonios y Poseídos sin salvación por armadura.",
+  "Libro Sagrado": "Un Sacerdote Guerrero o una Hermana Sigmarita con Libro Sagrado suma +1 a la tirada para recitar una plegaria.",
+  "Reliquia Sagrada": "Supera automáticamente el primer chequeo de Liderazgo de la partida. Si es el jefe, supera automáticamente el primer chequeo de Retirada si no ha hecho antes ninguno de Liderazgo."
+ }
+}

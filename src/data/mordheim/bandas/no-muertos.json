@@ -1,0 +1,322 @@
+{
+ "nombre": "Los No Muertos",
+ "familia": "No Muertos",
+ "maxGuerreros": 15,
+ "reglas": [],
+ "listas": {
+  "no-muertos": {
+   "nombre": "Equipo de los No Muertos",
+   "items": [
+    {
+     "nombre": "Daga",
+     "coste": 2
+    },
+    {
+     "nombre": "Maza",
+     "coste": 3
+    },
+    {
+     "nombre": "Martillo",
+     "coste": 3
+    },
+    {
+     "nombre": "Hacha",
+     "coste": 5
+    },
+    {
+     "nombre": "Espada",
+     "coste": 10
+    },
+    {
+     "nombre": "Arma a Dos Manos",
+     "coste": 15
+    },
+    {
+     "nombre": "Lanza",
+     "coste": 10
+    },
+    {
+     "nombre": "Alabarda",
+     "coste": 10
+    },
+    {
+     "nombre": "Arco",
+     "coste": 10
+    },
+    {
+     "nombre": "Arco Corto",
+     "coste": 5
+    },
+    {
+     "nombre": "Armadura Ligera",
+     "coste": 20
+    },
+    {
+     "nombre": "Armadura Pesada",
+     "coste": 50
+    },
+    {
+     "nombre": "Escudo",
+     "coste": 5
+    },
+    {
+     "nombre": "Casco",
+     "coste": 10
+    }
+   ]
+  }
+ },
+ "heroes": [
+  {
+   "id": "vampiro",
+   "nombre": "Vampiro",
+   "coste": 110,
+   "min": 1,
+   "max": 1,
+   "perfil": {
+    "M": 6,
+    "HA": 4,
+    "HP": 4,
+    "F": 4,
+    "R": 4,
+    "H": 2,
+    "I": 5,
+    "A": 2,
+    "L": 8
+   },
+   "lista": "no-muertos",
+   "exp": 20,
+   "reglas": [
+    {
+     "nombre": "Jefe",
+     "texto": "Cualquier guerrero de la banda a 6\" o menos del Vampiro puede utilizar su atributo de Liderazgo cuando deba efectuar un chequeo de Liderazgo."
+    },
+    {
+     "nombre": "Causa Miedo",
+     "texto": "Causa miedo (consulta la sección de Psicología)."
+    },
+    {
+     "nombre": "Inmune a Psicología",
+     "texto": "No se ve afectado por la psicología (como el miedo) y nunca abandona un combate."
+    },
+    {
+     "nombre": "Inmune a los Venenos",
+     "texto": "No se ve afectado por los venenos."
+    },
+    {
+     "nombre": "Insensible al Dolor",
+     "texto": "Trata el resultado de aturdido en la Tabla de Heridas como derribado."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Académicas",
+    "Fuerza",
+    "Velocidad"
+   ],
+   "jefe": true
+  },
+  {
+   "id": "nigromante",
+   "nombre": "Nigromante",
+   "coste": 35,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 4,
+    "HA": 3,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "no-muertos",
+   "exp": 8,
+   "reglas": [
+    {
+     "nombre": "Hechicero",
+     "texto": "Puede utilizar la magia Nigromántica."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Académicas",
+    "Velocidad"
+   ],
+   "hechicero": "Nigromancia"
+  },
+  {
+   "id": "desecho",
+   "nombre": "Desecho",
+   "coste": 20,
+   "min": 0,
+   "max": 3,
+   "perfil": {
+    "M": 4,
+    "HA": 2,
+    "HP": 2,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "no-muertos",
+   "exp": 0,
+   "reglas": [],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Fuerza"
+   ]
+  }
+ ],
+ "secuaces": [
+  {
+   "id": "zombi",
+   "nombre": "Zombi",
+   "coste": 15,
+   "min": 0,
+   "max": null,
+   "perfil": {
+    "M": 4,
+    "HA": 2,
+    "HP": 0,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 1,
+    "A": 1,
+    "L": 5
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Sin armas",
+     "texto": "No pueden utilizar armas ni armaduras, y no sufren penalización por ello."
+    },
+    {
+     "nombre": "No Puede Correr",
+     "texto": "Es una lenta criatura No Muerta y no puede correr (pero puede cargar de la forma normal)."
+    },
+    {
+     "nombre": "Causa Miedo",
+     "texto": "Causa miedo (consulta la sección de Psicología)."
+    },
+    {
+     "nombre": "Inmune a Psicología",
+     "texto": "No se ve afectado por la psicología (como el miedo) y nunca abandona un combate."
+    },
+    {
+     "nombre": "Inmune a los Venenos",
+     "texto": "No se ve afectado por los venenos."
+    },
+    {
+     "nombre": "Insensible al Dolor",
+     "texto": "Trata el resultado de aturdido en la Tabla de Heridas como derribado."
+    },
+    {
+     "nombre": "Sin Cerebro",
+     "texto": "Nunca ganan experiencia."
+    }
+   ],
+   "grupo": 5,
+   "animal": true
+  },
+  {
+   "id": "necrofago",
+   "nombre": "Necrófago",
+   "coste": 40,
+   "min": 0,
+   "max": null,
+   "perfil": {
+    "M": 4,
+    "HA": 2,
+    "HP": 2,
+    "F": 3,
+    "R": 4,
+    "H": 1,
+    "I": 3,
+    "A": 2,
+    "L": 5
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Sin armas",
+     "texto": "Nunca utilizan armas ni armaduras."
+    },
+    {
+     "nombre": "Causa Miedo",
+     "texto": "Causa miedo (consulta la sección de Psicología)."
+    }
+   ],
+   "grupo": 5
+  },
+  {
+   "id": "lobo-espectral",
+   "nombre": "Lobo Espectral",
+   "coste": 50,
+   "min": 0,
+   "max": 5,
+   "perfil": {
+    "M": 9,
+    "HA": 3,
+    "HP": 0,
+    "F": 4,
+    "R": 3,
+    "H": 1,
+    "I": 2,
+    "A": 1,
+    "L": 4
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Carga",
+     "texto": "Tienen 2 Ataques en vez de 1 el turno en que cargan."
+    },
+    {
+     "nombre": "No Puede Correr",
+     "texto": "Es una lenta criatura No Muerta y no puede correr (pero puede cargar de la forma normal)."
+    },
+    {
+     "nombre": "Causa Miedo",
+     "texto": "Causa miedo (consulta la sección de Psicología)."
+    },
+    {
+     "nombre": "Inmune a Psicología",
+     "texto": "No se ve afectado por la psicología (como el miedo) y nunca abandona un combate."
+    },
+    {
+     "nombre": "Inmune a los Venenos",
+     "texto": "No se ve afectado por los venenos."
+    },
+    {
+     "nombre": "Sin Vida",
+     "texto": "No ganan experiencia."
+    },
+    {
+     "nombre": "Insensible al Dolor",
+     "texto": "Trata el resultado de aturdido en la Tabla de Heridas como derribado."
+    },
+    {
+     "nombre": "Sin armas",
+     "texto": "Ninguna arma ni armadura."
+    }
+   ],
+   "grupo": 5,
+   "animal": true
+  }
+ ],
+ "id": "no-muertos",
+ "oro": 500
+}

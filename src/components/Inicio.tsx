@@ -8,22 +8,26 @@ import { INDICE_EPIC, cargarEjercito, nombreEjercito } from '../epic/datos';
 import { costeLista, problemasLista } from '../epic/logica';
 import { Modal } from './ui';
 import { descargar } from '../logic/descargar';
+import type { ListaMordheim } from '../mordheim/tipos';
+import { INDICE_MORDHEIM, BANDAS_MORDHEIM } from '../mordheim/datos';
+import { costeTotal as costeMordheim, numGuerreros, oroDisponible, problemasListaM } from '../mordheim/logica';
 import logo from '../assets/logoTacticode.webp';
 
-type Juego = 'punka' | 'epic';
+type Juego = 'punka' | 'epic' | 'mordheim';
 
 interface Props {
-  bandas: Banda[]; ejercitos: ListaEpic[]; ajustes: Ajustes; estado: Estado;
+  bandas: Banda[]; ejercitos: ListaEpic[]; mordheim: ListaMordheim[]; ajustes: Ajustes; estado: Estado;
   onAbrir: (id: string) => void;
   onCrear: (nombre: string, faccion: string, puntos: number) => void;
   onCrearEpic: (nombre: string, ejercito: string, puntos: number) => void;
-  onImportar: (b: Banda[], e: ListaEpic[]) => void;
+  onCrearMordheim: (nombre: string, banda: string, oro: number) => void;
+  onImportar: (b: Banda[], e: ListaEpic[], m: ListaMordheim[]) => void;
   onBorrar: (id: string) => void;
 }
 
 const familias = [...new Set(INDICE_EPIC.map(e => e.familia))];
 
-export function Inicio({ bandas, ejercitos, ajustes, estado, onAbrir, onCrear, onCrearEpic, onImportar, onBorrar }: Props) {
+export function Inicio({ bandas, ejercitos, mordheim, ajustes, estado, onAbrir, onCrear, onCrearEpic, onCrearMordheim, onImportar, onBorrar }: Props) {
   const [nueva, setNueva] = useState(false);
   const [juego, setJuego] = useState<Juego>('punka');
   const [aviso, setAviso] = useState('');
@@ -45,14 +49,15 @@ export function Inicio({ bandas, ejercitos, ajustes, estado, onAbrir, onCrear, o
   const todas = [
     ...bandas.map(b => ({ tipo: 'punka' as const, id: b.id, actualizada: b.actualizada, b })),
     ...ejercitos.map(l => ({ tipo: 'epic' as const, id: l.id, actualizada: l.actualizada, l })),
+    ...mordheim.map(m => ({ tipo: 'mordheim' as const, id: m.id, actualizada: m.actualizada, m })),
   ].sort((a, b) => b.actualizada - a.actualizada);
 
   const leerArchivo = async (f: File | undefined) => {
     if (!f) return;
     try {
       const r = importar(await f.text());
-      onImportar(r.bandas, r.ejercitos);
-      const n = r.bandas.length + r.ejercitos.length;
+      onImportar(r.bandas, r.ejercitos, r.mordheim);
+      const n = r.bandas.length + r.ejercitos.length + r.mordheim.length;
       setAviso(`Importada${n > 1 ? 's' : ''} ${n} lista${n > 1 ? 's' : ''}.`);
     } catch (e) { setAviso(e instanceof Error ? e.message : 'No se pudo leer el archivo.'); }
     if (fichero.current) fichero.current.value = '';
@@ -63,7 +68,7 @@ export function Inicio({ bandas, ejercitos, ajustes, estado, onAbrir, onCrear, o
       <header className="top">
         <div className="brand">
           <img src={logo} alt="TacticoDE" className="logo-img" />
-          <div><h1>Creador de listas</h1><p>Punkapocalyptic · Epic Armageddon</p></div>
+          <div><h1>Creador de listas</h1><p>Punkapocalyptic · Epic Armageddon · Mordheim</p></div>
         </div>
       </header>
       <main className="wrap">
@@ -87,6 +92,20 @@ export function Inicio({ bandas, ejercitos, ajustes, estado, onAbrir, onCrear, o
                   </div>
                 );
               }
+              if (x.tipo === 'mordheim') {
+                const m = x.m, mal = problemasListaM(m).length;
+                return (
+                  <div key={m.id} className="lcwrap">
+                  <button className="lcard mordheim" onClick={() => onAbrir(m.id)}>
+                    <span className="juego">Mordheim</span>
+                    <span className="fac f-mordheim">{BANDAS_MORDHEIM[m.banda].nombre}</span>
+                    <b>{m.nombre}</b>
+                    <span className="meta">{costeMordheim(m)}/{oroDisponible(m)} co · {numGuerreros(m)} guerreros {mal ? <i className="warn">⚠ {mal}</i> : <i className="ok">✔</i>}</span>
+                  </button>
+                  <button className="lcdel" aria-label={`Borrar ${m.nombre}`} title="Borrar lista" onClick={() => setBorrar({ id: m.id, nombre: m.nombre })}>✕</button>
+                  </div>
+                );
+              }
               const l = x.l, d = datosEpic[l.ejercito];
               const p = d ? costeLista(d, l) : null, mal = d ? problemasLista(d, l).length : 0;
               return (
@@ -106,7 +125,7 @@ export function Inicio({ bandas, ejercitos, ajustes, estado, onAbrir, onCrear, o
 
         <div className="actions">
           <button className="ghost" onClick={() => fichero.current?.click()}>Importar JSON</button>
-          {todas.length > 0 && <button className="ghost" onClick={() => descargar('listas-punka-epic.json', exportarTodo(estado))}>Exportar todas</button>}
+          {todas.length > 0 && <button className="ghost" onClick={() => descargar('listas-tacticode.json', exportarTodo(estado))}>Exportar todas</button>}
           <input ref={fichero} type="file" accept="application/json,.json" hidden onChange={e => leerArchivo(e.target.files?.[0])} />
         </div>
         {aviso && <p className="hint">{aviso}</p>}
@@ -129,18 +148,30 @@ export function Inicio({ bandas, ejercitos, ajustes, estado, onAbrir, onCrear, o
           <form key={juego} onSubmit={e => {
             e.preventDefault();
             const fd = new FormData(e.currentTarget);
-            const nombre = String(fd.get('nombre')).trim() || (juego === 'punka' ? 'Banda sin nombre' : 'Ejército sin nombre');
+            const nombre = String(fd.get('nombre')).trim() || (juego === 'epic' ? 'Ejército sin nombre' : 'Banda sin nombre');
             if (juego === 'punka') onCrear(nombre, String(fd.get('faccion')), Math.max(50, Number(fd.get('puntos')) || 400));
+            else if (juego === 'mordheim') onCrearMordheim(nombre, String(fd.get('banda')), Math.max(100, Number(fd.get('puntos')) || 500));
             else onCrearEpic(nombre, String(fd.get('ejercito')), Math.max(250, Number(fd.get('puntos')) || 3000));
           }}>
             <div className="seg" role="radiogroup" aria-label="Juego">
               <button type="button" className={juego === 'punka' ? 'on' : ''} onClick={() => setJuego('punka')}>Punkapocalyptic</button>
               <button type="button" className={juego === 'epic' ? 'on' : ''} onClick={() => setJuego('epic')}>Epic Armageddon</button>
+              <button type="button" className={juego === 'mordheim' ? 'on' : ''} onClick={() => setJuego('mordheim')}>Mordheim</button>
             </div>
-            <label>Nombre<input name="nombre" required maxLength={60} placeholder={juego === 'punka' ? 'Los Oxidados' : 'Cruzada de Armageddon'} autoFocus /></label>
+            <label>Nombre<input name="nombre" required maxLength={60} placeholder={juego === 'punka' ? 'Los Oxidados' : juego === 'mordheim' ? 'Los Perros de Reikland' : 'Cruzada de Armageddon'} autoFocus /></label>
             {juego === 'punka' ? (
               <label>Facción
                 <select name="faccion">{FACCIONES.map(f => <option key={f.id} value={f.id}>{f.nombre}</option>)}</select>
+              </label>
+            ) : juego === 'mordheim' ? (
+              <label>Banda
+                <select name="banda">
+                  {[...new Set(INDICE_MORDHEIM.map(b => b.familia))].map(fam => (
+                    <optgroup key={fam} label={fam}>
+                      {INDICE_MORDHEIM.filter(b => b.familia === fam).map(b => <option key={b.id} value={b.id}>{b.nombre}</option>)}
+                    </optgroup>
+                  ))}
+                </select>
               </label>
             ) : (
               <label>Ejército (NetEA)
@@ -159,10 +190,11 @@ export function Inicio({ bandas, ejercitos, ajustes, estado, onAbrir, onCrear, o
                 )}
               </label>
             )}
-            <label>Puntos de la partida
-              <input name="puntos" type="number" min={juego === 'punka' ? 50 : 250} step={juego === 'punka' ? 10 : 25} defaultValue={juego === 'punka' ? 400 : 3000} inputMode="numeric" />
+            <label>{juego === 'mordheim' ? 'Coronas de oro' : 'Puntos de la partida'}
+              <input name="puntos" type="number" min={juego === 'punka' ? 50 : juego === 'mordheim' ? 100 : 250} step={juego === 'punka' ? 10 : juego === 'mordheim' ? 50 : 25}
+                defaultValue={juego === 'punka' ? 400 : juego === 'mordheim' ? 500 : 3000} inputMode="numeric" />
             </label>
-            <p className="hint">{juego === 'punka' ? 'Partida estándar: 350–500 puntos.' : 'Torneo estándar: 3000 puntos.'}</p>
+            <p className="hint">{juego === 'punka' ? 'Partida estándar: 350–500 puntos.' : juego === 'mordheim' ? 'Banda inicial de campaña: 500 coronas de oro (Marienburgo suma 100).' : 'Torneo estándar: 3000 puntos.'}</p>
             <div className="btns"><button type="button" className="ghost" onClick={() => setNueva(false)}>Cancelar</button><button className="primary">Crear</button></div>
           </form>
         </Modal>
