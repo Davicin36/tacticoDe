@@ -1,0 +1,339 @@
+{
+ "nombre": "Mercenarios de Reikland",
+ "familia": "Mercenarios",
+ "maxGuerreros": 15,
+ "oro": 500,
+ "reglas": [
+  {
+   "nombre": "Disciplina de Reikland",
+   "texto": "Los guerreros pueden usar el Liderazgo de su Capitán a 12\" en vez de 6\". Todos los Tiradores tienen +1 a su HP (ya incluido en su perfil)."
+  }
+ ],
+ "listas": {
+  "mercenarios": {
+   "nombre": "Equipo para Mercenarios",
+   "items": [
+    {
+     "nombre": "Daga",
+     "coste": 2
+    },
+    {
+     "nombre": "Maza",
+     "coste": 3
+    },
+    {
+     "nombre": "Martillo",
+     "coste": 3
+    },
+    {
+     "nombre": "Hacha",
+     "coste": 5
+    },
+    {
+     "nombre": "Espada",
+     "coste": 10
+    },
+    {
+     "nombre": "Mangual",
+     "coste": 15
+    },
+    {
+     "nombre": "Arma a Dos Manos",
+     "coste": 15
+    },
+    {
+     "nombre": "Lanza",
+     "coste": 10
+    },
+    {
+     "nombre": "Alabarda",
+     "coste": 10
+    },
+    {
+     "nombre": "Ballesta",
+     "coste": 25
+    },
+    {
+     "nombre": "Pistola",
+     "coste": 15
+    },
+    {
+     "nombre": "Ristra de Pistolas",
+     "coste": 30
+    },
+    {
+     "nombre": "Pistola de Duelo",
+     "coste": 25
+    },
+    {
+     "nombre": "Ristra de Pistolas de Duelo",
+     "coste": 50
+    },
+    {
+     "nombre": "Arco",
+     "coste": 10
+    },
+    {
+     "nombre": "Armadura Ligera",
+     "coste": 20
+    },
+    {
+     "nombre": "Armadura Pesada",
+     "coste": 50
+    },
+    {
+     "nombre": "Escudo",
+     "coste": 5
+    },
+    {
+     "nombre": "Rodela",
+     "coste": 5
+    },
+    {
+     "nombre": "Casco",
+     "coste": 10
+    }
+   ]
+  },
+  "tiradores": {
+   "nombre": "Equipo para Tiradores",
+   "items": [
+    {
+     "nombre": "Daga",
+     "coste": 2
+    },
+    {
+     "nombre": "Maza",
+     "coste": 3
+    },
+    {
+     "nombre": "Martillo",
+     "coste": 3
+    },
+    {
+     "nombre": "Hacha",
+     "coste": 5
+    },
+    {
+     "nombre": "Espada",
+     "coste": 10
+    },
+    {
+     "nombre": "Ballesta",
+     "coste": 25
+    },
+    {
+     "nombre": "Pistola",
+     "coste": 15
+    },
+    {
+     "nombre": "Ristra de Pistolas",
+     "coste": 30
+    },
+    {
+     "nombre": "Arco",
+     "coste": 10
+    },
+    {
+     "nombre": "Arco Largo",
+     "coste": 15
+    },
+    {
+     "nombre": "Arcabuz",
+     "coste": 35
+    },
+    {
+     "nombre": "Trabuco",
+     "coste": 30
+    },
+    {
+     "nombre": "Rifle de Caza de Hochland",
+     "coste": 200
+    },
+    {
+     "nombre": "Armadura Ligera",
+     "coste": 20
+    },
+    {
+     "nombre": "Escudo",
+     "coste": 5
+    },
+    {
+     "nombre": "Casco",
+     "coste": 10
+    }
+   ]
+  }
+ },
+ "heroes": [
+  {
+   "id": "capitan",
+   "nombre": "Capitán Mercenario",
+   "coste": 60,
+   "min": 1,
+   "max": 1,
+   "perfil": {
+    "M": 4,
+    "HA": 4,
+    "HP": 4,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 4,
+    "A": 1,
+    "L": 8
+   },
+   "lista": "mercenarios",
+   "exp": 20,
+   "reglas": [
+    {
+     "nombre": "Jefe",
+     "texto": "Cualquier guerrero de la banda a 6\" o menos del Capitán Mercenario puede utilizar su atributo de Liderazgo cuando deba efectuar un chequeo de Liderazgo."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Disparo",
+    "Académicas",
+    "Fuerza",
+    "Velocidad"
+   ],
+   "jefe": true,
+   "raza": "humano"
+  },
+  {
+   "id": "campeon",
+   "nombre": "Campeón",
+   "coste": 35,
+   "min": 0,
+   "max": 2,
+   "perfil": {
+    "M": 4,
+    "HA": 4,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "mercenarios",
+   "exp": 8,
+   "reglas": [],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Disparo",
+    "Fuerza"
+   ],
+   "raza": "humano"
+  },
+  {
+   "id": "recluta",
+   "nombre": "Recluta",
+   "coste": 15,
+   "min": 0,
+   "max": 2,
+   "perfil": {
+    "M": 4,
+    "HA": 2,
+    "HP": 2,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 6
+   },
+   "lista": "mercenarios",
+   "exp": 0,
+   "reglas": [],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Disparo",
+    "Velocidad"
+   ],
+   "raza": "humano"
+  }
+ ],
+ "secuaces": [
+  {
+   "id": "guerrero",
+   "nombre": "Guerrero",
+   "coste": 25,
+   "min": 0,
+   "max": null,
+   "perfil": {
+    "M": 4,
+    "HA": 3,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "mercenarios",
+   "exp": 0,
+   "reglas": [],
+   "grupo": 5,
+   "raza": "humano"
+  },
+  {
+   "id": "tirador",
+   "nombre": "Tirador",
+   "coste": 25,
+   "min": 0,
+   "max": 7,
+   "perfil": {
+    "M": 4,
+    "HA": 3,
+    "HP": 4,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "tiradores",
+   "exp": 0,
+   "reglas": [],
+   "grupo": 5,
+   "raza": "humano"
+  },
+  {
+   "id": "espadachin",
+   "nombre": "Espadachín",
+   "coste": 35,
+   "min": 0,
+   "max": 5,
+   "perfil": {
+    "M": 4,
+    "HA": 4,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "mercenarios",
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Expertos en Esgrima",
+     "texto": "Pueden repetir cualquier tirada para impactar fallada cuando cargan. Sólo con Espadas normales, no con Espadas a Dos Manos ni otras armas."
+    }
+   ],
+   "grupo": 5,
+   "raza": "humano"
+  }
+ ],
+ "id": "mercenarios-reikland"
+}

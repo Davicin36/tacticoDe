@@ -1,0 +1,341 @@
+{
+ "nombre": "Cazadores de Brujas",
+ "familia": "Imperio",
+ "maxGuerreros": 12,
+ "reglas": [],
+ "listas": {
+  "cazadores": {
+   "nombre": "Equipo de los Cazadores de Brujas",
+   "items": [
+    {
+     "nombre": "Daga",
+     "coste": 2
+    },
+    {
+     "nombre": "Maza",
+     "coste": 3
+    },
+    {
+     "nombre": "Martillo",
+     "coste": 3
+    },
+    {
+     "nombre": "Hacha",
+     "coste": 5
+    },
+    {
+     "nombre": "Espada",
+     "coste": 10
+    },
+    {
+     "nombre": "Arma a Dos Manos",
+     "coste": 15
+    },
+    {
+     "nombre": "Ballesta",
+     "coste": 25
+    },
+    {
+     "nombre": "Pistola",
+     "coste": 15
+    },
+    {
+     "nombre": "Ristra de Pistolas",
+     "coste": 30
+    },
+    {
+     "nombre": "Pistola Ballesta",
+     "coste": 35
+    },
+    {
+     "nombre": "Armadura Ligera",
+     "coste": 20
+    },
+    {
+     "nombre": "Armadura Pesada",
+     "coste": 50
+    },
+    {
+     "nombre": "Escudo",
+     "coste": 5
+    },
+    {
+     "nombre": "Rodela",
+     "coste": 5
+    },
+    {
+     "nombre": "Casco",
+     "coste": 10
+    }
+   ]
+  },
+  "zelotes": {
+   "nombre": "Equipo de los Zelotes",
+   "items": [
+    {
+     "nombre": "Daga",
+     "coste": 2
+    },
+    {
+     "nombre": "Maza",
+     "coste": 3
+    },
+    {
+     "nombre": "Martillo",
+     "coste": 3
+    },
+    {
+     "nombre": "Hacha",
+     "coste": 5
+    },
+    {
+     "nombre": "Espada",
+     "coste": 10
+    },
+    {
+     "nombre": "Arma a Dos Manos",
+     "coste": 15
+    },
+    {
+     "nombre": "Lanza",
+     "coste": 10
+    },
+    {
+     "nombre": "Arco",
+     "coste": 10
+    },
+    {
+     "nombre": "Arco Corto",
+     "coste": 5
+    },
+    {
+     "nombre": "Armadura Ligera",
+     "coste": 20
+    },
+    {
+     "nombre": "Escudo",
+     "coste": 5
+    },
+    {
+     "nombre": "Casco",
+     "coste": 10
+    }
+   ]
+  },
+  "flagelantes": {
+   "nombre": "Equipo de Flagelantes",
+   "items": [
+    {
+     "nombre": "Mayal",
+     "coste": 15
+    },
+    {
+     "nombre": "Mangual",
+     "coste": 15
+    },
+    {
+     "nombre": "Arma a Dos Manos",
+     "coste": 15
+    }
+   ]
+  }
+ },
+ "heroes": [
+  {
+   "id": "capitan",
+   "nombre": "Capitán Cazador de Brujas",
+   "coste": 60,
+   "min": 1,
+   "max": 1,
+   "perfil": {
+    "M": 4,
+    "HA": 4,
+    "HP": 4,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 4,
+    "A": 1,
+    "L": 8
+   },
+   "lista": "cazadores",
+   "exp": 20,
+   "reglas": [
+    {
+     "nombre": "Jefe",
+     "texto": "Cualquier guerrero de la banda a 6\" o menos del Capitán Cazador de Brujas puede utilizar su atributo de Liderazgo cuando deba efectuar un chequeo de Liderazgo."
+    },
+    {
+     "nombre": "¡Quemadlos!",
+     "texto": "Odia a todas las miniaturas que puedan lanzar hechizos."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Disparo",
+    "Académicas",
+    "Fuerza",
+    "Velocidad"
+   ],
+   "jefe": true,
+   "raza": "humano"
+  },
+  {
+   "id": "cazador",
+   "nombre": "Cazador de Brujas",
+   "coste": 25,
+   "min": 0,
+   "max": 3,
+   "perfil": {
+    "M": 4,
+    "HA": 3,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "cazadores",
+   "exp": 8,
+   "reglas": [
+    {
+     "nombre": "¡Quemadlos!",
+     "texto": "Odia a todas las miniaturas que puedan lanzar hechizos."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Disparo",
+    "Académicas",
+    "Velocidad"
+   ],
+   "raza": "humano"
+  },
+  {
+   "id": "sacerdote",
+   "nombre": "Sacerdote Guerrero",
+   "coste": 40,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 4,
+    "HA": 3,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 8
+   },
+   "lista": "cazadores",
+   "exp": 12,
+   "reglas": [
+    {
+     "nombre": "Plegarias",
+     "texto": "Es un servidor de Sigmar y puede utilizar las Plegarias de Sigmar."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Académicas",
+    "Fuerza"
+   ],
+   "hechicero": "Plegarias de Sigmar",
+   "raza": "humano"
+  }
+ ],
+ "secuaces": [
+  {
+   "id": "flagelante",
+   "nombre": "Flagelante",
+   "coste": 40,
+   "min": 0,
+   "max": 5,
+   "perfil": {
+    "M": 4,
+    "HA": 3,
+    "HP": 3,
+    "F": 4,
+    "R": 4,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 10
+   },
+   "lista": "flagelantes",
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Fanáticos",
+     "texto": "Superan automáticamente cualquier chequeo de Liderazgo. Nunca pueden convertirse en el jefe de la banda."
+    },
+    {
+     "nombre": "Sin proyectiles",
+     "texto": "Nunca utilizan armas de proyectiles."
+    }
+   ],
+   "grupo": 5,
+   "raza": "humano"
+  },
+  {
+   "id": "zelote",
+   "nombre": "Zelote",
+   "coste": 20,
+   "min": 0,
+   "max": null,
+   "perfil": {
+    "M": 4,
+    "HA": 2,
+    "HP": 2,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "zelotes",
+   "exp": 0,
+   "reglas": [],
+   "grupo": 5,
+   "raza": "humano"
+  },
+  {
+   "id": "mastin",
+   "nombre": "Mastín de Guerra",
+   "coste": 15,
+   "min": 0,
+   "max": 5,
+   "perfil": {
+    "M": 6,
+    "HA": 4,
+    "HP": 0,
+    "F": 4,
+    "R": 3,
+    "H": 1,
+    "I": 4,
+    "A": 1,
+    "L": 5
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Animales",
+     "texto": "Son animales y no ganan experiencia. Nunca usan armas ni armaduras."
+    }
+   ],
+   "grupo": 5,
+   "animal": true,
+   "raza": null
+  }
+ ],
+ "id": "cazadores-brujas",
+ "oro": 500
+}

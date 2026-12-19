@@ -1,0 +1,58 @@
+[
+ {
+  "id": "mercenarios-reikland",
+  "nombre": "Mercenarios de Reikland",
+  "familia": "Mercenarios",
+  "oro": 500,
+  "maxGuerreros": 15
+ },
+ {
+  "id": "mercenarios-middenheim",
+  "nombre": "Mercenarios de Middenheim",
+  "familia": "Mercenarios",
+  "oro": 500,
+  "maxGuerreros": 15
+ },
+ {
+  "id": "mercenarios-marienburgo",
+  "nombre": "Mercenarios de Marienburgo",
+  "familia": "Mercenarios",
+  "oro": 600,
+  "maxGuerreros": 15
+ },
+ {
+  "id": "culto-poseidos",
+  "nombre": "El Culto de los Poseídos",
+  "familia": "Caos",
+  "oro": 500,
+  "maxGuerreros": 15
+ },
+ {
+  "id": "cazadores-brujas",
+  "nombre": "Cazadores de Brujas",
+  "familia": "Imperio",
+  "oro": 500,
+  "maxGuerreros": 12
+ },
+ {
+  "id": "hermanas-sigmar",
+  "nombre": "Las Hermanas de Sigmar",
+  "familia": "Imperio",
+  "oro": 500,
+  "maxGuerreros": 15
+ },
+ {
+  "id": "no-muertos",
+  "nombre": "Los No Muertos",
+  "familia": "No Muertos",
+  "oro": 500,
+  "maxGuerreros": 15
+ },
+ {
+  "id": "skavens",
+  "nombre": "Skavens",
+  "familia": "Skavens",
+  "oro": 500,
+  "maxGuerreros": 20
+ }
+]

@@ -1,0 +1,378 @@
+{
+ "nombre": "Skavens",
+ "familia": "Skavens",
+ "maxGuerreros": 20,
+ "reglas": [
+  {
+   "nombre": "Habilidades Especiales Skavens",
+   "texto": "Hambre Negra, Combate con la Cola, Trepador Nato, Infiltración y El Arte de la Muerte Silenciosa: los Héroes pueden elegirlas en lugar de las listas normales."
+  }
+ ],
+ "listas": {
+  "heroes": {
+   "nombre": "Equipo de Héroes Skavens",
+   "items": [
+    {
+     "nombre": "Daga",
+     "coste": 2
+    },
+    {
+     "nombre": "Espada",
+     "coste": 10
+    },
+    {
+     "nombre": "Mayal",
+     "coste": 15
+    },
+    {
+     "nombre": "Lanza",
+     "coste": 10
+    },
+    {
+     "nombre": "Alabarda",
+     "coste": 10
+    },
+    {
+     "nombre": "Espadas Supurantes",
+     "coste": 50
+    },
+    {
+     "nombre": "Garras de Combate",
+     "coste": 35
+    },
+    {
+     "nombre": "Honda",
+     "coste": 2
+    },
+    {
+     "nombre": "Estrellas Arrojadizas",
+     "coste": 15
+    },
+    {
+     "nombre": "Cerbatana",
+     "coste": 25
+    },
+    {
+     "nombre": "Pistola Bruja",
+     "coste": 35
+    },
+    {
+     "nombre": "Ristra de Pistolas Brujas",
+     "coste": 70
+    },
+    {
+     "nombre": "Armadura Ligera",
+     "coste": 20
+    },
+    {
+     "nombre": "Rodela",
+     "coste": 5
+    },
+    {
+     "nombre": "Casco",
+     "coste": 10
+    }
+   ]
+  },
+  "secuaces": {
+   "nombre": "Equipo para Secuaces Skavens",
+   "items": [
+    {
+     "nombre": "Daga",
+     "coste": 2
+    },
+    {
+     "nombre": "Garrote",
+     "coste": 3
+    },
+    {
+     "nombre": "Espada",
+     "coste": 10
+    },
+    {
+     "nombre": "Lanza",
+     "coste": 10
+    },
+    {
+     "nombre": "Honda",
+     "coste": 2
+    },
+    {
+     "nombre": "Armadura Ligera",
+     "coste": 20
+    },
+    {
+     "nombre": "Escudo",
+     "coste": 5
+    },
+    {
+     "nombre": "Casco",
+     "coste": 10
+    }
+   ]
+  }
+ },
+ "heroes": [
+  {
+   "id": "asesino",
+   "nombre": "Asesino",
+   "coste": 60,
+   "min": 1,
+   "max": 1,
+   "perfil": {
+    "M": 6,
+    "HA": 4,
+    "HP": 4,
+    "F": 4,
+    "R": 3,
+    "H": 1,
+    "I": 5,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "heroes",
+   "exp": 20,
+   "reglas": [
+    {
+     "nombre": "Jefe",
+     "texto": "Cualquier guerrero de la banda a 6\" o menos del Asesino puede utilizar su atributo de Liderazgo cuando deba efectuar un chequeo de Liderazgo."
+    },
+    {
+     "nombre": "Luchador Consumado",
+     "texto": "Aplica un -1 adicional a cualquier tirada de salvación por armadura que deba hacer el enemigo por las heridas que le inflige (disparo y cuerpo a cuerpo)."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Disparo",
+    "Académicas",
+    "Fuerza",
+    "Velocidad",
+    "Especial"
+   ],
+   "jefe": true,
+   "raza": "skaven"
+  },
+  {
+   "id": "brujo",
+   "nombre": "Brujo del Clan Eshin",
+   "coste": 45,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 5,
+    "HA": 3,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 4,
+    "A": 1,
+    "L": 6
+   },
+   "lista": "heroes",
+   "exp": 8,
+   "reglas": [
+    {
+     "nombre": "Hechicero",
+     "texto": "Utiliza la magia de la Rata Cornuda."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Académicas",
+    "Velocidad",
+    "Especial"
+   ],
+   "hechicero": "Magia de la Rata Cornuda",
+   "raza": "skaven"
+  },
+  {
+   "id": "skaven-negro",
+   "nombre": "Skaven Negro",
+   "coste": 40,
+   "min": 0,
+   "max": 2,
+   "perfil": {
+    "M": 6,
+    "HA": 4,
+    "HP": 3,
+    "F": 4,
+    "R": 3,
+    "H": 1,
+    "I": 5,
+    "A": 1,
+    "L": 6
+   },
+   "lista": "heroes",
+   "exp": 8,
+   "reglas": [],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Disparo",
+    "Fuerza",
+    "Velocidad",
+    "Especial"
+   ],
+   "raza": "skaven"
+  },
+  {
+   "id": "acechante",
+   "nombre": "Acechante Nocturno",
+   "coste": 20,
+   "min": 0,
+   "max": 2,
+   "perfil": {
+    "M": 6,
+    "HA": 2,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 4,
+    "A": 1,
+    "L": 4
+   },
+   "lista": "secuaces",
+   "exp": 0,
+   "reglas": [],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Disparo",
+    "Especial"
+   ],
+   "raza": "skaven"
+  }
+ ],
+ "secuaces": [
+  {
+   "id": "alimana",
+   "nombre": "Alimaña",
+   "coste": 20,
+   "min": 0,
+   "max": null,
+   "perfil": {
+    "M": 5,
+    "HA": 3,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 4,
+    "A": 1,
+    "L": 5
+   },
+   "lista": "secuaces",
+   "exp": 0,
+   "reglas": [],
+   "grupo": 5,
+   "raza": "skaven"
+  },
+  {
+   "id": "rata-gigante",
+   "nombre": "Rata Gigante",
+   "coste": 15,
+   "min": 0,
+   "max": null,
+   "perfil": {
+    "M": 6,
+    "HA": 2,
+    "HP": 0,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 4,
+    "A": 1,
+    "L": 4
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Tamaño de la manada",
+     "texto": "Puedes reclutar tantas Ratas Gigantes como quieras."
+    },
+    {
+     "nombre": "Animales",
+     "texto": "No ganan experiencia. Nunca usan armas ni armaduras."
+    }
+   ],
+   "grupo": null,
+   "animal": true,
+   "raza": null
+  },
+  {
+   "id": "rata-ogro",
+   "nombre": "Rata Ogro",
+   "coste": 210,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 6,
+    "HA": 3,
+    "HP": 3,
+    "F": 5,
+    "R": 5,
+    "H": 3,
+    "I": 4,
+    "A": 3,
+    "L": 4
+   },
+   "lista": null,
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Miedo",
+     "texto": "Causa miedo."
+    },
+    {
+     "nombre": "Estupidez",
+     "texto": "Sujeta a estupidez salvo que haya un Héroe Skaven a 6\" o menos."
+    },
+    {
+     "nombre": "Experiencia",
+     "texto": "No gana experiencia."
+    },
+    {
+     "nombre": "Objetivo Grande",
+     "texto": "Es un Objetivo Grande según las reglas de disparo."
+    },
+    {
+     "nombre": "Sin armas",
+     "texto": "Nunca usa armas ni armaduras."
+    }
+   ],
+   "grupo": 1,
+   "animal": true,
+   "grande": true,
+   "raza": null
+  }
+ ],
+ "id": "skavens",
+ "oro": 500,
+ "habilidadesEspeciales": [
+  {
+   "nombre": "Hambre Negra",
+   "texto": "Al inicio de su turno: +1 Ataque y +1D3\" de Movimiento, pero sufre 1D3 impactos de F3 sin salvación al final del turno."
+  },
+  {
+   "nombre": "Combate con la Cola",
+   "texto": "Blande un Cuchillo, Escudo o Espada con la cola: +1 Ataque con esa arma o +1 a la salvación."
+  },
+  {
+   "nombre": "Trepador Nato",
+   "texto": "No necesita chequeos de Iniciativa para trepar."
+  },
+  {
+   "nombre": "Infiltración",
+   "texto": "Despliega después del rival en cualquier lugar fuera de su visión y a más de 12\" del enemigo."
+  },
+  {
+   "nombre": "El Arte de la Muerte Silenciosa",
+   "texto": "Combate sin armas sin penalización como si tuviera dos armas (+1 A) y causa críticos con 5-6. Con Garras de Combate, +2 A."
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "nombre": "Las Hermanas de Sigmar",
+ "familia": "Imperio",
+ "maxGuerreros": 15,
+ "reglas": [
+  {
+   "nombre": "Habilidades Especiales",
+   "texto": "Señal de Sigmar, Protección de Sigmar, Determinación Absoluta (sólo la Matriarca), Furia Justiciera y Fe Absoluta: pueden elegirse en lugar de las listas habituales."
+  }
+ ],
+ "listas": {
+  "hermanas": {
+   "nombre": "Equipo de las Hermanas de Sigmar",
+   "items": [
+    {
+     "nombre": "Daga",
+     "coste": 2
+    },
+    {
+     "nombre": "Maza",
+     "coste": 3
+    },
+    {
+     "nombre": "Martillo",
+     "coste": 3
+    },
+    {
+     "nombre": "Martillo de Guerra Sigmarita",
+     "coste": 15
+    },
+    {
+     "nombre": "Mayal",
+     "coste": 15
+    },
+    {
+     "nombre": "Látigo de Acero",
+     "coste": 10
+    },
+    {
+     "nombre": "Arma a Dos Manos",
+     "coste": 15
+    },
+    {
+     "nombre": "Honda",
+     "coste": 2
+    },
+    {
+     "nombre": "Armadura Ligera",
+     "coste": 20
+    },
+    {
+     "nombre": "Armadura Pesada",
+     "coste": 50
+    },
+    {
+     "nombre": "Escudo",
+     "coste": 5
+    },
+    {
+     "nombre": "Rodela",
+     "coste": 5
+    },
+    {
+     "nombre": "Casco",
+     "coste": 10
+    },
+    {
+     "nombre": "Libro Sagrado",
+     "coste": 120,
+     "soloHeroes": true
+    },
+    {
+     "nombre": "Agua Bendita",
+     "coste": 10,
+     "soloHeroes": true
+    },
+    {
+     "nombre": "Reliquia Sagrada",
+     "coste": 15,
+     "soloHeroes": true
+    }
+   ]
+  }
+ },
+ "heroes": [
+  {
+   "id": "matriarca",
+   "nombre": "Matriarca Sigmarita",
+   "coste": 70,
+   "min": 1,
+   "max": 1,
+   "perfil": {
+    "M": 4,
+    "HA": 4,
+    "HP": 4,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 4,
+    "A": 1,
+    "L": 8
+   },
+   "lista": "hermanas",
+   "exp": 20,
+   "reglas": [
+    {
+     "nombre": "Jefe",
+     "texto": "Cualquier guerrero de la banda a 6\" o menos de la Matriarca Sigmarita puede utilizar su atributo de Liderazgo cuando deba efectuar un chequeo de Liderazgo."
+    },
+    {
+     "nombre": "Plegarias de Sigmar",
+     "texto": "Ha estudiado las Plegarias de Sigmar."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Académicas",
+    "Fuerza",
+    "Velocidad",
+    "Especial"
+   ],
+   "jefe": true,
+   "hechicero": "Plegarias de Sigmar",
+   "raza": "humano"
+  },
+  {
+   "id": "superiora",
+   "nombre": "Hermana Superiora",
+   "coste": 35,
+   "min": 0,
+   "max": 3,
+   "perfil": {
+    "M": 4,
+    "HA": 4,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "hermanas",
+   "exp": 8,
+   "reglas": [],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Académicas",
+    "Fuerza",
+    "Velocidad",
+    "Especial"
+   ],
+   "raza": "humano"
+  },
+  {
+   "id": "augur",
+   "nombre": "Augur",
+   "coste": 25,
+   "min": 0,
+   "max": 1,
+   "perfil": {
+    "M": 4,
+    "HA": 2,
+    "HP": 2,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "hermanas",
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Visión Bendita",
+     "texto": "Puede repetir cualquier chequeo de atributo y cualquier tirada para impactar (debe aceptar el segundo resultado). Si no quedó fuera de combate, tira dos dados en la exploración y elige uno."
+    },
+    {
+     "nombre": "Sin armadura",
+     "texto": "Nunca lleva armadura."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Académicas",
+    "Velocidad",
+    "Especial"
+   ],
+   "sinArmadura": true,
+   "raza": "humano"
+  }
+ ],
+ "secuaces": [
+  {
+   "id": "hermana",
+   "nombre": "Hermana Sigmarita",
+   "coste": 25,
+   "min": 0,
+   "max": null,
+   "perfil": {
+    "M": 4,
+    "HA": 3,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "hermanas",
+   "exp": 0,
+   "reglas": [],
+   "grupo": 5,
+   "raza": "humano"
+  },
+  {
+   "id": "novicia",
+   "nombre": "Novicia",
+   "coste": 15,
+   "min": 0,
+   "max": 10,
+   "perfil": {
+    "M": 4,
+    "HA": 2,
+    "HP": 2,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 6
+   },
+   "lista": "hermanas",
+   "exp": 0,
+   "reglas": [],
+   "grupo": 5,
+   "raza": "humano"
+  }
+ ],
+ "id": "hermanas-sigmar",
+ "oro": 500,
+ "habilidadesEspeciales": [
+  {
+   "nombre": "Señal de Sigmar",
+   "texto": "Los Poseídos o No Muertos pierden su primer ataque contra ella en el primer turno de cuerpo a cuerpo (mínimo 1)."
+  },
+  {
+   "nombre": "Protección de Sigmar",
+   "texto": "Anula con 4+ cualquier hechizo lanzado contra ella."
+  },
+  {
+   "nombre": "Determinación Absoluta",
+   "texto": "Sólo la Matriarca: repite los chequeos de Retirada fallidos."
+  },
+  {
+   "nombre": "Furia Justiciera",
+   "texto": "Odia a todas las miniaturas de bandas de Skavens, No Muertos o Poseídos."
+  },
+  {
+   "nombre": "Fe Absoluta",
+   "texto": "Repite los chequeos de Miedo fallidos y no chequea por luchar contra varios oponentes."
+  }
+ ]
+}

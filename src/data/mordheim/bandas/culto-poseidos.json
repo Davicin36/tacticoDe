@@ -1,0 +1,360 @@
+{
+ "nombre": "El Culto de los Poseídos",
+ "familia": "Caos",
+ "maxGuerreros": 15,
+ "reglas": [
+  {
+   "nombre": "Mutaciones",
+   "texto": "Sólo se compran para Mutantes y Poseídos al reclutarlos. La primera cuesta lo indicado; la segunda y siguientes de la misma miniatura cuestan el doble."
+  }
+ ],
+ "mutaciones": [
+  {
+   "nombre": "Alma Demoníaca",
+   "coste": 20,
+   "texto": "En su interior vive un Demonio: tirada de salvación de 4+ frente a los efectos de hechizos o plegarias."
+  },
+  {
+   "nombre": "Gran Garra",
+   "coste": 50,
+   "texto": "Un brazo termina en una gran garra: no puede llevar armas en esa mano, pero tiene +1 Ataque en cuerpo a cuerpo con +1 a la Fuerza."
+  },
+  {
+   "nombre": "Pezuñas",
+   "coste": 40,
+   "texto": "+1\" de Movimiento."
+  },
+  {
+   "nombre": "Tentáculo",
+   "coste": 35,
+   "texto": "Puede agarrar al oponente en cuerpo a cuerpo para reducir sus ataques en -1 (mínimo 1). Elige qué ataque pierde."
+  },
+  {
+   "nombre": "Sangre Ácida",
+   "coste": 30,
+   "texto": "Si pierde una herida en cuerpo a cuerpo, cualquiera en contacto peana con peana sufre un impacto de F3 (sin críticos)."
+  },
+  {
+   "nombre": "Espinas",
+   "coste": 35,
+   "texto": "Al inicio de cada fase de cuerpo a cuerpo, cualquier miniatura en contacto peana con peana sufre un impacto automático de F1 (sin críticos)."
+  },
+  {
+   "nombre": "Cola de Escorpión",
+   "coste": 40,
+   "texto": "+1 Ataque de F5 en cada fase de cuerpo a cuerpo (F2 contra inmunes al veneno)."
+  },
+  {
+   "nombre": "Brazo Adicional",
+   "coste": 40,
+   "texto": "Puede usar un arma de mano en el brazo adicional (+1 Ataque) o sostener un Escudo o una Rodela. Un Poseído gana +1 Ataque pero sigue sin poder llevar armas."
+  },
+  {
+   "nombre": "Horroroso",
+   "coste": 40,
+   "texto": "Causa miedo."
+  }
+ ],
+ "listas": {
+  "poseidos": {
+   "nombre": "Equipo de los Poseídos",
+   "items": [
+    {
+     "nombre": "Daga",
+     "coste": 2
+    },
+    {
+     "nombre": "Maza",
+     "coste": 3
+    },
+    {
+     "nombre": "Martillo",
+     "coste": 3
+    },
+    {
+     "nombre": "Hacha",
+     "coste": 5
+    },
+    {
+     "nombre": "Espada",
+     "coste": 10
+    },
+    {
+     "nombre": "Arma a Dos Manos",
+     "coste": 15
+    },
+    {
+     "nombre": "Lanza",
+     "coste": 10
+    },
+    {
+     "nombre": "Arco",
+     "coste": 15
+    },
+    {
+     "nombre": "Arco Corto",
+     "coste": 10
+    },
+    {
+     "nombre": "Armadura Ligera",
+     "coste": 20
+    },
+    {
+     "nombre": "Armadura Pesada",
+     "coste": 50
+    },
+    {
+     "nombre": "Escudo",
+     "coste": 5
+    },
+    {
+     "nombre": "Casco",
+     "coste": 10
+    }
+   ]
+  },
+  "almas": {
+   "nombre": "Equipo de los Almas Oscuras",
+   "items": [
+    {
+     "nombre": "Daga",
+     "coste": 2
+    },
+    {
+     "nombre": "Maza",
+     "coste": 3
+    },
+    {
+     "nombre": "Martillo",
+     "coste": 3
+    },
+    {
+     "nombre": "Hacha",
+     "coste": 5
+    },
+    {
+     "nombre": "Espada",
+     "coste": 10
+    },
+    {
+     "nombre": "Arma a Dos Manos",
+     "coste": 15
+    },
+    {
+     "nombre": "Mayal",
+     "coste": 15
+    },
+    {
+     "nombre": "Armadura Ligera",
+     "coste": 20
+    },
+    {
+     "nombre": "Armadura Pesada",
+     "coste": 50
+    },
+    {
+     "nombre": "Escudo",
+     "coste": 5
+    },
+    {
+     "nombre": "Casco",
+     "coste": 10
+    }
+   ]
+  }
+ },
+ "heroes": [
+  {
+   "id": "magister",
+   "nombre": "Magíster",
+   "coste": 70,
+   "min": 1,
+   "max": 1,
+   "perfil": {
+    "M": 4,
+    "HA": 4,
+    "HP": 4,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 8
+   },
+   "lista": "poseidos",
+   "exp": 20,
+   "reglas": [
+    {
+     "nombre": "Jefe",
+     "texto": "Cualquier guerrero de la banda a 6\" o menos del Magíster puede utilizar su atributo de Liderazgo cuando deba efectuar un chequeo de Liderazgo."
+    },
+    {
+     "nombre": "Brujo",
+     "texto": "Es un brujo y puede utilizar los Rituales del Caos."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Académicas",
+    "Velocidad"
+   ],
+   "jefe": true,
+   "hechicero": "Rituales del Caos",
+   "raza": "humano"
+  },
+  {
+   "id": "poseido",
+   "nombre": "Poseído",
+   "coste": 90,
+   "min": 0,
+   "max": 2,
+   "perfil": {
+    "M": 5,
+    "HA": 4,
+    "HP": 0,
+    "F": 4,
+    "R": 4,
+    "H": 2,
+    "I": 4,
+    "A": 2,
+    "L": 7
+   },
+   "lista": null,
+   "exp": 8,
+   "reglas": [
+    {
+     "nombre": "Causa Miedo",
+     "texto": "Causa miedo (consulta la sección de Psicología)."
+    },
+    {
+     "nombre": "Sin armas",
+     "texto": "Los Poseídos nunca utilizan armas ni armaduras."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Fuerza",
+    "Velocidad"
+   ],
+   "mutaciones": {
+    "min": 0
+   },
+   "raza": "poseido"
+  },
+  {
+   "id": "mutante",
+   "nombre": "Mutante",
+   "coste": 25,
+   "min": 0,
+   "max": 2,
+   "perfil": {
+    "M": 4,
+    "HA": 3,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "poseidos",
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Mutaciones",
+     "texto": "Debe empezar con una o más mutaciones."
+    }
+   ],
+   "grupo": 5,
+   "habilidades": [
+    "Combate",
+    "Velocidad"
+   ],
+   "mutaciones": {
+    "min": 1
+   },
+   "raza": "humano"
+  }
+ ],
+ "secuaces": [
+  {
+   "id": "alma-oscura",
+   "nombre": "Alma Oscura",
+   "coste": 35,
+   "min": 0,
+   "max": 5,
+   "perfil": {
+    "M": 4,
+    "HA": 2,
+    "HP": 2,
+    "F": 4,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 6
+   },
+   "lista": "almas",
+   "exp": 0,
+   "reglas": [
+    {
+     "nombre": "Enloquecidos",
+     "texto": "Superan automáticamente cualquier chequeo de Liderazgo que deban efectuar."
+    }
+   ],
+   "grupo": 5,
+   "raza": "humano"
+  },
+  {
+   "id": "hermano",
+   "nombre": "Hermano",
+   "coste": 25,
+   "min": 0,
+   "max": null,
+   "perfil": {
+    "M": 4,
+    "HA": 3,
+    "HP": 3,
+    "F": 3,
+    "R": 3,
+    "H": 1,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "poseidos",
+   "exp": 0,
+   "reglas": [],
+   "grupo": 5,
+   "raza": "humano"
+  },
+  {
+   "id": "hombre-bestia",
+   "nombre": "Hombre Bestia",
+   "coste": 45,
+   "min": 0,
+   "max": 3,
+   "perfil": {
+    "M": 4,
+    "HA": 4,
+    "HP": 3,
+    "F": 3,
+    "R": 4,
+    "H": 2,
+    "I": 3,
+    "A": 1,
+    "L": 7
+   },
+   "lista": "almas",
+   "exp": 0,
+   "reglas": [],
+   "grupo": 5,
+   "raza": "gor"
+  }
+ ],
+ "id": "culto-poseidos",
+ "oro": 500
+}
