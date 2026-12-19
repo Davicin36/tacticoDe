@@ -16,6 +16,7 @@ import logoMordheim from '../assets/logo-mordheim.webp';
 import logoEpic from '../assets/logo-epic.webp';
 import logoPunka from '../assets/logo-punka.webp';
 import logoWarmaster from '../assets/logo-warmaster.webp';
+import logoTorneos from '../assets/logo-torneos.webp';
 import type { ListaWarmaster } from '../warmaster/tipos';
 import { EJERCITOS_WM, INDICE_WM } from '../warmaster/datos';
 import { costeTotal as costeWarmaster, problemasListaWM, retirada } from '../warmaster/logica';
@@ -173,8 +174,7 @@ export function Inicio({ bandas, ejercitos, mordheim, warmaster, ajustes, estado
         <h2 className="sec">Enlaces</h2>
         <div className="lists">
           <a className="lcard logo-juego" href="https://www.gestionatustorneos.es" target="_blank" rel="noopener noreferrer">
-            <img src={logoWarmaster} alt="Warmaster Revolution" />
-            <b>Gestiona tus torneos</b>
+            <img src={logoTorneos} alt="Gestiona tus torneos" style={{ maxHeight: 150 }} />
             <span className="meta">Torneos de Warmaster · gestionatustorneos.es ↗</span>
           </a>
           <a className="lcard" href="https://plantillastow.netlify.app" target="_blank" rel="noopener noreferrer">
