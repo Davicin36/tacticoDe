@@ -54,6 +54,8 @@ def unir_titulos(ls0):
     i = 0
     while i < len(ls):
         l = ls[i]
+        if ind(l) == 0 and l.rstrip().endswith('–') and '[' in l and i + 1 < len(ls) and ls[i + 1].startswith('Coste:'):
+            out.append(l.rstrip() + ' ' + ls[i + 1].strip()); CAB.append(cabs[i]); i += 2; continue
         if ind(l) == 0 and l.rstrip().endswith('– Coste:') and i + 1 < len(ls):
             out.append(l.rstrip() + ' ' + ls[i + 1].strip()); CAB.append(cabs[i]); i += 2; continue
         if ind(l) == 0 and l.count('[') > l.count(']') and i + 1 < len(ls) and ind(ls[i + 1]) == 0:

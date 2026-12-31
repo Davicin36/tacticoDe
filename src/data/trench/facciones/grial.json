@@ -75,9 +75,10 @@
    "cat": "Armas a Distancia",
    "coste": 20,
    "moneda": "d",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 2",
+   "restr": "Enganche de Bayoneta, Combo de Escudo, Límite: 2",
    "limite": 2,
-   "bayoneta": true
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Escopeta",
@@ -85,8 +86,9 @@
    "cat": "Armas a Distancia",
    "coste": 10,
    "moneda": "d",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do",
-   "bayoneta": true
+   "restr": "Enganche de Bayoneta, Combo de Escudo",
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Cañón de Vísceras",
@@ -899,9 +901,10 @@
      "cat": "Armas a Distancia",
      "coste": 25,
      "moneda": "d",
-     "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 2",
+     "restr": "Enganche de Bayoneta, Combo de Escudo, Límite: 2",
      "limite": 2,
-     "bayoneta": true
+     "bayoneta": true,
+     "comboEscudo": true
     },
     {
      "nombre": "Escopeta Pútrida",
@@ -909,9 +912,10 @@
      "cat": "Armas a Distancia",
      "coste": 20,
      "moneda": "d",
-     "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 2",
+     "restr": "Enganche de Bayoneta, Combo de Escudo, Límite: 2",
      "limite": 2,
-     "bayoneta": true
+     "bayoneta": true,
+     "comboEscudo": true
     },
     {
      "nombre": "Escopeta",
@@ -919,8 +923,9 @@
      "cat": "Armas a Distancia",
      "coste": 10,
      "moneda": "d",
-     "restr": "Enganche de Bayoneta, Combo de Escu-do",
-     "bayoneta": true
+     "restr": "Enganche de Bayoneta, Combo de Escudo",
+     "bayoneta": true,
+     "comboEscudo": true
     },
     {
      "nombre": "Bayoneta",
@@ -1451,8 +1456,7 @@
      ],
      "texto": "Solo si el resto de la Banda suma 1000 ♛ o más. Usa la Entrada de Banda Señor de los Tumores sin la Palabra Clave LÍDER."
     }
-   ],
-   "base": "Bruja Matagot"
+   ]
   }
  ],
  "mejoras": [

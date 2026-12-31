@@ -45,9 +45,10 @@
    "cat": "Armas a Distancia",
    "coste": 15,
    "moneda": "d",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 2",
+   "restr": "Enganche de Bayoneta, Combo de Escudo, Límite: 2",
    "limite": 2,
-   "bayoneta": true
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Fusil de Cerrojo",
@@ -118,8 +119,9 @@
    "cat": "Armas a Distancia",
    "coste": 10,
    "moneda": "d",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do",
-   "bayoneta": true
+   "restr": "Enganche de Bayoneta, Combo de Escudo",
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Fusil de Francotirador",
@@ -136,9 +138,10 @@
    "cat": "Armas a Distancia",
    "coste": 30,
    "moneda": "d",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 4",
+   "restr": "Enganche de Bayoneta, Combo de Escudo, Límite: 4",
    "limite": 4,
-   "bayoneta": true
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Bayoneta",
@@ -260,9 +263,10 @@
    "cat": "Armaduras",
    "coste": 50,
    "moneda": "d",
-   "restr": "Solo Hauptmann e Infantería Pesada Me-canizada",
+   "restr": "Solo Hauptmann e Infantería Pesada Mecanizada",
    "solo": [
-    "Hauptmann e Infantería Pesada Me-canizada"
+    "Hauptmann",
+    "Infantería Pesada Mecanizada"
    ]
   },
   {
@@ -271,9 +275,10 @@
    "cat": "Armaduras",
    "coste": 40,
    "moneda": "d",
-   "restr": "Solo Hauptmann e Infantería Pesada Me-canizada",
+   "restr": "Solo Hauptmann e Infantería Pesada Mecanizada",
    "solo": [
-    "Hauptmann e Infantería Pesada Me-canizada"
+    "Hauptmann",
+    "Infantería Pesada Mecanizada"
    ]
   },
   {
@@ -593,15 +598,30 @@
    "arm": "-2",
    "peana": "25 mm",
    "desc": "Aunque la capacidad atlética y el adiestramiento de las Stosstruppen suelen bastar para que alcancen sus objetivos, las trincheras de esta guerra pueden ser cualquier cosa menos corrientes. Unas están sembradas de impíos santuarios con forma de obelisco; otras, picadas por la pútrida infestación del Grial Negro, y otras albergan nidos de alambre de espino sintiente. Para estos obstáculos se despliega a los Ingenieros de Combate, fuertemente acorazados y muy adiestrados en manipular y desactivar las amenazas del campo de batalla.",
-   "pertrechos": "una miniatura de Infantería Pesada Mecanizada siempre tiene o bien Armadura Reforzada, con un coste de 85 ♛, o bien Armadura Mecánica, con un coste de 95 ♛. Su Armadura tiene la Palabra Clave INNATO, y el Modificador de Herida de la Armadura está incluido en el Perfil anterior. Puede tener cualquier Pertrecho de las Tablas de Armería del Estado Libre de Prusia, salvo Armadura.",
+   "pertrechos": "un Ingeniero de Combate siempre tiene Armadura Corporal de Ingeniero y una Pala con la Palabra Clave INNATO. El Modificador de Herida de la Armadura está incluido en el Perfil anterior. También puede tener cualquier Pertrecho de las Tablas de Armería del Estado Libre de Prusia, salvo Armadura.",
    "poderes": "",
    "capacidades": [
     [
-     "",
-     "ninguna."
+     "Demolición de Campaña",
+     "puedes ignorar el Efecto de la Palabra Clave PESADO en 1 Carga Explosiva que tenga un Ingeniero de Combate. Aun así, no puede tener más de 1 Pertrecho con la Palabra Clave PESADO."
+    ],
+    [
+     "Desactivar Mina",
+     "cuando muevas a un Ingeniero de Combate hasta entrar en contacto con un Marcador o pieza de terreno con la Palabra Clave MINADO, puedes decir que se detendrá e intentará desactivar la mina. Si lo haces, haz una Tirada de Éxito Arriesgada por la miniatura. Si es un Éxito o un Éxito Crítico, el Marcador o pieza de terreno pierde la Palabra Clave MINADO."
+    ],
+    [
+     "ACCIÓN Fortificar",
+     "un Ingeniero de Combate puede realizar una ACCIÓN de Fortificar. Si lo hace, haz una Tirada de Éxito Arriesgada por él. Si es un Éxito o un Éxito Crítico, tiene la Palabra Clave COBERTURA hasta que se aleje de su posición actual."
+    ],
+    [
+     "ACCIÓN Colocar Mina",
+     "un Ingeniero de Combate puede realizar una ACCIÓN de Colocar Mina si está en contacto con una pieza de terreno que mida como máximo 8\" por 8\" y no tenga la Palabra Clave MINADO. Si lo hace, haz una Tirada de Éxito por la miniatura y añade +2 DADOS a la tirada. Si es un Éxito o un Éxito Crítico, la pieza de terreno obtiene la Palabra Clave MINADO."
     ]
    ],
-   "claves": "NUEVA ANTIOQUÍA, FUERTE",
+   "claves": "NUEVA ANTIOQUÍA, ANULA MINADO",
+   "fijos": [
+    "Pala"
+   ],
    "propios": [
     {
      "nombre": "Armadura Corporal de Ingeniero",
@@ -615,6 +635,37 @@
        "añade -1 DADO DE HERIDA a las Tiradas de Herida que tengan la Palabra Clave METRALLA por una miniatura que tenga Armadura Corporal de Ingeniero, aunque la Tirada de Herida tenga también la Palabra Clave IGNORA ARMADURA."
       ]
      ]
+    }
+   ]
+  },
+  {
+   "nombre": "Infantería Pesada Mecanizada",
+   "en": "Mechanized Heavy Infantry",
+   "min": 0,
+   "max": 1,
+   "coste": 85,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+0 DADOS",
+   "arm": "-2/-3",
+   "peana": "40 mm",
+   "desc": "Pese a la dependencia de Nueva Antioquía de los colosales tanques andantes conocidos como Infantería Pesada Mecanizada, los prusianos ven a estos soldados pesados y lentos como un lastre. Sin embargo, ciertas",
+   "pertrechos": "una miniatura de Infantería Pesada Mecanizada siempre tiene o bien Armadura Reforzada, con un coste de 85 ♛, o bien Armadura Mecánica, con un coste de 95 ♛. Su Armadura tiene la Palabra Clave INNATO, y el Modificador de Herida de la Armadura está incluido en el Perfil anterior. Puede tener cualquier Pertrecho de las Tablas de Armería del Estado Libre de Prusia, salvo Armadura.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "",
+     "ninguna."
+    ]
+   ],
+   "claves": "NUEVA ANTIOQUÍA, FUERTE",
+   "mejoras": [
+    {
+     "nombre": "Armadura Mecánica (en lugar de Armadura Reforzada)",
+     "coste": 10,
+     "moneda": "d",
+     "texto": "Lleva Armadura Mecánica (-3) en lugar de Armadura Reforzada (-2)."
     }
    ]
   },

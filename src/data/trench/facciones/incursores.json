@@ -45,8 +45,9 @@
    "cat": "Armas a Distancia",
    "coste": 15,
    "moneda": "d",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do",
-   "bayoneta": true
+   "restr": "Enganche de Bayoneta, Combo de Escudo",
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Fusil de Cerrojo",
@@ -116,8 +117,9 @@
    "cat": "Armas a Distancia",
    "coste": 10,
    "moneda": "d",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do",
-   "bayoneta": true
+   "restr": "Enganche de Bayoneta, Combo de Escudo",
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Pistola Silenciada",
@@ -136,8 +138,9 @@
    "cat": "Armas a Distancia",
    "coste": 25,
    "moneda": "d",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do",
-   "bayoneta": true
+   "restr": "Enganche de Bayoneta, Combo de Escudo",
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Cadena Atormentadora",
@@ -319,9 +322,10 @@
    "cat": "Armaduras",
    "coste": 40,
    "moneda": "d",
-   "restr": "Solo ÉLITE e Incursores Herejes Ungi-dos",
+   "restr": "Solo ÉLITE e Incursores Herejes Ungidos",
    "solo": [
-    "ÉLITE e Incursores Herejes Ungi-dos"
+    "ÉLITE",
+    "Incursores Herejes Ungidos"
    ]
   },
   {

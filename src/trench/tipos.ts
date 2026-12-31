@@ -117,6 +117,8 @@ export interface VarianteTC {
   sinMercenarios?: string[] | 'todos';
   mercenarios?: Record<string, [number, number]>;
   notasReclutamiento?: Regla[];
+  /** Ducados y Gloria iniciales distintos de 700 ♛ */
+  inicio?: { ducados: number; gloria: number };
 }
 
 export interface FaccionTC {

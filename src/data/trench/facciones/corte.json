@@ -108,11 +108,11 @@
    "cat": "Armas a Distancia",
    "coste": 3,
    "moneda": "g",
-   "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+   "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
    "limite": 2,
    "solo": [
     "Caballeros Infernales",
-    "Santo Profa-nado"
+    "Santo Profanado"
    ]
   },
   {
@@ -1097,11 +1097,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -1310,11 +1310,11 @@
      "cat": "Equipo",
      "coste": 20,
      "moneda": "d",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -1735,11 +1735,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -2325,11 +2325,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -2381,10 +2381,10 @@
      "cat": "Armas Cuerpo a Cuerpo",
      "coste": 30,
      "moneda": "d",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado",
+     "restr": "Solo Caballeros Infernales y Santo Profanado",
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -2948,11 +2948,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santos Pro-fanados, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santos Profanados, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santos Pro-fanados"
+      "Santos Profanados"
      ]
     },
     {
@@ -3582,11 +3582,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -4154,11 +4154,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -4779,11 +4779,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {

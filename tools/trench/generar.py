@@ -17,8 +17,10 @@ FACCIONES = [
     ('incursores', 'Incursores_Navales_Herejes', 'HEREJE', 'Caído', ['coro-ahogado', 'banco-leviatan']),
     ('corte', 'La_Corte_de_la_Serpiente_de_Siete_Cabezas', 'LA CORTE', 'Caído', ['soberbia', 'avaricia', 'lujuria', 'envidia', 'gula', 'ira', 'pereza']),
     ('grial', 'El_Culto_del_Grial_Negro', 'GRIAL NEGRO', 'Caído', ['canto-funebre']),
+    ('nueva-antioquia', 'Nueva_Antioquia', 'NUEVA ANTIOQUÍA', 'Fiel', ['abisinia', 'estados-pontificios', 'eire', 'alba']),
 ]
-EXTRA_VARIANTES = {'grial': [('gran-hambruna', 'La_Gran_Hambruna')]}
+EXTRA_VARIANTES = {'grial': [('gran-hambruna', 'La_Gran_Hambruna')], 'nueva-antioquia': [('brigada-roja', 'La_Brigada_Roja')]}
+NOMBRES_EXTRA = {'gran-hambruna': ('La Gran Hambruna', 'The Great Hunger'), 'brigada-roja': ('La Brigada Roja', 'The Red Brigade')}
 
 
 def limpia(x):
@@ -36,8 +38,9 @@ def estipulaciones(restr):
     e = {}
     m = re.search(r'Límite: ?(\d+)', restr)
     if m: e['limite'] = int(m.group(1))
+    restr = re.sub(r'([a-záéíóúñ])-([a-záéíóúñ]{2,})', r'\1\2', restr)
     m = re.search(r'Solo ([^,]+?)(?:,|$)', restr)
-    if m: e['solo'] = [s.strip() for s in re.split(r' y |, ', m.group(1)) if s.strip()]
+    if m: e['solo'] = [s.strip() for s in re.split(r' y | e |, ', m.group(1)) if s.strip()]
     if 'Tocado' in restr: e['tocado'] = True
     if 'Enganche de Bayoneta' in restr: e['bayoneta'] = True
     if 'Combo de Escudo' in restr: e['comboEscudo'] = True
@@ -54,7 +57,7 @@ def cat_de(o):
 
 
 def item_armeria(a):
-    x = {'nombre': a['nombre'], 'en': a['en'], 'cat': a['cat'], 'coste': a['coste'], 'moneda': a['moneda'], 'restr': a['restr']}
+    x = {'nombre': a['nombre'], 'en': a['en'], 'cat': a['cat'], 'coste': a['coste'], 'moneda': a['moneda'], 'restr': re.sub(r'([a-záéíóúñ])-([a-záéíóúñ]{2,})', r'\1\2', a['restr'])}
     x.update(estipulaciones(a['restr']))
     return x
 
@@ -101,6 +104,11 @@ def unidad(u, fac=None):
         fijos = [x for x in fijos if x and x[0].isupper() and x not in propios_n and len(x) < 40 and 'coste' not in x]
         if fijos: x['fijos'] = fijos
     mej = mejoras_de_unidad(u)
+    m_c = re.match(r'(\d+) ?(?:/|o) ?(\d+) ?♛', u.get('costeTexto') or '')
+    if x['coste'] is None and m_c:
+        x['coste'], x['moneda'] = int(m_c.group(1)), 'd'
+        mej.insert(0, {'nombre': 'Armadura Mecánica (en lugar de Armadura Reforzada)', 'coste': int(m_c.group(2)) - int(m_c.group(1)), 'moneda': 'd',
+                       'texto': 'Lleva Armadura Mecánica (-3) en lugar de Armadura Reforzada (-2).'})
     if mej: x['mejoras'] = mej
     propios = [perfil_item(o) | ({'coste': o['coste'], 'moneda': o['moneda']} if o['coste'] is not None else {}) for o in u['objetos']]
     if propios: x['propios'] = propios
@@ -183,7 +191,7 @@ for fid, archivo, clave, alin, vids in FACCIONES:
     lista_vars = list(zip(vids, vars_))
     for vid, arch in EXTRA_VARIANTES.get(fid, []):
         g = limpia(json.load(open(os.path.join(TMP, arch + '.json'))))[0]
-        g['nombre'] = g['nombre'] or 'La Gran Hambruna'; g['en'] = g['en'] or 'The Great Hunger'
+        g['nombre'], g['en'] = NOMBRES_EXTRA[vid]
         lista_vars.append((vid, g))
     assert len(lista_vars) == len(vids) + len(EXTRA_VARIANTES.get(fid, [])), (fid, [v['nombre'] for v in vars_])
     for vid, g in lista_vars:
@@ -196,11 +204,13 @@ for fid, archivo, clave, alin, vids in FACCIONES:
                 mejoras.append({'nombre': n.strip(), 'coste': int(c), 'moneda': 'g' if mo == '☼' else 'd', 'texto': tx.strip()})
         if vid == 'gran-hambruna':
             mejoras += mejoras_globales('La_Gran_Hambruna', 'Cepas de la Gran Hambruna')
+        mejoras += aj.get('mejoras', [])
         vistos_m = set(); mejoras = [m for m in mejoras if not (m['nombre'] in vistos_m or vistos_m.add(m['nombre']))]
 
         arm = armeria_de(g)
         completa = len(arm) >= 20
         # Pertrechos de la variante con precio que no están en su tabla → a la armería
+        arm += [item_armeria(x) for x in aj.get('armeriaExtra', [])]
         en_tabla = {a['nombre'] for a in arm}
         for o in g['pertrechos']:
             if o['coste'] is not None and o['nombre'] not in en_tabla:
@@ -213,13 +223,11 @@ for fid, archivo, clave, alin, vids in FACCIONES:
         if fid == 'corte' and rec:
             lim, excl, notas = reclutamiento(rec, base['unidades'])
             v['limites'], v['excluir'], v['notasReclutamiento'] = lim, excl, notas
-        for k in ('excluir', 'limites', 'derivadas', 'prohibidos', 'costes', 'sinMercenarios', 'mercenarios'):
+        for k in ('excluir', 'limites', 'derivadas', 'prohibidos', 'costes', 'sinMercenarios', 'mercenarios', 'inicio'):
             if k in aj:
                 if isinstance(aj[k], dict) and isinstance(v.get(k), dict): v[k] = {**v[k], **aj[k]}
                 elif isinstance(aj[k], list) and isinstance(v.get(k), list): v[k] = v[k] + aj[k]
                 else: v[k] = aj[k]
-        if vid == 'gran-hambruna':
-            v['base'] = 'Bruja Matagot'
         f['variantes'].append(v)
     json.dump(f, open(os.path.join(SALIDA, 'facciones', fid + '.json'), 'w'), ensure_ascii=False, indent=1)
     indice.append({'id': fid, 'nombre': f['nombre'], 'alineamiento': alin, 'variantes': [{'id': v['id'], 'nombre': v['nombre']} for v in f['variantes']]})
