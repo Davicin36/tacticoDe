@@ -1,0 +1,657 @@
+{
+ "id": "prusia",
+ "nombre": "El Estado Libre de Prusia",
+ "en": "Free State of Prussia",
+ "clave": "NUEVA ANTIOQUÍA",
+ "alineamiento": "Fiel",
+ "crear": "Las Bandas del Estado Libre de Prusia son Fieles y usan la Palabra Clave de Facción NUEVA ANTIOQUÍA (salvo que se indique otra cosa).",
+ "reglas": [
+  [
+   "",
+   "A una Banda del Estado Libre de Prusia se le aplican las siguientes reglas especiales."
+  ],
+  [
+   "Equipos de Fuego Expertos",
+   "una Banda del Estado Libre de Prusia puede incluir hasta 3 Equipos de Fuego. Cada uno está formado por dos miniaturas cualesquiera de la Banda. Todas las miniaturas de los Equipos de Fuego reciben la Palabra Clave EQUIPO DE FUEGO sin coste adicional en ♛. Las miniaturas con la Palabra Clave EQUIPO DE FUEGO de una Banda del Estado Libre de Prusia tienen la capacidad Ataque Concentrado:\n• Ataque Concentrado: si una miniatura de un Equipo de Fuego impacta a un objetivo que ya había sido impactado por un ataque del otro miembro de su Equipo de Fuego en la misma Activación conjunta, puedes gastar 3 MARCADORES DE SANGRE para convertir en Tirada de Baño de Sangre la Tirada de Herida de cualquier ataque de la segunda miniatura, aunque el objetivo no esté Derribado."
+  ],
+  [
+   "Maestros de la Granada",
+   "añade 4\" al Alcance de todas las Granadas usadas por miniaturas de la Variante de Banda del Estado Libre de Prusia."
+  ]
+ ],
+ "armeria": [
+  {
+   "nombre": "Pistola Automática",
+   "en": "Automatic Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Límite: 3",
+   "limite": 3
+  },
+  {
+   "nombre": "Fusil Automático",
+   "en": "Automatic Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Límite: 1",
+   "limite": 1,
+   "bayoneta": true
+  },
+  {
+   "nombre": "Escopeta Automática",
+   "en": "Automatic Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 2",
+   "limite": 2,
+   "bayoneta": true
+  },
+  {
+   "nombre": "Fusil de Cerrojo",
+   "en": "Bolt-Action Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Lanzallamas",
+   "en": "Flamethrower",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Límite: 3",
+   "limite": 3
+  },
+  {
+   "nombre": "Lanzallamas Pesado",
+   "en": "Heavy Flamethrower",
+   "cat": "Armas a Distancia",
+   "coste": 55,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Escopeta Pesada",
+   "en": "Heavy Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Combo de Escudo, Límite: 2",
+   "limite": 2,
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Ametralladora",
+   "en": "Machine Gun",
+   "cat": "Armas a Distancia",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Pistola",
+   "en": "Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 6,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Fusil Semiautomático",
+   "en": "Semi-Automatic Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Escopeta",
+   "en": "Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Fusil de Francotirador",
+   "en": "Sniper Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 35,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Subfusil",
+   "en": "Submachine Gun",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 4",
+   "limite": 4,
+   "bayoneta": true
+  },
+  {
+   "nombre": "Bayoneta",
+   "en": "Bayonet",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 2,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Gran Martillo/Mazo",
+   "en": "Great Hammer/Maul",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Gran Espada/Hacha",
+   "en": "Great Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 12,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Arma de Asta",
+   "en": "Polearm",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 7,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Espada/Hacha",
+   "en": "Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 4,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Espada Hiendetanques",
+   "en": "Tank-Splitter Sword",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Porra de Trinchera",
+   "en": "Trench Club",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cuchillo de Trinchera",
+   "en": "Trench Knife",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 1,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas de Fragmentación",
+   "en": "Frag Grenades",
+   "cat": "Granadas",
+   "coste": 7,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas Incendiarias",
+   "en": "Incendiary Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Carga Explosiva",
+   "en": "Satchel Charge",
+   "cat": "Granadas",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 3 (1 por miniatura)",
+   "limite": 3
+  },
+  {
+   "nombre": "Escudo Balístico Pesado",
+   "en": "Heavy Ballistic Shield",
+   "cat": "Escudos",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo miniaturas que lleven Armadura Mecánica, Combo de Escudo",
+   "solo": [
+    "miniaturas que lleven Armadura Mecánica"
+   ],
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Escudo de Trinchera",
+   "en": "Trench Shield",
+   "cat": "Escudos",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Armadura Mecánica",
+   "en": "Machine Armour",
+   "cat": "Armaduras",
+   "coste": 50,
+   "moneda": "d",
+   "restr": "Solo Hauptmann e Infantería Pesada Me-canizada",
+   "solo": [
+    "Hauptmann e Infantería Pesada Me-canizada"
+   ]
+  },
+  {
+   "nombre": "Armadura Reforzada",
+   "en": "Reinforced Armour",
+   "cat": "Armaduras",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Solo Hauptmann e Infantería Pesada Me-canizada",
+   "solo": [
+    "Hauptmann e Infantería Pesada Me-canizada"
+   ]
+  },
+  {
+   "nombre": "Armadura Estándar",
+   "en": "Standard Armour",
+   "cat": "Armaduras",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Prismáticos",
+   "en": "Binoculars",
+   "cat": "Equipo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Casco de Combate",
+   "en": "Combat Helmet",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Tocado",
+   "tocado": true
+  },
+  {
+   "nombre": "Santuario de Campaña",
+   "en": "Field Shrine",
+   "cat": "Equipo",
+   "coste": 2,
+   "moneda": "g",
+   "restr": ""
+  },
+  {
+   "nombre": "Máscara de Gas",
+   "en": "Gas Mask",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Humo Sagrado",
+   "en": "Holy Smoke",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo Feldkaplan",
+   "solo": [
+    "Feldkaplan"
+   ]
+  },
+  {
+   "nombre": "Botiquín",
+   "en": "Medi-kit",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Kit de Montañero",
+   "en": "Mountaineer Kit",
+   "cat": "Equipo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": "Límite: 4",
+   "limite": 4
+  },
+  {
+   "nombre": "Instrumento Musical",
+   "en": "Musical Instrument",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Pala",
+   "en": "Shovel",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Bandera de Tropa",
+   "en": "Troop Flag",
+   "cat": "Equipo",
+   "coste": 1,
+   "moneda": "g",
+   "restr": ""
+  }
+ ],
+ "propios": [
+  {
+   "nombre": "Escudo Balístico Pesado",
+   "en": "Heavy Ballistic Shield",
+   "tipo": "Escudo",
+   "alcance": "–",
+   "claves": "COBERTURA",
+   "reglas": []
+  },
+  {
+   "nombre": "Humo Sagrado",
+   "en": "Holy Smoke",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "CONSUMIBLE",
+   "reglas": [
+    [
+     "Incienso Químico",
+     "cuando despliegues una miniatura que tenga Humo Sagrado, puedes decir que lo consumirá. Si lo haces, hasta el final de la partida la miniatura tiene la Palabra Clave ANULA MIEDO y se añade -1 DADO DE HERIDA a las Tiradas de Herida de los ataques que la impacten."
+    ]
+   ]
+  },
+  {
+   "nombre": "Armadura Mecánica",
+   "en": "Machine Armour",
+   "tipo": "Armadura",
+   "alcance": "–",
+   "claves": "-3 MODIFICADOR DE HERIDA",
+   "reglas": [
+    [
+     "Voluminoso",
+     "una miniatura que tenga Armadura Mecánica no se puede equipar con un Escudo de Trinchera y siempre tira un D3 para su Bonificación de Carga en lugar de un D6. Cambia a 40 mm el tamaño de su peana, salvo que ya sea de 40 mm o más."
+    ],
+    [
+     "A Pie Firme",
+     "cuando una miniatura que tenga Armadura Mecánica sufra un resultado de Derribada en la Tabla de Heridas, trátalo como un resultado de Golpe Leve."
+    ]
+   ]
+  },
+  {
+   "nombre": "Espada Hiendetanques",
+   "en": "Tank-Splitter Sword",
+   "tipo": "2 Manos",
+   "alcance": "C/C",
+   "claves": "+1 DADO DE HERIDA, CRÍTICO, APARATOSO",
+   "reglas": [
+    [
+     "Derretir Armadura",
+     "cuando hagas una Tirada de Herida por un ataque hecho con una Espada Hiendetanques, comprueba si el objetivo tiene una Característica de Armadura de -1 o mejor, o si lleva Armadura o un Escudo. Si es así, antes de tirar los dados de la Tirada de Éxito, aparta un dado y colócalo mostrando un «6». Tira el resto de los dados y devuelve después el que apartaste; cuenta como si hubiera sacado un 6. Además, la Habilidad de Patrono Matadragones no afecta a los ataques hechos con una Espada Hiendetanques (▸ véase Patronos en el Reglamento de Trench Crusade). (N. del T.: el original dice «Tirada de Éxito» [Success Roll] al apartar el dado; por el contexto parece referirse a la Tirada de Herida.)"
+    ]
+   ]
+  }
+ ],
+ "unidades": [
+  {
+   "nombre": "Hauptmann",
+   "en": "Hauptmann",
+   "min": 1,
+   "max": 1,
+   "coste": 70,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+2 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Una Banda del Estado Libre de Prusia debe incluir 1 Hauptmann. A las bandas prusianas las dirige el célebre Hauptmann, duelista experto y el más valiente entre los valientes, incluso entre los ya intrépidos prusianos. Los Hauptmann, a menudo de noble linaje, demuestran su coraje en duelos ceremoniales de Mensur, en los que se cubren la cara de cicatrices al asestarse unos a otros cortes precisos sin pestañear. Como corresponde a su rango, un Hauptmann asalta las trincheras equipado con una armadura fabricada a mano con todo esmero que aumenta su flexibilidad, y empuña una devastadora espada hiendetanques. A cada uno se le concede cierta autonomía en la ejecución de sus misiones, pero los temibles combatientes del Estado Libre de Prusia no siguen sino a los mejores líderes.",
+   "pertrechos": "un Hauptmann puede tener cualquier Pertrecho de las Tablas de Armería del Estado Libre de Prusia.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "ACCIÓN ¡Alto el Fuego!",
+     "el Hauptmann ordena a su Banda que deje de disparar y obliga al enemigo a mover primero. Para representarlo, un Hauptmann puede realizar una ACCIÓN de ¡Alto el Fuego! Si lo hace, elige 1 miniatura enemiga que esté en su Línea de Visión y que el adversario pueda Activar. La Activación del Hauptmann termina entonces, y el adversario debe Activar a la miniatura elegida."
+    ],
+    [
+     "Capacidad Atlética",
+     "el Hauptmann de una Banda del Estado Libre de Prusia puede tener la capacidad Asalto Rápido con un coste de +5 ♛.\n• Asalto Rápido: añade +1 DADO a la Tirada de Éxito Arriesgada cuando una miniatura con la capacidad Asalto Rápido realice una ACCIÓN de Carrera."
+    ]
+   ],
+   "claves": "NUEVA ANTIOQUÍA, ÉLITE, LÍDER, DURO",
+   "mejoras": [
+    {
+     "nombre": "Capacidad Atlética",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "el Hauptmann de una Banda del Estado Libre de Prusia puede tener la capacidad Asalto Rápido con un coste de +5 ♛."
+    }
+   ]
+  },
+  {
+   "nombre": "Sacerdote Francotirador",
+   "en": "Sniper Priest",
+   "min": 0,
+   "max": 1,
+   "coste": 50,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+2 DADOS",
+   "cac": "-1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Aunque las tácticas más comunes de una banda prusiana giran en torno a asaltos rápidos a corta distancia, algunos oficiales aprecian el valor añadido del fuego de largo alcance para inmovilizar al enemigo. No hay mejor recurso para este papel que los venerados Sacerdotes Francotiradores, órdenes monásticas conocidas por cegarse ritualmente y usar su fe infalible en el Señor para guiar su puntería a través de la Tierra de Nadie.",
+   "pertrechos": "un Sacerdote Francotirador puede tener cualquier Pertrecho de las Tablas de Armería del Estado Libre de Prusia.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Fe Absoluta",
+     "los Sacerdotes Francotiradores no usan la vista para apuntar a sus enemigos. El jugador rival no puede gastar MARCADORES DE SANGRE para añadir -DADOS a un Ataque a Distancia de un Sacerdote Francotirador. En una campaña, trata la Lesión Ojo Perdido como una Recuperación Completa."
+    ],
+    [
+     "ACCIÓN Apuntar",
+     "un Sacerdote Francotirador puede realizar una ACCIÓN de Apuntar. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura y añade +2 DADOS a la tirada. Si es un Éxito o un Éxito Crítico, durante el resto de la Activación añade +2 DADOS a las Tiradas de Éxito de los Ataques a Distancia que haga el Sacerdote Francotirador."
+    ]
+   ],
+   "claves": "NUEVA ANTIOQUÍA, ÉLITE"
+  },
+  {
+   "nombre": "Feldkaplan",
+   "en": "Feldkaplan",
+   "min": 0,
+   "max": 1,
+   "coste": 60,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Engalanados por la Iglesia Militante con las mejores armaduras y armas, los Feldkaplan bajan a las trincheras a menudo a imagen de grandes templarios angélicos, gracias a las enormes alas talladas en madera que enmarcan los relicarios de su espalda. Con sus ornamentados mandobles y envueltos en aroma de incienso, su inspiradora resistencia se ve reforzada por el uso del humo sagrado, un compuesto químico singularmente adictivo que insensibiliza a quien lo usa frente al precio físico y mental de la guerra.",
+   "pertrechos": "un Feldkaplan puede tener cualquier Pertrecho de las Tablas de Armería de Nueva Antioquía y del Estado Libre de Prusia.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "ACCIÓN ¡Dios está con Nosotros!",
+     "un Feldkaplan puede realizar una ACCIÓN de ¡Dios está con Nosotros! Si lo hace, haz una Tirada de Éxito Arriesgada por él. Si es un Éxito o un Éxito Crítico, puedes colocar 1 MARCADOR DE BENDICIÓN junto a una miniatura amiga a 6\" o menos del Feldkaplan."
+    ],
+    [
+     "¡Adelante, Soldados Cristianos!",
+     "las miniaturas amigas con NUEVA ANTIOQUÍA a 8\" o menos de un Feldkaplan tienen la Palabra Clave ANULA MIEDO."
+    ]
+   ],
+   "claves": "NUEVA ANTIOQUÍA, ÉLITE, ANULA MIEDO"
+  },
+  {
+   "nombre": "Yeomen Prusianos",
+   "en": "Prussian Yeomen",
+   "min": 0,
+   "max": null,
+   "coste": 30,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+0 DADOS",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Los Yeomen prusianos desempeñan un papel de apoyo vital en el rápido asalto de las Stosstruppen. Mientras la vanguardia emplea armas automáticas y granadas de largo alcance, los Yeomen cumplen una función polivalente: abaten enemigos con fusiles de cerrojo, limpian trincheras con un uso generoso de lanzallamas e incluso mantienen el ritmo del asalto tocando con pasión el glockenspiel.",
+   "pertrechos": "un Yeoman Prusiano se puede reclutar con un Fusil de Cerrojo por un coste reducido de 5 ♛. También puede tener cualquier Pertrecho de las Tablas de Armería del Estado Libre de Prusia.",
+   "poderes": "",
+   "capacidades": [],
+   "claves": "NUEVA ANTIOQUÍA"
+  },
+  {
+   "nombre": "Stosstruppen",
+   "en": "Stosstruppen",
+   "min": 2,
+   "max": 8,
+   "coste": 45,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Reclutadas entre atletas condecorados en la plenitud de sus facultades e instruidas después en el combate en equipo a corta distancia, las Stosstruppen son expertas en todo lo que sea de corto alcance y explosivo. Con incontables horas de entrenamiento con granadas y de prácticas de combate con porras y hachas, cada soldado que lleva este título se lo gana corriendo por las trincheras y desatando ataques devastadores y muy coordinados, capaces de abatir a un engendro infernal del doble de su tamaño.",
+   "pertrechos": "un miembro de las Stosstruppen puede tener cualquier Pertrecho de las Tablas de Armería del Estado Libre de Prusia.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Capacidad Atlética",
+     "las Stosstruppen de una Banda del Estado Libre de Prusia pueden tener la capacidad Asalto Rápido con un coste de +5 ♛ cada una.\n• Asalto Rápido: añade +1 DADO a la Tirada de Éxito Arriesgada cuando una miniatura con la capacidad Asalto Rápido realice una ACCIÓN de Carrera."
+    ],
+    [
+     "Posiciones Avanzadas",
+     "hasta 2 miembros de las Stosstruppen de una Banda del Estado Libre de Prusia pueden tener la Palabra Clave INFILTRADOR con un coste de +10 ♛ cada uno."
+    ],
+    [
+     "Carga de Choque",
+     "cuando tires la Bonificación de Carga de un miembro de las Stosstruppen, tira 1 D6 adicional y usa el dado más alto para determinar la bonificación."
+    ]
+   ],
+   "claves": "NUEVA ANTIOQUÍA",
+   "mejoras": [
+    {
+     "nombre": "Capacidad Atlética",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "las Stosstruppen de una Banda del Estado Libre de Prusia pueden tener la capacidad Asalto Rápido con un coste de +5 ♛ cada una."
+    },
+    {
+     "nombre": "Posiciones Avanzadas",
+     "coste": 10,
+     "moneda": "d",
+     "texto": "hasta 2 miembros de las Stosstruppen de una Banda del Estado Libre de Prusia pueden tener la Palabra Clave INFILTRADOR con un coste de +10 ♛ cada uno."
+    }
+   ]
+  },
+  {
+   "nombre": "Ingenieros de Combate",
+   "en": "Combat Engineers",
+   "min": 0,
+   "max": 2,
+   "coste": 80,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+0 DADOS",
+   "arm": "-2",
+   "peana": "25 mm",
+   "desc": "Aunque la capacidad atlética y el adiestramiento de las Stosstruppen suelen bastar para que alcancen sus objetivos, las trincheras de esta guerra pueden ser cualquier cosa menos corrientes. Unas están sembradas de impíos santuarios con forma de obelisco; otras, picadas por la pútrida infestación del Grial Negro, y otras albergan nidos de alambre de espino sintiente. Para estos obstáculos se despliega a los Ingenieros de Combate, fuertemente acorazados y muy adiestrados en manipular y desactivar las amenazas del campo de batalla.",
+   "pertrechos": "una miniatura de Infantería Pesada Mecanizada siempre tiene o bien Armadura Reforzada, con un coste de 85 ♛, o bien Armadura Mecánica, con un coste de 95 ♛. Su Armadura tiene la Palabra Clave INNATO, y el Modificador de Herida de la Armadura está incluido en el Perfil anterior. Puede tener cualquier Pertrecho de las Tablas de Armería del Estado Libre de Prusia, salvo Armadura.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "",
+     "ninguna."
+    ]
+   ],
+   "claves": "NUEVA ANTIOQUÍA, FUERTE",
+   "propios": [
+    {
+     "nombre": "Armadura Corporal de Ingeniero",
+     "en": "Engineer Body Armour",
+     "tipo": "Armadura",
+     "alcance": "–",
+     "claves": "-2 MODIFICADOR DE HERIDA, INNATO, ANULA METRALLA",
+     "reglas": [
+      [
+       "Armadura Balística de Cajón",
+       "añade -1 DADO DE HERIDA a las Tiradas de Herida que tengan la Palabra Clave METRALLA por una miniatura que tenga Armadura Corporal de Ingeniero, aunque la Tirada de Herida tenga también la Palabra Clave IGNORA ARMADURA."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Médico de Combate",
+   "en": "Combat Medic",
+   "min": 0,
+   "max": 1,
+   "coste": 65,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+0 DADOS",
+   "arm": "-1",
+   "peana": "25 mm",
+   "desc": "Dada la agresiva filosofía de combate de las Stosstruppen, las heridas abundan en sus filas, aunque la mayoría no se noten hasta que ha terminado la lucha. El papel de los Médicos de Combate es asegurarse de que sus compañeros sigan en pie y en combate. Claro que, como no dejan de ser prusianos, también se les da muy bien emplear sus conocimientos de anatomía para ejecutar con eficacia a los enemigos caídos en el campo de batalla.",
+   "pertrechos": "un Médico de Combate siempre tiene Armadura Estándar, una Máscara de Gas, un Botiquín y una Misericordia, todos con la Palabra Clave INNATO. El Modificador de Herida de la Armadura está incluido en el Perfil anterior. También puede tener cualquier Pertrecho de las Tablas de Armería del Estado Libre de Prusia, salvo Armadura.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Médico Experto",
+     "añade +2 DADOS a la Tirada de Éxito Arriesgada cuando un Médico de Combate realice una ACCIÓN de Tratar con su Botiquín."
+    ],
+    [
+     "Rematar a los Caídos",
+     "por su conocimiento de la anatomía y la fisiología, los médicos son expertos en infligir heridas debilitantes y un dolor atroz. Añade +1 DADO DE HERIDA a las Tiradas de Herida de los Ataques Cuerpo a Cuerpo hechos por un Médico de Combate si el objetivo está Derribado y no tiene las Palabras Clave GRIAL NEGRO o DEMONÍACO."
+    ]
+   ],
+   "claves": "NUEVA ANTIOQUÍA, ANULA MIEDO",
+   "fijos": [
+    "Armadura Estándar",
+    "Máscara de Gas",
+    "Botiquín",
+    "Misericordia"
+   ]
+  }
+ ],
+ "poderes": [],
+ "variantes": []
+}

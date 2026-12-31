@@ -1,0 +1,979 @@
+{
+ "id": "legiones",
+ "nombre": "Legiones Herejes",
+ "en": "Heretic Legions",
+ "clave": "HEREJE",
+ "alineamiento": "Caído",
+ "crear": "Las Bandas de las Legiones Herejes son Caídas y usan la Palabra Clave de Facción HEREJE (salvo que se indique otra cosa).",
+ "reglas": [
+  [
+   "",
+   "a una Banda de las Legiones Herejes no se le aplica ninguna regla especial."
+  ]
+ ],
+ "armeria": [
+  {
+   "nombre": "Fusil Antimaterial",
+   "en": "Anti-Materiel Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 3,
+   "moneda": "g",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Fusil Automático",
+   "en": "Automatic Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Enganche de Bayoneta, Límite: 2",
+   "limite": 2,
+   "bayoneta": true
+  },
+  {
+   "nombre": "Escopeta Automática",
+   "en": "Automatic Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Fusil de Cerrojo",
+   "en": "Bolt-Action Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Lanzallamas",
+   "en": "Flamethrower",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Límite: 3",
+   "limite": 3
+  },
+  {
+   "nombre": "Lanzagranadas",
+   "en": "Grenade Launcher",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Lanzallamas Pesado",
+   "en": "Heavy Flamethrower",
+   "cat": "Armas a Distancia",
+   "coste": 55,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Ametralladora",
+   "en": "Machine Gun",
+   "cat": "Armas a Distancia",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Pistola",
+   "en": "Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 6,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Fusil Semiautomático",
+   "en": "Semi-Automatic Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Escopeta",
+   "en": "Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Pistola Silenciada",
+   "en": "Silenced Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Subfusil",
+   "en": "Submachine Gun",
+   "cat": "Armas a Distancia",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Cadena Atormentadora",
+   "en": "Tormentor Chain",
+   "cat": "Armas a Distancia",
+   "coste": 3,
+   "moneda": "g",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Bayoneta",
+   "en": "Bayonet",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 2,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Báculo Blasfemo",
+   "en": "Blasphemous Staff",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Gran Martillo/Mazo",
+   "en": "Great Hammer/Maul",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Gran Espada/Hacha",
+   "en": "Great Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 12,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Hoja Infernal",
+   "en": "Hellblade",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 1,
+   "moneda": "g",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Arma de Asta",
+   "en": "Polearm",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 7,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Hoja de Sacrificio",
+   "en": "Sacrificial Blade",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 23,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Límite: 2",
+   "limite": 2,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Espada/Hacha",
+   "en": "Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 4,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Garras del Tártaro",
+   "en": "Tartarus Claws",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo Comando de la Muerte",
+   "solo": [
+    "Comando de la Muerte"
+   ]
+  },
+  {
+   "nombre": "Porra de Trinchera",
+   "en": "Trench Club",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cuchillo de Trinchera",
+   "en": "Trench Knife",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 1,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas de Fragmentación",
+   "en": "Frag Grenades",
+   "cat": "Granadas",
+   "coste": 7,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas de Gas",
+   "en": "Gas Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas Incendiarias",
+   "en": "Incendiary Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Escudo de Trinchera",
+   "en": "Trench Shield",
+   "cat": "Escudos",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Armadura Reforzada",
+   "en": "Reinforced Armour",
+   "cat": "Armaduras",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Solo ÉLITE y Ungidos",
+   "solo": [
+    "ÉLITE",
+    "Ungidos"
+   ]
+  },
+  {
+   "nombre": "Armadura Estándar",
+   "en": "Standard Armour",
+   "cat": "Armaduras",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Prismáticos",
+   "en": "Binoculars",
+   "cat": "Equipo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Casco de Combate",
+   "en": "Combat Helmet",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Tocado",
+   "tocado": true
+  },
+  {
+   "nombre": "Máscara de Gas",
+   "en": "Gas Mask",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Contrato de Alma Condenada [Hellbound Soul Contract]                                            mite: 3",
+   "en": "",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Solo Soldados y Legionarios Herejes, Lí-",
+   "solo": [
+    "Soldados",
+    "Legionarios Herejes"
+   ]
+  },
+  {
+   "nombre": "Munición Incendiaria",
+   "en": "Incendiary Ammunition",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Marca Infernal",
+   "en": "Infernal Brand",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Kit de Montañero",
+   "en": "Mountaineer Kit",
+   "cat": "Equipo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Instrumento Musical",
+   "en": "Musical Instrument",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Pala",
+   "en": "Shovel",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Bandera de Tropa",
+   "en": "Troop Flag",
+   "cat": "Equipo",
+   "coste": 1,
+   "moneda": "g",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Reliquia Impía",
+   "en": "Unholy Relic",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Baratija Impía",
+   "en": "Unholy Trinket",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  }
+ ],
+ "propios": [
+  {
+   "nombre": "Báculo Blasfemo",
+   "en": "Blasphemous Staff",
+   "tipo": "1 Mano",
+   "alcance": "C/C",
+   "claves": "CRÍTICO, FUEGO",
+   "reglas": [
+    [
+     "Poder Maligno",
+     "añade +1 DADO a las tiradas de una miniatura que tenga uno o más Báculos Blasfemos, salvo a las tiradas para realizar una ACCIÓN de Carrera o las de Ataques a Distancia o Cuerpo a Cuerpo."
+    ]
+   ]
+  },
+  {
+   "nombre": "Hoja de Sacrificio",
+   "en": "Sacrificial Blade",
+   "tipo": "1 Mano",
+   "alcance": "C/C",
+   "claves": "+2 MODIFICADOR DE HERIDA, ARRIESGADO",
+   "reglas": []
+  },
+  {
+   "nombre": "Garras del Tártaro",
+   "en": "Tartarus Claws",
+   "tipo": "2 Manos",
+   "alcance": "–",
+   "claves": "HENDER 2, CRÍTICO, APARATOSO",
+   "reglas": []
+  }
+ ],
+ "unidades": [
+  {
+   "nombre": "Sacerdote Hereje",
+   "en": "Heretic Priest",
+   "min": 1,
+   "max": 1,
+   "coste": 80,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+2 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Una Banda de las Legiones Herejes debe incluir 1 Sacerdote Hereje. A la cabeza de cada banda Hereje marchan los viles Sacerdotes Herejes, y allí donde pisan sus botas la esperanza retrocede. A menudo consagrados a un señor demoníaco del Infierno, como Pazuzu o Gusion, cada uno de estos magos siniestros comanda a sus legiones con un conocimiento y una astucia que superan toda comprensión mortal. Mientras sus soldados ejecutan la brutalidad disciplinada para la que fueron adiestrados, un Sacerdote Hereje susurra por igual verdades insoportables y falsedades tentadoras, y tira de las mentes y las almas de cuantos lo oyen como quien tira de los hilos de una marioneta. Pese a su presencia corruptora, sería una necedad suponer que este sacerdocio infernal no son más que hechiceros que mascullan evangelios profanos desde las sombras. En realidad están a la altura de los campeones de los Fieles y dominan tanto el armamento industrial como el esotérico que usan sus subordinados. Sin embargo, no hay mayor placer para un Sacerdote Hereje que emular a la Serpiente del Jardín del Edén y tentar a otros hacia su propia perdición.",
+   "pertrechos": "un Sacerdote Hereje puede tener cualquier Pertrecho de las Tablas de Armería de las Legiones Herejes.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "ACCIÓN Titiritero",
+     "un Sacerdote Hereje puede realizar una ACCIÓN de Titiritero. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura. Si es un Éxito o un Éxito Crítico, elige 1 miniatura (amiga o enemiga) que esté a 12\" o menos del Sacerdote Hereje y en su Línea de Visión, aparte del propio Sacerdote. Puedes hacer con ella un movimiento forzado de hasta D6\". El movimiento debe ser en línea recta, pero puede ser en cualquier dirección, y se puede usar para que la miniatura mueva a 1\" o menos de un enemigo, haga un movimiento de retirada, Escale, Salte o Salte hacia abajo. La miniatura no puede hacer una Carga en Picado y no cuenta como si cargara si termina el movimiento a 1\" o menos de una miniatura enemiga."
+    ]
+   ],
+   "claves": "HEREJE, ÉLITE, LÍDER, DURO"
+  },
+  {
+   "nombre": "Comando de la Muerte",
+   "en": "Death Commando",
+   "min": 0,
+   "max": 1,
+   "coste": 90,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Estos aterradores infiltradores son asesinos silenciosos, equipados con generadores de sigilo que los ocultan de los Ojos de Dios. Se sabe que han eliminado ellos solos a escuadras enemigas enteras.",
+   "pertrechos": "un Comando de la Muerte puede tener Pertrechos de las Tablas de Armería de las Legiones Herejes. Las únicas Armas a Distancia que puede tener son Pistolas Silenciadas y Cadenas Atormentadoras, y las únicas Granadas, las de Gas. No se aplican restricciones a los demás Tipos de Pertrechos.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "ACCIÓN Ocultarse",
+     "un Comando de la Muerte puede realizar una ACCIÓN de Ocultarse si está en contacto con una pieza de terreno de al menos ½\" de altura. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura y añade +1 DADO a la tirada. Si es un Éxito o un Éxito Crítico, las miniaturas enemigas no pueden elegir al Comando de la Muerte como objetivo de un Ataque a Distancia o una Carga hasta que mueva, haga un Ataque a Distancia o una miniatura enemiga mueva a 1,5\" o menos de él. El Comando de la Muerte puede ser impactado por ataques que alcancen a varias miniaturas a la vez, como los que tienen la Palabra Clave EXPLOSIÓN o un ataque hecho con un Cañón de Llamas [Flame Cannon]."
+    ],
+    [
+     "Generador de Sigilo",
+     "añade -1 DADO a los Ataques a Distancia cuyo objetivo sea un Comando de la Muerte."
+    ]
+   ],
+   "claves": "HEREJE, ÉLITE, INFILTRADOR"
+  },
+  {
+   "nombre": "Corista",
+   "en": "Chorister",
+   "min": 0,
+   "max": 1,
+   "coste": 65,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "-2 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Los Coristas se sacrifican sobre altares negros y, si son dignos, se levantan a los nueve días y terminan su propia decapitación mientras sus cabezas cercenadas empiezan a cantar. Sus himnos evocan visiones del Infierno que minan la fuerza y la determinación de cuantos los oyen, mientras la sangre fría del Corista forma símbolos diabólicos al ritmo de su coro impío. Quienes oyen su canto sienten que visiones de los Pozos del Infierno les inundan la mente y debilitan tanto su determinación como su fuerza, a medida que la espantosa música les corroe el alma misma.",
+   "pertrechos": "un Corista puede tener cualquier Pertrecho de las Tablas de Armería de las Legiones Herejes.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Himnos Impíos",
+     "añade -1 DADO a las Tiradas de Éxito de las miniaturas enemigas que estén a 8\" o menos de uno o más Coristas amigos."
+    ]
+   ],
+   "claves": "HEREJE, ÉLITE, MIEDO"
+  },
+  {
+   "nombre": "Soldados Herejes",
+   "en": "Heretic Troopers",
+   "min": 0,
+   "max": null,
+   "coste": 30,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+0 DADOS",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Estos soldados constituyen el grueso de las fuerzas Herejes. Los Legionarios Herejes han contemplado la Puerta del Infierno y han sobrevivido; están condenados por toda la eternidad.",
+   "pertrechos": "un Soldado Hereje o un Legionario Hereje puede tener cualquier Pertrecho de las Tablas de Armería de las Legiones Herejes.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Legionarios Herejes",
+     "puedes mejorar a los Soldados Herejes de tu Banda a Legionarios Herejes con un coste de +10 ♛ cada uno. No puedes mejorar a un Soldado Hereje si eso haría que hubiera en tu Banda más Legionarios Herejes que Soldados Herejes. Cuando mejores a un Soldado Hereje a Legionario Hereje, puedes cambiar de 0 a +1 su Característica A Distancia o su Característica de Cuerpo a Cuerpo."
+    ]
+   ],
+   "claves": "HEREJE",
+   "mejoras": [
+    {
+     "nombre": "Legionarios Herejes",
+     "coste": 10,
+     "moneda": "d",
+     "texto": "puedes mejorar a los Soldados Herejes de tu Banda a Legionarios Herejes con un coste de +10 ♛ cada uno. No puedes mejorar a un Soldado Hereje si eso haría que hubiera en tu Banda más Legionarios Herejes que Soldados Herejes. Cuando mejores a un Soldado Hereje a Legionario Hereje, puedes cambiar de 0 a +1 su Característica A Distancia o su Característica de Cuerpo a Cuerpo."
+    }
+   ]
+  },
+  {
+   "nombre": "Desdichados de las Legiones",
+   "en": "Wretched of the Legions",
+   "min": 0,
+   "max": null,
+   "coste": 25,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "-1 DADO",
+   "cac": "-1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Muchos desafortunados caen en manos de las bandas Herejes, capturados en incursiones, comprados en los mercados de esclavos o apresados por patrullas vigilantes. A estos Desdichados se los marca con tatuajes malditos que devoran la carne, como salvaguarda contra la fuga, y se los droga intensamente para degradar y embotar su voluntad, dejando intacta su agresividad.",
+   "pertrechos": "los Desdichados de las Legiones pueden tener cualquier Pertrecho de las Tablas de Armería de las Legiones Herejes que cueste hasta 10 ♛. Un Desdichado debe tener al menos 1 Arma (no se lo puede enviar a la batalla completamente desarmado).",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Bienes Muebles",
+     "en una campaña, los Desdichados de las Legiones se pueden vender en el Paso de Intendencia por 25 ♛ más la mitad del coste en ♛ de los Pertrechos que tengan."
+    ],
+    [
+     "Bendición Oscura",
+     "cuando un Desdichado de las Legiones quede Fuera de Combate, coloca 1 MARCADOR DE BENDICIÓN junto a la miniatura amiga más cercana con las Palabras Clave ÉLITE y HEREJE. Si dos o más miniaturas que cumplan la condición están igual de cerca del Desdichado, puedes elegir cuál recibe el MARCADOR DE BENDICIÓN."
+    ],
+    [
+     "Ley del Infierno",
+     "si un ataque hecho por un Desdichado de las Legiones deja Fuera de Combate a una miniatura enemiga con la Palabra Clave ÉLITE, la miniatura de Desdichado obtiene su libertad y se retira de inmediato de la partida. Deja de contar como parte de la Banda a efectos de Chequeos de Moral y se elimina de la Hoja de Banda."
+    ]
+   ],
+   "claves": "HEREJE, NO ASCENDIBLE"
+  },
+  {
+   "nombre": "Infantería Pesada Ungida",
+   "en": "Anointed Heavy Infantry",
+   "min": 0,
+   "max": 5,
+   "coste": 95,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "-2",
+   "peana": "32 mm",
+   "desc": "Tropas de asalto fuertemente armadas y blindadas. Su piel está quemada y ampollada por sus peregrinaciones ordenadas, de ida y vuelta, al Infierno.",
+   "pertrechos": "un miembro de la Infantería Pesada Ungida siempre tiene una Armadura Reforzada y una Marca Infernal. Estos Pertrechos tienen la Palabra Clave INNATO, y el Modificador de Herida de la Armadura ya está incluido en el Perfil de la miniatura. También puede tener cualquier Pertrecho de las Tablas de Armería de las Legiones Herejes, salvo Armaduras.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "",
+     "ninguna."
+    ]
+   ],
+   "claves": "HEREJE, FUERTE",
+   "fijos": [
+    "Armadura Reforzada",
+    "Marca Infernal"
+   ]
+  },
+  {
+   "nombre": "Bruja de Artillería",
+   "en": "Artillery Witch",
+   "min": 0,
+   "max": 1,
+   "coste": 100,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "-1 DADO",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Las Brujas de Artillería acechan en los campos de batalla y lanzan proyectiles ensamblados en las fábricas de muerte del Tercer Círculo del Infierno. Son completamente mudas y nadie ha visto jamás sus rostros, lo que lleva a algunos a preguntarse si están siquiera vivas. Corren rumores de que también ellas fueron fabricadas en el Infierno. Pueden invocar un número interminable de bombas Infernales desde un portal al Infierno que manifiestan a voluntad, y hacerlas aparecer en sus manos desde una puerta de negrura de medianoche.",
+   "pertrechos": "una Bruja de Artillería siempre tiene Bombas Infernales (▸ véase más abajo) y puede tener Pertrechos de las Tablas de Armería de las Legiones Herejes, salvo Armas a Distancia o Granadas.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Vida Abiótica",
+     "añade -1 DADO DE HERIDA a las Tiradas de Herida por una Bruja de Artillería que tengan la Palabra Clave GAS."
+    ],
+    [
+     "Batería de Brujas de Artillería",
+     "puedes incluir una 2.ª Bruja de Artillería en una Banda si el Valor Umbral de tu partida es de 1000 ♛ o más (también en una partida suelta)."
+    ],
+    [
+     "Levitar",
+     "no tienes que hacer una Tirada de Éxito Arriesgada por una Bruja de Artillería cuando Escale o Salte, ni una Tirada de Herida si Cae."
+    ]
+   ],
+   "claves": "HEREJE, ARTIFICIAL, POTENCIAL LIMITADO, ANULA MIEDO, ANULA GAS",
+   "propios": [
+    {
+     "nombre": "Bombas Infernales",
+     "en": "Infernal Bombs",
+     "tipo": "1 Mano",
+     "alcance": "36\"",
+     "claves": "EXPLOSIÓN 3\", IGNORA COBERTURA, IGNORA POSICIÓN ELEVADA, IGNORA LARGO ALCANCE, INNATO, RECARGA, DISPERSIÓN, METRALLA",
+     "reglas": [
+      [
+       "¡Agachaos!",
+       "añade -1 DADO DE HERIDA a la tirada de una miniatura impactada por una Bomba Infernal si está en contacto con una pieza de terreno de al menos ½\" de altura que se encuentre entre ella y el punto objetivo."
+      ],
+      [
+       "Impacto Infernal",
+       "si la Tirada de Éxito de un Ataque a Distancia con una Bomba Infernal cuyo objetivo sea una miniatura enemiga es un Éxito o un Éxito Crítico, o si el ataque es un Fallo y el punto objetivo se dispersa hasta la peana de una miniatura, aplica el efecto de la Palabra Clave LETAL a la Tirada de Herida de esa miniatura. Las Tiradas de Herida de las demás miniaturas atrapadas en el radio de explosión se hacen con normalidad."
+      ],
+      [
+       "Explosión Poderosa",
+       "si una miniatura impactada por una Bomba Infernal no queda Fuera de Combate por la Tirada de Herida, sale despedida por la explosión y hace un movimiento forzado de D3\" en línea recta, aunque esté Derribada. Tira por separado por cada miniatura para ver a qué distancia sale despedida. Si la miniatura era el objetivo del ataque, o si el punto objetivo se dispersa hasta la peana de una miniatura, sale despedida alejándose directamente de la Bruja de Artillería. Si estaba en el radio de explosión del arma, sale despedida alejándose directamente del punto objetivo. Una miniatura no puede Escalar como parte de este movimiento forzado."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Lobo de Guerra",
+   "en": "War Wolf",
+   "min": 0,
+   "max": 1,
+   "coste": 145,
+   "moneda": "d",
+   "mov": "8\"/Infantería",
+   "dist": "–",
+   "cac": "+2 DADOS",
+   "arm": "-3",
+   "peana": "50 mm",
+   "desc": "Esta abominación carga a través de millas de alambre de espino y abre camino a la infantería Hereje. Su cabeza, de forma única, está diseñada para cortarlo limpiamente. Los Lobos de Guerra llevan una armadura única forjada en las fábricas del Infierno, como muestran las marcas de fabricante estampadas en ella.",
+   "pertrechos": "un Lobo de Guerra siempre tiene Boca de Motosierra y Garras Trituradoras. No puede tener ningún otro Pertrecho.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Carrera a Zancadas",
+     "añade +1 DADO a la Tirada de Éxito Arriesgada de un Lobo de Guerra que realice una ACCIÓN de Carrera."
+    ]
+   ],
+   "claves": "HEREJE, ARTIFICIAL, MIEDO, ANULA TERRENO DIFÍCIL, DURO, NO ASCENDIBLE",
+   "propios": [
+    {
+     "nombre": "Boca de Motosierra",
+     "en": "Chainsaw Mouth",
+     "tipo": "Especial",
+     "alcance": "C/C",
+     "claves": "+1 DADO, +1 DADO DE HERIDA, IGNORA ARMADURA, INNATO, ARRIESGADO",
+     "reglas": []
+    },
+    {
+     "nombre": "Garras Trituradoras",
+     "en": "Shredding Claws",
+     "tipo": "Especial",
+     "alcance": "C/C",
+     "claves": "+1 DADO DE HERIDA, APARATOSO, INNATO, ARRIESGADO",
+     "reglas": []
+    }
+   ],
+   "sinArmeria": true
+  }
+ ],
+ "poderes": [],
+ "variantes": [
+  {
+   "id": "fantasmas",
+   "nombre": "Fantasmas de las Trincheras",
+   "en": "Trench Ghosts",
+   "reglas": [
+    [
+     "",
+     "A una Banda de Fantasmas de las Trincheras se le aplican las siguientes reglas especiales."
+    ],
+    [
+     "Banshee de Alambre de Espino",
+     "una Banda de Fantasmas de las Trincheras puede incluir una Banshee de Alambre de Espino en lugar de un Corista. La Banshee tiene el mismo Perfil y Coste que un Corista, pero en lugar de la Capacidad Himnos Impíos añade +1 DADO DE HERIDA a las tiradas por miniaturas enemigas que estén a 8\" o menos de una Banshee de Alambre de Espino amiga."
+    ],
+    [
+     "Enemigos de Todos",
+     "una Banda de Fantasmas de las Trincheras no puede incluir Mercenarios."
+    ],
+    [
+     "Almas Perdidas",
+     "una Banda de Fantasmas de las Trincheras no puede incluir miniaturas con la Palabra Clave ARTIFICIAL, y sus miniaturas no pueden tener Contratos de Alma Condenada ni Marcas Infernales. La Banda puede incluir Infantería Pesada Ungida, pero no tiene su Marca Infernal y sigue costando 95 ♛."
+    ],
+    [
+     "Semicorpóreos",
+     "añade -1 DADO DE HERIDA a las Tiradas de Herida causadas por Ataques a Distancia que impacten en una miniatura de una Banda de Fantasmas de las Trincheras."
+    ],
+    [
+     "Lentos y Reptantes",
+     "considera que una miniatura de Fantasma de las Trincheras tiene una Característica de Movimiento de 3\"/Infantería cuando realiza una ACCIÓN de Carrera. Además, añade -1 DADO a la Tirada de Éxito de un ataque hecho por una miniatura de Fantasma de las Trincheras contra una miniatura enemiga que esté haciendo una Retirada."
+    ],
+    [
+     "Horror No Muerto",
+     "las miniaturas de esta Banda tienen las Palabras Clave MIEDO, ANULA TERRENO DIFÍCIL y ANULA GAS."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Mina Sarcófago",
+     "en": "Sarcophagus Mine",
+     "cat": "Armaduras",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Solo Soldados Herejes, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Soldados Herejes"
+     ]
+    },
+    {
+     "nombre": "Palanquín Tanque",
+     "en": "Tank Palanquin",
+     "cat": "Armaduras",
+     "coste": 60,
+     "moneda": "d",
+     "restr": "Solo Sacerdote Hereje",
+     "solo": [
+      "Sacerdote Hereje"
+     ]
+    }
+   ],
+   "armeriaCompleta": false,
+   "propios": [
+    {
+     "nombre": "Mina Sarcófago",
+     "en": "Sarcophagus Mine",
+     "tipo": "Armadura",
+     "alcance": "–",
+     "claves": "-3 MODIFICADOR DE HERIDA, EXPLOSIÓN 3\", METRALLA",
+     "reglas": [
+      [
+       "Bomba Andante",
+       "una miniatura que tenga una Mina Sarcófago no puede tener ningún otro Pertrecho."
+      ],
+      [
+       "ACCIÓN Detonar",
+       "una miniatura con una Mina Sarcófago puede realizar una ACCIÓN de Detonar durante su Activación, o de inmediato cuando una miniatura enemiga termine un movimiento a 3\" o menos de ella. Si lo hace, la Mina Sarcófago detona y no se puede volver a usar. Cuando una Mina Sarcófago detona, todas las demás miniaturas (amigas o enemigas) a 3\" o menos de la miniatura que realiza la ACCIÓN y en su Línea de Visión son impactadas por un Ataque a Distancia con la Palabra Clave METRALLA. Añade +1 DADO DE HERIDA a las Tiradas de Herida de las miniaturas que estén a 1\" o menos de la miniatura que realiza la ACCIÓN. Después, la miniatura con la Mina Sarcófago queda Fuera de Combate."
+      ]
+     ]
+    },
+    {
+     "nombre": "Palanquín Tanque",
+     "en": "Tank Palanquin",
+     "tipo": "Armadura",
+     "alcance": "–",
+     "claves": "-3 MODIFICADOR DE HERIDA, FUERTE",
+     "reglas": [
+      [
+       "Voluminoso",
+       "una miniatura que tenga un Palanquín Tanque no se puede equipar con un Escudo y siempre tira un D3 para su Bonificación de Carga en lugar de un D6. Cambia a 50 mm el tamaño de la peana de la miniatura, salvo que ya sea de 50 mm o más."
+      ],
+      [
+       "Muerte desde lo Alto",
+       "añade 3\" a la altura de una miniatura que tenga un Palanquín Tanque al determinar si recibe el modificador de Posición Elevada en los Ataques a Distancia que haga."
+      ],
+      [
+       "A Pie Firme",
+       "cuando una miniatura que tenga un Palanquín Tanque sufra un resultado de Derribada en la Tabla de Heridas, trátalo como un resultado de Golpe Leve."
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [],
+   "excluir": [
+    "Bruja de Artillería",
+    "Lobo de Guerra"
+   ],
+   "derivadas": [
+    {
+     "nombre": "Banshee de Alambre de Espino",
+     "en": "Barbed Wire Banshee",
+     "base": "Corista",
+     "min": 0,
+     "max": 1,
+     "grupo": "Corista",
+     "texto": "En lugar de un Corista, con el mismo perfil y coste. En vez de Himnos Impíos, añade +1 DADO DE HERIDA a las tiradas por miniaturas enemigas a 8\" o menos."
+    }
+   ],
+   "sinMercenarios": "todos"
+  },
+  {
+   "id": "avaricia",
+   "nombre": "Caballeros de la Avaricia",
+   "en": "Knights of Avarice",
+   "reglas": [
+    [
+     "",
+     "A una Banda de los Caballeros de la Avaricia se le aplican las siguientes reglas especiales."
+    ],
+    [
+     "Mercaderes Corruptos",
+     "cuando crees tu Banda inicial, puedes comprar 1 Pertrecho de la Armería de Nueva Antioquía y 1 Pertrecho de la Armería del Sultanato de Hierro. Deben seguir cumpliéndose las estipulaciones que se les apliquen (así que tiene poco sentido coger, por ejemplo, la Daga de Asesino, ya que solo pueden usarla los Asesinos del Sultanato). Puedes volver a comprar el mismo Pertrecho más adelante en la campaña si se pierde por cualquier motivo."
+    ],
+    [
+     "Bombas de Gas",
+     "las Brujas de Artillería de una Banda de los Caballeros de la Avaricia sustituyen sus Bombas Infernales por Bombas de Gas."
+    ],
+    [
+     "Brujos Goéticos",
+     "los Brujos Goéticos son creaciones de Mammón. Una Banda de los Caballeros de la Avaricia puede incluir hasta 2 Brujos Goéticos como Mercenarios. Además, el primero que se reclute cuesta 110 ♛ en lugar de su coste normal en ☼."
+    ],
+    [
+     "Rivalidad Infernal",
+     "Mammón es rival de Beleth, Patrono de los Comandos de la Muerte. Una Banda de los Caballeros de la Avaricia no puede incluir Comandos de la Muerte."
+    ],
+    [
+     "Elegidos de Mammón",
+     "una Banda de los Caballeros de la Avaricia no puede incluir una miniatura si el coste de esta y sus Pertrechos es inferior a 80 ♛, salvo que sea un Desdichado."
+    ],
+    [
+     "Preservar el Botín",
+     "las miniaturas de una Banda de los Caballeros de la Avaricia no pueden tener Pertrechos que tengan, o que darían a otro Pertrecho, las Palabras Clave FUEGO y/o METRALLA. Se pueden llevar Lanzagranadas, pero sustituyen la Palabra Clave METRALLA por las Palabras Clave -1 DADO DE HERIDA, GAS e IGNORA ARMADURA."
+    ],
+    [
+     "Precio de la Codicia",
+     "un Sacerdote Hereje de una Banda de los Caballeros de la Avaricia tiene la siguiente ACCIÓN Precio de la Codicia en lugar de la ACCIÓN Titiritero.\n• ACCIÓN Precio de la Codicia: la riqueza mundana se convierte en objeto de esta maldición, que aplasta poco a poco a su víctima bajo su peso. Un Sacerdote Hereje de los Caballeros de la Avaricia puede realizar una ACCIÓN de Precio de la Codicia. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura. Si es un Éxito o un Éxito Crítico, haz una Tirada de Herida por una miniatura enemiga que esté a 12\" o menos de la que realiza la ACCIÓN y en su Línea de Visión. Añade +1 DADO DE HERIDA si la Tirada de Éxito fue un Éxito Crítico, y añade +1 DADO DE HERIDA por cada -1 MODIFICADOR DE HERIDA que se aplique al objetivo (el -1 MODIFICADOR DE HERIDA sigue aplicándose). Por ejemplo, si el objetivo tuviera Armadura Estándar con un\n-1 MODIFICADOR DE HERIDA, añadirías a la tirada +1 DADO DE HERIDA y un -1 MODIFICADOR DE HERIDA."
+    ],
+    [
+     "Adorar a Mammón",
+     "el Patrono de una Banda de los Caballeros de la Avaricia es siempre el Banco de Mammón."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Martillo de Acuñar",
+     "en": "Coin Hammer",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Altar del Becerro de Oro",
+     "en": "Golden Calf Altar",
+     "cat": "Equipo",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Estandarte de Mammón",
+     "en": "Standard of Mammon",
+     "cat": "Equipo",
+     "coste": 25,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Armadura Deslustrada",
+     "en": "Tarnished Armour",
+     "cat": "Armaduras",
+     "coste": 50,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    }
+   ],
+   "armeriaCompleta": false,
+   "propios": [
+    {
+     "nombre": "Martillo de Acuñar",
+     "en": "Coin Hammer",
+     "tipo": "2 Manos",
+     "alcance": "C/C",
+     "claves": "+1 DADO DE HERIDA, PESADO",
+     "reglas": [
+      [
+       "Runa de Mammón",
+       "si la Tirada de Herida de un ataque hecho con un Martillo de Acuñar hace que se coloquen 1 o más MARCADORES DE SANGRE junto al objetivo, coloca 1 MARCADOR DE BENDICIÓN junto a la miniatura que usa el Martillo."
+      ]
+     ]
+    },
+    {
+     "nombre": "Altar del Becerro de Oro",
+     "en": "Golden Calf Altar",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "DESPLEGABLE, PESADO",
+     "reglas": [
+      [
+       "",
+       "Un Altar del Becerro de Oro, si se despliega, se representa con una pieza de terreno de aproximadamente ½\""
+      ]
+     ]
+    },
+    {
+     "nombre": "Bombas de Gas",
+     "en": "Gas Bombs",
+     "tipo": "1 Mano",
+     "alcance": "36\"",
+     "claves": "-1 DADO DE HERIDA, EXPLOSIÓN 3\", GAS, IGNORA ARMADURA, IGNORA COBERTURA, IGNORA POSICIÓN ELEVADA, IGNORA LARGO ALCANCE, INNATO, RECARGA, DISPERSIÓN",
+     "reglas": [
+      [
+       "Gas Asfixiante",
+       "si una miniatura impactada por una Bomba de Gas no queda Fuera de Combate por la Tirada de Herida, se tambalea y hace un movimiento forzado de D3\" en línea recta, aunque esté Derribada. Tira por separado por cada miniatura para ver cuánto se tambalea. Si la miniatura era el objetivo del ataque, o si el punto objetivo se dispersa hasta la peana de una miniatura, se tambalea alejándose directamente de la Bruja de Artillería. Si estaba en el radio de explosión del arma, se tambalea alejándose directamente del punto objetivo. Una miniatura no puede Escalar como parte de este movimiento forzado.\nOs haré tan pobres que al final no tendréis nada más que dinero. — Mammón, el Príncipe de la Codicia"
+      ]
+     ]
+    },
+    {
+     "nombre": "Estandarte de Mammón",
+     "en": "Standard of Mammon",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "EN MANO, LÍDER",
+     "reglas": [
+      [
+       "Arrodillaos ante Mí",
+       "una miniatura enemiga que esté Derribada y a 1\" o menos de una miniatura con el Estandarte de Mammón no puede volver a levantarse. Además, el jugador rival debe hacer una Tirada de Éxito por cada una de sus miniaturas que termine una carga a 1\" o menos de una miniatura con el Estandarte de Mammón. Si es un Fallo, la miniatura enemiga queda Derribada. Si es un Éxito o un Éxito Crítico, permanece en pie."
+      ]
+     ]
+    },
+    {
+     "nombre": "Armadura Deslustrada",
+     "en": "Tarnished Armour",
+     "tipo": "Armadura",
+     "alcance": "–",
+     "claves": "-2 MODIFICADOR DE HERIDA, ANULA GAS",
+     "reglas": [
+      [
+       "Blanco de la Ira",
+       "las miniaturas enemigas que se Activen a 12\" o menos de una miniatura que tenga una Armadura Deslustrada, que estén en su Línea de Visión, que no estén a 1\" o menos de una"
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [],
+   "excluir": [
+    "Comando de la Muerte"
+   ],
+   "mercenarios": {
+    "Brujo Goético": [
+     0,
+     2
+    ]
+   }
+  }
+ ]
+}

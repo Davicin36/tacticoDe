@@ -1,0 +1,656 @@
+[
+ {
+  "nombre": "Ametralladora",
+  "en": "Machine Gun",
+  "tipo": "2 Manos",
+  "alcance": "36\"",
+  "claves": "AUTOMÁTICA 3, PESADO, RECARGA",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Cadena Atormentadora",
+  "en": "Tormentor Chain",
+  "tipo": "1 Mano",
+  "alcance": "10\"",
+  "claves": "ASALTO, IGNORA COBERTURA, IGNORA LARGO ALCANCE, METRALLA",
+  "reglas": [
+   [
+    "Arrastrado hacia Delante",
+    "una Tirada de Herida causada por un ataque hecho con una Cadena Atormentadora es siempre un Golpe Leve (no tires). Si la miniatura objetivo tiene una peana de 40 mm o menos, tras colocar los MARCADORES DE SANGRE puedes hacer con ella un movimiento forzado de hasta 12\" en línea recta, pero debes moverla de modo que termine lo más cerca posible de la miniatura atacante. Este movimiento se puede usar para que la miniatura mueva a 1\" o menos de un enemigo, haga un movimiento de retirada, Escale, Salte o Salte hacia abajo. La miniatura no puede hacer una Carga en Picado."
+   ],
+   [
+    "Abrazo Mortal",
+    "las miniaturas enemigas no pueden Retirarse si están a 1\" o menos de una miniatura con una Cadena Atormentadora."
+   ]
+  ],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Escopeta",
+  "en": "Shotgun",
+  "tipo": "2 Manos",
+  "alcance": "12\"",
+  "claves": "+1 DADO, ESCOPETA",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Escopeta Automática",
+  "en": "Automatic Shotgun",
+  "tipo": "2 Manos",
+  "alcance": "12\"",
+  "claves": "+1 DADO, ASALTO, ESCOPETA",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Escopeta Pesada",
+  "en": "Heavy Shotgun",
+  "tipo": "2 Manos",
+  "alcance": "12\"",
+  "claves": "+1 DADO, +1 DADO DE HERIDA, PESADO, ESCOPETA",
+  "reglas": [
+   [
+    "Munición de Aleación de Tungsteno y Oricalco",
+    "añade +1 DADO DE HERIDA a las tiradas de los Ataques a Distancia hechos con esta Arma a Corto Alcance."
+   ]
+  ],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Fusil Antimaterial",
+  "en": "Anti-Materiel Rifle",
+  "tipo": "2 Manos",
+  "alcance": "36\"",
+  "claves": "+1 DADO DE HERIDA, CRÍTICO, PESADO, IGNORA ARMADURA",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Fusil Automático",
+  "en": "Automatic Rifle",
+  "tipo": "2 Manos",
+  "alcance": "24\"",
+  "claves": "ASALTO, AUTOMÁTICA 2",
+  "reglas": [
+   [
+    "Fuego Concentrado",
+    "cuando se use esta Arma para hacer 2 Ataques a Distancia, el objetivo de ambos debe ser la misma miniatura enemiga."
+   ]
+  ],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Fusil de Cerrojo",
+  "en": "Bolt-Action Rifle",
+  "tipo": "2 Manos",
+  "alcance": "24\"",
+  "claves": "–",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Fusil de Francotirador",
+  "en": "Sniper Rifle",
+  "tipo": "2 Manos",
+  "alcance": "48\"",
+  "claves": "+1 DADO, CRÍTICO, ARRIESGADO",
+  "reglas": [
+   [
+    "En el Blanco",
+    "si la Tirada de Éxito de un Ataque a Distancia hecho con un Fusil de Francotirador es un Éxito Crítico, la Tirada de Herida del ataque tiene la Palabra Clave IGNORA ARMADURA."
+   ]
+  ],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Fusil Semiautomático",
+  "en": "Semi-Automatic Rifle",
+  "tipo": "2 Manos",
+  "alcance": "24\"",
+  "claves": "ASALTO",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Lanzagranadas",
+  "en": "Grenade Launcher",
+  "tipo": "2 Manos",
+  "alcance": "36\"",
+  "claves": "EXPLOSIÓN 3\", PESADO, IGNORA COBERTURA, METRALLA",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Lanzallamas",
+  "en": "Flamethrower",
+  "tipo": "2 Manos",
+  "alcance": "8\"",
+  "claves": "-1 DADO DE HERIDA, FUEGO, LANZALLAMAS, IGNORA ARMADURA",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Lanzallamas Pesado",
+  "en": "Heavy Flamethrower",
+  "tipo": "2 Manos",
+  "alcance": "10\"",
+  "claves": "-1 DADO DE HERIDA, AUTOMÁTICA 2, FUEGO, LANZALLAMAS, PESADO, IGNORA ARMADURA",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Mosquete",
+  "en": "Musket",
+  "tipo": "2 Manos",
+  "alcance": "18\"",
+  "claves": "-1 DADO DE HERIDA",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Pistola",
+  "en": "Pistol",
+  "tipo": "1 Mano",
+  "alcance": "12\"/C/C",
+  "claves": "PISTOLA",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Pistola Automática",
+  "en": "Automatic Pistol",
+  "tipo": "1 Mano",
+  "alcance": "12\"/C/C",
+  "claves": "ASALTO, AUTOMÁTICA 2, PISTOLA",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Pistola Silenciada",
+  "en": "Silenced Pistol",
+  "tipo": "1 Mano",
+  "alcance": "12\"/C/C",
+  "claves": "ASALTO, PISTOLA",
+  "reglas": [
+   [
+    "Silenciosa",
+    "añade +1 DADO a la tirada si el atacante está en contacto con una pieza de terreno de al menos ½\" de altura que se encuentre entre él y la miniatura objetivo."
+   ]
+  ],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Subfusil",
+  "en": "Submachine Gun",
+  "tipo": "2 Manos",
+  "alcance": "16\"",
+  "claves": "ASALTO",
+  "reglas": [
+   [
+    "Ráfagas Rápidas",
+    "una miniatura armada con un Subfusil puede realizar dos ACCIONES de Disparo durante la misma Activación, siempre que use el Subfusil para hacer ambos ataques. Las ACCIONES de Disparo se pueden realizar una tras otra o intercalando otras ACCIONES entre ellas."
+   ]
+  ],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Trabuco",
+  "en": "Blunderbuss",
+  "tipo": "2 Manos",
+  "alcance": "10\"",
+  "claves": "METRALLA",
+  "reglas": [],
+  "cat": "Armas a Distancia"
+ },
+ {
+  "nombre": "Arma de Asta",
+  "en": "Polearm",
+  "tipo": "2 Manos",
+  "alcance": "C/C",
+  "claves": "BLOQUEO, APARATOSO",
+  "reglas": [],
+  "cat": "Armas Cuerpo a Cuerpo"
+ },
+ {
+  "nombre": "Bayoneta",
+  "en": "Bayonet",
+  "tipo": "2 Manos",
+  "alcance": "C/C",
+  "claves": "APARATOSO",
+  "reglas": [
+   [
+    "Bayoneta Calada",
+    "una miniatura debe tener un Arma a Distancia con Enganche de Bayoneta para poder equiparse con una Bayoneta. Además, las Bayonetas no cuentan para el número de Armas Cuerpo a Cuerpo que puede tener una miniatura."
+   ]
+  ],
+  "cat": "Armas Cuerpo a Cuerpo"
+ },
+ {
+  "nombre": "Cuchillo de Trinchera",
+  "en": "Trench Knife",
+  "tipo": "1 Mano",
+  "alcance": "C/C",
+  "claves": "-1 DADO",
+  "reglas": [],
+  "cat": "Armas Cuerpo a Cuerpo"
+ },
+ {
+  "nombre": "Espada/Hacha",
+  "en": "Sword/Axe",
+  "tipo": "1 Mano",
+  "alcance": "C/C",
+  "claves": "CRÍTICO",
+  "reglas": [],
+  "cat": "Armas Cuerpo a Cuerpo"
+ },
+ {
+  "nombre": "Gran Espada/Hacha",
+  "en": "Great Sword/Axe",
+  "tipo": "2 Manos",
+  "alcance": "C/C",
+  "claves": "+1 DADO DE HERIDA, CRÍTICO, PESADO",
+  "reglas": [],
+  "cat": "Armas Cuerpo a Cuerpo"
+ },
+ {
+  "nombre": "Gran Martillo/Mazo",
+  "en": "Great Hammer/Maul",
+  "tipo": "2 Manos",
+  "alcance": "C/C",
+  "claves": "+1 MODIFICADOR DE HERIDA, PESADO",
+  "reglas": [],
+  "cat": "Armas Cuerpo a Cuerpo"
+ },
+ {
+  "nombre": "Hoja Infernal",
+  "en": "Hellblade",
+  "tipo": "2 Manos",
+  "alcance": "C/C",
+  "claves": "+1 DADO DE HERIDA, FUEGO",
+  "reglas": [],
+  "cat": "Armas Cuerpo a Cuerpo"
+ },
+ {
+  "nombre": "Mangual/Flagelo",
+  "en": "Flail/Scourge",
+  "tipo": "1 Mano",
+  "alcance": "C/C",
+  "claves": "+1 DADO",
+  "reglas": [
+   [
+    "Difícil de Manejar",
+    "la Palabra Clave +1 DADO no se aplica cuando esta Arma se usa como Arma de Mano Secundaria."
+   ]
+  ],
+  "cat": "Armas Cuerpo a Cuerpo"
+ },
+ {
+  "nombre": "Martillo Antitanque",
+  "en": "Anti-Tank Hammer",
+  "tipo": "2 Manos",
+  "alcance": "C/C",
+  "claves": "+1 DADO DE HERIDA, CRÍTICO, IGNORA ARMADURA, ARRIESGADO",
+  "reglas": [
+   [
+    "Peligroso",
+    "coloca 1 MARCADOR DE SANGRE junto a la miniatura que usa esta Arma si hace un Ataque Cuerpo a Cuerpo y la Tirada de Éxito es un Éxito o un Éxito Crítico."
+   ]
+  ],
+  "cat": "Armas Cuerpo a Cuerpo"
+ },
+ {
+  "nombre": "Misericordia",
+  "en": "Misericordia",
+  "tipo": "1 Mano",
+  "alcance": "C/C",
+  "claves": "–",
+  "reglas": [
+   [
+    "Rematar",
+    "esta arma tiene la Palabra Clave IGNORA ARMADURA si el objetivo está Derribado."
+   ]
+  ],
+  "cat": "Armas Cuerpo a Cuerpo"
+ },
+ {
+  "nombre": "Porra de Trinchera",
+  "en": "Trench Club",
+  "tipo": "1 Mano",
+  "alcance": "C/C",
+  "claves": "–",
+  "reglas": [],
+  "cat": "Armas Cuerpo a Cuerpo"
+ },
+ {
+  "nombre": "Carga Explosiva",
+  "en": "Satchel Charge",
+  "tipo": "Granada",
+  "alcance": "6\"",
+  "claves": "+1 DADO DE HERIDA, EXPLOSIÓN 3\", CONSUMIBLE, PESADO, IGNORA ARMADURA, IGNORA COBERTURA, DISPERSIÓN",
+  "reglas": [
+   [
+    "Explosivo Pesado",
+    "una vez usada una Carga Explosiva, la miniatura que la usó deja de contar como equipada con ella."
+   ]
+  ],
+  "cat": "Granadas"
+ },
+ {
+  "nombre": "Cóctel Molotov",
+  "en": "Molotov Cocktail",
+  "tipo": "Granada",
+  "alcance": "6\"",
+  "claves": "-1 DADO DE HERIDA, ASALTO, FUEGO, PIFIA, IGNORA COBERTURA, IGNORA LARGO ALCANCE",
+  "reglas": [
+   [
+    "Fuego Líquido",
+    "si la Tirada de Éxito de un Ataque a Distancia hecho con un Cóctel Molotov es un Éxito Crítico, la Tirada de Herida del ataque tiene la Palabra Clave IGNORA ARMADURA."
+   ]
+  ],
+  "cat": "Granadas"
+ },
+ {
+  "nombre": "Granadas de Fragmentación",
+  "en": "Frag Grenades",
+  "tipo": "Granada",
+  "alcance": "8\"",
+  "claves": "ASALTO, EXPLOSIÓN 2\", PIFIA, IGNORA COBERTURA, IGNORA LARGO ALCANCE, METRALLA",
+  "reglas": [],
+  "cat": "Granadas"
+ },
+ {
+  "nombre": "Granadas de Gas",
+  "en": "Gas Grenades",
+  "tipo": "Granada",
+  "alcance": "8\"",
+  "claves": "-1 DADO DE HERIDA, ASALTO, EXPLOSIÓN 3\", PIFIA, GAS, IGNORA ARMADURA, IGNORA COBERTURA, IGNORA LARGO ALCANCE",
+  "reglas": [],
+  "cat": "Granadas"
+ },
+ {
+  "nombre": "Granadas Incendiarias",
+  "en": "Incendiary Grenades",
+  "tipo": "Granada",
+  "alcance": "8\"",
+  "claves": "ASALTO, FUEGO, PIFIA, IGNORA COBERTURA, IGNORA LARGO ALCANCE",
+  "reglas": [
+   [
+    "Fuego Líquido",
+    "si la Tirada de Éxito de un Ataque a Distancia hecho con una Granada Incendiaria es un Éxito Crítico, la Tirada de Herida del ataque tiene la Palabra Clave IGNORA ARMADURA."
+   ]
+  ],
+  "cat": "Granadas"
+ },
+ {
+  "nombre": "Escudo de Icono Sagrado",
+  "en": "Holy Icon Shield",
+  "tipo": "Escudo",
+  "alcance": "–",
+  "claves": "-1 MODIFICADOR DE HERIDA, IMPENETRABLE",
+  "reglas": [],
+  "cat": "Escudos"
+ },
+ {
+  "nombre": "Escudo de Trinchera",
+  "en": "Trench Shield",
+  "tipo": "Escudo",
+  "alcance": "–",
+  "claves": "-1 MODIFICADOR DE HERIDA",
+  "reglas": [],
+  "cat": "Escudos"
+ },
+ {
+  "nombre": "Armadura Estándar",
+  "en": "Standard Armour",
+  "tipo": "Armadura",
+  "alcance": "–",
+  "claves": "-1 MODIFICADOR DE HERIDA",
+  "reglas": [],
+  "cat": "Armaduras"
+ },
+ {
+  "nombre": "Armadura Reforzada",
+  "en": "Reinforced Armour",
+  "tipo": "Armadura",
+  "alcance": "–",
+  "claves": "-2 MODIFICADOR DE HERIDA",
+  "reglas": [],
+  "cat": "Armaduras"
+ },
+ {
+  "nombre": "Baratija Impía",
+  "en": "Unholy Trinket",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "CONSUMIBLE",
+  "reglas": [
+   [
+    "Talismán",
+    "una vez durante la partida, cuando una Tirada de Éxito Arriesgada de una miniatura con una Baratija Impía sea un Fallo, puedes decir que la miniatura la usará. Si lo haces, la Activación de la miniatura no termina."
+   ]
+  ],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Balas Dum-Dum",
+  "en": "Dum-Dum Bullets",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "MUNICIÓN (CRÍTICO), CONSUMIBLE",
+  "reglas": [],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Balas Perforantes",
+  "en": "Armour-Piercing Bullets",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "MUNICIÓN (PERFORANTE), CONSUMIBLE",
+  "reglas": [],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Balas Trazadoras",
+  "en": "Tracer Bullets",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "MUNICIÓN (+1 DADO), CONSUMIBLE",
+  "reglas": [],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Bandera de Tropa",
+  "en": "Troop Flag",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "LÍDER, EN MANO",
+  "reglas": [],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Botiquín",
+  "en": "Medi-kit",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "–",
+  "reglas": [
+   [
+    "ACCIÓN Tratar",
+    "una miniatura con este Pertrecho puede realizar una ACCIÓN de Tratar. Si lo hace, haz una Tirada de Éxito Arriesgada por ella. Si es un Éxito o un Éxito Crítico, puedes hacer una de las siguientes cosas:\n• Retirar 1 MARCADOR DE SANGRE de la miniatura o de una miniatura amiga a 1\" o menos de ella.\n• Levantar a una miniatura amiga que esté Derribada y a 1\" o menos de la miniatura."
+   ]
+  ],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Casco de Combate",
+  "en": "Combat Helmet",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "ANULA METRALLA",
+  "reglas": [],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Contrato de Alma Condenada",
+  "en": "Hellbound Soul Contract",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "–",
+  "reglas": [
+   [
+    "Éxodo Ígneo",
+    "si una miniatura con un Contrato de Alma Condenada queda Fuera de Combate, antes de retirarla del campo de batalla añade 1 MARCADOR DE SANGRE a cada miniatura enemiga que esté a 1\" o menos de ella. Esta regla especial no afecta a las miniaturas con la Palabra Clave ANULA FUEGO."
+   ]
+  ],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Icono Bendito",
+  "en": "Blessed Icon",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "CONSUMIBLE",
+  "reglas": [
+   [
+    "Talismán",
+    "una vez durante la partida, cuando una Tirada de Éxito Arriesgada de una miniatura con un Icono Bendito sea un Fallo, puedes decir que la miniatura lo usará. Si lo haces, la Activación de la miniatura no termina."
+   ]
+  ],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Instrumento Musical",
+  "en": "Musical Instrument",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "EN MANO",
+  "reglas": [
+   [
+    "Fanfarria",
+    "añade +1 DADO a las Tiradas de Éxito Arriesgadas de las miniaturas amigas que estén realizando una ACCIÓN de Carrera y estén a 4\" o menos de una o más miniaturas con un Instrumento Musical."
+   ]
+  ],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Kit de Montañero",
+  "en": "Mountaineer Kit",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "–",
+  "reglas": [
+   [
+    "Cuerdas y Pitones",
+    "añade +1 DADO a las Tiradas de Éxito Arriesgadas de una miniatura con este Pertrecho cuando intente escalar una superficie vertical."
+   ]
+  ],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Marca Infernal",
+  "en": "Infernal Brand",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "INNATO, ANULA FUEGO",
+  "reglas": [],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Máscara de Gas",
+  "en": "Gas Mask",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "ANULA GAS",
+  "reglas": [],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Munición Incendiaria",
+  "en": "Incendiary Ammunition",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "MUNICIÓN (FUEGO), CONSUMIBLE",
+  "reglas": [],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Pala",
+  "en": "Shovel",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "–",
+  "reglas": [
+   [
+    "Atrincherado",
+    "una miniatura equipada con una Pala que comience la partida en terreno Abierto tiene la Palabra Clave COBERTURA hasta que se aleje de su posición inicial. Además, una miniatura equipada con una Pala puede usarla como Arma Cuerpo a Cuerpo de 2 Manos en lugar de usar cualquier otra Arma Cuerpo a Cuerpo que tenga."
+   ]
+  ],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Píldoras de Martirio",
+  "en": "Martyrdom Pills",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "CONSUMIBLE",
+  "reglas": [
+   [
+    "Inmune al Dolor",
+    "cuando despliegues una miniatura que tenga Píldoras de Martirio, puedes decir que las usará. Si lo haces, la miniatura tiene la Palabra Clave ANULA MIEDO hasta el final de la partida. Además, añade -1 DADO DE HERIDA a las tiradas de los ataques que impacten a la miniatura."
+   ],
+   [
+    "Dosis Arriesgada",
+    "cuesta 1 MARCADOR DE SANGRE menos convertir una Tirada de Herida en una Tirada de Baño de Sangre contra una miniatura que tenga Píldoras de Martirio. Además, las miniaturas con peana de más de 32 mm no pueden usar Píldoras de Martirio."
+   ]
+  ],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Prismáticos",
+  "en": "Binoculars",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "–",
+  "reglas": [
+   [
+    "Reconocer el Terreno",
+    "las miniaturas enemigas no pueden usar la Palabra Clave INFILTRADOR para desplegarse a 16\" o menos de una miniatura con este Pertrecho, salvo que estén en la Zona de Despliegue de su propio bando."
+   ]
+  ],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Reliquia Impía",
+  "en": "Unholy Relic",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "MIEDO",
+  "reglas": [],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Reliquia Sagrada",
+  "en": "Holy Relic",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "BENDITO 1",
+  "reglas": [],
+  "cat": "Equipo"
+ },
+ {
+  "nombre": "Santuario de Campaña",
+  "en": "Field Shrine",
+  "tipo": "Equipo",
+  "alcance": "–",
+  "claves": "DESPLEGABLE",
+  "reglas": [
+   [
+    "",
+    "Un Santuario de Campaña se representa con una pieza de terreno de al menos ½\" de altura montada en una"
+   ]
+  ],
+  "cat": "Equipo"
+ }
+]

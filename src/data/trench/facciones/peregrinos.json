@@ -1,0 +1,1133 @@
+{
+ "id": "peregrinos",
+ "nombre": "Peregrinos de las Trincheras",
+ "en": "Trench Pilgrims",
+ "clave": "PEREGRINO",
+ "alineamiento": "Fiel",
+ "crear": "Las Bandas de los Peregrinos de las Trincheras son Fieles y usan la Palabra Clave de Facción PEREGRINO (salvo que se indique otra cosa).",
+ "reglas": [
+  [
+   "",
+   "a una Banda de los Peregrinos de las Trincheras no se le aplica ninguna regla especial."
+  ]
+ ],
+ "armeria": [
+  {
+   "nombre": "Pistola Automática",
+   "en": "Automatic Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Trabuco",
+   "en": "Blunderbuss",
+   "cat": "Armas a Distancia",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Fusil de Cerrojo",
+   "en": "Bolt-Action Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Lanzallamas",
+   "en": "Flamethrower",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Ametralladora",
+   "en": "Machine Gun",
+   "cat": "Armas a Distancia",
+   "coste": 2,
+   "moneda": "g",
+   "restr": ""
+  },
+  {
+   "nombre": "Mosquete",
+   "en": "Musket",
+   "cat": "Armas a Distancia",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Pistola",
+   "en": "Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 6,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Escopetón de Batea",
+   "en": "Punt Gun",
+   "cat": "Armas a Distancia",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Fusil Semiautomático",
+   "en": "Semi-Automatic Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Escopeta",
+   "en": "Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Fusil de Francotirador",
+   "en": "Sniper Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 2,
+   "moneda": "g",
+   "restr": ""
+  },
+  {
+   "nombre": "Subfusil",
+   "en": "Submachine Gun",
+   "cat": "Armas a Distancia",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Martillo Antitanque",
+   "en": "Anti-Tank Hammer",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 35,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Límite: 3",
+   "limite": 3,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Bayoneta",
+   "en": "Bayonet",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 2,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Mangual/Flagelo",
+   "en": "Flail/Scourge",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Gran Mangual/Flagelo",
+   "en": "Great Flail/Scourge",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Gran Martillo/Mazo",
+   "en": "Great Hammer/Maul",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Gran Espada/Hacha",
+   "en": "Great Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 12,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Misericordia",
+   "en": "Misericordia",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Arma de Asta",
+   "en": "Polearm",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 7,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Espada/Hacha",
+   "en": "Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 4,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Porra de Trinchera",
+   "en": "Trench Club",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cuchillo de Trinchera",
+   "en": "Trench Knife",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 1,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas Incendiarias",
+   "en": "Incendiary Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cóctel Molotov",
+   "en": "Molotov Cocktail",
+   "cat": "Granadas",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cruz de Guerra",
+   "en": "Warcross",
+   "cat": "Granadas",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Escudo de Icono Sagrado",
+   "en": "Holy Icon Shield",
+   "cat": "Escudos",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Solo ÉLITE, Combo de Escudo",
+   "solo": [
+    "ÉLITE"
+   ],
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Escudo de Trinchera",
+   "en": "Trench Shield",
+   "cat": "Escudos",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Armadura Reforzada",
+   "en": "Reinforced Armour",
+   "cat": "Armaduras",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Armadura Estándar",
+   "en": "Standard Armour",
+   "cat": "Armaduras",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Icono Bendito",
+   "en": "Blessed Icon",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Santuario de Campaña",
+   "en": "Field Shrine",
+   "cat": "Equipo",
+   "coste": 2,
+   "moneda": "g",
+   "restr": ""
+  },
+  {
+   "nombre": "Máscara de Gas",
+   "en": "Gas Mask",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Reliquia Sagrada",
+   "en": "Holy Relic",
+   "cat": "Equipo",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Munición Incendiaria",
+   "en": "Incendiary Ammunition",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Capirote de Hierro",
+   "en": "Iron Capirote",
+   "cat": "Equipo",
+   "coste": 7,
+   "moneda": "d",
+   "restr": "Tocado",
+   "tocado": true
+  },
+  {
+   "nombre": "Píldoras de Martirio",
+   "en": "Martyrdom Pills",
+   "cat": "Equipo",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Límite: 3",
+   "limite": 3
+  },
+  {
+   "nombre": "Botiquín",
+   "en": "Medi-kit",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Kit de Montañero",
+   "en": "Mountaineer Kit",
+   "cat": "Equipo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Instrumento Musical",
+   "en": "Musical Instrument",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Bandera de Tropa",
+   "en": "Troop Flag",
+   "cat": "Equipo",
+   "coste": 1,
+   "moneda": "g",
+   "restr": "Límite: 1",
+   "limite": 1
+  }
+ ],
+ "propios": [
+  {
+   "nombre": "Gran Mangual/Flagelo",
+   "en": "Great Flail/Scourge",
+   "tipo": "2 Manos",
+   "alcance": "C/C",
+   "claves": "+1 DADO, +1 DADO DE HERIDA, APARATOSO, PESADO",
+   "reglas": []
+  },
+  {
+   "nombre": "Capirote de Hierro",
+   "en": "Iron Capirote",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "ANULA MIEDO, ANULA METRALLA",
+   "reglas": []
+  },
+  {
+   "nombre": "Escopetón de Batea",
+   "en": "Punt Gun",
+   "tipo": "2 Manos",
+   "alcance": "18\"",
+   "claves": "+1 DADO, +1 DADO DE HERIDA, PESADO, ESCOPETA, METRALLA",
+   "reglas": [
+    [
+     "Sobrecarga",
+     "cuando elijas un Escopetón de Batea para hacer un Ataque a Distancia, puedes decir que la miniatura atacante Sobrecargará el arma. Para ello, la miniatura debe tener la Palabra Clave FUERTE o estar en contacto con una miniatura amiga. Un Ataque a Distancia Sobrecargado obtiene las Palabras Clave EXPLOSIÓN 3\" y RECARGA. Tras realizar un ataque Sobrecargado, coloca 1 MARCADOR DE SANGRE junto a la miniatura que lo hizo, y su Activación termina de inmediato."
+    ]
+   ]
+  },
+  {
+   "nombre": "Cruz de Guerra",
+   "en": "Warcross",
+   "tipo": "Granada",
+   "alcance": "8\"",
+   "claves": "ASALTO, IGNORA LARGO ALCANCE",
+   "reglas": []
+  }
+ ],
+ "unidades": [
+  {
+   "nombre": "Profeta de Guerra",
+   "en": "War Prophet",
+   "min": 1,
+   "max": 1,
+   "coste": 90,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+2 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Una Banda de los Peregrinos de las Trincheras debe incluir 1 Profeta de Guerra. Líder carismático y poderoso combatiente del grupo de Peregrinos. Lo mueven visiones del Armagedón, y su prédica y sus profecías llevan la peregrinación de un campo de batalla a otro, en su empeño por frustrar a las fuerzas de Satán y hallar el martirio en combate. Va equipado con altavoces que le permiten atronar a 100 decibelios con sermones sagrados y funestas profecías para inspirar a los fieles.",
+   "pertrechos": "un Profeta de Guerra puede tener cualquier Pertrecho de las Tablas de Armería de los Peregrinos de las Trincheras.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "ACCIÓN Imposición de Manos",
+     "un Profeta de Guerra puede realizar una ACCIÓN de Imposición de Manos. Si lo hace, haz una Tirada de Éxito por la miniatura. Si es un Éxito, retira 1 MARCADOR DE SANGRE de una miniatura amiga a 6\" o menos del Profeta de Guerra. Si es un Éxito Crítico, retira 3 MARCADORES DE SANGRE, en lugar de solo 1, de una miniatura amiga a 6\" o menos del Profeta de Guerra."
+    ],
+    [
+     "ACCIÓN Altavoces",
+     "un Profeta de Guerra puede realizar una ACCIÓN de Altavoces. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura y añade +2 DADOS a la tirada. Si es un Éxito o un Éxito Crítico, todas las miniaturas amigas a 8\" o menos del Profeta de Guerra pueden hacer cada una un movimiento forzado de hasta 3\". Deben terminarlo lo más cerca posible de la miniatura enemiga más cercana que les fuera visible al inicio del movimiento, y para ello Escalarán, Saltarán y atravesarán terreno Peligroso. Este movimiento se puede usar para llevar una miniatura a 1\" o menos de una miniatura enemiga, en cuyo caso cuenta como si cargara. Si no hay ninguna miniatura enemiga visible, pueden mover con normalidad."
+    ],
+    [
+     "Memento Mori",
+     "el Profeta de Guerra está tocado por un poder superior, y la verdad revelada le concede cierto grado de protección contra la muerte prematura. La primera vez que el Profeta de Guerra sufra un resultado de Fuera de Combate en la Tabla de Heridas, trátalo como un resultado de Sin Efecto. Un Profeta de Guerra no puede tener la Palabra Clave DURO."
+    ]
+   ],
+   "claves": "PEREGRINO, ÉLITE, LÍDER"
+  },
+  {
+   "nombre": "Comulgante",
+   "en": "Communicant",
+   "min": 0,
+   "max": 1,
+   "coste": 100,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "-3 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "40 mm",
+   "desc": "Los Comulgantes son devotos que comieron la carne de un Metacristo y bebieron su sangre. Fortalecidos por la esencia divina, crecen hasta un tamaño enorme, y las heridas que sufren se cierran milagrosamente. Ven con más claridad estando ciegos, así que se les clavan cruces benditas en los ojos.",
+   "pertrechos": "un Comulgante tiene una Cruz de Comulgante (▸ véase más abajo). También puede tener cualquier Pertrecho de las Tablas de Armería de los Peregrinos de las Trincheras.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Guardaespaldas",
+     "si una miniatura PEREGRINO amiga a 1\" o menos de un Comulgante es impactada por un Ataque a Distancia o un Ataque Cuerpo a Cuerpo, puedes decir que el Comulgante recibirá el impacto. Si lo haces, haz la Tirada de Herida por el Comulgante en lugar de por el objetivo original. Esta capacidad no se puede usar contra ataques que alcancen a varias miniaturas a la vez, como los que tienen la Palabra Clave EXPLOSIÓN o un ataque hecho con un Cañón de Llamas [Flame Cannon]."
+    ]
+   ],
+   "claves": "PEREGRINO, ÉLITE, POTENCIAL LIMITADO, REGENERACIÓN 1, FUERTE, DURO",
+   "propios": [
+    {
+     "nombre": "Cruz de Comulgante",
+     "en": "Communicant Cross",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "INNATO, ANULA MIEDO, ANULA GAS, ANULA METRALLA",
+     "reglas": []
+    }
+   ]
+  },
+  {
+   "nombre": "Castigador",
+   "en": "Castigator",
+   "min": 0,
+   "max": 1,
+   "coste": 50,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Encargado de infundir el temor de Dios en las tropas, este oficial ortodoxo mantiene a los guerreros en la senda de la rectitud y castiga a quienes transgreden. Lo protegen su fe inquebrantable y los santos que venera.",
+   "pertrechos": "un Castigador puede tener cualquier Pertrecho de las Tablas de Armería de los Peregrinos de las Trincheras.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "ACCIÓN Ortodoxia Impuesta",
+     "un Castigador puede realizar una ACCIÓN de Ortodoxia Impuesta. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura y añade +1 DADO a la tirada. Si es un Éxito o un Éxito Crítico, todas las miniaturas amigas a 8\" o menos del Castigador que estén Derribadas se levantan de inmediato sin coste para su movimiento."
+    ],
+    [
+     "Senda de la Rectitud",
+     "las miniaturas amigas con la Palabra Clave PEREGRINO no están obligadas a terminar sus movimientos de Carrera lo más cerca posible de una miniatura enemiga si están en una Banda que incluya uno o más Castigadores amigos."
+    ],
+    [
+     "Látigo de Dios",
+     "cuando un Castigador haga un Ataque Cuerpo a Cuerpo, puede tener como objetivo a una miniatura amiga a 1\" o menos en lugar de a una miniatura enemiga y, si lo hace, puede\nañadir -1 DADO DE HERIDA a la Tirada de Herida. Aparta un D6 cada vez que un Castigador ataque a una miniatura amiga y la deje Fuera de Combate con un Ataque Cuerpo a Cuerpo. La próxima vez que la Banda del Castigador se vea obligada a hacer un Chequeo de Moral, cada D6 apartado añade +1 DADO a la tirada y después se descarta."
+    ],
+    [
+     "Fuerza de Fanático",
+     "un Castigador puede tener la Palabra Clave FUERTE con un coste de +5 ♛."
+    ]
+   ],
+   "claves": "PEREGRINO, ÉLITE",
+   "mejoras": [
+    {
+     "nombre": "Fuerza de Fanático",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "un Castigador puede tener la Palabra Clave FUERTE con un coste de +5 ♛."
+    }
+   ]
+  },
+  {
+   "nombre": "Peregrinos de las Trincheras",
+   "en": "Trench Pilgrims",
+   "min": 0,
+   "max": null,
+   "coste": 30,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+0 DADOS",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Un guerrero santo de las trincheras. Considera su deber religioso peregrinar a los campos de batalla sagrados para combatir a las Legiones Herejes. Los Peregrinos llevan el capirote de hierro para aislar su mente de los horrores de la guerra.",
+   "pertrechos": "un Peregrino de las Trincheras puede tener cualquier Pertrecho de las Tablas de Armería de los Peregrinos de las Trincheras.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Resurrección",
+     "si un Peregrino de las Trincheras muere tras una partida (▸ véase las reglas de Campaña del Reglamento de Trench Crusade), puede ser resucitado en el siguiente Paso de Intendencia como Mártir Penitente, con el Perfil de Mártir Penitente, por un coste de 45 ♛. Añade -1 DADO DE HERIDA a las Tiradas de Herida por un Mártir Penitente. Un Mártir Penitente conserva sus Pertrechos y, si se compró, la capacidad Fuerza de Fanático, pero pierde sus Cicatrices, Experiencia y Avances. Las Píldoras de Martirio no tienen efecto en una miniatura de Mártir Penitente."
+    ],
+    [
+     "Fuerza de Fanático",
+     "hasta 1 Peregrino de las Trincheras o Mártir Penitente puede tener la Palabra Clave FUERTE con un coste de +5 ♛. Además, cambia a 32 mm el tamaño de la peana de la miniatura."
+    ]
+   ],
+   "claves": "PEREGRINO",
+   "mejoras": [
+    {
+     "nombre": "Fuerza de Fanático",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "hasta 1 Peregrino de las Trincheras o Mártir Penitente puede tener la Palabra Clave FUERTE con un coste de +5 ♛. Además, cambia a 32 mm el tamaño de la peana de la miniatura."
+    }
+   ]
+  },
+  {
+   "nombre": "Monjas Estigmáticas",
+   "en": "Stigmatic Nuns",
+   "min": 0,
+   "max": 4,
+   "coste": 60,
+   "moneda": "d",
+   "mov": "8\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Bendecidas con los estigmas y una fe inquebrantable, estas monjas maestras de la espada son la vanguardia de cualquier asalto de los ejércitos sagrados.",
+   "pertrechos": "una Monja Estigmática puede tener Pertrechos de las Tablas de Armería de los Peregrinos de las Trincheras. Las únicas Armas a Distancia que puede tener son Pistolas Automáticas y Pistolas, y las únicas Granadas, Cruces de Guerra. No se aplican restricciones a los demás Tipos de Pertrechos.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Ágil",
+     "añade +1 DADO a la Tirada de Éxito Arriesgada cuando una Monja Estigmática Escale, Salte, haga una Carga en Picado o realice una ACCIÓN de Carrera."
+    ],
+    [
+     "Estigmas Benditos",
+     "cada vez que retires un MARCADOR DE SANGRE de una Monja Estigmática gracias a la Palabra Clave REGENERACIÓN 1, coloca 1 MARCADOR DE BENDICIÓN junto a ella."
+    ]
+   ],
+   "claves": "PEREGRINO, REGENERACIÓN 1"
+  },
+  {
+   "nombre": "Prisioneros Eclesiásticos",
+   "en": "Ecclesiastic Prisoners",
+   "min": 0,
+   "max": null,
+   "coste": 20,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "-",
+   "cac": "-1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Atados con cadenas y con la mente consumida por una resolución desesperada, los Prisioneros Eclesiásticos se lanzan hacia delante movidos por la esperanza de que su carga sacrificial limpie de algún modo sus almas mancilladas.",
+   "pertrechos": "hasta 4 Prisioneros Eclesiásticos pueden tener un Artefacto de Martirio por 25 ♛ (▸ véase más abajo). Los Prisioneros Eclesiásticos que tengan un Artefacto de Martirio pueden mejorarlo a un Minenhelm por 10 ♛. No pueden tener ningún otro Pertrecho.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Esperado",
+     "un Prisionero Eclesiástico que quede Fuera de Combate al activarse su Artefacto de Martirio no cuenta para el número de miniaturas de la Banda que están Fuera de Combate a efectos de Chequeos de Moral."
+    ],
+    [
+     "Manoteo Endeble",
+     "un Prisionero Eclesiástico puede hacer un Ataque Cuerpo a Cuerpo aunque no tenga un arma cuerpo a cuerpo. Si lo hace, añade -1 DADO a la Tirada de Éxito del ataque."
+    ],
+    [
+     "Carrera Enloquecida",
+     "añade +1 DADO a la Tirada de Éxito Arriesgada de un Prisionero Eclesiástico que realice una ACCIÓN de Carrera."
+    ]
+   ],
+   "claves": "PEREGRINO, NO ASCENDIBLE",
+   "propios": [
+    {
+     "nombre": "Artefacto de Martirio",
+     "en": "Martyrdom Device",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "EXPLOSIÓN 3\", CONSUMIBLE, METRALLA",
+     "reglas": [
+      [
+       "ACCIÓN Detonar",
+       "un Prisionero Eclesiástico con un Artefacto de Martirio puede realizar una ACCIÓN de Detonar. Si lo hace, el Artefacto detona y no se puede volver a usar. Cuando un Artefacto de Martirio detona, todas las demás miniaturas (amigas o enemigas) a 3\" o menos del Prisionero Eclesiástico que realiza la ACCIÓN y en su Línea de Visión son impactadas por un Ataque a Distancia con la Palabra Clave METRALLA. Añade +1 DADO DE HERIDA a las Tiradas de Herida de las miniaturas que estén a 1\" o menos del Prisionero Eclesiástico que realiza la ACCIÓN."
+      ],
+      [
+       "Buscar el Martirio",
+       "cuando un Prisionero Eclesiástico realice una ACCIÓN de Detonar, haz una Tirada de Herida por él tirando 4D6 y sumando los 4 dados. Si un Prisionero Eclesiástico detona su Artefacto de Martirio y sobrevive a la partida, debes comprarle un nuevo Artefacto por 25 ♛ o usarlo sin él."
+      ]
+     ],
+     "coste": 25,
+     "moneda": "d"
+    },
+    {
+     "nombre": "Minenhelm",
+     "en": "Minenhelm",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "INNATO",
+     "reglas": [
+      [
+       "Último Acto",
+       "añade +1 DADO DE HERIDA a las Tiradas de Herida de las miniaturas que estén a 1\" o menos de un Prisionero Eclesiástico con un Minenhelm cuando realice una ACCIÓN de Detonar (para un total de +2 DADOS DE HERIDA en lugar de +1). Los Prisioneros Eclesiásticos con un Minenhelm mueren automáticamente cuando su Artefacto de Martirio detona."
+      ],
+      [
+       "Cabezazo de Minenhelm",
+       "un Prisionero Eclesiástico con un Minenhelm no añade el -1 DADO adicional de la capacidad Manoteo Endeble a las Tiradas de Éxito de los Ataques Cuerpo a Cuerpo."
+      ]
+     ],
+     "coste": 10,
+     "moneda": "d"
+    }
+   ]
+  },
+  {
+   "nombre": "Santuario Anacoreta",
+   "en": "Anchorite Shrine",
+   "min": 0,
+   "max": 1,
+   "coste": 140,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "-",
+   "cac": "+2 DADOS",
+   "arm": "-3",
+   "peana": "60 mm",
+   "desc": "Colosal armadura mecánica movida por diésel y fe, el Santuario Anacoreta se alza como sombrío símbolo de la desesperación de la humanidad. En su interior, erizado de pinchos y manchado de sangre, el monje piloto soporta una terrible forma de penitencia, y sus angustiados rezos y cánticos resuenan por el campo de batalla. Esta grotesca unión de sufrimiento y devoción infunde miedo en el corazón del Hereje cuando el Anacoreta, arma malévola envuelta en iconografía sagrada y que llora fuego, emerge para desatar una sinfonía de matanza, en la que la desdichada unión de hombre y máquina anuncia el fin de cuantos se oponen al Todopoderoso.",
+   "pertrechos": "un Santuario Anacoreta tiene una Maza Rompehuesos y una Rueda de Catalina (▸ véase más abajo). No puede tener ningún otro Pertrecho.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Quebrado en la Rueda",
+     "al inicio de cada partida, antes del despliegue, puedes decir que un Peregrino de las Trincheras o un Prisionero Eclesiástico será quebrado en la rueda para mostrar su piedad y devoción. La miniatura elegida se elimina permanentemente de tu Banda, pero en una campaña puedes añadir sus Pertrechos al Arsenal de tu Banda. Las heridas que se infligirían al Santuario Anacoreta las sufre en su lugar su desdichada víctima, hasta que esta finalmente fallece. Esto se representa con las siguientes reglas especiales, que se aplican al Santuario Anacoreta hasta que sufra un resultado de Fuera de Combate en la Tabla de Heridas:\n• Tiene una Característica de Armadura de 0 y no tiene las Palabras Clave ANULA METRALLA ni DURO.\n• Trata los resultados de Derribada como resultados de Golpe Leve.\n• La primera vez que el Santuario Anacoreta sufra un resultado de Fuera de Combate en la Tabla de Heridas, trátalo como un resultado de Sin Efecto. Cuando esto ocurra, retira todos los MARCADORES DE SANGRE del Santuario; desde entonces, estas reglas especiales dejan de aplicarse a la miniatura, que tiene una Característica de Armadura de -3 y obtiene las Palabras Clave ANULA METRALLA y DURO (la Palabra Clave DURO se aplicará la próxima vez que sufra un resultado de Fuera de Combate en la Tabla de Heridas)."
+    ]
+   ],
+   "claves": "PEREGRINO, MIEDO, ANULA METRALLA, FUERTE, DURO, NO ASCENDIBLE",
+   "propios": [
+    {
+     "nombre": "Maza Rompehuesos",
+     "en": "Bonebreaker Mace",
+     "tipo": "1 Mano",
+     "alcance": "C/C",
+     "claves": "+1 DADO DE HERIDA, INNATO, ARRIESGADO",
+     "reglas": []
+    },
+    {
+     "nombre": "Rueda de Catalina",
+     "en": "Catherine Wheel",
+     "tipo": "1 Mano",
+     "alcance": "C/C",
+     "claves": "+1 DADO, LETAL, PESADO, INNATO, ARRIESGADO",
+     "reglas": []
+    }
+   ],
+   "sinArmeria": true
+  }
+ ],
+ "poderes": [],
+ "variantes": [
+  {
+   "id": "cabalgata",
+   "nombre": "Cabalgata de la Décima Plaga",
+   "en": "Cavalcade of the Tenth Plague",
+   "reglas": [
+    [
+     "",
+     "A una Banda de la Cabalgata de la Décima Plaga se le aplican las siguientes reglas especiales."
+    ],
+    [
+     "Sangre del Cordero",
+     "los Castigadores de una Banda de la Cabalgata de la Décima Plaga pueden sufrir 1 Cicatriz de Batalla adicional antes de quedar No Aptos para el Servicio. Hasta 1 Monja Estigmática de la Banda puede tener la Palabra Clave FUERTE con un coste de +5 ♛."
+    ],
+    [
+     "Día de Su Ira",
+     "el Profeta de Guerra de esta Banda sustituye su ACCIÓN Imposición de Manos por la siguiente ACCIÓN Día de Su Ira.\n• ACCIÓN Día de Su Ira: un Profeta de Guerra de la Cabalgata de la Décima Plaga puede realizar una ACCIÓN de Día de Su Ira. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura. Si es un Éxito, haz una Tirada de Herida con la Palabra Clave IGNORA ARMADURA por 1 miniatura enemiga a 3\" o menos del Profeta de Guerra. Si es un Éxito Crítico, haz una Tirada de Herida con +1 DADO DE HERIDA y la Palabra Clave IGNORA ARMADURA por 1 miniatura enemiga a 3\" o menos del Profeta de Guerra."
+    ],
+    [
+     "Favor del Señor",
+     "al inicio de cada Turno, puedes colocar 1 MARCADOR DE BENDICIÓN junto a una miniatura de esta Banda."
+    ],
+    [
+     "El Cielo Aguarda",
+     "la Cabalgata rechaza la doctrina del Metacristo. Los Peregrinos de las Trincheras de una Banda de la Cabalgata de la Décima Plaga no pueden ser resucitados como Mártires Penitentes."
+    ],
+    [
+     "Solo los Justos",
+     "cualquier miniatura con la Palabra Clave PEREGRINO de una Banda de la Cabalgata de la Décima Plaga (incluido un Santuario Anacoreta) puede tener un Cordero Sacrificial con un coste de 5 ♛ cada uno, salvo los Prisioneros Eclesiásticos."
+    ],
+    [
+     "Comulgantes Robados",
+     "reclutar Comulgantes cuesta 5 ☼ a una Banda de la Cabalgata de la Décima Plaga (no cuestan ♛)."
+    ],
+    [
+     "Los Impuros",
+     "la Cabalgata detesta usar a los impuros Prisioneros Eclesiásticos. Una Banda de la Cabalgata de la Décima Plaga solo puede tener 0-2 Prisioneros Eclesiásticos."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Trenzado de Hisopo",
+     "en": "Hyssop Weave",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo ÉLITE y Monjas Estigmáticas, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "ÉLITE",
+      "Monjas Estigmáticas"
+     ]
+    },
+    {
+     "nombre": "Cordero Sacrificial",
+     "en": "Sacrificial Lamb",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": ""
+    }
+   ],
+   "armeriaCompleta": false,
+   "propios": [
+    {
+     "nombre": "Trenzado de Hisopo",
+     "en": "Hyssop Weave",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "ACCIÓN Rito Purificador",
+       "una miniatura que tenga un Trenzado de Hisopo y cualquier número de MARCADORES DE BENDICIÓN al lado puede realizar una ACCIÓN de Rito Purificador. Si lo hace, retira 1 MARCADOR DE BENDICIÓN de la miniatura que realiza la ACCIÓN y colócalo junto a otra miniatura PEREGRINO amiga a 6\" o menos y en su Línea de Visión."
+      ]
+     ]
+    },
+    {
+     "nombre": "Cordero Sacrificial",
+     "en": "Sacrificial Lamb",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "CONSUMIBLE",
+     "reglas": [
+      [
+       "Protegido por la Sangre",
+       "cuando despliegues una miniatura que tenga un Cordero Sacrificial, puedes decir que lo usará para sacrificarlo y ungirse con su sangre. Si lo haces, se ignora el primer MARCADOR DE SANGRE que se coloque en la miniatura."
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [],
+   "limites": {
+    "Prisioneros Eclesiásticos": [
+     0,
+     2
+    ]
+   },
+   "costes": {
+    "Comulgante": [
+     5,
+     "g"
+    ]
+   }
+  },
+  {
+   "id": "san-metodio",
+   "nombre": "Peregrinación de Guerra de San Metodio",
+   "en": "War Pilgrimage of Saint Methodius",
+   "reglas": [
+    [
+     "",
+     "A una Banda de la Peregrinación de Guerra de San Metodio se le aplican las siguientes reglas especiales."
+    ],
+    [
+     "Armería de Anacoretas",
+     "los Santuarios Anacoreta de una Banda de la Peregrinación de Guerra de San Metodio tienen una Característica A Distancia de +0 DADOS en lugar de -, y pueden tener Armas a Distancia de Anacoreta de la Armería de la Peregrinación de Guerra de San Metodio. Todos los Pertrechos que lleve un Santuario Anacoreta obtienen la Palabra Clave INNATO."
+    ],
+    [
+     "Claustro de Anacoretas",
+     "una Banda de la Peregrinación de Guerra de San Metodio puede incluir hasta 2 Santuarios Anacoreta. Además, sus Santuarios Anacoreta no están obligados a terminar sus movimientos de Carrera lo más cerca posible de una miniatura enemiga que fuera visible al inicio de su movimiento."
+    ],
+    [
+     "Orden Casta",
+     "aunque reverencian los santos estigmas de las Monjas de la orden, los padres del monasterio rehúyen el jolgorio extático de muchos Peregrinos de las Trincheras e insisten en el recato\nen el vestir. Todas las Monjas Estigmáticas de una Banda de la Peregrinación de Guerra de San Metodio deben tener Armadura Estándar. Además, la Banda no puede incluir más de 3 Monjas Estigmáticas."
+    ],
+    [
+     "Herejía de los Comulgantes",
+     "los Peregrinos de San Metodio se oponen a la creación de Comulgantes. No se pueden incluir Monjes Municioneros, Comulgantes ni Comulgantes Cazatanques en una Banda de la Peregrinación de Guerra de San Metodio."
+    ],
+    [
+     "Seguidores de San Metodio",
+     "el Patrono de una Banda de la Peregrinación de Guerra de San Metodio es siempre un Santo Docto."
+    ],
+    [
+     "Pecado Mortal",
+     "los Prisioneros Eclesiásticos de una Banda de la Peregrinación de Guerra de San Metodio no pueden tener un Artefacto de Martirio, y las miniaturas de la Banda no pueden ser Quebradas en la Rueda de un Santuario Anacoreta."
+    ],
+    [
+     "Tesoro en el Cielo",
+     "los Peregrinos de las Trincheras de una Banda de la Peregrinación de Guerra de San Metodio no pueden ser resucitados como Mártires Penitentes."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Fusil Automático",
+     "en": "Automatic Rifle",
+     "cat": "Armas a Distancia",
+     "coste": 40,
+     "moneda": "d",
+     "restr": "Enganche de Bayoneta, Límite: 1",
+     "limite": 1,
+     "bayoneta": true
+    },
+    {
+     "nombre": "Ametralladora",
+     "en": "Machine Gun",
+     "cat": "Armas a Distancia",
+     "coste": 40,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Subfusil",
+     "en": "Submachine Gun",
+     "cat": "Armas a Distancia",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 1",
+     "limite": 1,
+     "bayoneta": true
+    },
+    {
+     "nombre": "Fusil Antimaterial",
+     "en": "Anti-Materiel Rifle",
+     "cat": "Armas a Distancia de Anacoreta",
+     "coste": 40,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cañón Automático",
+     "en": "Autocannon",
+     "cat": "Armas a Distancia de Anacoreta",
+     "coste": 55,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Incensario de Gas",
+     "en": "Gas Censer",
+     "cat": "Armas a Distancia de Anacoreta",
+     "coste": 50,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Lanzallamas Pesado",
+     "en": "Heavy Flamethrower",
+     "cat": "Armas a Distancia de Anacoreta",
+     "coste": 45,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Escopetón de Batea",
+     "en": "Punt Gun",
+     "cat": "Armas a Distancia de Anacoreta",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Mortero de Trinchera",
+     "en": "Trench Mortar",
+     "cat": "Armas a Distancia de Anacoreta",
+     "coste": 40,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Filtros de Gas",
+     "en": "Gas Filters",
+     "cat": "Pertrechos de Anacoreta",
+     "coste": 5,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Gran Anacoreta",
+     "en": "Grand Anchorite",
+     "cat": "Pertrechos de Anacoreta",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Anacoreta Santificado",
+     "en": "Hallowed Anchorite",
+     "cat": "Pertrechos de Anacoreta",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Motor Diésel Sagrado",
+     "en": "Holy Diesel Engine",
+     "cat": "Pertrechos de Anacoreta",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Piernas de Pistones",
+     "en": "Piston Legs",
+     "cat": "Pertrechos de Anacoreta",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Geometría Sagrada",
+     "en": "Sacred Geometry",
+     "cat": "Pertrechos de Anacoreta",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Rostro de Querubín Iracundo",
+     "en": "Wrathful Cherub Face",
+     "cat": "Pertrechos de Anacoreta",
+     "coste": 20,
+     "moneda": "d",
+     "restr": ""
+    }
+   ],
+   "armeriaCompleta": false,
+   "propios": [
+    {
+     "nombre": "Cañón Automático",
+     "en": "Autocannon",
+     "tipo": "2 Manos",
+     "alcance": "48\"",
+     "claves": "+1 DADO DE HERIDA, AUTOMÁTICA 3, PESADO, INNATO",
+     "reglas": [
+      [
+       "",
+       "Cuando elijas un Cañón Automático para hacer un Ataque a Distancia, puedes decir que la miniatura atacante"
+      ]
+     ]
+    },
+    {
+     "nombre": "Filtros de Gas",
+     "en": "Gas Filters",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "INNATO, ANULA GAS",
+     "reglas": []
+    },
+    {
+     "nombre": "Incensario de Gas",
+     "en": "Gas Censer",
+     "tipo": "2 Manos",
+     "alcance": "6\" (véase abajo)",
+     "claves": "GAS, IGNORA ARMADURA, INNATO, RECARGA",
+     "reglas": [
+      [
+       "Nube de Gas",
+       "cuando realices una ACCIÓN de Disparo con esta miniatura, en lugar de hacer un Ataque a Distancia puedes desatar una nube de gas. Si lo haces, no hagas una Tirada de Éxito. En su lugar, son impactadas todas las demás miniaturas a 6\" o menos de la miniatura que usa el Incensario de Gas, y debe hacerse una Tirada de Herida por cada una. Ten en cuenta que el ataque impacta a todas las miniaturas, amigas o enemigas, salvo a la que lo hace, sin importar la Línea de Visión."
+      ]
+     ]
+    },
+    {
+     "nombre": "Gran Anacoreta",
+     "en": "Grand Anchorite",
+     "tipo": "Especial",
+     "alcance": "–",
+     "claves": "INNATO",
+     "reglas": [
+      [
+       "Imposible de Detener",
+       "las miniaturas enemigas no pueden hacer un Ataque Cuerpo a Cuerpo cuando un Santuario Anacoreta Gran Anacoreta a 1\" o menos de ellas se retira. Además, puede realizar una ACCIÓN de Mover o de Carga aunque empiece a 1\" o menos de miniaturas enemigas."
+      ]
+     ]
+    },
+    {
+     "nombre": "Anacoreta Santificado",
+     "en": "Hallowed Anchorite",
+     "tipo": "Especial",
+     "alcance": "–",
+     "claves": "INNATO",
+     "reglas": [
+      [
+       "Múltiples Bendiciones",
+       "un Santuario Anacoreta Santificado no tiene la Palabra Clave NO ASCENDIBLE y puede ser ascendido a la categoría de ÉLITE en el Paso de Ascensos y Experiencia de la Fase de Campaña (▸ véase el Reglamento de Trench Crusade)."
+      ]
+     ]
+    },
+    {
+     "nombre": "Motor Diésel Sagrado",
+     "en": "Holy Diesel Engine",
+     "tipo": "Especial",
+     "alcance": "–",
+     "claves": "INNATO",
+     "reglas": [
+      [
+       "Diseño Avanzado",
+       "cuando realices una ACCIÓN de Carrera con este Santuario Anacoreta, puedes optar por añadir +2 DADOS a la Tirada de Éxito. Si lo haces, debes colocar 1 MARCADOR DE SANGRE junto a la miniatura."
+      ]
+     ]
+    },
+    {
+     "nombre": "Piernas de Pistones",
+     "en": "Piston Legs",
+     "tipo": "Especial",
+     "alcance": "–",
+     "claves": "INNATO",
+     "reglas": [
+      [
+       "ACCIÓN Reducir a Polvo",
+       "este Santuario Anacoreta puede realizar una ACCIÓN de Reducir a Polvo. Si lo hace, hace un Ataque Cuerpo a Cuerpo, pero debe tener como objetivo a una miniatura enemiga a 1\" o menos que esté Derribada y montada en una peana de 32 mm o menos. El ataque no usa un Arma Cuerpo a Cuerpo."
+      ]
+     ]
+    },
+    {
+     "nombre": "Geometría Sagrada",
+     "en": "Sacred Geometry",
+     "tipo": "Especial",
+     "alcance": "–",
+     "claves": "INNATO",
+     "reglas": [
+      [
+       "Precisión Divina",
+       "añade +1 DADO a la Característica A Distancia de este Santuario Anacoreta."
+      ]
+     ]
+    },
+    {
+     "nombre": "Mortero de Trinchera",
+     "en": "Trench Mortar",
+     "tipo": "2 Manos",
+     "alcance": "6\"-36\"",
+     "claves": "+1 DADO DE HERIDA, EXPLOSIÓN 3\", FUEGO, PESADO, IGNORA COBERTURA, INNATO, DISPERSIÓN",
+     "reglas": [
+      [
+       "Trayectoria Elevada",
+       "cuando se use un Mortero de Trinchera para hacer un Ataque a Distancia, la miniatura objetivo (o el punto objetivo, si se apunta a un punto del suelo) no puede estar a 6\" o menos de la miniatura atacante. Ten en cuenta que si el ataque se Dispersa puede acabar cayendo a 6\" o menos de la miniatura atacante."
+      ]
+     ]
+    },
+    {
+     "nombre": "Rostro de Querubín Iracundo",
+     "en": "Wrathful Cherub Face",
+     "tipo": "Especial",
+     "alcance": "–",
+     "claves": "INNATO",
+     "reglas": [
+      [
+       "Encogeos ante el Señor",
+       "una miniatura enemiga que no tenga la Palabra Clave MIEDO y que empiece una Activación a 1\" o menos de este Santuario Anacoreta debe realizar una ACCIÓN de Retirada como parte de la Activación. No puede realizar ninguna ACCIÓN que requiera una Tirada de Éxito Arriesgada mientras esté a 1\" o menos de este Santuario Anacoreta.\nDesde las profundidades de la desesperación se alzará una CRUZADA, inflexible e implacable. Las trincheras serán nuestra catedral, y los caídos, nuestra congregación, bautizados en los ríos carmesíes de la salvación. — Libro de los Mártires 4:16"
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [],
+   "excluir": [
+    "Comulgante"
+   ],
+   "limites": {
+    "Santuario Anacoreta": [
+     0,
+     2
+    ],
+    "Monjas Estigmáticas": [
+     0,
+     3
+    ]
+   },
+   "sinMercenarios": [
+    "Monje Municionero Mendelista",
+    "Comulgante Cazatanques"
+   ]
+  }
+ ]
+}

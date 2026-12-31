@@ -1,0 +1,481 @@
+{
+ "reglas": [
+  [
+   "",
+   "A los Mercenarios se les aplican las siguientes reglas especiales: A diferencia de las tropas normales, los Mercenarios deben pagarse con ☼, lo que refleja la dificultad de conseguir sus servicios. Su Coste figura en su Entrada de Banda, junto con información sobre qué Facciones pueden reclutarlos. Los Mercenarios pueden ser reclutados por cualquiera de las Variantes de Banda de las Facciones para las que trabajan, salvo que se indique otra cosa. Salvo que se indique otra cosa, todos los Pertrechos de un Mercenario obtienen la Palabra Clave INNATO, y no puede tener ningún otro Pertrecho. Las reglas de los Pertrechos que tenga se encuentran en la sección de Pertrechos o están incluidas en su Entrada de Banda. Ten en cuenta que el Modificador de Herida de la Armadura que tenga ya está incluido en el Perfil de la miniatura. Los Mercenarios no se benefician de las reglas especiales de Banda que se refieran a «miniaturas de una Banda de [Facción]», como la regla Ataque Concentrado de Nueva Antioquía, incluidas las reglas especiales de las Variantes de Banda, como la regla especial Tácticas de Golpe y Fuga de los Rangers de Éire. Sí cuentan como miniaturas amigas a efectos de las demás reglas que use su Banda, como la ACCIÓN «¡Levántate y sana!» de un Clérigo de Trinchera de los Rangers de Éire, salvo que se indique otra cosa. Con la excepción de sus Pertrechos, en una campaña los Mercenarios se tratan igual que cualquier otra miniatura de la Banda. Por ejemplo, cuentan para los Límites de Umbral y la Fuerza de Campo, pueden completar Gestas Gloriosas, debes tirar por ellos en la Tabla de Traumas si son ÉLITE y quedan Fuera de Combate, pueden ser Ascendidos y ganar Puntos de Experiencia, etc.\nMercenarios disponibles"
+  ]
+ ],
+ "unidades": [
+  {
+   "nombre": "Hermana de San Cosme",
+   "en": "Sister of Saint Cosmas",
+   "min": 0,
+   "max": 1,
+   "coste": 2,
+   "moneda": "g",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+0 DADOS",
+   "arm": "-1",
+   "peana": "25 mm",
+   "desc": "Las Hermanas de San Cosme son un cuerpo médico de gran preparación, especializado en primeros auxilios y cirugía en el campo de batalla. Las Hermanas hacen un juramento hipocrático modificado que las obliga a auxiliar a cualquier soldado de la fe herido, por desesperada que sea la circunstancia, sin mostrar clemencia ni piedad al despachar a Herejes y otros enemigos. Armadas con un cuchillo quirúrgico que hace también de misericordia, son tan hábiles salvando vidas como quitándoselas a quienes encuentran heridos en la Tierra de Nadie. Llevan botiquines provistos de diversas drogas capaces de adormecer el dolor hasta de las heridas más espantosas. En el fragor de la batalla estas drogas son vitales, pues dan a los soldados la fuerza para levantarse y volver a la refriega, y así cumplir su misión o morir en el intento.",
+   "pertrechos": "una Hermana de San Cosme siempre tiene Armadura Estándar, una Máscara de Gas, un Botiquín y una Misericordia.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Médica Experta",
+     "añade +2 DADOS a la Tirada de Éxito Arriesgada cuando una Hermana de San Cosme realice una ACCIÓN de Tratar con su Botiquín."
+    ],
+    [
+     "Rematar a los Caídos",
+     "por su conocimiento de la anatomía y la fisiología, las Hermanas son expertas en infligir heridas debilitantes y un dolor atroz. Añade +1 DADO DE HERIDA a las Tiradas de Herida de los Ataques Cuerpo a Cuerpo hechos por una Hermana de San Cosme si el objetivo está Derribado y no tiene las Palabras Clave GRIAL NEGRO o DEMONÍACO."
+    ]
+   ],
+   "claves": "MERCENARIO, ANULA MIEDO",
+   "fijos": [
+    "Armadura Estándar",
+    "Máscara de Gas",
+    "Botiquín",
+    "Misericordia"
+   ],
+   "sinArmeria": true,
+   "para": [
+    "PEREGRINO"
+   ],
+   "alineamiento": "Fiel"
+  },
+  {
+   "nombre": "Quemador de Brujas",
+   "en": "Witchburner",
+   "min": 0,
+   "max": 1,
+   "coste": 6,
+   "moneda": "g",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "-2",
+   "peana": "32 mm",
+   "desc": "y PEREGRINO. Los Quemadores de Brujas son los oficiales de campo de la Inquisición, encargados de dar caza y castigar a brujas, brujos y Herejes a los que no se puede llevar ante la justicia por medios convencionales. Cada Quemador de Brujas pasa siete años en confrontación con piedras talladas de una de las Puertas del Infierno, las antiguas, aterradoras y blasfemas heridas por las que el Infierno entró por primera vez en la Creación, hasta que su cuerpo se insensibiliza al radiante fuego infernal y su mente se fortalece con el escrutinio constante de las retorcidas artes del enemigo. Inviolables en su propósito, su avance hacia el juicio es implacable incluso en los frentes más peligrosos, y consideran la artillería atronadora y el fuego de supresión poco más que polvo que sacudirse. En el campo de batalla tienen el poder de invocar la retribución divina sobre",
+   "pertrechos": "un Quemador de Brujas siempre tiene Armadura Reforzada, un Casco de Combate y un Mazo de la Justicia (▸ véase más abajo).",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Conducta Digna",
+     "los Quemadores de Brujas son muy conscientes de la dignidad de su posición. Un Quemador de Brujas no puede realizar una ACCIÓN de Carrera. Además, no reduzcas a la mitad su Característica de Movimiento cuando se levante al inicio de una Activación, y nunca se lo puede obligar a hacer un movimiento forzado."
+    ],
+    [
+     "ACCIÓN Juicio Divino",
+     "un Quemador de Brujas puede realizar una ACCIÓN de Juicio Divino. Si lo hace, puede hacer un Ataque a Distancia con un Alcance de 18\". El ataque tiene las Palabras Clave FUEGO, IGNORA COBERTURA e IGNORA LARGO ALCANCE, y no requiere Línea de Visión. Además, cuando una miniatura sufra un resultado de Fuera de Combate en la Tabla de Heridas por un ataque hecho con Juicio Divino, trátalo como un resultado de Derribada."
+    ],
+    [
+     "Elitista",
+     "las miniaturas enemigas sin la Palabra Clave ÉLITE no pueden hacer ataques gratuitos cuando un Quemador de Brujas a 1\" o menos de ellas se retira. Además, un Quemador de Brujas puede realizar una ACCIÓN de Mover o de Carga si ninguna miniatura enemiga a 1\" o menos de él tiene la Palabra Clave ÉLITE."
+    ],
+    [
+     "Hallado Culpable",
+     "tras hacer una Tirada de Herida por un Mazo de la Justicia o por Juicio Divino, coloca 1 MARCADOR DE SANGRE adicional junto a la miniatura (aunque la Tirada de Herida dé Sin Efecto) si forma parte de una Banda Caída."
+    ]
+   ],
+   "claves": "MERCENARIO, ÉLITE, MIEDO, ANULA TERRENO DIFÍCIL, ANULA FUEGO, DURO",
+   "fijos": [
+    "Armadura Reforzada",
+    "Casco de Combate"
+   ],
+   "propios": [
+    {
+     "nombre": "Mazo de la Justicia",
+     "en": "Gavel of Justice",
+     "tipo": "1 Mano",
+     "alcance": "C/C",
+     "claves": "CRÍTICO, FUEGO",
+     "reglas": []
+    }
+   ],
+   "sinArmeria": true,
+   "para": [
+    "NUEVA ANTIOQUÍA",
+    "PEREGRINO"
+   ],
+   "alineamiento": "Fiel"
+  },
+  {
+   "nombre": "Monje Municionero Mendelista",
+   "en": "Mendelist Ammo Monk",
+   "min": 0,
+   "max": 1,
+   "coste": 2,
+   "moneda": "g",
+   "mov": "6\"/Infantería",
+   "dist": "-1 DADO",
+   "cac": "-1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "y PEREGRINO. A la Orden de los Monjes Mendelistas se le confían el diseño de objetos divinamente mejorados y la creación de los Comulgantes, devotos que se han sometido a la comunión química.",
+   "pertrechos": "un Monje Municionero Mendelista solo tiene una Máscara de Gas. Ten en cuenta que no tiene armas y, por tanto, no puede atacar.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "ACCIÓN Sacramento de Munición",
+     "un Monje Municionero Mendelista puede realizar una ACCIÓN de Sacramento de Munición. Si lo hace, haz una Tirada de Éxito Arriesgada por él. Si es un Éxito o un Éxito Crítico, elige 1 miniatura amiga a 1\" o menos del Monje y en su Línea de Visión, y después uno de los siguientes Sacramentos de Munición. El Sacramento elegido se aplica a la miniatura hasta el final de su siguiente Activación. Una miniatura no puede tener más de un Sacramento a la vez.\n• Sacramento de la Bala de la Senda Guiada: añade las Palabras Clave IGNORA COBERTURA e IGNORA LARGO ALCANCE a las Armas a Distancia que use la miniatura.\n• Sacramento del Cartucho de su Ira: añade las Palabras Clave EXPLOSIÓN 2\" y METRALLA a las Armas a Distancia que use la miniatura y que no tengan las Palabras Clave AUTOMÁTICA, EXPLOSIÓN, PESADO o LANZALLAMAS.\n• Sacramento del Eco de su Palabra: añade +1 DADO DE HERIDA a las tiradas de los Ataques a Distancia hechos por la miniatura."
+    ],
+    [
+     "Seguidores Fieles",
+     "cuando Actives una miniatura a 1\" o menos de un Monje Municionero Mendelista, también puedes Activar al Monje si aún no ha sido Activado durante el Turno. Si lo haces, las dos miniaturas pueden realizar sus ACCIONES en el orden que desees, y puedes alternar libremente entre ellas. Si la Activación de cualquiera de las dos termina (por ejemplo, por fallar una Tirada de Éxito Arriesgada), la otra puede continuar su Activación con normalidad."
+    ]
+   ],
+   "claves": "MERCENARIO",
+   "sinArmeria": true,
+   "para": [
+    "NUEVA ANTIOQUÍA",
+    "PEREGRINO"
+   ],
+   "alineamiento": "Fiel"
+  },
+  {
+   "nombre": "Comulgante Cazatanques",
+   "en": "Communicant Anti-Tank Hunter",
+   "min": 0,
+   "max": 1,
+   "coste": 5,
+   "moneda": "g",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "-1",
+   "peana": "40 mm",
+   "desc": "y PEREGRINO. Los Comulgantes se forjan mediante el rito experimental de la comunión química, en el que los monjes mendelistas unen al genoma del receptor sangre y carne extraídas de un Metacristo. Solo a los más devotos y piadosos de la Iglesia se les concede el honor de la comunión. Quienes resisten el ritual trascienden su biología mortal y obtienen un tamaño y una resistencia inmensos, que los convierten en elementos formidables en el campo de batalla. Su fuerza, divinamente aumentada, les permite empuñar",
+   "pertrechos": "un Comulgante Cazatanques siempre tiene un Fusil Antimaterial y un Casco de Combate.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Puños de Hierro",
+     "la carne de un Comulgante Cazatanques es dura como el hierro, lo que hace de sus puños armas mortíferas por derecho propio. Un Comulgante Cazatanques puede hacer un Ataque Cuerpo a Cuerpo con la Palabra Clave HENDER 2 aunque no tenga un Arma Cuerpo a Cuerpo. Además, al segundo ataque se le aplica el modificador de Arma de Mano Secundaria."
+    ]
+   ],
+   "claves": "MERCENARIO, REGENERACIÓN 1, FUERTE, DURO",
+   "fijos": [
+    "Fusil Antimaterial",
+    "Casco de Combate"
+   ],
+   "sinArmeria": true,
+   "para": [
+    "NUEVA ANTIOQUÍA",
+    "PEREGRINO"
+   ],
+   "alineamiento": "Fiel"
+  },
+  {
+   "nombre": "Biólogo de Combate",
+   "en": "Combat Biologist",
+   "min": 0,
+   "max": 1,
+   "coste": 3,
+   "moneda": "g",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+1 DADO",
+   "arm": "-1",
+   "peana": "32 mm",
+   "desc": "y SULTANATO. La fe no es un instrumento pasivo en el teatro de la Gran Guerra. Es más bien uno que se fortalece sin cesar, afilado por el conocimiento y la experiencia. Para los Fieles, los Biólogos de Combate son una de las muchas piedras de amolar en las que se produce ese afilado: viajan a las miserias de la Tierra de Nadie para capturar a los enemigos del Todopoderoso o extraer de sus cadáveres cuantos datos sea posible. Esta investigación ayuda a fabricar nuevas armas que volver contra los enemigos de la Iglesia y del Sultanato de Hierro, sin que haya pecador ni bestia infernal fuera del alcance del vivisector impregnado de toxinas del Biólogo de Combate. Los Biólogos de Combate son miembros de la Oficina Pontificia de Guerra Biológica o, en el caso del Sultanato de Hierro, de la Escuela Al-Bistami de los Noventa y Nueve Nombres, que instruye de forma similar a aprendices de alquimista fracasados. Estos eruditos se especializan en vivisecciones en el campo de batalla y en recoger muestras de los más poderosos siervos del Infierno para estudiarlos, con la perpetua esperanza de hallar la forma de desarrollar nuevas armas capaces de devolver a la oscuridad a las criaturas del Abismo. Por su adiestramiento, el condicionamiento hipnótico y la exposición constante a especímenes capturados, el Biólogo de Combate entra en trance de batalla al enfrentarse a criaturas que normalmente infunden",
+   "pertrechos": "un Biólogo de Combate siempre tiene Armadura Estándar, Granadas de Gas, una Máscara de Gas y un Vivisector (▸ véase más abajo).",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Vivisección en el Campo de Batalla",
+     "siempre que un Biólogo de Combate forme parte de tu Banda, añade la Gesta Gloriosa Reunir Conocimiento a las disponibles normalmente en cada escenario que juegues.\n• Reunir Conocimiento: completas esta Gesta Gloriosa si 3 o más miniaturas enemigas quedan Fuera de Combate mientras están a 1\" o menos de un Biólogo de Combate amigo."
+    ],
+    [
+     "Especímenes Preciados",
+     "cuando un Biólogo de Combate deje Fuera de Combate con un Ataque Cuerpo a Cuerpo a una miniatura enemiga con la Palabra Clave DEMONÍACO y/o GRIAL NEGRO, coloca 1 MARCADOR DE BENDICIÓN… (N. del T.: la frase está cortada en el original; lo lógico es que el marcador se coloque junto al Biólogo de Combate)"
+    ]
+   ],
+   "claves": "(N. del T.: el original no incluye la línea de Palabras Clave de esta miniatura; como los demás Mercenarios, debería tener al menos MERCENARIO)",
+   "fijos": [
+    "Armadura Estándar",
+    "Granadas de Gas",
+    "Máscara de Gas"
+   ],
+   "propios": [
+    {
+     "nombre": "Vivisector",
+     "en": "Vivisector",
+     "tipo": "2 Manos",
+     "alcance": "C/C",
+     "claves": "BLOQUEO, APARATOSO",
+     "reglas": [
+      [
+       "Infligir Dolor",
+       "si un ataque hecho con esta arma es un Éxito Crítico y el objetivo no queda Fuera de Combate, está montado en una peana de 40 mm o menos y no tiene la Palabra Clave ARTIFICIAL, debes hacer con él un movimiento forzado de D3\". El movimiento debe ser en línea recta alejándose directamente de la miniatura atacante, cuenta como un movimiento de retirada y provoca ataques gratuitos. Si un ataque gratuito hecho con esta arma hace que el objetivo haga un segundo movimiento forzado, suma D3\" a la distancia del movimiento forzado, pero no lo ataques de nuevo. Durante un movimiento forzado causado por esta regla, la miniatura no puede mover a 1\" o menos de un enemigo, Escalar, Saltar ni Saltar hacia abajo."
+      ],
+      [
+       "Amplificador de Dolor",
+       "reduce en 1 la tirada necesaria para lograr un Éxito Crítico en un Ataque Cuerpo a Cuerpo hecho con esta arma por cada MARCADOR DE SANGRE que haya junto al objetivo. Por ejemplo, un enemigo con 1 MARCADOR DE SANGRE sufrirá un Éxito Crítico con una tirada de 11+."
+      ]
+     ]
+    }
+   ],
+   "sinArmeria": true,
+   "para": [
+    "NUEVA ANTIOQUÍA",
+    "SULTANATO"
+   ],
+   "alineamiento": "Fiel"
+  },
+  {
+   "nombre": "Observador",
+   "en": "Observer",
+   "min": 0,
+   "max": 1,
+   "coste": 5,
+   "moneda": "g",
+   "mov": "8\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+2 DADOS",
+   "arm": "-1",
+   "peana": "32 mm",
+   "desc": "y PEREGRINO. Esta orden de monjes guerreros vive en absoluta soledad y perfecciona mente y cuerpo para convertirse en armas vivientes de la Mano de Dios. Una vez que un soldado ingresa en la orden, rara vez abandona el Templo de la Palabra, con la única excepción de cuando se lo convoca al campo de batalla, donde sus capacidades únicas pueden inclinar decisivamente la balanza en favor de los Fieles. La más mínima perturbación de sus oraciones o de su adiestramiento podría romper su conexión con el Señor de toda la Creación. Por ello, los Observadores pasan los días y las noches en celdas apartadas y enclaustradas cuando no practican sus rigurosas disciplinas marciales y mentales.",
+   "pertrechos": "un Observador siempre tiene Armadura Estándar, un Casco de Combate, una Máscara de Gas, un Botiquín y una Lanza del Sínodo (▸ véase más abajo).",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Ojo de Dios",
+     "puedes repetir las Tiradas de Éxito y las Tiradas de Éxito Arriesgadas falladas de un Observador. Si lo haces y alguno de los dados repetidos saca un 1, la tirada se considera un Fallo, el Observador queda Derribado y su Activación termina de inmediato."
+    ],
+    [
+     "Fuga Temporal",
+     "añade -1 DADO a las tiradas de los Ataques a Distancia y los Ataques Cuerpo a Cuerpo cuyo objetivo sea un Observador."
+    ],
+    [
+     "ACCIÓN Voz de Dios",
+     "un Observador puede realizar una ACCIÓN de Voz de Dios. Si lo hace, haz una Tirada de Éxito Arriesgada por él. Si es un Éxito o un Éxito Crítico, elige 1 miniatura (amiga o enemiga), en cualquier lugar del campo de batalla, que no haya sido Activada este Turno. La Activación del Observador termina entonces, y la de la otra miniatura comienza de inmediato."
+    ]
+   ],
+   "claves": "MERCENARIO",
+   "fijos": [
+    "Armadura Estándar",
+    "Casco de Combate",
+    "Máscara de Gas",
+    "Botiquín"
+   ],
+   "propios": [
+    {
+     "nombre": "Lanza del Sínodo",
+     "en": "Spear of the Synod",
+     "tipo": "1 Mano",
+     "alcance": "C/C",
+     "claves": "BLOQUEO, HENDER 2",
+     "reglas": [
+      [
+       "",
+       "¿No te lo he mandado yo? Sé fuerte y valiente. No temas ni desmayes, porque el SEÑOR tu DIOS está contigo dondequiera que vayas. — Josué 1:9, Nueva Biblia Sincrética Ortodoxa"
+      ]
+     ]
+    }
+   ],
+   "sinArmeria": true,
+   "para": [
+    "NUEVA ANTIOQUÍA",
+    "PEREGRINO"
+   ],
+   "alineamiento": "Fiel"
+  },
+  {
+   "nombre": "Guardián de las Escrituras",
+   "en": "Scripture Guardian",
+   "min": 0,
+   "max": 1,
+   "coste": 7,
+   "moneda": "g",
+   "mov": "6\"/Infantería",
+   "dist": "+2 DADOS",
+   "cac": "+1 DADO",
+   "arm": "-2",
+   "peana": "40 mm",
+   "desc": "Tiene el mismo alineamiento que la Banda que lo recluta. Los orígenes de los Guardianes de las Escrituras siguen envueltos en el misterio, aunque los rumores apuntan a que los crearon los grandes maestros de la Cábala. Los relatos sobre su existencia empezaron a circular en los primeros días de la Gran Guerra, cuando la destrucción de Jerusalén sacó a la luz tumbas y lugares de descanso sagrados. Quienes antaño fueron enterrados en paz vagan ahora por la tierra desdichada y",
+   "pertrechos": "un Guardián de las Escrituras siempre tiene Armadura Reforzada, un Casco de Combate y Escritura Vengativa. Además, debe tener dos Armas Cuerpo a Cuerpo de 1 Mano o un Arma Cuerpo a Cuerpo de 2 Manos. Debes comprar las Armas Cuerpo a Cuerpo de las Tablas de Armería de tu Facción a su coste normal y cumplir las estipulaciones que se apliquen a las armas elegidas (p. ej., Solo ÉLITE, Límite: 1, etc.). Las armas elegidas tienen la Palabra Clave INNATO.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Lento",
+     "considera que un Guardián de las Escrituras tiene una Característica de Movimiento de 3\"/ Infantería cuando realiza una ACCIÓN de Carrera."
+    ]
+   ],
+   "claves": "MERCENARIO, GÓLEM",
+   "fijos": [
+    "Armadura Reforzada",
+    "Casco de Combate"
+   ],
+   "propios": [
+    {
+     "nombre": "Escritura Vengativa",
+     "en": "Vengeful Scripture",
+     "tipo": "Especial",
+     "alcance": "18\"",
+     "claves": "ASALTO, IGNORA COBERTURA",
+     "reglas": [
+      [
+       "Deshacer",
+       "añade +1 MODIFICADOR DE HERIDA por cada MARCADOR DE SANGRE que tenga el enemigo (además de los beneficios que recibas si los gastas para afectar a la Tirada de Herida). Si la Tirada de Éxito de un Ataque a Distancia hecho con Escritura Vengativa es un Éxito Crítico, haz una Tirada de Herida por la miniatura enemiga con IGNORA ARMADURA y añade +1 DADO DE HERIDA y un +1 MODIFICADOR DE HERIDA por cada MARCADOR DE SANGRE que tenga la miniatura enemiga, además del +1 MODIFICADOR DE HERIDA por cada MARCADOR DE SANGRE que tenga la miniatura enemiga."
+      ],
+      [
+       "Pronunciada",
+       "una miniatura puede hacer un Ataque a Distancia con Escritura Vengativa aunque esté a 1\" o menos de una miniatura enemiga. Si lo hace, debe tener como objetivo a una miniatura enemiga a 1\" o menos, y no tires para determinar el objetivo al azar."
+      ]
+     ]
+    }
+   ],
+   "sinArmeria": true,
+   "para": [
+    "*"
+   ],
+   "alineamiento": "*"
+  },
+  {
+   "nombre": "Faris Mameluco",
+   "en": "Mamluk Faris",
+   "min": 0,
+   "max": 1,
+   "coste": 4,
+   "moneda": "g",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "-2 (-3)",
+   "peana": "32 mm",
+   "desc": "y SULTANATO. Los mamelucos son el eco de una época pasada, los últimos vestigios de la élite guerrera que antaño gobernó un gran imperio en el norte de África. Sufrieron pérdidas atroces en las primeras etapas de la Gran Guerra, cuando las legiones del demonio Zalambuer salieron de la Puerta del Infierno. Los fatimíes condujeron a sus fuerzas mamelucas en una desesperada campaña para recuperar el Levante, pero de su suerte no hay relato. No regresaron victoriosos, y en su lugar los esclavos de Yahannam barrieron el Sinaí como un viento maligno y arrasaron Alejandría y El Cairo. Los mamelucos supervivientes lucharon con encono por proteger sus hogares, pero en vano. Demasiado orgullosos para abandonar a la oscuridad su suelo ancestral, algunos de los últimos mamelucos rechazaron el llamamiento a emigrar tras la Muralla de Hierro. En su lugar se dispersaron por las tierras que antaño gobernaron, decididos a seguir luchando y a librar una guerra oculta que ha durado desde entonces. Hasta el día de hoy, los caballeros mamelucos juegan un juego mortal de sombra y acero. Golpean con emboscadas e incursiones súbitas a lo largo del frente egipcio, hostigan a las legiones de Mammón, se ganan la vida como espadas a sueldo, libran una guerra sin fin contra los Herejes y componen poemas de lamento en memoria de sus patrias perdidas y devastadas. Generaciones de guerra ininterrumpida han hecho de los mamelucos guerreros sin par, pues los padres transmiten a sus hijos los antiguos secretos de la furūsīyah, un código de equitación, destreza marcial y valentía.",
+   "pertrechos": "un Faris Mameluco siempre tiene Armadura Reforzada, un Casco de Combate y un Jezail con Munición Alquímica de la Lista de Facción del Sultanato de Hierro (▸ véase Pertrechos en el Compendio del Sultanato de la Muralla de Hierro). Además, siempre tiene una Gran Espada, o un Arma de Asta y un Escudo de Trinchera, o una Pistola y una Espada/Hacha. Decide qué Pertrechos tiene al reclutarlo; puedes cambiar la combinación en cada Paso de Intendencia. El Faris Mameluco tiene una Característica de Armadura de -3 si tiene un Escudo de Trinchera y de -2 si no lo tiene.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Corcel Autómata",
+     "si el escenario que juegas permite que los Infiltradores usen sus reglas especiales de despliegue, después de que se hayan desplegado los Infiltradores puedes desplegar al Faris Mameluco a 1\" o menos de cualquier borde del campo de batalla y a más de 8\" de las miniaturas enemigas."
+    ],
+    [
+     "Destreza Marcial",
+     "los mamelucos son discípulos de la furūsīyah, la disciplina caballeresca transmitida de generación en generación; la practican sin cesar y por ello tienen pocos iguales. La Gran Espada del mameluco no tiene la Palabra Clave PESADO, y el Jezail que lleva un Faris Mameluco tiene la Palabra Clave ASALTO y la estipulación Combo de Escudo."
+    ],
+    [
+     "Hermanos Juramentados",
+     "cuando reclutes un Faris Mameluco para tu Banda, antes de añadirlo a tu hoja puedes decir que formará un EQUIPO DE FUEGO con otra miniatura de tu Banda que tenga la Palabra Clave ÉLITE. Ambas obtienen la Palabra Clave EQUIPO DE FUEGO. Ten en cuenta que el EQUIPO DE FUEGO del Faris Mameluco se suma a los demás EQUIPOS DE FUEGO que pueda tener tu Banda, y que si un Faris Mameluco está en un EQUIPO DE FUEGO con una miniatura de una Banda de Nueva Antioquía, solo la miniatura de esta Banda puede usar la regla especial Ataque Concentrado."
+    ]
+   ],
+   "claves": "MERCENARIO, IGNORA ARMA DE MANO SECUNDARIA",
+   "fijos": [
+    "Armadura Reforzada",
+    "Casco de Combate",
+    "Jezail"
+   ],
+   "sinArmeria": true,
+   "para": [
+    "NUEVA ANTIOQUÍA",
+    "SULTANATO"
+   ],
+   "alineamiento": "Fiel"
+  },
+  {
+   "nombre": "Brujo Goético",
+   "en": "Goetic Warlock",
+   "min": 0,
+   "max": 1,
+   "coste": 4,
+   "moneda": "g",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "-2",
+   "peana": "40 mm",
+   "desc": "y LA CORTE. Los Brujos Goéticos son creaciones de pesadilla forjadas en las fábricas de muerte del Tercer Círculo del Infierno. Sacerdotes, profetas, vicarios, rectores y monjes capturados son torturados en máquinas diabólicas que les queman la carne con fuego infernal, encierran sus esqueletos aún vivos en armaduras infernales y los estampan con runas goéticas. El proceso es tan agónico que las víctimas, movidas por la desesperación, aceptan de buen grado pactos demoníacos en busca del fin de su insoportable sufrimiento. Así nace un nuevo Brujo Goético, ahora un depredador despiadado, impulsado a dar caza a los mismos mortales a los que una vez juró proteger.",
+   "pertrechos": "un Brujo Goético siempre tiene Armadura Reforzada y Garras de Hierro Desolladoras (▸ véase más abajo).",
+   "poderes": "un Brujo Goético siempre tiene los Poderes Goéticos Mirada Necrótica y Portal Goético (▸ véase más abajo). No puede perder ni reemplazar estos Poderes Goéticos.",
+   "capacidades": [
+    [
+     "Magia Goética",
+     "un Brujo Goético usa Hechizos Goéticos y puede realizar ACCIONES de Lanzar Hechizo (▸ véase Hechizos Goéticos en el Reglamento de Trench Crusade). La forma en que paga el coste de sus hechizos depende de la Banda:\n• En una Banda de las Legiones Herejes, los Brujos Goéticos usan MARCADORES DE SANGRE de miniaturas enemigas o de miniaturas de Desdichado amigas en lugar de MARCADORES DE PECADO para pagar el coste de sus Hechizos.\n• En una Banda de la Corte de la Serpiente de Siete Cabezas, los Brujos Goéticos tienen las reglas especiales Sufrimiento Mortal y Perversión de la Ley de Dios (véase MARCADORES DE PECADO en las Reglas Especiales de la Corte).\n• En una Variante de Banda de la Corte, los Brujos Goéticos tienen la regla con la que esa Variante sustituye a Sufrimiento Mortal."
+    ],
+    [
+     "Presencia Perturbadora",
+     "tu adversario no puede retirar MARCADORES DE SANGRE de sus miniaturas mientras estén a 1\" o menos de un Brujo Goético."
+    ]
+   ],
+   "claves": "MERCENARIO, ARTIFICIAL, DEMONÍACO, MIEDO",
+   "fijos": [
+    "Armadura Reforzada"
+   ],
+   "propios": [
+    {
+     "nombre": "Garras de Hierro Desolladoras",
+     "en": "Flaying Iron Claws",
+     "tipo": "2 Manos",
+     "alcance": "C/C",
+     "claves": "HENDER 2, CRÍTICO",
+     "reglas": [
+      [
+       "Abrazo de Púas",
+       "una miniatura enemiga a 1\" o menos de un Brujo Goético no puede realizar una ACCIÓN de Retirada. Además, coloca 1 MARCADOR DE SANGRE junto a las miniaturas enemigas que se Activen a 1\" o menos de un Brujo Goético."
+      ]
+     ]
+    }
+   ],
+   "sinArmeria": true,
+   "para": [
+    "HEREJE",
+    "LA CORTE"
+   ],
+   "alineamiento": "Caído"
+  },
+  {
+   "nombre": "Devorador de Pecados",
+   "en": "Sin Eater",
+   "min": 0,
+   "max": 1,
+   "coste": 6,
+   "moneda": "g",
+   "mov": "6\"/Infantería",
+   "dist": "-",
+   "cac": "+2 DADOS",
+   "arm": "-2",
+   "peana": "50 mm",
+   "desc": ", GRIAL NEGRO y LA CORTE. Los Devoradores de Pecados fueron antaño hombres y mujeres mortales, pero su codicia desmedida, combinada con la influencia corruptora de la Puerta del Infierno, los convirtió en una forma abominable que se corresponde con su inmundicia interior. Se cuentan entre las pocas criaturas ajenas a los seguidores de Belcebú que este considera dignas, pues su gula sin límites refleja su esencia.",
+   "pertrechos": "un Devorador de Pecados siempre tiene Armadura Reforzada, un Casco de Combate y un Mazo Ablandador (▸ véase más abajo).",
+   "poderes": "",
+   "capacidades": [
+    [
+     "ACCIÓN Devorar al Culpable",
+     "un Devorador de Pecados puede realizar una ACCIÓN de Devorar al Culpable. Si lo hace, elige 1 miniatura (amiga o enemiga) que esté a 1\" o menos de él y montada en una peana de 40 mm o menos. Si la miniatura es enemiga, haz una Tirada de Éxito\nArriesgada por el Devorador de Pecados. Si es amiga, haz una Tirada de Éxito por él con +1 DADO. Si es un Éxito o un Éxito Crítico, la miniatura elegida es devorada y se le aplican las siguientes reglas:\n• Aparta la miniatura junto con los marcadores que tenga. Está dentro del Devorador de Pecados y no se la puede afectar de ningún modo ni puede realizar ACCIONES, salvo como se describe a continuación. Sin embargo, los MARCADORES DE SANGRE y los MARCADORES DE PECADO de la miniatura devorada se pueden retirar para pagar el coste de Hechizos Goéticos. Mientras esté dentro del Devorador de Pecados, se la considera Derribada a efectos de Iniciativa y Chequeos de Moral.\n• Un Devorador de Pecados solo puede tener 1 miniatura devorada a la vez. Además, tiene la Palabra Clave REGENERACIÓN 1 mientras tenga una miniatura devorada.\n• Cuando un Devorador de Pecados sufra un resultado de Fuera de Combate en la Tabla de Heridas (aunque se convierta en uno de Derribada por la Palabra Clave DURO), despliega la miniatura devorada a 1\" o menos de él y colócala Derribada. Las miniaturas así desplegadas se pueden colocar a 1\" o menos de miniaturas enemigas. Si es imposible, la miniatura queda Fuera de Combate. Si el Devorador de Pecados quedó Fuera de Combate, retíralo del campo de batalla después de desplegar la miniatura devorada.\n• Si una miniatura devorada sigue dentro de un Devorador de Pecados cuando termina la partida, se considera que ha quedado Fuera de Combate.\n• Cada vez que el Devorador de Pecados sea Activado, coloca 1 MARCADOR DE SANGRE junto a la miniatura devorada. En cuanto tenga 6 MARCADORES DE SANGRE, queda Fuera de Combate de inmediato (aunque tenga DURO u otra regla que lo impediría) y deja de considerarse que está dentro del Devorador de Pecados.\n• Un Devorador de Pecados que tenga una miniatura devorada en su interior puede realizar una ACCIÓN de Purgar. Si lo hace, despliega la miniatura devorada a 1\" o menos de él y colócala Derribada. Si no puedes hacerlo por culpa del terreno u otras miniaturas, permanece en su interior. Ten en cuenta que, a diferencia de las reglas normales de colocación de miniaturas, puedes desplegar a la miniatura enemiga a 1\" o menos del Devorador de Pecados de tal modo que caiga. Una vez liberada, la miniatura puede ser Activada con normalidad. Un Devorador de Pecados no puede elegir como objetivo de la ACCIÓN Devorar al Culpable a una miniatura que haya purgado en la misma Activación."
+    ],
+    [
+     "Hambre de Pecado",
+     "si un Devorador de Pecados forma parte de una Banda de la Corte de la Serpiente de Siete Cabezas, coloca 2 MARCADORES DE PECADO junto a él al inicio de cada Activación en la que tenga una miniatura devorada."
+    ]
+   ],
+   "claves": "MERCENARIO, DEMONÍACO, MIEDO, FUERTE, DURO",
+   "fijos": [
+    "Armadura Reforzada",
+    "Casco de Combate"
+   ],
+   "propios": [
+    {
+     "nombre": "Mazo Ablandador",
+     "en": "Tenderiser Maul",
+     "tipo": "2 Manos",
+     "alcance": "C/C",
+     "claves": "+1 MODIFICADOR DE HERIDA, PESADO",
+     "reglas": [
+      [
+       "Triturar",
+       "cuando una miniatura armada con un Mazo Ablandador realice una ACCIÓN de Combate, debes elegir si da un Golpe Aplastante o un Golpe en Arco.\n• Golpe Aplastante: las Tiradas de Herida de un ataque hecho con un Golpe Aplastante tienen la Palabra Clave +2 MODIFICADOR DE HERIDA en lugar de +1 MODIFICADOR DE HERIDA."
+      ]
+     ]
+    }
+   ],
+   "sinArmeria": true,
+   "para": [
+    "HEREJE",
+    "GRIAL NEGRO",
+    "LA CORTE"
+   ],
+   "alineamiento": "Caído"
+  }
+ ]
+}

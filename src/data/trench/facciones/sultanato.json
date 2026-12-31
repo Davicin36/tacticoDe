@@ -1,0 +1,1459 @@
+{
+ "id": "sultanato",
+ "nombre": "El Sultanato de la Muralla de Hierro",
+ "en": "The Sultanate of the Iron Wall",
+ "clave": "SULTANATO",
+ "alineamiento": "Fiel",
+ "crear": "Las Bandas del Sultanato de Hierro son Fieles y usan la Palabra Clave de Facción SULTANATO (salvo que se indique otra cosa).",
+ "reglas": [
+  [
+   "",
+   "a una Banda del Sultanato de Hierro no se le aplica ninguna regla especial."
+  ]
+ ],
+ "armeria": [
+  {
+   "nombre": "Alaybozan",
+   "en": "Alaybozan",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Solo Zapadores del Sultanato, Combo de Escudo",
+   "solo": [
+    "Zapadores del Sultanato"
+   ],
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Cañón de Llamas",
+   "en": "Flame Cannon",
+   "cat": "Armas a Distancia",
+   "coste": 60,
+   "moneda": "d",
+   "restr": "Solo Toro de Bronce, Límite: 1",
+   "limite": 1,
+   "solo": [
+    "Toro de Bronce"
+   ]
+  },
+  {
+   "nombre": "Lanzallamas",
+   "en": "Flamethrower",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Límite: 3",
+   "limite": 3
+  },
+  {
+   "nombre": "Jezail",
+   "en": "Jezzail",
+   "cat": "Armas a Distancia",
+   "coste": 7,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Ametralladora",
+   "en": "Machine Gun",
+   "cat": "Armas a Distancia",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Bombarda M.U.R.A.D.",
+   "en": "M.U.R.A.D. Bombard",
+   "cat": "Armas a Distancia",
+   "coste": 50,
+   "moneda": "d",
+   "restr": "Solo Toro de Bronce, Límite: 1",
+   "limite": 1,
+   "solo": [
+    "Toro de Bronce"
+   ]
+  },
+  {
+   "nombre": "Mosquete",
+   "en": "Musket",
+   "cat": "Armas a Distancia",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Pistola",
+   "en": "Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 6,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Escopeta",
+   "en": "Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Jezail de Asedio",
+   "en": "Siege Jezzail",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Fusil de Francotirador",
+   "en": "Sniper Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 35,
+   "moneda": "d",
+   "restr": "Solo ÉLITE y Jenízaros, Límite: 2",
+   "limite": 2,
+   "solo": [
+    "ÉLITE",
+    "Jenízaros"
+   ]
+  },
+  {
+   "nombre": "Daga de Asesino",
+   "en": "Assassin's Dagger",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo Asesino del Sultanato",
+   "solo": [
+    "Asesino del Sultanato"
+   ]
+  },
+  {
+   "nombre": "Bayoneta",
+   "en": "Bayonet",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 2,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Gran Martillo/Mazo",
+   "en": "Great Hammer/Maul",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Gran Espada/Hacha",
+   "en": "Great Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 12,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Alabarda-Fusil",
+   "en": "Halberd-Gun",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Combo de Escudo, Límite:",
+   "solo": [
+    "ÉLITE"
+   ],
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Arma de Asta",
+   "en": "Polearm",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 7,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Espada/Hacha",
+   "en": "Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 4,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Zulfiqar de Titán",
+   "en": "Titan Zulfiqar",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Solo Toro de Bronce",
+   "solo": [
+    "Toro de Bronce"
+   ]
+  },
+  {
+   "nombre": "Porra de Trinchera",
+   "en": "Trench Club",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cuchillo de Trinchera",
+   "en": "Trench Knife",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 1,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas de Fragmentación",
+   "en": "Frag Grenades",
+   "cat": "Granadas",
+   "coste": 7,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas de Gas",
+   "en": "Gas Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Límite: 4",
+   "limite": 4
+  },
+  {
+   "nombre": "Granadas Incendiarias",
+   "en": "Incendiary Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Solo Alquimista Yabiriano",
+   "solo": [
+    "Alquimista Yabiriano"
+   ]
+  },
+  {
+   "nombre": "Escudo de Trinchera",
+   "en": "Trench Shield",
+   "cat": "Escudos",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Armadura de Alquimista",
+   "en": "Alchemist Armour",
+   "cat": "Armaduras",
+   "coste": 50,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Límite: 1",
+   "limite": 1,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Armadura Reforzada",
+   "en": "Reinforced Armour",
+   "cat": "Armaduras",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Solo ÉLITE y Jenízaros",
+   "solo": [
+    "ÉLITE",
+    "Jenízaros"
+   ]
+  },
+  {
+   "nombre": "Armadura Estándar",
+   "en": "Standard Armour",
+   "cat": "Armaduras",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Kit de Al-inbiq",
+   "en": "Al-inbīq Kit",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo Alquimista Yabiriano",
+   "solo": [
+    "Alquimista Yabiriano"
+   ]
+  },
+  {
+   "nombre": "Munición Alquímica",
+   "en": "Alchemical Ammunition",
+   "cat": "Equipo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Fuego Alquímico",
+   "en": "Alchemical Fire",
+   "cat": "Equipo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Límite: 3",
+   "limite": 3,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Prismáticos",
+   "en": "Binoculars",
+   "cat": "Equipo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Capa de Alamut",
+   "en": "Cloak of Alamut",
+   "cat": "Equipo",
+   "coste": 25,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Límite: 1",
+   "limite": 1,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Casco de Combate",
+   "en": "Combat Helmet",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Tocado",
+   "tocado": true
+  },
+  {
+   "nombre": "Munición Corrosiva",
+   "en": "Corrosive Ammunition",
+   "cat": "Equipo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Límite: 5",
+   "limite": 5
+  },
+  {
+   "nombre": "Máscara de Gas",
+   "en": "Gas Mask",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Reliquia Sagrada",
+   "en": "Holy Relic",
+   "cat": "Equipo",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Pala de Márid",
+   "en": "Marid Shovel",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo Toro de Bronce",
+   "solo": [
+    "Toro de Bronce"
+   ]
+  },
+  {
+   "nombre": "Botiquín",
+   "en": "Medi-kit",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Kit de Montañero",
+   "en": "Mountaineer Kit",
+   "cat": "Equipo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Instrumento Musical",
+   "en": "Musical Instrument",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Pala",
+   "en": "Shovel",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Ave Anqa Takwin",
+   "en": "Takwin Anqā Bird",
+   "cat": "Equipo",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Solo ÉLITE, Límite: 1",
+   "limite": 1,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Bandera de Tropa",
+   "en": "Troop Flag",
+   "cat": "Equipo",
+   "coste": 1,
+   "moneda": "g",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Amuleto del Viento",
+   "en": "Wind Amulet",
+   "cat": "Equipo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  }
+ ],
+ "propios": [
+  {
+   "nombre": "Kit de Al-inbiq",
+   "en": "Al-inbīq Kit",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "–",
+   "reglas": [
+    [
+     "ACCIÓN ʿIlm al-Mīzān",
+     "una miniatura con un Al-inbiq puede realizar una ACCIÓN de ʿIlm al-Mīzān si no está a 1\" o menos de ninguna miniatura enemiga. Si lo hace, haz una Tirada de Éxito Arriesgada por ella. Si es un Éxito o un Éxito Crítico, elige 1 miniatura amiga con la Palabra Clave ARTIFICIAL a 6\" o menos del Alquimista Yabiriano y en su Línea de Visión. La miniatura elegida puede levantarse sin coste para su movimiento, y puedes retirar de ella hasta D3 MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN."
+    ]
+   ]
+  },
+  {
+   "nombre": "Alaybozan",
+   "en": "Alaybozan",
+   "tipo": "2 Manos",
+   "alcance": "12\"",
+   "claves": "ESCOPETA, METRALLA",
+   "reglas": []
+  },
+  {
+   "nombre": "Munición Alquímica",
+   "en": "Alchemical Ammunition",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "MUNICIÓN (+1 DADO)",
+   "reglas": [
+    [
+     "Senda Guiada",
+     "la Munición Alquímica solo se puede usar con un Alaybozan (aunque tenga la Palabra Clave METRALLA), una Alabarda-Fusil (aunque sea un Arma Cuerpo a Cuerpo), un Jezail o un Jezail de Asedio."
+    ]
+   ]
+  },
+  {
+   "nombre": "Armadura de Alquimista",
+   "en": "Alchemist Armour",
+   "tipo": "Armadura",
+   "alcance": "–",
+   "claves": "-2 MODIFICADOR DE HERIDA, ANULA FUEGO, ANULA GAS",
+   "reglas": [
+    [
+     "Protección contra el Daño",
+     "añade -1 DADO DE HERIDA a las Tiradas de Herida de los ataques hechos con Armas con las Palabras Clave FUEGO o GAS contra una miniatura que tenga Armadura de Alquimista, aunque el arma atacante tenga la Palabra Clave IGNORA ARMADURA."
+    ]
+   ]
+  },
+  {
+   "nombre": "Fuego Alquímico",
+   "en": "Alchemical Fire",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "–",
+   "reglas": [
+    [
+     "Llama sin Trabas",
+     "la Palabra Clave ANULA FUEGO no afecta a los Ataques a Distancia hechos por una miniatura con Fuego Alquímico."
+    ]
+   ]
+  },
+  {
+   "nombre": "Daga de Asesino",
+   "en": "Assassin's Dagger",
+   "tipo": "1 Mano",
+   "alcance": "C/C",
+   "claves": "+1 MODIFICADOR DE HERIDA, CRÍTICO",
+   "reglas": [
+    [
+     "Ataque Cortante",
+     "si una Daga de Asesino hace que se coloque al menos un MARCADOR DE SANGRE junto a la miniatura objetivo, el Asesino puede usar una ACCIÓN de Carrera para retirarse en la misma Activación. Además, si el Asesino se retira (con una Carrera o con la ACCIÓN de Retirada normal) durante la misma Activación, las miniaturas enemigas a 1\" o menos no pueden hacer ataques gratuitos."
+    ]
+   ]
+  },
+  {
+   "nombre": "Capa de Alamut",
+   "en": "Cloak of Alamut",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "–",
+   "reglas": [
+    [
+     "Camuflarse",
+     "añade -1 DADO adicional a las Tiradas de Éxito de los Ataques a Distancia cuyo objetivo sea una miniatura con una Capa de Alamut si el objetivo tiene el modificador de Cobertura a los Ataques a Distancia."
+    ]
+   ]
+  },
+  {
+   "nombre": "Munición Corrosiva",
+   "en": "Corrosive Ammunition",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "MUNICIÓN (PERFORANTE)",
+   "reglas": [
+    [
+     "Preparado Volátil",
+     "la Munición Corrosiva solo se puede usar con un Alaybozan (aunque tenga la Palabra Clave METRALLA), una Alabarda-Fusil (aunque sea un Arma Cuerpo a Cuerpo), un Jezail o un Jezail de Asedio."
+    ]
+   ]
+  },
+  {
+   "nombre": "Cañón de Llamas",
+   "en": "Flame Cannon",
+   "tipo": "1 Mano",
+   "alcance": "12\"",
+   "claves": "ASALTO, FUEGO, PESADO, IGNORA ARMADURA",
+   "reglas": [
+    [
+     "Fuego Griego",
+     "cuando se use un Cañón de Llamas para hacer un Ataque a Distancia, elige como objetivo un punto visible del suelo, de una pieza de terreno o de la peana de una miniatura que esté a 12\" o menos de la miniatura atacante. A efectos de este ataque, las miniaturas no bloquean la Línea de Visión (el terreno la bloquea con normalidad). Mide una línea recta de 1 mm de ancho hasta el punto objetivo desde el punto más cercano de la peana de la miniatura atacante. Haz una Tirada de Herida por cada miniatura (amiga o enemiga) que toque la línea, salvo la propia miniatura atacante. Además, haz una Tirada de Herida por cada miniatura amiga que no haya tocado la línea pero esté a 1\" o menos de una miniatura enemiga que sí haya tocado."
+    ]
+   ]
+  },
+  {
+   "nombre": "Alabarda-Fusil",
+   "en": "Halberd-Gun",
+   "tipo": "2 Manos",
+   "alcance": "24\"/C/C",
+   "claves": "+1 DADO DE HERIDA, ASALTO, BLOQUEO, APARATOSO, PESADO",
+   "reglas": []
+  },
+  {
+   "nombre": "Jezail",
+   "en": "Jezzail",
+   "tipo": "2 Manos",
+   "alcance": "18\"",
+   "claves": "-",
+   "reglas": []
+  },
+  {
+   "nombre": "Pala de Márid",
+   "en": "Marid Shovel",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "PESADO",
+   "reglas": [
+    [
+     "Herramienta Industrial",
+     "un Toro de Bronce equipado con una Pala de Márid que comience la partida en terreno Abierto tiene la Palabra Clave COBERTURA hasta que se aleje de su posición inicial. Además, puede usarla como si fuera una Porra de Trinchera."
+    ]
+   ]
+  },
+  {
+   "nombre": "Bombarda M.U.R.A.D.",
+   "en": "M.U.R.A.D. Bombard",
+   "tipo": "1 Mano",
+   "alcance": "36\"",
+   "claves": "+1 DADO, EXPLOSIÓN 3\", PESADO, DISPERSIÓN",
+   "reglas": [
+    [
+     "Estallido Resonante",
+     "si la Tirada de Éxito de un Ataque a Distancia con una Bombarda M.U.R.A.D. cuyo objetivo sea una miniatura enemiga es un Éxito o un Éxito Crítico, o si el ataque es un Fallo y el punto objetivo se dispersa hasta la peana de una miniatura, aplica el efecto de la Palabra Clave LETAL a la Tirada de Herida de esa miniatura. Todas las demás miniaturas atrapadas en el radio de explosión de la Bombarda, o que estén en él si no impactó en la miniatura objetivo ni se dispersó hasta la peana de una miniatura, quedan Derribadas (no hagas una Tirada de Herida por ellas)."
+    ]
+   ]
+  },
+  {
+   "nombre": "Jezail de Asedio",
+   "en": "Siege Jezzail",
+   "tipo": "2 Manos",
+   "alcance": "30\"",
+   "claves": "+1 DADO DE HERIDA, PESADO",
+   "reglas": []
+  },
+  {
+   "nombre": "Ave Anqa Takwin",
+   "en": "Takwin Anqā Bird",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "–",
+   "reglas": [
+    [
+     "Causar Confusión",
+     "las Tiradas de Éxito de los Ataques Cuerpo a Cuerpo cuyo objetivo sea una miniatura con un Ave Anqa Takwin se convierten en Tiradas de Éxito Arriesgadas (no hay efecto adicional si ya lo son). Además, antes de que una miniatura enemiga a 1\" o menos de una miniatura con un Ave Anqa Takwin haga una retirada, el jugador rival debe hacer una Tirada de Éxito Arriesgada por ella. Si es un Fallo, la miniatura enemiga no puede retirarse y su Activación termina. Si es un Éxito o un Éxito Crítico, puede retirarse con normalidad."
+    ]
+   ]
+  },
+  {
+   "nombre": "Zulfiqar de Titán",
+   "en": "Titan Zulfiqar",
+   "tipo": "1 Mano",
+   "alcance": "C/C",
+   "claves": "+2 MODIFICADOR DE HERIDA, CRÍTICO, PESADO",
+   "reglas": []
+  },
+  {
+   "nombre": "Amuleto del Viento",
+   "en": "Wind Amulet",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "–",
+   "reglas": [
+    [
+     "Ráfagas de Viento",
+     "una vez por partida, cuando Actives una miniatura que tenga un Amuleto del Viento, puedes declarar que lo usará antes de que realice ninguna ACCIÓN. Usarlo añade 3\" a la Característica de Movimiento de la miniatura durante el resto de la Activación.\nHay entre los míos quienes salen con ropajes de noche, mas yo me ciño los colores del día, pues todo hombre cuya muerte ha sido decretada debe ver acercarse su destino. — Las Hermanas de la Luna Creciente"
+    ]
+   ]
+  }
+ ],
+ "unidades": [
+  {
+   "nombre": "Yüzbaşı",
+   "en": "Yüzbaşı",
+   "min": 1,
+   "max": 1,
+   "coste": 75,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+2 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Una Banda del Sultanato de Hierro debe incluir 1 Yüzbaşı. Las expediciones militares al otro lado de la Gran Muralla de Hierro, a la Tierra de Nadie, entrañan muchos riesgos, y sus comandantes son oficiales de campo conocidos como Yüzbaşı. Se espera de ellos que dirijan desde el frente, y se los selecciona solo por mérito, sin tener en cuenta el linaje ni la riqueza. Los Yüzbaşı se eligen entre los mejores soldados del Sultanato, y las artes yabirianas endurecen sus cuerpos contra las heridas.",
+   "pertrechos": "un Yüzbaşı puede tener cualquier Pertrecho de las Tablas de Armería del Sultanato de Hierro.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Veterano Jenízaro",
+     "puedes hacer del Yüzbaşı un Veterano Jenízaro con la capacidad Mehterân por un coste de +5 ♛.\n• Mehterân: añade +1 DADO a las Tiradas de Éxito Arriesgadas de un Yüzbaşı que esté realizando una ACCIÓN de Carrera a 4\" o menos de una miniatura amiga con un Instrumento Musical (para un total de +2 DADOS, incluida la regla especial Fanfarria del Instrumento Musical)."
+    ],
+    [
+     "Mubarizun",
+     "se espera de un Yüzbaşı que se enfrente en combate personal a sus enemigos más poderosos e inspire a las tropas a la victoria con su destreza. Añade +1 DADO DE HERIDA a los ataques hechos por un Yüzbaşı si la miniatura objetivo tiene la Palabra Clave DURO."
+    ]
+   ],
+   "claves": "SULTANATO, ÉLITE, LÍDER, ANULA MIEDO, FUERTE, DURO"
+  },
+  {
+   "nombre": "Alquimista Yabiriano",
+   "en": "Jabirean Alchemist",
+   "min": 0,
+   "max": 1,
+   "coste": 55,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+2 DADOS",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "El Alquimista Yabiriano es un maestro de poderes esotéricos, capaz de controlar el fuego, el hielo, el metal y los líquidos, y de crear intrincados artefactos mecánicos y vida artificial, así como armas de potencia calamitosa. A cambio de la libertad de practicar sus artes, los Alquimistas suministran al Sultanato los incomparables Leones de Batalla Yabirianos y sirven en el frente, donde sus devastadores compuestos alquímicos derriten la carne de los huesos de los Infieles o disuelven hasta la más dura armadura enemiga.",
+   "pertrechos": "un Alquimista Yabiriano puede tener cualquier Pertrecho de las Tablas de Armería del Sultanato de Hierro.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Dominio de los Elementos",
+     "cuando esta miniatura sea desplegada por primera vez en una partida, después de aplicar los efectos de MUNICIÓN, puedes dar una de las siguientes Palabras Clave a todas las Armas a Distancia y Armas Cuerpo a Cuerpo del Alquimista Yabiriano: FUEGO, GAS o METRALLA. Todas las Armas tienen la misma Palabra Clave. Si el Arma ya la tiene, no la recibe por segunda vez."
+    ],
+    [
+     "ACCIÓN Cambio Elemental",
+     "un Alquimista Yabiriano puede realizar una ACCIÓN de Cambio Elemental. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura. Si es un Éxito o un Éxito Crítico, puedes cambiar la Palabra Clave de Dominio de los Elementos de todas las Armas del Alquimista por una de las otras dos opciones."
+    ]
+   ],
+   "claves": "SULTANATO, ÉLITE"
+  },
+  {
+   "nombre": "Asesino del Sultanato",
+   "en": "Sultanate Assassin",
+   "min": 0,
+   "max": 1,
+   "coste": 85,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Los Asesinos son una legendaria orden de guerreros místicos de los que se habla en susurros en todo el mundo por su secretismo y su crueldad. Son capaces de curvar el espacio y el tiempo mediante los rituales sagrados y los poderosos alucinógenos descubiertos por los magos de la orden. Con este poder esotérico merodean tras las líneas enemigas y dan caza a sus objetivos con despiadada eficacia. Pueden aparecer aparentemente en dos lugares a la vez, golpear a un enemigo con asombrosa velocidad y volver después atrás en el tiempo, a un momento unos latidos anterior, a salvo de toda represalia.",
+   "pertrechos": "un Asesino del Sultanato puede tener cualquier Pertrecho de las Tablas de Armería del Sultanato de Hierro.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Asesino Temporal",
+     "tras determinar la Bonificación de Carga de un Asesino del Sultanato que no haya realizado ya una ACCIÓN de Combate en su Activación, puedes decir que se dividirá en el tiempo. Si lo haces, elige una segunda miniatura enemiga como objetivo de la Carga (se aplican las reglas normales para elegir objetivo, pero las miniaturas enemigas elegidas como objetivos de la Carga no cuentan como miniaturas enemigas interpuestas). Después haz con el Asesino un movimiento de carga que termine a 1\" o menos de la primera miniatura elegida y realiza contra ella una ACCIÓN de Combate con una de sus Armas Cuerpo a Cuerpo. Tras resolverla, redespliega al Asesino a 1\" o menos de la segunda miniatura elegida y realiza contra ella una segunda ACCIÓN de Combate con la misma Arma Cuerpo a Cuerpo. El Asesino no puede realizar una ACCIÓN de Combate más adelante en la misma Activación."
+    ],
+    [
+     "Desliz Temporal",
+     "si tu adversario falla su Tirada de Éxito en un ataque contra un Asesino del Sultanato, puedes decir que este se deslizará a un momento del futuro. Si lo haces, puedes redesplegarlo en cualquier lugar a 6\" o menos de su ubicación original (medido de centro a centro de su peana) y a más de 1\" de las miniaturas enemigas. Si el ataque fallado se produjo porque el Asesino se estaba retirando, el movimiento de retirada termina después de redesplegarlo. Si el ataque fallado tiene la Palabra Clave DISPERSIÓN, redespliega al Asesino después de que el ataque se disperse, pero antes de determinar a quién alcanza la explosión."
+    ]
+   ],
+   "claves": "SULTANATO, ÉLITE, INFILTRADOR"
+  },
+  {
+   "nombre": "Azebs",
+   "en": "Azebs",
+   "min": 0,
+   "max": null,
+   "coste": 25,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "-1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Los Azebs son soldados reclutados en la multitud de provincias del Sultanato, donde una de cada veinte casas debe equipar y proporcionar un guerrero para servir al príncipe de Los que Creen. Sus superiores suelen usarlos como escaramuzadores ligeros para hostigar y fijar al enemigo mientras las tropas más pesadas se acercan para rematarlo.",
+   "pertrechos": "un Azeb puede tener cualquier Pertrecho de las Tablas de Armería del Sultanato de Hierro.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Escaramuzadores Ligeros",
+     "cualquier número de Azebs puede tener la Palabra Clave HOSTIGADOR con un coste de +5 ♛ cada uno."
+    ]
+   ],
+   "claves": "SULTANATO",
+   "mejoras": [
+    {
+     "nombre": "Escaramuzadores Ligeros",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "cualquier número de Azebs puede tener la Palabra Clave HOSTIGADOR con un coste de +5 ♛ cada uno."
+    }
+   ]
+  },
+  {
+   "nombre": "Zapadores del Sultanato",
+   "en": "Sultanate Sappers",
+   "min": 0,
+   "max": 2,
+   "coste": 50,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+0 DADOS",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Los Zapadores del Sultán son especialistas muy valorados, que atienden los grandes cañones de la Muralla de Hierro por mucho que les lancen sus enemigos. Se los reconoce fácilmente por las terribles quemaduras de todo su cuerpo, pues su poderosa artillería es propensa a recalentarse.",
+   "pertrechos": "un Zapador del Sultanato siempre tiene una Pala con la Palabra Clave INNATO. También puede tener cualquier Pertrecho de las Tablas de Armería del Sultanato de Hierro.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Desactivar Mina",
+     "cuando muevas a un Zapador del Sultanato hasta entrar en contacto con un Marcador o pieza de terreno con la Palabra Clave MINADO, puedes decir que se detendrá e intentará desactivar la mina. Si lo haces, haz una Tirada de Éxito Arriesgada por la miniatura. Si es un Éxito o un Éxito Crítico, el Marcador o pieza de terreno pierde la Palabra Clave MINADO."
+    ],
+    [
+     "ACCIÓN Fortificar",
+     "un Zapador del Sultanato puede realizar una ACCIÓN de Fortificar. Si lo hace, haz una Tirada de Éxito Arriesgada por él. Si es un Éxito o un Éxito Crítico, tiene la Palabra Clave COBERTURA hasta que se aleje de su posición actual."
+    ],
+    [
+     "Posiciones Avanzadas",
+     "cuando despliegues a un Zapador del Sultanato por primera vez en una partida, puedes desplegarlo hasta a 6\" de tu zona de despliegue y en contacto con una pieza de terreno de al menos ½\" de altura."
+    ],
+    [
+     "ACCIÓN Colocar Mina",
+     "un Zapador del Sultanato puede realizar una ACCIÓN de Colocar Mina si está en contacto con una pieza de terreno que mida como máximo 8\" por 8\" y no tenga la Palabra Clave MINADO. Si lo hace, haz una Tirada de Éxito por la miniatura y añade +2 DADOS a la tirada. Si es un Éxito o un Éxito Crítico, la pieza de terreno obtiene la Palabra Clave MINADO."
+    ]
+   ],
+   "claves": "SULTANATO, ANULA MINADO",
+   "fijos": [
+    "Pala"
+   ]
+  },
+  {
+   "nombre": "Leones de Jabir",
+   "en": "Lions of Jabir",
+   "min": 0,
+   "max": 2,
+   "coste": 60,
+   "moneda": "d",
+   "mov": "8\"/Infantería",
+   "dist": "-",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "50 mm",
+   "desc": "Bautizados por los mortíferos cazadores de las llanuras, los Leones de Jabir pueden adoptar muchas formas, y no todas son leoninas. Cada uno es una obra maestra única, cultivada según las habilidades y el arte del científico yabiriano que lo creó. La velocidad y la ferocidad de los Leones casi no tienen igual, y algunos poseen incluso extraños poderes otorgados por su nacimiento alquímico.",
+   "pertrechos": "un León de Jabir puede tener Armadura y/o un Amuleto del Viento de las Tablas de Armería del Sultanato de Hierro. No puede tener ningún otro Pertrecho.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Ágil",
+     "añade +1 DADO a la Tirada de Éxito Arriesgada cuando un León de Jabir Escale, Salte, haga una Carga en Picado o realice una ACCIÓN de Carrera."
+    ],
+    [
+     "Vida Artificial",
+     "añade -1 DADO DE HERIDA a las Tiradas de Herida por un León de Jabir."
+    ],
+    [
+     "Inmovilizar",
+     "las miniaturas enemigas Derribadas y montadas en una peana de 40 mm o menos no pueden levantarse si hay un León de Jabir a 1\" o menos de ellas (aunque este también esté Derribado)."
+    ],
+    [
+     "",
+     "León Real [Royal Lion]:\n• Un León de Jabir puede añadir la Palabra Clave HENDER 2 a sus Ataques Cuerpo a Cuerpo con un coste de +5 ♛.\n• Un León de Jabir puede tener la Palabra Clave MIEDO con un coste de +5 ♛."
+    ],
+    [
+     "Dientes y Garras",
+     "un León de Jabir puede hacer un Ataque Cuerpo a Cuerpo aunque no tenga Armas Cuerpo a Cuerpo."
+    ]
+   ],
+   "claves": "SULTANATO, ARTIFICIAL, POTENCIAL LIMITADO",
+   "sinArmeria": true
+  },
+  {
+   "nombre": "Jenízaros",
+   "en": "Janissaries",
+   "min": 0,
+   "max": 6,
+   "coste": 55,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Los Jenízaros son los guerreros de élite del Sultanato, criados desde la infancia en las artes de la guerra. Capturados en incursiones en las desoladas marcas del norte y el este, más allá de la Muralla de Hierro, se los somete desde temprana edad a un riguroso adiestramiento marcial y adoctrinamiento. En el campo de batalla, los Jenízaros destacan en las contracargas devastadoras, aplastan las formaciones de élite del enemigo y actúan como guardaespaldas de personas de alto rango.",
+   "pertrechos": "un Jenízaro puede tener cualquier Pertrecho de las Tablas de Armería del Sultanato de Hierro.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Mehterân",
+     "añade +1 DADO a las Tiradas de Éxito Arriesgadas de un Jenízaro que esté realizando una ACCIÓN de Carrera a 4\" o menos de una miniatura amiga con un Instrumento Musical (para un total de +2 DADOS, incluida la regla especial Fanfarria del Instrumento Musical)."
+    ]
+   ],
+   "claves": "SULTANATO, FUERTE"
+  },
+  {
+   "nombre": "Toro de Bronce",
+   "en": "Brazen Bull",
+   "min": 0,
+   "max": 1,
+   "coste": 115,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "60 mm",
+   "desc": "Un Toro de Bronce es un ser monstruoso de inmenso poder y vitalidad, capaz de partir limpiamente en dos incluso al hijo bastardo de un demonio. Los armeros del Sultán equipan a los Toros con artillería pesada que ni siquiera los sobrehumanos Jenízaros pueden levantar, y no digamos usar en batalla: cañones de llamas, cañones de salvas y hojas sagradas bendecidas por la Palabra del Gran Protector.",
+   "pertrechos": "un Toro de Bronce puede tener Pertrechos de las Tablas de Armería del Sultanato de Hierro. Solo puede tener Armas con la Palabra Clave PESADO, y no puede tener una Pala salvo que sea una Pala de Márid. No se aplican restricciones a los demás Tipos de Pertrechos.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Vida Artificial",
+     "añade -1 DADO DE HERIDA a las Tiradas de Herida por un Toro de Bronce."
+    ],
+    [
+     "ACCIÓN Ariete Viviente",
+     "si un Toro de Bronce realiza una ACCIÓN de Carga y termina su movimiento de carga a 1\" o menos de miniaturas enemigas, puede realizar de inmediato una ACCIÓN de Ariete Viviente. Si lo hace, haz una Tirada de Éxito por cada miniatura enemiga a 1\" o menos del Toro. Añade -1 DADO a la Tirada de Éxito si la miniatura enemiga tiene una peana de 40 mm o más. Con un Éxito o un Éxito Crítico, la miniatura enemiga queda Derribada de inmediato."
+    ],
+    [
+     "ACCIÓN Pisotear",
+     "un Toro de Bronce puede realizar una ACCIÓN de Pisotear. Si lo hace, puede hacer un Ataque Cuerpo a Cuerpo cuyo objetivo debe ser una miniatura enemiga Derribada. Un Ataque Cuerpo a Cuerpo de Pisotear no usa un Arma Cuerpo a Cuerpo y tiene la Palabra Clave IGNORA ARMADURA."
+    ]
+   ],
+   "claves": "SULTANATO, ARTIFICIAL, MIEDO, POTENCIAL LIMITADO, ANULA METRALLA, FUERTE, DURO"
+  }
+ ],
+ "poderes": [],
+ "variantes": [
+  {
+   "id": "alamut",
+   "nombre": "Asesinos de Alamut",
+   "en": "Assassins of Alamut",
+   "reglas": [
+    [
+     "",
+     "A una Banda de los Asesinos de Alamut se le aplican las siguientes reglas especiales."
+    ],
+    [
+     "Alamut en Solitario",
+     "una Banda de los Asesinos de Alamut no puede incluir un Yüzbaşı, un Alquimista Yabiriano, Jenízaros, Leones de Jabir ni Toros de Bronce."
+    ],
+    [
+     "El Arte del Asesinato",
+     "cada Asesino del Sultanato y Maestro Asesino de una Banda de los Asesinos de Alamut puede tener una de las siguientes capacidades con el coste adicional en ♛ indicado. No puedes dar la misma capacidad a más de una miniatura (es decir, cada Asesino que tenga una capacidad debe tener una distinta).\n• Disfraz Alucinógeno (10 ♛): si este Asesino se despliega usando la Palabra Clave INFILTRADOR, debe desplegarse al menos a 8\" de las miniaturas enemigas, pero puedes ignorar cualquier otra restricción que se aplique al despliegue de un INFILTRADOR. Por ejemplo, se lo puede desplegar en la Línea de Visión de una miniatura enemiga, los Perros Guardianes enemigos no afectan a su despliegue, etc.\n• Espejismo del Tiempo (15 ♛): añade -1 DADO a la Tirada de Éxito de los ataques cuyo objetivo sea este Asesino.\n• Sendas Secretas (10 ♛): al inicio de la partida, antes del despliegue, puedes decir que este Asesino usa Sendas Secretas. Si lo haces, no se despliega al inicio de la partida y no puede ser Activado en el primer Turno. A partir del segundo Turno, puedes Activar al Asesino que usa las Sendas Secretas. Para ello, despliégalo en contacto con cualquier borde del campo de batalla y a más de 8\" de todas las miniaturas enemigas. Después puedes continuar el resto de su Activación con normalidad.\n• Rayo de Alamut (20 ♛): añade 2\" a la Característica de Movimiento de este Asesino, y añade +1 DADO a la Tirada de Éxito cuando realice una ACCIÓN de Carrera."
+    ],
+    [
+     "Acólitos Asesinos",
+     "hasta tres miniaturas de Azeb de una Banda de los Asesinos de Alamut pueden recibir la Palabra Clave INFILTRADOR con un coste de +10 ♛ cada una."
+    ],
+    [
+     "Derviches",
+     "una Banda de los Asesinos de Alamut puede incluir 0-4 Derviches. Usan la Entrada de Banda Jenízaros, pero no pueden llevar Armadura Reforzada y sustituyen la Palabra Clave FUERTE por la Palabra Clave IGNORA ARMA DE MANO SECUNDARIA y las capacidades Contracarga y Derviches Giratorios:\n• Contracarga: añade +1 DADO a los Ataques Cuerpo a Cuerpo hechos por un Derviche si ha realizado antes una ACCIÓN de Carga en su Activación.\n• Derviches Giratorios: la danza ritual de estos Derviches es hipnótica de contemplar, y tan grácil como mortífera. Añade -1 DADO a las Tiradas de Éxito de los Ataques a Distancia cuyo objetivo sea un Derviche."
+    ],
+    [
+     "Bandada de Asesinos",
+     "una Banda de los Asesinos de Alamut puede incluir 0-2 Asesinos del Sultanato y 1 Maestro Asesino (▸ véase más abajo)."
+    ],
+    [
+     "Escuadrón de la Muerte",
+     "una Banda de los Asesinos de Alamut puede incluir 1 Equipo de Fuego formado por 2 miniaturas cualesquiera de la Banda. Ambas reciben la Palabra Clave EQUIPO DE FUEGO sin coste adicional en ♛."
+    ],
+    [
+     "Maestro Asesino",
+     "una Banda de los Asesinos de Alamut debe incluir 1 Maestro Asesino. Usa la Entrada de Banda Asesino del Sultanato, salvo que tiene las Palabras Clave LÍDER y DURO y un coste de 95 ♛."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Arco de Alamut",
+     "en": "Bow of Alamut",
+     "cat": "Armas a Distancia",
+     "coste": 50,
+     "moneda": "d",
+     "restr": "Solo Maestro Asesino y Asesinos del Sultanato,",
+     "solo": [
+      "Maestro Asesino",
+      "Asesinos del Sultanato"
+     ]
+    },
+    {
+     "nombre": "Janyar Dorado",
+     "en": "Golden Khanjar",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Solo Maestro Asesino y Asesinos del Sultanato,",
+     "solo": [
+      "Maestro Asesino",
+      "Asesinos del Sultanato"
+     ]
+    },
+    {
+     "nombre": "Hoja de Hashashin",
+     "en": "Hashashin Leaf",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Límite: 4",
+     "limite": 4
+    }
+   ],
+   "armeriaCompleta": false,
+   "propios": [
+    {
+     "nombre": "Arco de Alamut",
+     "en": "Bow of Alamut",
+     "tipo": "2 Manos",
+     "alcance": "40\"",
+     "claves": "ASALTO, CRÍTICO, IGNORA ARMADURA",
+     "reglas": [
+      [
+       "Estela Temporal",
+       "si un Ataque a Distancia hecho con esta Arma hace que se coloquen MARCADORES DE SANGRE en la miniatura objetivo, puedes redesplegar de inmediato a la miniatura atacante a 1\" o menos de la miniatura objetivo, sin importar la distancia ni los obstáculos interpuestos. Ten en cuenta que si el ataque deja al objetivo Fuera de Combate, no se colocan MARCADORES DE SANGRE y esta capacidad no se puede usar."
+      ]
+     ]
+    },
+    {
+     "nombre": "Janyar Dorado",
+     "en": "Golden Khanjar",
+     "tipo": "1 Mano",
+     "alcance": "C/C",
+     "claves": "+1 MODIFICADOR DE HERIDA, HENDER 2",
+     "reglas": []
+    },
+    {
+     "nombre": "Hoja de Hashashin",
+     "en": "Hashashin Leaf",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "CONSUMIBLE",
+     "reglas": [
+      [
+       "Fuerza Aumentada",
+       "cuando despliegues una miniatura con una Hoja de Hashashin por primera vez en una partida, puedes decir que la usará. Si lo haces, la miniatura tiene la Palabra Clave FUERTE durante el resto de la partida.\nMis soldados se congregan bajo el estandarte de la media luna. ¡Marchamos!"
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [],
+   "mejoras": [
+    {
+     "nombre": "Disfraz Alucinógeno",
+     "coste": 10,
+     "moneda": "d",
+     "texto": "si este Asesino se despliega usando la Palabra Clave INFILTRADOR, debe desplegarse al menos a 8\" de las miniaturas enemigas, pero puedes ignorar cualquier otra restricción que se aplique al despliegue de un INFILTRADOR. Por ejemplo, se lo puede desplegar en la Línea de Visión de una miniatura enemiga, los Perros Guardianes enemigos no afectan a su despliegue, etc."
+    },
+    {
+     "nombre": "Espejismo del Tiempo",
+     "coste": 15,
+     "moneda": "d",
+     "texto": "añade -1 DADO a la Tirada de Éxito de los ataques cuyo objetivo sea este Asesino."
+    },
+    {
+     "nombre": "Sendas Secretas",
+     "coste": 10,
+     "moneda": "d",
+     "texto": "al inicio de la partida, antes del despliegue, puedes decir que este Asesino usa Sendas Secretas. Si lo haces, no se despliega al inicio de la partida y no puede ser Activado en el primer Turno. A partir del segundo Turno, puedes Activar al Asesino que usa las Sendas Secretas. Para ello, despliégalo en contacto con cualquier borde del campo de batalla y a más de 8\" de todas las miniaturas enemigas. Después puedes continuar el resto de su Activación con normalidad."
+    },
+    {
+     "nombre": "Rayo de Alamut",
+     "coste": 20,
+     "moneda": "d",
+     "texto": "añade 2\" a la Característica de Movimiento de este Asesino, y añade +1 DADO a la Tirada de Éxito cuando realice una ACCIÓN de Carrera."
+    }
+   ],
+   "excluir": [
+    "Yüzbaşı",
+    "Alquimista Yabiriano",
+    "Jenízaros",
+    "Leones de Jabir",
+    "Toro de Bronce"
+   ],
+   "limites": {
+    "Asesino del Sultanato": [
+     0,
+     2
+    ]
+   },
+   "derivadas": [
+    {
+     "nombre": "Maestro Asesino",
+     "en": "Master Assassin",
+     "base": "Asesino del Sultanato",
+     "min": 1,
+     "max": 1,
+     "coste": 95,
+     "claves": "LÍDER, DURO",
+     "texto": "Usa la Entrada de Banda Asesino del Sultanato, con las Palabras Clave LÍDER y DURO."
+    },
+    {
+     "nombre": "Derviches",
+     "en": "Dervishes",
+     "base": "Jenízaros",
+     "min": 0,
+     "max": 4,
+     "texto": "Usan la Entrada de Banda Jenízaros, sin Armadura Reforzada, y cambian FUERTE por IGNORA ARMA DE MANO SECUNDARIA y las capacidades Contracarga y Derviches Giratorios."
+    }
+   ]
+  },
+  {
+   "id": "defensores",
+   "nombre": "Defensores de la Muralla de Hierro",
+   "en": "Defenders of the Iron Wall",
+   "reglas": [
+    [
+     "",
+     "A una Banda de los Defensores de la Muralla de Hierro se le aplican las siguientes reglas especiales."
+    ],
+    [
+     "Lejos de la Sublime Puerta",
+     "una Banda de los Defensores de la Muralla de Hierro no puede incluir Leones de Jabir, un Yüzbaşı ni un Asesino del Sultanato, y sus miniaturas no pueden tener una Capa de Alamut ni un Amuleto del Viento."
+    ],
+    [
+     "Grandes Cañones",
+     "una Banda de los Defensores de la Muralla de Hierro puede incluir 0-2 Grandes Cañones del Sultanato con un coste de 60 ♛ cada uno (▸ véase la Armería de los Defensores de la Muralla de Hierro). Cuando se añada un Gran Cañón a la Banda, se debe dar a un Toro de Bronce que ya forme parte de ella o añadir a la Armería de la hoja de la Banda como batería de artillería de Gran Cañón. No se puede dar más de 1 Gran Cañón a una miniatura de Toro de Bronce, y una Banda no puede tener más de 2 en total. Las reglas para usarlo durante la partida se encuentran en la sección de Pertrechos de los Defensores de la Muralla de Hierro."
+    ],
+    [
+     "Oficiales Jenízaros",
+     "una Banda de los Defensores de la Muralla de Hierro puede tener 0-2 Jenízaros, que tienen la Palabra Clave ÉLITE sin coste adicional en ♛."
+    ],
+    [
+     "Puntería de la Muralla de Hierro",
+     "todos los miembros de la Banda practican la puntería desde las vertiginosas alturas de la Muralla de Hierro contra blancos situados en el suelo. Añade +1 DADO adicional a las Tiradas de Éxito de los Ataques a Distancia hechos por miniaturas de una Banda de los Defensores de la Muralla de Hierro cuando tengan el modificador de Posición Elevada."
+    ],
+    [
+     "Cuerpo de Zapadores",
+     "las divisiones estándar asignadas a la Muralla de Hierro tienen destacamentos de Zapadores con el doble de efectivos. Una Banda de los Defensores de la Muralla de Hierro puede tener 0-4 Zapadores del Sultanato; añade +1 DADO a las Tiradas de Éxito Arriesgadas de sus Zapadores cuando intenten Escalar."
+    ],
+    [
+     "Equipos de Jezail de Asedio",
+     "los Defensores de la Muralla de Hierro están adiestrados para usar los Jezails de Asedio en parejas. Añade +1 DADO a la Tirada de Éxito de un Ataque a Distancia hecho con un Jezail de Asedio si hay una miniatura amiga a 1\" o menos de la que hace el ataque."
+    ],
+    [
+     "Silahdar",
+     "los comandantes de las unidades de la Muralla de Hierro proceden de la guardia personal del Sultán, conocida como Silahdar. Una Banda de los Defensores de la Muralla de Hierro debe incluir 1 Silahdar. Usa la Entrada de Banda Yüzbaşı, salvo que puede tener un Alaybozan de la Armería del Sultanato de Hierro y sustituye la capacidad Mubarizun por la capacidad Redespliegue Rápido:\n• Redespliegue Rápido: después de que ambas Bandas hayan terminado de desplegarse, pero antes de que se desplieguen los Infiltradores, puedes redesplegar 1 miniatura amiga usando las reglas de Despliegue del Escenario que estés jugando."
+    ],
+    [
+     "Sipahi",
+     "la Caballería Autómata Sipahi suele servir como infantería en las unidades de la Muralla de Hierro para reforzar zonas sometidas a fuerte presión. Una Banda de los Defensores de la Muralla de Hierro puede incluir hasta 1 Mercenario de Caballería Autómata Sipahi con un coste de 110 ♛. Usa la Entrada de Mercenario del Faris Mameluco, pero sustituye la Palabra Clave MERCENARIO por SULTANATO, todos sus Pertrechos obtienen la Palabra Clave INNATO y no puede comprar Pertrechos adicionales. Ten en cuenta que esto no te impide reclutar también a un Faris Mameluco como Mercenario."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Guardia Anqa",
+     "en": "Anqā Guard",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo Silahdar y Zapadores del Sultanato",
+     "solo": [
+      "Silahdar",
+      "Zapadores del Sultanato"
+     ]
+    },
+    {
+     "nombre": "Estandarte del Viento del Desierto",
+     "en": "Banner of Desert Wind",
+     "cat": "Equipo",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Cargas Explosivas",
+     "en": "Explosive Charges",
+     "cat": "Equipo",
+     "coste": 35,
+     "moneda": "d",
+     "restr": "Solo Silahdar y Zapadores del Sultanato,",
+     "solo": [
+      "Silahdar",
+      "Zapadores del Sultanato"
+     ]
+    },
+    {
+     "nombre": "Kalkan de la Muralla de Hierro",
+     "en": "Iron Wall Kalkan",
+     "cat": "Escudos",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Solo Toro de Bronce, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "Toro de Bronce"
+     ]
+    },
+    {
+     "nombre": "Gran Cañón del Sultanato",
+     "en": "Sultanate Grand Cannon",
+     "cat": "Armas a Distancia",
+     "coste": 60,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    }
+   ],
+   "armeriaCompleta": false,
+   "propios": [
+    {
+     "nombre": "Guardia Anqa",
+     "en": "Anqā Guard",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "DESPLEGABLE, PESADO",
+     "reglas": [
+      [
+       "",
+       "Una Guardia Anqa se representa con una pieza de terreno de aproximadamente ½\" de altura montada en una"
+      ]
+     ]
+    },
+    {
+     "nombre": "Estandarte del Viento del Desierto",
+     "en": "Banner of Desert Wind",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "EN MANO, LÍDER",
+     "reglas": [
+      [
+       "Tormenta de Arena",
+       "a las miniaturas que empiecen una Activación a 12\" o menos de una miniatura enemiga con el Estandarte del Viento del Desierto se les resta 1 a su Característica de Movimiento hasta el final de la Activación. Esta regla no se aplica si la miniatura con el Estandarte está Derribada."
+      ]
+     ]
+    },
+    {
+     "nombre": "Cargas Explosivas",
+     "en": "Explosive Charges",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "CONSUMIBLE",
+     "reglas": [
+      [
+       "Explosivos Ocultos",
+       "al inicio de la partida, tras el Despliegue, puedes decir que una miniatura que tenga Cargas Explosivas va a usarlas y colocarlas en el campo de batalla. Si lo haces, anota en secreto su ubicación en un papel. Las Cargas Explosivas deben colocarse en una pieza de terreno que mida como máximo 8\" por 8\", que no esté total ni parcialmente dentro de la zona de despliegue enemiga ni a 1\" o menos de una miniatura, y que se pueda retirar del campo de batalla."
+      ],
+      [
+       "Detonar los Explosivos",
+       "cuando Actives una miniatura amiga, antes de realizar ninguna ACCIÓN puedes decir que va a detonar los explosivos ocultos que colocaste al inicio de la partida. Si lo haces, enseña a tu adversario el papel que dice dónde están ocultos y haz una Tirada de Herida con la Palabra Clave METRALLA por cada miniatura (amiga o enemiga) que esté en la pieza de terreno o en contacto con ella. Después, la pieza de terreno se retira de la partida. Las miniaturas que estuvieran encima Caen directamente al campo de batalla, y puede que haya que hacer por ellas una Tirada de Herida adicional si Caen 3\" o más."
+      ]
+     ]
+    },
+    {
+     "nombre": "Kalkan de la Muralla de Hierro",
+     "en": "Iron Wall Kalkan",
+     "tipo": "Escudo",
+     "alcance": "–",
+     "claves": "COBERTURA",
+     "reglas": [
+      [
+       "Othismos",
+       "un Toro de Bronce que tenga un Kalkan de la Muralla de Hierro y esté en contacto con 1 miniatura enemiga montada en una peana de 40 mm o menos puede realizar una ACCIÓN de Othismos en lugar de una ACCIÓN de Mover, Carrera o Carga durante su Activación. Si lo hace, mueve al Toro hasta su Característica de Movimiento en línea recta, directamente hacia la miniatura enemiga con la que está en contacto. El Toro empuja a la miniatura enemiga delante de él mientras mueve. Este movimiento también se puede usar para empujar a una miniatura fuera de una pieza de terreno, de modo que Caiga (▸ véase las reglas de Caer del Reglamento de Trench Crusade), pero si empuja a la miniatura enemiga hasta entrar en contacto con otra miniatura o con una pieza de terreno de más de ½\" de altura, tanto ella como el Toro deben dejar de mover; si era una pieza de terreno, se hace una Tirada de Herida por la miniatura enemiga."
+      ]
+     ]
+    },
+    {
+     "nombre": "Gran Cañón del Sultanato",
+     "en": "Sultanate Grand Cannon",
+     "tipo": "1 Mano",
+     "alcance": "48\"",
+     "claves": "+2 DADOS DE HERIDA, DESPLEGABLE, PESADO, IGNORA ARMADURA",
+     "reglas": [
+      [
+       "",
+       "Cuando se añada un Gran Cañón a una Banda de los Defensores de la Muralla de Hierro, se debe dar a un"
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [],
+   "excluir": [
+    "Leones de Jabir",
+    "Yüzbaşı",
+    "Asesino del Sultanato"
+   ],
+   "limites": {
+    "Jenízaros": [
+     0,
+     2
+    ],
+    "Zapadores del Sultanato": [
+     0,
+     4
+    ]
+   },
+   "derivadas": [
+    {
+     "nombre": "Silahdar",
+     "en": "Silahdar",
+     "base": "Yüzbaşı",
+     "min": 1,
+     "max": 1,
+     "texto": "Usa la Entrada de Banda Yüzbaşı; puede tener un Alaybozan y cambia Mubarizun por Redespliegue Rápido."
+    }
+   ],
+   "prohibidos": [
+    "Capa de Alamut",
+    "Amuleto del Viento"
+   ]
+  },
+  {
+   "id": "casa-sabiduria",
+   "nombre": "La Casa de la Sabiduría",
+   "en": "The House of Wisdom",
+   "reglas": [
+    [
+     "",
+     "A una Banda de la Casa de la Sabiduría se le aplican las siguientes reglas especiales."
+    ],
+    [
+     "Alquimistas",
+     "una Banda de la Casa de la Sabiduría debe incluir 1-2 Alquimistas Yabirianos. Además, la Armadura de Alquimista tiene en esta Banda la estipulación Límite: 2 en lugar de Límite: 1."
+    ],
+    [
+     "Kavasses",
+     "los Kavasses son guardianes juramentados de la Casa de la Sabiduría. Puedes cambiar de -1 DADO a +0 DADOS la Característica de Cuerpo a Cuerpo de hasta 3 Azebs de una Banda de la Casa de la Sabiduría con un coste de +5 ♛ cada uno. Sin embargo, estos Azebs pierden la capacidad Escaramuzadores Ligeros."
+    ],
+    [
+     "Nobles Guardianes",
+     "una Banda de la Casa de la Sabiduría puede incluir 0-2 Faris. Usan la Entrada de Banda Jenízaro, pero tienen la Palabra Clave ÉLITE sin coste adicional en ducados."
+    ],
+    [
+     "Orgullo de Jabir",
+     "una Banda de la Casa de la Sabiduría puede incluir 0-3 Leones de Jabir."
+    ],
+    [
+     "Empresa Privada",
+     "una Banda de la Casa de la Sabiduría no puede incluir un Yüzbaşı, Jenízaros ni Asesinos del Sultanato."
+    ],
+    [
+     "Secretos de la Casa de la Sabiduría",
+     "cada Alquimista Yabiriano de una Banda de la Casa de la Sabiduría puede tener una de las siguientes capacidades con el coste indicado. No puedes dar la misma capacidad a más de una miniatura (es decir, cada Alquimista que tenga una capacidad debe tener una distinta).\n• Escuela de Medicina (15 ♛): este Alquimista es alumno de la Escuela de Medicina de Ibn Sina. No puede tener un Botiquín. En su lugar, cuando lo Actives puede realizar una ACCIÓN de Escuela de Medicina como parte de la Activación. Si lo hace, haz una Tirada de Éxito por él y añade +1 DADO a la tirada. Si es un Éxito o un Éxito Crítico, puedes hacer una de las siguientes cosas: ▪ Retirar 2 MARCADORES DE SANGRE o 1 MARCADOR DE INFECCIÓN del Alquimista o de una miniatura amiga a 1\" o menos de él. ▪ Levantar a una miniatura amiga que esté Derribada y a 1\" o menos del Alquimista.\n• Cartografía y Geometría (20 ♛): el Alquimista ha estudiado larga y arduamente las ciencias de la cartografía y la geometría. Al inicio de la partida, antes del despliegue, puedes elegir hasta 2 miniaturas de la Banda montadas en una peana de 32 mm o menos y darles la Palabra Clave INFILTRADOR durante esa partida.\n• Secretos del Takwin (20 ♛): el Alquimista ha ligado a sí a su criatura Takwin con vínculos inquebrantables. Si este Alquimista es impactado por un Ataque a Distancia o un Ataque Cuerpo a Cuerpo mientras está a 1\" o menos de su Homúnculo Takwin asociado, puedes decir que el Homúnculo recibirá el impacto. Si lo haces, haz la Tirada de Herida por el Homúnculo en lugar de por el Alquimista. Esta capacidad no se puede usar contra ataques que alcancen a varias miniaturas a la vez, como los que tienen la Palabra Clave EXPLOSIÓN o un ataque hecho con un Cañón de Llamas.\n• Química y Alquimia (25 ♛): al inicio del primer Turno de la partida, antes de que se haya Activado ninguna miniatura, puedes colocar en cualquier lugar del campo de batalla una pieza de terreno Obstáculo Elemental de hasta 2\" de ancho y 6\" de largo. Debe colocarse a más de 1\" de las demás piezas de terreno y a más de 6\" de las miniaturas. El Obstáculo Elemental tiene las Palabras Clave TERRENO DIFÍCIL y TERRENO PELIGROSO (X). Después de colocarlo, debes decir si X es la Palabra Clave FUEGO, GAS o METRALLA.\n• Filosofía, Poesía y Teología (20 ♛): el Alquimista es muy versado en las verdades ocultas del Universo y de lo Divino y tiene una mente serena y clara. Añade +1 DADO a las Tiradas de Éxito de los Chequeos de Moral de la Banda de este Alquimista mientras no esté Derribado ni Fuera de Combate. Además, si su Banda queda Desmoralizada, ignora el requisito de que todas las Tiradas de Éxito se conviertan en Tiradas de Éxito Arriesgadas (aunque sigue siendo necesario comprobar si la Banda huye en la Fase de Moral del Turno siguiente). El Alquimista tiene la Palabra Clave ANULA MIEDO."
+    ],
+    [
+     "Homúnculo Takwin",
+     "una Banda de la Casa de la Sabiduría puede incluir un Homúnculo Takwin por cada Alquimista Yabiriano de la Banda. Cada Homúnculo debe asociarse a un Alquimista cuando se añade a la Banda. Un Alquimista solo puede tener asociado un Homúnculo, y viceversa. Si durante la Campaña muere el Alquimista asociado a un Homúnculo Takwin, no se puede desplegar al Homúnculo en una partida, no se pueden cambiar sus Pertrechos y no se le pueden aplicar Fórmulas Alquímicas. Si añades un nuevo Alquimista Yabiriano a tu Banda y esta tiene Homúnculos sin asociar, debes asociar uno de ellos al nuevo Alquimista."
+    ],
+    [
+     "Colecciones de Armas",
+     "cuando crees tu Banda inicial, puedes comprar 1 Pertrecho de la Armería de Nueva Antioquía y 1 Pertrecho de la Armería de los Peregrinos de las Trincheras. Se cumplen las estipulaciones que se les apliquen (así que tiene poco sentido coger Pertrechos que solo puedan usar miniaturas de las otras Bandas). Puedes volver a comprar el mismo Pertrecho más adelante en la campaña si se pierde por cualquier motivo."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Elixir de Al-Jidr",
+     "en": "Elixir of Al-Khidr",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Escudo de Fuego",
+     "en": "Fire Shield",
+     "cat": "Escudos",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Combo de Escudo, Límite: 2",
+     "limite": 2,
+     "comboEscudo": true
+    }
+   ],
+   "armeriaCompleta": false,
+   "propios": [
+    {
+     "nombre": "Elixir de Al-Jidr",
+     "en": "Elixir of Al-Khidr",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "CONSUMIBLE",
+     "reglas": [
+      [
+       "Fuente de la Vida",
+       "cuando despliegues una miniatura con un Elixir de Al-Jidr por primera vez en una partida, puedes decir que lo usará. Si lo haces, la miniatura tiene la Palabra Clave DURO durante el resto de la partida. No pueden usarlo las miniaturas con la Palabra Clave ARTIFICIAL."
+      ]
+     ]
+    },
+    {
+     "nombre": "Escudo de Fuego",
+     "en": "Fire Shield",
+     "tipo": "Escudo",
+     "alcance": "–",
+     "claves": "-1 MODIFICADOR DE HERIDA, ANULA FUEGO",
+     "reglas": [
+      [
+       "Repelente de Llamas",
+       "añade -1 DADO DE HERIDA a las Tiradas de Herida de los ataques con la Palabra Clave FUEGO cuyo objetivo sea una miniatura con un Escudo de Fuego, aunque el arma atacante tenga la Palabra Clave IGNORA ARMADURA."
+      ]
+     ]
+    }
+   ],
+   "unidades": [
+    {
+     "nombre": "Homúnculo Takwin",
+     "en": "Takwin Homunculus",
+     "min": 0,
+     "max": 2,
+     "coste": 40,
+     "moneda": "d",
+     "mov": "6\"/Infantería",
+     "dist": "+0 DADOS",
+     "cac": "+0 DADOS",
+     "arm": "0",
+     "peana": "25 mm",
+     "desc": "Una Banda de la Casa de la Sabiduría puede incluir 1 Homúnculo Takwin por cada Alquimista Yabiriano que tenga en la Banda. Los Homúnculos Takwin pueden adoptar casi cualquier forma, y su tamaño puede variar desde un diablillo minúsculo hasta un coloso imponente de 15 pies de altura o más, según las habilidades y necesidades del Alquimista que los creó. Su existencia suele ser dura; ni siquiera la muerte los libera de la servidumbre, pues se los puede reparar y reanimar sin más. Algunos con inteligencia suficiente adoptan una postura filosófica y hallan plenitud en su servicio a una causa mayor.",
+     "pertrechos": "un Homúnculo Takwin no puede tener Pertrechos, pero puede tener Fórmulas Alquímicas (▸ véase más abajo).",
+     "poderes": "",
+     "capacidades": [
+      [
+       "Vida Artificial",
+       "añade -1 DADO a las Tiradas de Herida por un Homúnculo Takwin."
+      ],
+      [
+       "Golpes Contundentes",
+       "un Homúnculo Takwin puede hacer un Ataque Cuerpo a Cuerpo aunque no tenga Armas Cuerpo a Cuerpo."
+      ],
+      [
+       "Recreación",
+       "si un Homúnculo Takwin muere en la secuencia posterior a la batalla, no tienes que eliminarlo de tu hoja. En su lugar, puedes gastar en el siguiente Paso de Intendencia un número de ♛ igual a la mitad de su coste total (incluidas las Fórmulas Alquímicas y los Pertrechos) para conservarlo en ella. Si lo haces y había sido Ascendido a miniatura de ÉLITE, recibe 1 Cicatriz de Batalla y 1 Punto de Experiencia."
+      ]
+     ],
+     "claves": "SULTANATO, ARTIFICIAL, POTENCIAL LIMITADO",
+     "sinArmeria": true
+    }
+   ],
+   "poderes": [],
+   "mejoras": [
+    {
+     "nombre": "Escuela de Medicina",
+     "coste": 15,
+     "moneda": "d",
+     "texto": "este Alquimista es alumno de la Escuela de Medicina de Ibn Sina. No puede tener un Botiquín. En su lugar, cuando lo Actives puede realizar una ACCIÓN de Escuela de Medicina como parte de la Activación. Si lo hace, haz una Tirada de Éxito por él y añade +1 DADO a la tirada. Si es un Éxito o un Éxito Crítico, puedes hacer una de las siguientes cosas: ▪ Retirar 2 MARCADORES DE SANGRE o 1 MARCADOR DE INFECCIÓN del Alquimista o de una miniatura amiga a 1\" o menos de él. ▪ Levantar a una miniatura amiga que esté Derribada y a 1\" o menos del Alquimista."
+    },
+    {
+     "nombre": "Cartografía y Geometría",
+     "coste": 20,
+     "moneda": "d",
+     "texto": "el Alquimista ha estudiado larga y arduamente las ciencias de la cartografía y la geometría. Al inicio de la partida, antes del despliegue, puedes elegir hasta 2 miniaturas de la Banda montadas en una peana de 32 mm o menos y darles la Palabra Clave INFILTRADOR durante esa partida."
+    },
+    {
+     "nombre": "Secretos del Takwin",
+     "coste": 20,
+     "moneda": "d",
+     "texto": "el Alquimista ha ligado a sí a su criatura Takwin con vínculos inquebrantables. Si este Alquimista es impactado por un Ataque a Distancia o un Ataque Cuerpo a Cuerpo mientras está a 1\" o menos de su Homúnculo Takwin asociado, puedes decir que el Homúnculo recibirá el impacto. Si lo haces, haz la Tirada de Herida por el Homúnculo en lugar de por el Alquimista. Esta capacidad no se puede usar contra ataques que alcancen a varias miniaturas a la vez, como los que tienen la Palabra Clave EXPLOSIÓN o un ataque hecho con un Cañón de Llamas."
+    },
+    {
+     "nombre": "Química y Alquimia",
+     "coste": 25,
+     "moneda": "d",
+     "texto": "al inicio del primer Turno de la partida, antes de que se haya Activado ninguna miniatura, puedes colocar en cualquier lugar del campo de batalla una pieza de terreno Obstáculo Elemental de hasta 2\" de ancho y 6\" de largo. Debe colocarse a más de 1\" de las demás piezas de terreno y a más de 6\" de las miniaturas. El Obstáculo Elemental tiene las Palabras Clave TERRENO DIFÍCIL y TERRENO PELIGROSO (X). Después de colocarlo, debes decir si X es la Palabra Clave FUEGO, GAS o METRALLA."
+    },
+    {
+     "nombre": "Filosofía, Poesía y Teología",
+     "coste": 20,
+     "moneda": "d",
+     "texto": "el Alquimista es muy versado en las verdades ocultas del Universo y de lo Divino y tiene una mente serena y clara. Añade +1 DADO a las Tiradas de Éxito de los Chequeos de Moral de la Banda de este Alquimista mientras no esté Derribado ni Fuera de Combate. Además, si su Banda queda Desmoralizada, ignora el requisito de que todas las Tiradas de Éxito se conviertan en Tiradas de Éxito Arriesgadas (aunque sigue siendo necesario comprobar si la Banda huye en la Fase de Moral del Turno siguiente). El Alquimista tiene la Palabra Clave ANULA MIEDO."
+    }
+   ],
+   "excluir": [
+    "Yüzbaşı",
+    "Jenízaros",
+    "Asesino del Sultanato"
+   ],
+   "limites": {
+    "Alquimista Yabiriano": [
+     1,
+     2
+    ],
+    "Leones de Jabir": [
+     0,
+     3
+    ]
+   },
+   "derivadas": [
+    {
+     "nombre": "Faris",
+     "en": "Faris",
+     "base": "Jenízaros",
+     "min": 0,
+     "max": 2,
+     "claves": "ÉLITE",
+     "texto": "Usan la Entrada de Banda Jenízaros, con la Palabra Clave ÉLITE sin coste adicional."
+    }
+   ]
+  }
+ ]
+}
