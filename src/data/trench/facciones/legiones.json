@@ -37,8 +37,9 @@
    "cat": "Armas a Distancia",
    "coste": 15,
    "moneda": "d",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do",
-   "bayoneta": true
+   "restr": "Enganche de Bayoneta, Combo de Escudo",
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Fusil de Cerrojo",
@@ -108,8 +109,9 @@
    "cat": "Armas a Distancia",
    "coste": 10,
    "moneda": "d",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do",
-   "bayoneta": true
+   "restr": "Enganche de Bayoneta, Combo de Escudo",
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Pistola Silenciada",
@@ -128,8 +130,9 @@
    "cat": "Armas a Distancia",
    "coste": 2,
    "moneda": "g",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do",
-   "bayoneta": true
+   "restr": "Enganche de Bayoneta, Combo de Escudo",
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Cadena Atormentadora",
@@ -585,12 +588,7 @@
    "desc": "Tropas de asalto fuertemente armadas y blindadas. Su piel está quemada y ampollada por sus peregrinaciones ordenadas, de ida y vuelta, al Infierno.",
    "pertrechos": "un miembro de la Infantería Pesada Ungida siempre tiene una Armadura Reforzada y una Marca Infernal. Estos Pertrechos tienen la Palabra Clave INNATO, y el Modificador de Herida de la Armadura ya está incluido en el Perfil de la miniatura. También puede tener cualquier Pertrecho de las Tablas de Armería de las Legiones Herejes, salvo Armaduras.",
    "poderes": "",
-   "capacidades": [
-    [
-     "",
-     "ninguna."
-    ]
-   ],
+   "capacidades": [],
    "claves": "HEREJE, FUERTE",
    "fijos": [
     "Armadura Reforzada",

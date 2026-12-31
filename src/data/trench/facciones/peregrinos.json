@@ -97,8 +97,9 @@
    "cat": "Armas a Distancia",
    "coste": 10,
    "moneda": "d",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do",
-   "bayoneta": true
+   "restr": "Enganche de Bayoneta, Combo de Escudo",
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Fusil de Francotirador",
@@ -114,8 +115,9 @@
    "cat": "Armas a Distancia",
    "coste": 2,
    "moneda": "g",
-   "restr": "Enganche de Bayoneta, Combo de Escu-do",
-   "bayoneta": true
+   "restr": "Enganche de Bayoneta, Combo de Escudo",
+   "bayoneta": true,
+   "comboEscudo": true
   },
   {
    "nombre": "Martillo Antitanque",
@@ -869,9 +871,10 @@
      "cat": "Armas a Distancia",
      "coste": 30,
      "moneda": "d",
-     "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 1",
+     "restr": "Enganche de Bayoneta, Combo de Escudo, Límite: 1",
      "limite": 1,
-     "bayoneta": true
+     "bayoneta": true,
+     "comboEscudo": true
     },
     {
      "nombre": "Fusil Antimaterial",

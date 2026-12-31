@@ -6,7 +6,12 @@ export const MAX_ELITE = 6;
 export const CATEGORIAS = ['Armas a Distancia', 'Armas Cuerpo a Cuerpo', 'Granadas', 'Escudos', 'Armaduras', 'Equipo'];
 
 export function nuevaListaTrench(nombre: string, faccion: string, variante: string | undefined, ducados: number): ListaTrench {
-  return { juego: 'trench', id: nuevoId(), nombre, faccion, ...(variante ? { variante } : {}), ducados, gloria: 0, miembros: [], actualizada: Date.now() };
+  const ini = FACCIONES_TC[faccion]?.variantes.find(v => v.id === variante)?.inicio;
+  const usarIni = ini && ducados === 700;
+  return {
+    juego: 'trench', id: nuevoId(), nombre, faccion, ...(variante ? { variante } : {}),
+    ducados: usarIni ? ini.ducados : ducados, gloria: usarIni ? ini.gloria : 0, miembros: [], actualizada: Date.now(),
+  };
 }
 
 export const simbolo = (m: Moneda | null | undefined) => (m === 'g' ? '☼' : '♛');
@@ -98,7 +103,7 @@ export function perfilDe(c: Contexto, nombre: string, u?: UnidadTC): PerfilPertr
 export function cumpleSolo(e: Estipulaciones, u: UnidadTC) {
   if (!e.solo?.length) return true;
   const ks = claves(u);
-  return e.solo.some(s => ks.includes(s) || mismo(s, u.nombre) || (u.base && mismo(s, u.base)) || raiz(u.nombre).startsWith(raiz(s)));
+  return e.solo.some(s => ks.includes(s) || mismo(s, u.nombre) || (u.base && mismo(s, u.base)) || raiz(u.nombre).startsWith(raiz(s)) || raiz(s).startsWith(raiz(u.nombre)));
 }
 
 /** Pertrechos propios de la unidad: los que siempre lleva y los que se compran aparte. */

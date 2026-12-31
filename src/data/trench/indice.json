@@ -133,5 +133,32 @@
     "nombre": "La Gran Hambruna"
    }
   ]
+ },
+ {
+  "id": "nueva-antioquia",
+  "nombre": "El Principado de Nueva Antioquía",
+  "alineamiento": "Fiel",
+  "variantes": [
+   {
+    "id": "abisinia",
+    "nombre": "Fuerzas Expedicionarias de Abisinia"
+   },
+   {
+    "id": "estados-pontificios",
+    "nombre": "Fuerza de Intervención de los Estados Pontificios"
+   },
+   {
+    "id": "eire",
+    "nombre": "Rangers de Éire"
+   },
+   {
+    "id": "alba",
+    "nombre": "Destacamento de Asalto del Reino de Alba"
+   },
+   {
+    "id": "brigada-roja",
+    "nombre": "La Brigada Roja"
+   }
+  ]
  }
 ]

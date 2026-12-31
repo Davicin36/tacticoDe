@@ -1,46 +1,533 @@
 {
  "peregrinos": {
-  "cabalgata": {"limites": {"Prisioneros Eclesiásticos": [0, 2]}, "costes": {"Comulgante": [5, "g"]}},
-  "san-metodio": {"limites": {"Santuario Anacoreta": [0, 2], "Monjas Estigmáticas": [0, 3]}, "excluir": ["Comulgante"], "sinMercenarios": ["Monje Municionero Mendelista", "Comulgante Cazatanques"]}
+  "cabalgata": {
+   "limites": {
+    "Prisioneros Eclesiásticos": [
+     0,
+     2
+    ]
+   },
+   "costes": {
+    "Comulgante": [
+     5,
+     "g"
+    ]
+   }
+  },
+  "san-metodio": {
+   "limites": {
+    "Santuario Anacoreta": [
+     0,
+     2
+    ],
+    "Monjas Estigmáticas": [
+     0,
+     3
+    ]
+   },
+   "excluir": [
+    "Comulgante"
+   ],
+   "sinMercenarios": [
+    "Monje Municionero Mendelista",
+    "Comulgante Cazatanques"
+   ]
+  }
  },
  "procesion": {
-  "san-lazaro": {"limites": {"Monjas Estigmáticas": [1, 6]}, "excluir": ["Comulgante Lazarista", "Castigador Lazarista"],
-   "derivadas": [{"nombre": "Caballeros Leprosos", "en": "Leper-Knights", "base": "Castigador Lazarista", "min": 1, "max": 3, "cac": "+2 DADOS", "texto": "Usan la Entrada de Banda Castigador Lazarista, pero deben llevar una Armadura, tienen +2 DADOS en Cuerpo a Cuerpo y sustituyen Látigo de Dios por Código de Caballería."}],
-   "costes": {"Pistola Automática": [15, "d"], "Casco de Combate": [5, "d"], "Gran Espada/Hacha": [7, "d"]},
-   "prohibidos": ["Lanzallamas", "Cañón de Barca", "Fusil de Francotirador", "Subfusil"]},
-  "rebano-bendito": {"limites": {"Monjas Estigmáticas": [0, 2], "Castigador Lazarista": [1, 3], "Comulgante Lazarista": [1, 6]}, "excluir": ["Santuario Anacoreta", "Peregrinos Leprosos"],
-   "prohibidos": ["Pistola Automática", "Fusil Semiautomático", "Fusil de Francotirador", "Subfusil", "Granadas Incendiarias", "Armadura Reforzada"]}
+  "san-lazaro": {
+   "limites": {
+    "Monjas Estigmáticas": [
+     1,
+     6
+    ]
+   },
+   "excluir": [
+    "Comulgante Lazarista",
+    "Castigador Lazarista"
+   ],
+   "derivadas": [
+    {
+     "nombre": "Caballeros Leprosos",
+     "en": "Leper-Knights",
+     "base": "Castigador Lazarista",
+     "min": 1,
+     "max": 3,
+     "cac": "+2 DADOS",
+     "texto": "Usan la Entrada de Banda Castigador Lazarista, pero deben llevar una Armadura, tienen +2 DADOS en Cuerpo a Cuerpo y sustituyen Látigo de Dios por Código de Caballería."
+    }
+   ],
+   "costes": {
+    "Pistola Automática": [
+     15,
+     "d"
+    ],
+    "Casco de Combate": [
+     5,
+     "d"
+    ],
+    "Gran Espada/Hacha": [
+     7,
+     "d"
+    ]
+   },
+   "prohibidos": [
+    "Lanzallamas",
+    "Cañón de Barca",
+    "Fusil de Francotirador",
+    "Subfusil"
+   ]
+  },
+  "rebano-bendito": {
+   "limites": {
+    "Monjas Estigmáticas": [
+     0,
+     2
+    ],
+    "Castigador Lazarista": [
+     1,
+     3
+    ],
+    "Comulgante Lazarista": [
+     1,
+     6
+    ]
+   },
+   "excluir": [
+    "Santuario Anacoreta",
+    "Peregrinos Leprosos"
+   ],
+   "prohibidos": [
+    "Pistola Automática",
+    "Fusil Semiautomático",
+    "Fusil de Francotirador",
+    "Subfusil",
+    "Granadas Incendiarias",
+    "Armadura Reforzada"
+   ]
+  }
  },
  "legiones": {
-  "fantasmas": {"excluir": ["Bruja de Artillería", "Lobo de Guerra"], "sinMercenarios": "todos",
-   "derivadas": [{"nombre": "Banshee de Alambre de Espino", "en": "Barbed Wire Banshee", "base": "Corista", "min": 0, "max": 1, "grupo": "Corista", "texto": "En lugar de un Corista, con el mismo perfil y coste. En vez de Himnos Impíos, añade +1 DADO DE HERIDA a las tiradas por miniaturas enemigas a 8\" o menos."}]},
-  "avaricia": {"excluir": ["Comando de la Muerte"], "mercenarios": {"Brujo Goético": [0, 2]}}
+  "fantasmas": {
+   "excluir": [
+    "Bruja de Artillería",
+    "Lobo de Guerra"
+   ],
+   "sinMercenarios": "todos",
+   "derivadas": [
+    {
+     "nombre": "Banshee de Alambre de Espino",
+     "en": "Barbed Wire Banshee",
+     "base": "Corista",
+     "min": 0,
+     "max": 1,
+     "grupo": "Corista",
+     "texto": "En lugar de un Corista, con el mismo perfil y coste. En vez de Himnos Impíos, añade +1 DADO DE HERIDA a las tiradas por miniaturas enemigas a 8\" o menos."
+    }
+   ]
+  },
+  "avaricia": {
+   "excluir": [
+    "Comando de la Muerte"
+   ],
+   "mercenarios": {
+    "Brujo Goético": [
+     0,
+     2
+    ]
+   }
+  }
  },
  "incursores": {
-  "coro-ahogado": {"limites": {"Corista Ahogado": [1, 3]}, "excluir": ["Capitán Hereje", "Comando Abisal", "Incursores Herejes Ungidos", "Bruja Marina"], "costes": {"Desdichados": [30, "d"]}},
-  "banco-leviatan": {"limites": {"Incursores Herejes Ungidos": [0, 4]}, "excluir": ["Corista Ahogado", "Desdichados", "Bruja Marina"]}
+  "coro-ahogado": {
+   "limites": {
+    "Corista Ahogado": [
+     1,
+     3
+    ]
+   },
+   "excluir": [
+    "Capitán Hereje",
+    "Comando Abisal",
+    "Incursores Herejes Ungidos",
+    "Bruja Marina"
+   ],
+   "costes": {
+    "Desdichados": [
+     30,
+     "d"
+    ]
+   }
+  },
+  "banco-leviatan": {
+   "limites": {
+    "Incursores Herejes Ungidos": [
+     0,
+     4
+    ]
+   },
+   "excluir": [
+    "Corista Ahogado",
+    "Desdichados",
+    "Bruja Marina"
+   ]
+  }
  },
  "sultanato": {
-  "alamut": {"excluir": ["Yüzbaşı", "Alquimista Yabiriano", "Jenízaros", "Leones de Jabir", "Toro de Bronce"], "limites": {"Asesino del Sultanato": [0, 2]},
+  "alamut": {
+   "excluir": [
+    "Yüzbaşı",
+    "Alquimista Yabiriano",
+    "Jenízaros",
+    "Leones de Jabir",
+    "Toro de Bronce"
+   ],
+   "limites": {
+    "Asesino del Sultanato": [
+     0,
+     2
+    ]
+   },
    "derivadas": [
-    {"nombre": "Maestro Asesino", "en": "Master Assassin", "base": "Asesino del Sultanato", "min": 1, "max": 1, "coste": 95, "claves": "LÍDER, DURO", "texto": "Usa la Entrada de Banda Asesino del Sultanato, con las Palabras Clave LÍDER y DURO."},
-    {"nombre": "Derviches", "en": "Dervishes", "base": "Jenízaros", "min": 0, "max": 4, "texto": "Usan la Entrada de Banda Jenízaros, sin Armadura Reforzada, y cambian FUERTE por IGNORA ARMA DE MANO SECUNDARIA y las capacidades Contracarga y Derviches Giratorios."}]},
-  "defensores": {"excluir": ["Leones de Jabir", "Yüzbaşı", "Asesino del Sultanato"], "limites": {"Jenízaros": [0, 2], "Zapadores del Sultanato": [0, 4]},
-   "prohibidos": ["Capa de Alamut", "Amuleto del Viento"],
-   "derivadas": [{"nombre": "Silahdar", "en": "Silahdar", "base": "Yüzbaşı", "min": 1, "max": 1, "texto": "Usa la Entrada de Banda Yüzbaşı; puede tener un Alaybozan y cambia Mubarizun por Redespliegue Rápido."}]},
-  "casa-sabiduria": {"limites": {"Alquimista Yabiriano": [1, 2], "Leones de Jabir": [0, 3]}, "excluir": ["Yüzbaşı", "Jenízaros", "Asesino del Sultanato"],
-   "derivadas": [{"nombre": "Faris", "en": "Faris", "base": "Jenízaros", "min": 0, "max": 2, "claves": "ÉLITE", "texto": "Usan la Entrada de Banda Jenízaros, con la Palabra Clave ÉLITE sin coste adicional."}]}
+    {
+     "nombre": "Maestro Asesino",
+     "en": "Master Assassin",
+     "base": "Asesino del Sultanato",
+     "min": 1,
+     "max": 1,
+     "coste": 95,
+     "claves": "LÍDER, DURO",
+     "texto": "Usa la Entrada de Banda Asesino del Sultanato, con las Palabras Clave LÍDER y DURO."
+    },
+    {
+     "nombre": "Derviches",
+     "en": "Dervishes",
+     "base": "Jenízaros",
+     "min": 0,
+     "max": 4,
+     "texto": "Usan la Entrada de Banda Jenízaros, sin Armadura Reforzada, y cambian FUERTE por IGNORA ARMA DE MANO SECUNDARIA y las capacidades Contracarga y Derviches Giratorios."
+    }
+   ]
+  },
+  "defensores": {
+   "excluir": [
+    "Leones de Jabir",
+    "Yüzbaşı",
+    "Asesino del Sultanato"
+   ],
+   "limites": {
+    "Jenízaros": [
+     0,
+     2
+    ],
+    "Zapadores del Sultanato": [
+     0,
+     4
+    ]
+   },
+   "prohibidos": [
+    "Capa de Alamut",
+    "Amuleto del Viento"
+   ],
+   "derivadas": [
+    {
+     "nombre": "Silahdar",
+     "en": "Silahdar",
+     "base": "Yüzbaşı",
+     "min": 1,
+     "max": 1,
+     "texto": "Usa la Entrada de Banda Yüzbaşı; puede tener un Alaybozan y cambia Mubarizun por Redespliegue Rápido."
+    }
+   ]
+  },
+  "casa-sabiduria": {
+   "limites": {
+    "Alquimista Yabiriano": [
+     1,
+     2
+    ],
+    "Leones de Jabir": [
+     0,
+     3
+    ]
+   },
+   "excluir": [
+    "Yüzbaşı",
+    "Jenízaros",
+    "Asesino del Sultanato"
+   ],
+   "derivadas": [
+    {
+     "nombre": "Faris",
+     "en": "Faris",
+     "base": "Jenízaros",
+     "min": 0,
+     "max": 2,
+     "claves": "ÉLITE",
+     "texto": "Usan la Entrada de Banda Jenízaros, con la Palabra Clave ÉLITE sin coste adicional."
+    }
+   ]
+  }
  },
  "grial": {
-  "canto-funebre": {"excluir": ["Señor de los Tumores", "Amalgama", "Siervos del Grial"], "limites": {"Sabuesos del Grial": [0, 2], "Heraldos de Belcebú": [0, 2]},
-   "prohibidos": ["Hacha de Belcebú", "Escudo del Grial Negro"],
+  "canto-funebre": {
+   "excluir": [
+    "Señor de los Tumores",
+    "Amalgama",
+    "Siervos del Grial"
+   ],
+   "limites": {
+    "Sabuesos del Grial": [
+     0,
+     2
+    ],
+    "Heraldos de Belcebú": [
+     0,
+     2
+    ]
+   },
+   "prohibidos": [
+    "Hacha de Belcebú",
+    "Escudo del Grial Negro"
+   ],
    "derivadas": [
-    {"nombre": "Albacea", "en": "Executor", "base": "Caballeros de la Peste", "min": 1, "max": 1, "coste": 80, "dist": "+1 DADO", "claves": "LÍDER, DURO", "texto": "Usa la Entrada de Banda Caballero de la Peste con +1 DADO A Distancia y las Palabras Clave LÍDER y DURO."},
-    {"nombre": "Dolientes", "en": "The Bereaved", "base": "Siervos del Grial", "min": 0, "max": null, "coste": 35, "dist": "+0 DADOS", "texto": "Usan la Entrada de Banda Siervo del Grial con +0 DADOS A Distancia; pueden tener Armas a Distancia, Granadas, Escudo de Trinchera, Armadura Estándar, Instrumento Musical o Bandera de Tropa."}]},
-  "gran-hambruna": {"excluir": ["Señor de los Tumores", "Guardias Cadáver", "Siervos del Grial", "Heraldos de Belcebú", "Amalgama"], "limites": {"Caballeros de la Peste": [0, 2]},
+    {
+     "nombre": "Albacea",
+     "en": "Executor",
+     "base": "Caballeros de la Peste",
+     "min": 1,
+     "max": 1,
+     "coste": 80,
+     "dist": "+1 DADO",
+     "claves": "LÍDER, DURO",
+     "texto": "Usa la Entrada de Banda Caballero de la Peste con +1 DADO A Distancia y las Palabras Clave LÍDER y DURO."
+    },
+    {
+     "nombre": "Dolientes",
+     "en": "The Bereaved",
+     "base": "Siervos del Grial",
+     "min": 0,
+     "max": null,
+     "coste": 35,
+     "dist": "+0 DADOS",
+     "texto": "Usan la Entrada de Banda Siervo del Grial con +0 DADOS A Distancia; pueden tener Armas a Distancia, Granadas, Escudo de Trinchera, Armadura Estándar, Instrumento Musical o Bandera de Tropa."
+    }
+   ]
+  },
+  "gran-hambruna": {
+   "excluir": [
+    "Señor de los Tumores",
+    "Guardias Cadáver",
+    "Siervos del Grial",
+    "Heraldos de Belcebú",
+    "Amalgama"
+   ],
+   "limites": {
+    "Caballeros de la Peste": [
+     0,
+     2
+    ]
+   },
    "derivadas": [
-    {"nombre": "Siervos de la Cuna", "en": "Cradle Thralls", "base": "Voraces", "min": 0, "max": 3, "coste": 2, "moneda": "g", "claves": "INFILTRADOR", "texto": "Usan la Entrada de Banda Voraces; no cuentan para la Fuerza de Campo Máxima."},
-    {"nombre": "Cáscaras Desecadas", "en": "Desiccated Husks", "base": "Guardias Cadáver", "min": 0, "max": 2, "texto": "Usan la Entrada de Banda Guardia Cadáver; sus Ataques Cuerpo a Cuerpo tienen CRÍTICO y cambian Guardaespaldas por Más Gusano que Hombre."},
-    {"nombre": "Grandes Fauces", "en": "The Great Maw", "base": "Señor de los Tumores", "min": 0, "max": 1, "quitarClaves": ["LÍDER"], "texto": "Solo si el resto de la Banda suma 1000 ♛ o más. Usa la Entrada de Banda Señor de los Tumores sin la Palabra Clave LÍDER."}]}
+    {
+     "nombre": "Siervos de la Cuna",
+     "en": "Cradle Thralls",
+     "base": "Voraces",
+     "min": 0,
+     "max": 3,
+     "coste": 2,
+     "moneda": "g",
+     "claves": "INFILTRADOR",
+     "texto": "Usan la Entrada de Banda Voraces; no cuentan para la Fuerza de Campo Máxima."
+    },
+    {
+     "nombre": "Cáscaras Desecadas",
+     "en": "Desiccated Husks",
+     "base": "Guardias Cadáver",
+     "min": 0,
+     "max": 2,
+     "texto": "Usan la Entrada de Banda Guardia Cadáver; sus Ataques Cuerpo a Cuerpo tienen CRÍTICO y cambian Guardaespaldas por Más Gusano que Hombre."
+    },
+    {
+     "nombre": "Grandes Fauces",
+     "en": "The Great Maw",
+     "base": "Señor de los Tumores",
+     "min": 0,
+     "max": 1,
+     "quitarClaves": [
+      "LÍDER"
+     ],
+     "texto": "Solo si el resto de la Banda suma 1000 ♛ o más. Usa la Entrada de Banda Señor de los Tumores sin la Palabra Clave LÍDER."
+    }
+   ]
+  }
+ },
+ "nueva-antioquia": {
+  "abisinia": {
+   "excluir": [
+    "Sacerdotes Francotiradores"
+   ],
+   "limites": {
+    "Médico de Combate": [
+     0,
+     2
+    ]
+   },
+   "derivadas": [
+    {
+     "nombre": "Guerreros Santos",
+     "en": "Holy Warriors",
+     "base": "Clérigo de Trinchera",
+     "min": 0,
+     "max": 2,
+     "texto": "Usan la Entrada de Banda Clérigo de Trinchera, pero cambian ¡Dios está con Nosotros! por Salmo Bendito y ¡Levántate y sana!."
+    }
+   ],
+   "mejoras": [
+    {
+     "nombre": "Chewa",
+     "coste": 5,
+     "moneda": "d",
+     "solo": [
+      "Tropas de Choque",
+      "ÉLITE"
+     ],
+     "restr": "Solo Tropas de Choque y ÉLITE",
+     "texto": "Añade +1 DADO a la Tirada de Éxito de un Ataque Cuerpo a Cuerpo por cada otra miniatura amiga a 1\" o menos del objetivo, hasta +2 DADOS."
+    },
+    {
+     "nombre": "Flanqueo",
+     "coste": 5,
+     "moneda": "d",
+     "solo": [
+      "Yeomen"
+     ],
+     "limite": 4,
+     "restr": "Solo Yeomen, Límite: 4",
+     "texto": "Puede desplegarse en su zona o en contacto con cualquier borde del campo de batalla a al menos 8\" de cualquier enemigo (antes que los INFILTRADORES)."
+    }
+   ]
+  },
+  "estados-pontificios": {
+   "limites": {
+    "Teniente": [
+     0,
+     1
+    ],
+    "Clérigo de Trinchera": [
+     1,
+     1
+    ]
+   },
+   "inicio": {
+    "ducados": 500,
+    "gloria": 11
+   }
+  },
+  "eire": {
+   "limites": {
+    "Clérigo de Trinchera": [
+     0,
+     2
+    ],
+    "Infantería Pesada Mecanizada": [
+     0,
+     1
+    ],
+    "Ingenieros de Combate": [
+     0,
+     4
+    ]
+   },
+   "mejoras": [
+    {
+     "nombre": "Berserker",
+     "coste": 15,
+     "moneda": "d",
+     "solo": [
+      "Teniente",
+      "Tropas de Choque"
+     ],
+     "limite": 1,
+     "restr": "Solo el Teniente o un Fianna, Límite: 1",
+     "texto": "No puede tener Armadura (sí Escudos). Tiene ANULA MIEDO y nunca se le colocan MARCADORES DE SANGRE."
+    },
+    {
+     "nombre": "Fianna",
+     "coste": 10,
+     "moneda": "d",
+     "solo": [
+      "Tropas de Choque"
+     ],
+     "restr": "Solo Tropas de Choque",
+     "texto": "Obtiene las Palabras Clave INFILTRADOR y HOSTIGADOR."
+    }
+   ],
+   "armeriaExtra": [
+    {
+     "nombre": "Balas Perforantes",
+     "en": "Armour-Piercing Bullets",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Límite: 2"
+    }
+   ]
+  },
+  "alba": {
+   "costes": {
+    "Gran Espada/Hacha": [
+     7,
+     "d"
+    ]
+   },
+   "armeriaExtra": [
+    {
+     "nombre": "Balas Dum-Dum",
+     "en": "Dum-Dum Bullets",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Límite: 3"
+    }
+   ]
+  },
+  "brigada-roja": {
+   "limites": {
+    "Sacerdotes Francotiradores": [
+     0,
+     2
+    ],
+    "Clérigo de Trinchera": [
+     0,
+     1
+    ]
+   },
+   "prohibidos": [
+    "Bandera de Tropa"
+   ],
+   "armeriaExtra": [
+    {
+     "nombre": "Cóctel Molotov",
+     "en": "Molotov Cocktail",
+     "cat": "Granadas",
+     "coste": 5,
+     "moneda": "d",
+     "restr": ""
+    }
+   ],
+   "mejoras": [
+    {
+     "nombre": "Pistolero",
+     "coste": 5,
+     "moneda": "d",
+     "solo": [
+      "Teniente"
+     ],
+     "restr": "Solo Teniente",
+     "texto": "El Teniente tiene la Habilidad Pistolero (estilo de lucha con dos pistolas de san Ernesto)."
+    }
+   ]
+  }
  }
 }

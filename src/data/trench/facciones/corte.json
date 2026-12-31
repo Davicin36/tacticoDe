@@ -108,11 +108,11 @@
    "cat": "Armas a Distancia",
    "coste": 3,
    "moneda": "g",
-   "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+   "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
    "limite": 2,
    "solo": [
     "Caballeros Infernales",
-    "Santo Profa-nado"
+    "Santo Profanado"
    ]
   },
   {
@@ -637,12 +637,7 @@
    "desc": "Los Cazadores de la Corte de la Serpiente de Siete Cabezas son seguidores del Sendero de la Mano Izquierda. Acechan en los páramos primordiales del infierno, donde cazan bestias aterradoras. Realizan viles magias y augurios con las entrañas de sus presas aún vivas para discernir portentos y presagios.",
    "pertrechos": "un Cazador del Sendero de la Mano Izquierda siempre tiene un Arco de Lete (▸ véase más abajo). También puede tener cualquier Pertrecho de las Tablas de Armería de la Corte de la Serpiente de Siete Cabezas, salvo Armas de 2 Manos o Escudos.",
    "poderes": "un Cazador del Sendero de la Mano Izquierda siempre tiene los Poderes Goéticos Sendero de la Mano Izquierda, Capa de la Bestia Oráculo y Caminante de las Sombras (▸ véase más abajo). No puede perder ni reemplazar estos Poderes Goéticos.",
-   "capacidades": [
-    [
-     "",
-     "ninguna."
-    ]
-   ],
+   "capacidades": [],
    "claves": "LA CORTE, DEMONÍACO, ÉLITE, INFILTRADOR",
    "propios": [
     {
@@ -1097,11 +1092,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -1310,11 +1305,11 @@
      "cat": "Equipo",
      "coste": 20,
      "moneda": "d",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -1735,11 +1730,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -2325,11 +2320,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -2381,10 +2376,10 @@
      "cat": "Armas Cuerpo a Cuerpo",
      "coste": 30,
      "moneda": "d",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado",
+     "restr": "Solo Caballeros Infernales y Santo Profanado",
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -2948,11 +2943,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santos Pro-fanados, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santos Profanados, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santos Pro-fanados"
+      "Santos Profanados"
      ]
     },
     {
@@ -3582,11 +3577,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -4154,11 +4149,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
@@ -4779,11 +4774,11 @@
      "cat": "Armas a Distancia",
      "coste": 3,
      "moneda": "g",
-     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "restr": "Solo Caballeros Infernales y Santo Profanado, Límite: 2",
      "limite": 2,
      "solo": [
       "Caballeros Infernales",
-      "Santo Profa-nado"
+      "Santo Profanado"
      ]
     },
     {
