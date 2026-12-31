@@ -462,6 +462,16 @@
      "restr": "Solo Tropas de Choque",
      "texto": "Obtiene las Palabras Clave INFILTRADOR y HOSTIGADOR."
     }
+   ],
+   "armeriaExtra": [
+    {
+     "nombre": "Balas Perforantes",
+     "en": "Armour-Piercing Bullets",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Límite: 2"
+    }
    ]
   },
   "alba": {
@@ -470,7 +480,17 @@
      7,
      "d"
     ]
-   }
+   },
+   "armeriaExtra": [
+    {
+     "nombre": "Balas Dum-Dum",
+     "en": "Dum-Dum Bullets",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Límite: 3"
+    }
+   ]
   },
   "brigada-roja": {
    "limites": {

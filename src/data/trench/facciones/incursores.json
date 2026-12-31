@@ -679,12 +679,7 @@
    "desc": "Los Incursores Herejes Ungidos van tan fuertemente armados y acorazados como sus parientes de tierra. Su fuerza brutal y sus almas condenadas los convierten en perfectos primeros oficiales y contramaestres. En el barco hacen cumplir con brutalidad la palabra de su capitán como si fuera ley.",
    "pertrechos": "un Incursor Hereje Ungido siempre tiene Armadura Reforzada y una Marca Infernal. Estos Pertrechos tienen la Palabra Clave INNATO, y el Modificador de Herida de la Armadura ya está incluido en el Perfil anterior. También puede tener cualquier Pertrecho de las Tablas de Armería de los Incursores Navales Herejes, salvo Armadura.",
    "poderes": "",
-   "capacidades": [
-    [
-     "",
-     "ninguna."
-    ]
-   ],
+   "capacidades": [],
    "claves": "HEREJE, FUERTE",
    "fijos": [
     "Armadura Reforzada",

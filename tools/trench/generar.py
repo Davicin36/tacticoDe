@@ -39,6 +39,7 @@ def estipulaciones(restr):
     m = re.search(r'Límite: ?(\d+)', restr)
     if m: e['limite'] = int(m.group(1))
     restr = re.sub(r'([a-záéíóúñ])-([a-záéíóúñ]{2,})', r'\1\2', restr)
+    restr = restr.replace('Solo miniaturas que lleven Armadura Mecánica', 'Solo ÉLITE e Infantería Pesada Mecanizada')
     m = re.search(r'Solo ([^,]+?)(?:,|$)', restr)
     if m: e['solo'] = [s.strip() for s in re.split(r' y | e |, ', m.group(1)) if s.strip()]
     if 'Tocado' in restr: e['tocado'] = True
@@ -67,6 +68,7 @@ def perfil_item(o):
             'claves': o.get('claves', ''), 'reglas': [r for r in o.get('reglas', []) if r[0] or r[1]]}
 
 
+ESTANDAR = {}
 PRECIO = re.compile(r'\((\d+) ?(♛|☼)\)$')
 
 
@@ -93,9 +95,9 @@ def mejoras_de_unidad(u):
 def unidad(u, fac=None):
     claves = re.split(r' ◦ | \(N\. del T', u['claves'])[0].strip()
     x = {'nombre': u['nombre'], 'en': u['en'], 'min': u['min'], 'max': u['max'], 'coste': u['coste'], 'moneda': u['moneda'],
-         'mov': u['mov'], 'dist': u['dist'], 'cac': u['cac'], 'arm': u['arm'], 'peana': u['peana'],
+         'mov': u['mov'], 'dist': u['dist'], 'cac': u['cac'], 'arm': re.sub(r'\s*\(▸.*$', '', u['arm']), 'peana': u['peana'],
          'desc': u['desc'][0] if u['desc'] else '', 'pertrechos': u['pertrechos'], 'poderes': u.get('poderes', ''),
-         'capacidades': u['capacidades'], 'claves': claves}
+         'capacidades': [c for c in u['capacidades'] if c[0] or c[1].strip(' .').lower() not in ('ninguna', '')], 'claves': claves}
     m_f = re.search(r'siempre (?:tiene|lleva) (.+?)(?: \(▸|\.|$)', u['pertrechos'])
     if m_f:
         fijos = [re.sub(r'^(?:un|una|unos|unas|el|la|los|las) ', '', x.strip()) for x in re.split(r', | y ', m_f.group(1))]
@@ -110,6 +112,11 @@ def unidad(u, fac=None):
         mej.insert(0, {'nombre': 'Armadura Mecánica (en lugar de Armadura Reforzada)', 'coste': int(m_c.group(2)) - int(m_c.group(1)), 'moneda': 'd',
                        'texto': 'Lleva Armadura Mecánica (-3) en lugar de Armadura Reforzada (-2).'})
     if mej: x['mejoras'] = mej
+    m_r = re.search(r'con una? ([A-ZÁÉÍÓÚ][^(]+?) (?:\(▸[^)]*\) )?por un coste reducido de (\d+) ?♛', u['pertrechos'])
+    if m_r:
+        est = ESTANDAR.get(m_r.group(1), {})
+        u['objetos'] = u['objetos'] + [{**est, 'nombre': f'{m_r.group(1)} (coste reducido)', 'en': est.get('en', ''), 'coste': int(m_r.group(2)), 'moneda': 'd',
+                                        'tipo': est.get('tipo', ''), 'alcance': est.get('alcance', ''), 'claves': est.get('claves', ''), 'reglas': est.get('reglas', [])}]
     propios = [perfil_item(o) | ({'coste': o['coste'], 'moneda': o['moneda']} if o['coste'] is not None else {}) for o in u['objetos']]
     if propios: x['propios'] = propios
     # «no puede tener ningún otro Pertrecho» → sin armería
@@ -169,6 +176,7 @@ def armeria_de(grupo):
 
 os.makedirs(os.path.join(SALIDA, 'facciones'), exist_ok=True)
 estandar = limpia(json.load(open(os.path.join(TMP, 'estandar.json'))))
+ESTANDAR.update({o['nombre']: o for o in estandar})
 json.dump([perfil_item(o) | {'cat': o['cat']} for o in estandar], open(os.path.join(SALIDA, 'pertrechos.json'), 'w'), ensure_ascii=False, indent=1)
 
 indice = []

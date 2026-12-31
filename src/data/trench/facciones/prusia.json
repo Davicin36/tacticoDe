@@ -244,7 +244,8 @@
    "moneda": "d",
    "restr": "Solo miniaturas que lleven Armadura Mecánica, Combo de Escudo",
    "solo": [
-    "miniaturas que lleven Armadura Mecánica"
+    "ÉLITE",
+    "Infantería Pesada Mecanizada"
    ],
    "comboEscudo": true
   },
@@ -538,7 +539,19 @@
    "pertrechos": "un Yeoman Prusiano se puede reclutar con un Fusil de Cerrojo por un coste reducido de 5 ♛. También puede tener cualquier Pertrecho de las Tablas de Armería del Estado Libre de Prusia.",
    "poderes": "",
    "capacidades": [],
-   "claves": "NUEVA ANTIOQUÍA"
+   "claves": "NUEVA ANTIOQUÍA",
+   "propios": [
+    {
+     "nombre": "Fusil de Cerrojo (coste reducido)",
+     "en": "Bolt-Action Rifle",
+     "tipo": "2 Manos",
+     "alcance": "24\"",
+     "claves": "–",
+     "reglas": [],
+     "coste": 5,
+     "moneda": "d"
+    }
+   ]
   },
   {
    "nombre": "Stosstruppen",
@@ -653,12 +666,7 @@
    "desc": "Pese a la dependencia de Nueva Antioquía de los colosales tanques andantes conocidos como Infantería Pesada Mecanizada, los prusianos ven a estos soldados pesados y lentos como un lastre. Sin embargo, ciertas",
    "pertrechos": "una miniatura de Infantería Pesada Mecanizada siempre tiene o bien Armadura Reforzada, con un coste de 85 ♛, o bien Armadura Mecánica, con un coste de 95 ♛. Su Armadura tiene la Palabra Clave INNATO, y el Modificador de Herida de la Armadura está incluido en el Perfil anterior. Puede tener cualquier Pertrecho de las Tablas de Armería del Estado Libre de Prusia, salvo Armadura.",
    "poderes": "",
-   "capacidades": [
-    [
-     "",
-     "ninguna."
-    ]
-   ],
+   "capacidades": [],
    "claves": "NUEVA ANTIOQUÍA, FUERTE",
    "mejoras": [
     {

@@ -8,11 +8,11 @@
  "reglas": [
   [
    "",
-   "Las siguientes reglas especiales se aplican a las Bandas de Nueva Antioquía (incluidas sus Variantes de Banda)."
+   "Las siguientes reglas especiales se aplican a las Bandas de Nueva Antioquía (incluidas todas las Variantes de Banda de Nueva Antioquía):"
   ],
   [
    "Equipos de Fuego de Nueva Antioquía",
-   "una Banda de Nueva Antioquía puede incluir hasta 2 Equipos de Fuego. Cada uno está formado por dos miniaturas cualesquiera de la Banda. Todas las miniaturas de los Equipos de Fuego reciben la Palabra Clave EQUIPO DE FUEGO sin coste adicional en ♛. Las miniaturas con la Palabra Clave EQUIPO DE FUEGO de una Banda de Nueva Antioquía tienen la capacidad Ataque Concentrado:\n• Ataque Concentrado: si una miniatura de un Equipo de Fuego impacta a un objetivo que ya había sido impactado por un ataque del otro miembro de su Equipo de Fuego en la misma Activación conjunta, puedes gastar 3 MARCADORES DE SANGRE para convertir en Tirada de Baño de Sangre la Tirada de Herida de cualquier ataque de la segunda miniatura, aunque el objetivo no esté Derribado."
+   "una Banda de Nueva Antioquía puede incluir hasta 2 Equipos de Fuego. Cada uno está formado por 2 miniaturas cualesquiera de la Banda. Todas las miniaturas de los Equipos de Fuego reciben la Palabra Clave EQUIPO DE FUEGO sin coste adicional en ♛. Las miniaturas con la Palabra Clave EQUIPO DE FUEGO de una Banda de Nueva Antioquía tienen la capacidad Ataque Concentrado:\n• Ataque Concentrado: si una miniatura de un Equipo de Fuego impacta a un objetivo que ya había sido impactado por un ataque del otro miembro de su Equipo de Fuego en la misma Activación conjunta, puedes gastar 3 MARCADORES DE SANGRE para convertir en Tirada de Baño de Sangre la Tirada de Herida de cualquier ataque de la segunda miniatura, aunque el objetivo no esté Derribado."
   ]
  ],
  "armeria": [
@@ -241,9 +241,10 @@
    "cat": "Escudos",
    "coste": 15,
    "moneda": "d",
-   "restr": "Solo Infantería Pesada Mecanizada con Armadura Mecánica, Combo de Escudo",
+   "restr": "Solo miniaturas que lleven Armadura Mecánica, Combo de Escudo",
    "solo": [
-    "Infantería Pesada Mecanizada con Armadura Mecánica"
+    "ÉLITE",
+    "Infantería Pesada Mecanizada"
    ],
    "comboEscudo": true
   },
@@ -262,10 +263,11 @@
    "cat": "Armaduras",
    "coste": 50,
    "moneda": "d",
-   "restr": "Solo ÉLITE, Límite: 1 (sin contar la Infantería Pesada Mecanizada)",
+   "restr": "Solo ÉLITE e Infantería Pesada Mecanizada, Límite: 1 sin contar la Infantería Pesada Mecanizada",
    "limite": 1,
    "solo": [
-    "ÉLITE"
+    "ÉLITE",
+    "Infantería Pesada Mecanizada"
    ]
   },
   {
@@ -274,7 +276,7 @@
    "cat": "Armaduras",
    "coste": 40,
    "moneda": "d",
-   "restr": "Solo ÉLITE y Infantería Pesada Mecanizada",
+   "restr": "Solo ÉLITE e Infantería Pesada Mecanizada",
    "solo": [
     "ÉLITE",
     "Infantería Pesada Mecanizada"
@@ -376,8 +378,7 @@
    "cat": "Equipo",
    "coste": 1,
    "moneda": "g",
-   "restr": "Límite: 1",
-   "limite": 1
+   "restr": ""
   }
  ],
  "propios": [
@@ -387,12 +388,7 @@
    "tipo": "Escudo",
    "alcance": "–",
    "claves": "COBERTURA",
-   "reglas": [
-    [
-     "Demasiado pesado",
-     "son tan pesados que solo los puede llevar la Infantería Pesada Mecanizada, e incluso así resultan demasiado aparatosos para usarlos en un cuerpo a cuerpo rápido. Se usan sobre todo como protección durante el lento avance hacia el enemigo."
-    ]
-   ]
+   "reglas": []
   },
   {
    "nombre": "Armadura Mecánica",
@@ -425,7 +421,7 @@
    "cac": "+2 DADOS",
    "arm": "0",
    "peana": "32 mm",
-   "desc": "Una Banda de Nueva Antioquía debe incluir 1 Teniente. Los Tenientes dirigen pequeñas escuadras o secciones de soldados de Nueva Antioquía en primera línea, y se encargan de conseguir armas, equipo y provisiones para sus tropas.",
+   "desc": "Una Banda de Nueva Antioquía debe incluir 1 Teniente. Los Tenientes son los líderes de pequeñas escuadras o pelotones de los soldados de Nueva Antioquía y desempeñan un papel fundamental en el frente. Son firmes en su deber y preservan la unidad y la moral de sus tropas en medio de un conflicto implacable. Un Teniente puede ser el hijo o la hija predilectos de una familia noble, o haber ascendido desde la tropa tras impresionar a sus superiores con su excepcional perspicacia estratégica y su audaz valentía. Además de su papel de mando, los Tenientes son responsables de conseguir armas, equipo y provisiones para sus tropas. Como el reabastecimiento es esporádico en el mejor de los casos, a menudo se ven obligados a saquear los campos de batalla de la Tierra de Nadie o incluso a asaltar asentamientos para sostener a sus fuerzas. Tras haberse ganado su puesto con todo derecho, los Tenientes gozan del privilegio de elegir sus armas y armaduras preferidas, y suelen reclamar los hallazgos más raros del campo de batalla. Muchos empuñan armas distintivas, ya sea una venerada reliquia familiar, un capricho idiosincrásico o una pieza ostentosa que aporta una dosis de fanfarronería muy necesaria.",
    "pertrechos": "un Teniente puede tener cualquier Pertrecho de las Tablas de Armería de Nueva Antioquía.",
    "poderes": "",
    "capacidades": [
@@ -448,7 +444,7 @@
    "cac": "-1 DADO",
    "arm": "0",
    "peana": "25 mm",
-   "desc": "Devotos de la Iglesia que se ciegan ritualmente como ofrenda a Dios y confían solo en su fe para abatir a Sus enemigos.",
+   "desc": "Estos devotos de la Iglesia se ciegan ritualmente como acto de devoción a Dios y confían solo en su fe para abatir a Sus enemigos. Se cuenta que durante el Asedio del Monasterio de Santa Lux un Sacerdote Francotirador mató a un objetivo a tres millas de distancia.",
    "pertrechos": "un Sacerdote Francotirador puede tener cualquier Pertrecho de las Tablas de Armería de Nueva Antioquía.",
    "poderes": "",
    "capacidades": [
@@ -475,7 +471,7 @@
    "cac": "+1 DADO",
    "arm": "0",
    "peana": "32 mm",
-   "desc": "Guerrero santo al que se confían las almas de los soldados de la compañía. Entona plegarias de batalla y puede invocar milagros divinos.",
+   "desc": "Guerrero santo a quien se confían las almas mismas de los soldados de la compañía. El Clérigo entona inspiradoras plegarias de batalla y puede invocar milagros divinos, desde sanar a los heridos hasta fulminar al enemigo. A menudo lleva a la espalda un santuario portátil en honor del Patrono de la compañía, ya sea un santo venerado de su patria, un poderoso arcángel o el propio Señor.",
    "pertrechos": "un Clérigo de Trinchera puede tener cualquier Pertrecho de las Tablas de Armería de Nueva Antioquía.",
    "poderes": "",
    "capacidades": [
@@ -502,13 +498,13 @@
    "cac": "+0 DADOS",
    "arm": "0",
    "peana": "25 mm",
-   "desc": "Los soldados básicos de Nueva Antioquía: hombres y mujeres valientes con instrucción estándar que han jurado lealtad al Duque.",
-   "pertrechos": "un Yeoman se puede reclutar con un Fusil de Cerrojo por un coste reducido de 5 ♛. También puede tener cualquier Pertrecho de las Tablas de Armería de Nueva Antioquía.",
+   "desc": "Los soldados básicos de Nueva Antioquía son hombres y mujeres valientes que han recibido el adiestramiento estándar y han prestado juramento al Duque de Nueva Antioquía. Aunque les falten las dotes de combate de las tropas más selectas, lo compensan con su puro número y con el acceso a una amplia gama de armas.",
+   "pertrechos": "un Yeoman se puede reclutar con un Fusil de Cerrojo (▸ véase los Pertrechos estándar del Reglamento de Trench Crusade) por un coste reducido de 5 ♛. También puede tener cualquier Pertrecho de las Tablas de Armería de Nueva Antioquía.",
    "poderes": "",
    "capacidades": [
     [
      "Topos de Trinchera",
-     "los Topos de Trinchera son exploradores que usan los túneles que cruzan la Tierra de Nadie para llegar a posiciones por delante de las trincheras. Hasta 2 Yeomen pueden ascenderse a Topos de Trinchera con la Palabra Clave INFILTRADOR con un coste de +10 ♛ cada uno. Puedes incluir un 3.er Topo de Trinchera si el Valor Umbral de la partida es de 1000 ♛ o más (también en una partida suelta)."
+     "los Topos de Trinchera son exploradores que usan los túneles que surcan la Tierra de Nadie para alcanzar posiciones por delante de las líneas de trincheras principales. Hasta 2 Yeomen se pueden mejorar a Topos de Trinchera con la Palabra Clave INFILTRADOR con un coste de +10 ♛ cada uno. Puedes incluir un 3.er Topo de Trinchera en una Banda si el Valor Umbral de tu partida es de 1000 ♛ o más (también en una partida suelta)."
     ]
    ],
    "claves": "NUEVA ANTIOQUÍA",
@@ -517,7 +513,7 @@
      "nombre": "Topos de Trinchera",
      "coste": 10,
      "moneda": "d",
-     "texto": "los Topos de Trinchera son exploradores que usan los túneles que cruzan la Tierra de Nadie para llegar a posiciones por delante de las trincheras. Hasta 2 Yeomen pueden ascenderse a Topos de Trinchera con la Palabra Clave INFILTRADOR con un coste de +10 ♛ cada uno. Puedes incluir un 3.er Topo de Trinchera si el Valor Umbral de la partida es de 1000 ♛ o más (también en una partida suelta)."
+     "texto": "los Topos de Trinchera son exploradores que usan los túneles que surcan la Tierra de Nadie para alcanzar posiciones por delante de las líneas de trincheras principales. Hasta 2 Yeomen se pueden mejorar a Topos de Trinchera con la Palabra Clave INFILTRADOR con un coste de +10 ♛ cada uno. Puedes incluir un 3.er Topo de Trinchera en una Banda si el Valor Umbral de tu partida es de 1000 ♛ o más (también en una partida suelta)."
     }
    ],
    "propios": [
@@ -545,17 +541,17 @@
    "cac": "+1 DADO",
    "arm": "0",
    "peana": "25 mm",
-   "desc": "Tropas de asalto muy entrenadas en armas combinadas y tácticas de equipo de fuego, especialistas en romper las defensas enemigas y maestras del asalto rápido y el cuerpo a cuerpo.",
-   "pertrechos": "una miniatura de Tropas de Choque puede tener cualquier Pertrecho de las Tablas de Armería de Nueva Antioquía.",
+   "desc": "Muy adiestradas en armas combinadas y tácticas de equipo de fuego, estas tropas de asalto se especializan en abrir brecha en las defensas enemigas y son maestras del asalto rápido y el combate cuerpo a cuerpo.",
+   "pertrechos": "un miembro de las Tropas de Choque puede tener cualquier Pertrecho de las Tablas de Armería de Nueva Antioquía.",
    "poderes": "",
    "capacidades": [
     [
      "Instrucción de Asalto",
-     "puedes ignorar el Efecto de la Palabra Clave PESADO en 1 Arma Cuerpo a Cuerpo que tenga una miniatura de Tropas de Choque. Aun así, no puede tener más de 1 Pertrecho con la Palabra Clave PESADO."
+     "puedes ignorar el Efecto de la Palabra Clave PESADO en 1 Arma Cuerpo a Cuerpo que tenga un miembro de las Tropas de Choque. Aun así, no puede tener más de 1 Pertrecho con la Palabra Clave PESADO."
     ],
     [
      "Carga de Choque",
-     "cuando tires la Bonificación de Carga de una miniatura de Tropas de Choque, tira 1 D6 adicional y usa el dado más alto para determinar la bonificación."
+     "cuando tires la Bonificación de Carga de un miembro de las Tropas de Choque, tira 1 D6 adicional y usa el dado más alto para determinar la bonificación."
     ]
    ],
    "claves": "NUEVA ANTIOQUÍA"
@@ -572,7 +568,7 @@
    "cac": "+0 DADOS",
    "arm": "-2",
    "peana": "25 mm",
-   "desc": "Especialistas en destruir búnkeres, descubrir campos de minas y construir emplazamientos.",
+   "desc": "Los Ingenieros de Combate se especializan en destruir búnkeres, descubrir campos de minas y construir emplazamientos en el campo de batalla. Revestidos con armadura corporal de acero y armados para el combate cercano, desafían los frentes más peligrosos. Las bajas en sus filas son altísimas, pero consideran un honor luchar y morir por Nueva Antioquía y la Iglesia.",
    "pertrechos": "un Ingeniero de Combate siempre tiene Armadura Corporal de Ingeniero y una Pala con la Palabra Clave INNATO. El Modificador de Herida de la Armadura está incluido en el Perfil anterior. También puede tener cualquier Pertrecho de las Tablas de Armería de Nueva Antioquía, salvo Armadura.",
    "poderes": "",
    "capacidades": [
@@ -625,7 +621,7 @@
    "cac": "+0 DADOS",
    "arm": "-2/-3",
    "peana": "40 mm",
-   "desc": "Soldados imponentes y bien acorazados, sometidos a fuertes mejoras químicas, que llevan las armas más pesadas de la banda.",
+   "desc": "Soldados bien acorazados e imponentes, los de la Infantería Pesada Mecanizada llevan al campo de batalla las armas más pesadas de la banda. Seleccionados entre los mejores, se someten a intensas mejoras químicas para maximizar su fuerza y su resistencia.",
    "pertrechos": "una miniatura de Infantería Pesada Mecanizada siempre tiene o bien Armadura Reforzada, con un coste de 85 ♛, o bien Armadura Mecánica, con un coste de 95 ♛. Su Armadura tiene la Palabra Clave INNATO, y el Modificador de Herida de la Armadura está incluido en el Perfil anterior. Puede tener cualquier Pertrecho de las Tablas de Armería de Nueva Antioquía, salvo Armadura.",
    "poderes": "",
    "capacidades": [],
@@ -651,7 +647,7 @@
    "cac": "+0 DADOS",
    "arm": "-1",
    "peana": "25 mm",
-   "desc": "Especialistas muy entrenados que atienden a los heridos y a la vez luchan hombro con hombro en primera línea.",
+   "desc": "Los Médicos de Combate de Nueva Antioquía son tropas especialistas muy adiestradas. Muchos son devotos seguidores de san Miguel Arcángel, venerado a la vez como santo guerrero y protector de los médicos, que creen que les afirma el pulso y guía sus hojas. Los Médicos de Combate cumplen un doble y brutal deber. Deben prestar en el campo de batalla un tratamiento de urgencia destinado a devolver a los soldados al combate lo antes posible, y también resistir hombro con hombro con ellos en primera línea. Sus misericordias sirven igual para la cirugía improvisada que para despachar con rapidez a los enemigos caídos.",
    "pertrechos": "un Médico de Combate siempre tiene Armadura Estándar, una Máscara de Gas, un Botiquín y una Misericordia, todos con la Palabra Clave INNATO. El Modificador de Herida de la Armadura está incluido en el Perfil anterior. También puede tener cualquier Pertrecho de las Tablas de Armería de Nueva Antioquía.",
    "poderes": "",
    "capacidades": [
@@ -682,7 +678,7 @@
    "reglas": [
     [
      "",
-     "Las siguientes reglas especiales se aplican a una Banda de las Fuerzas Expedicionarias de Abisinia."
+     "A una Banda de las Fuerzas Expedicionarias de Abisinia se le aplican las siguientes reglas especiales."
     ],
     [
      "Sanadores Abisinios",
@@ -698,23 +694,23 @@
     ],
     [
      "Guardianes de Lalibela",
-     "una Banda de las Fuerzas Expedicionarias de Abisinia puede incluir 0-1 Clérigo de Trinchera y 0-2 Guerreros Santos. Los Guerreros Santos usan la Entrada de Banda Clérigo de Trinchera, salvo que sustituyen la ACCIÓN ¡Dios está con Nosotros! por estas capacidades:\n• ACCIÓN Salmo Bendito: un Guerrero Santo puede realizar una ACCIÓN de Salmo Bendito. Si lo hace, puedes retirar 1 MARCADOR DE BENDICIÓN del Guerrero Santo y colocarlo junto a una miniatura amiga. Esta ACCIÓN no requiere Tirada de Éxito.\n• ACCIÓN ¡Levántate y sana!: haz una Tirada de Éxito Arriesgada por la miniatura. Si es un Éxito o un Éxito Crítico, elige a la propia miniatura o a 1 miniatura amiga a 3\" o menos. La miniatura elegida puede levantarse sin coste para su movimiento, y puedes retirarle hasta D3 MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN."
+     "una Banda de las Fuerzas Expedicionarias de Abisinia puede incluir 0-1 Clérigo de Trinchera y 0-2 Guerreros Santos [Holy Warriors]. Los Guerreros Santos usan la Entrada de Banda Clérigo de Trinchera, salvo que sustituyen la capacidad ACCIÓN ¡Dios está con Nosotros! por las siguientes capacidades:\n• ACCIÓN Salmo Bendito: un Guerrero Santo puede realizar una ACCIÓN de Salmo Bendito. Si lo hace, puedes retirar 1 MARCADOR DE BENDICIÓN del Guerrero Santo y colocarlo junto a una miniatura amiga. No se requiere una Tirada de Éxito para llevar a cabo esta ACCIÓN.\n• ACCIÓN ¡Levántate y Sana!: un Guerrero Santo puede realizar una ACCIÓN de ¡Levántate y Sana! Si lo hace, haz una Tirada de Éxito Arriesgada por él. Si es un Éxito o un Éxito Crítico, elige al Guerrero Santo o a 1 miniatura amiga a 3\" o menos de él. La miniatura elegida puede levantarse sin coste para su movimiento, y puedes retirar de ella hasta D3 MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN."
     ],
     [
-     "Puntería a Corta Distancia",
-     "añade +1 DADO a las Tiradas de Éxito de los Ataques a Distancia a Corto Alcance hechos por el Teniente y por cualquier Yeoman de una Banda de las Fuerzas Expedicionarias de Abisinia, salvo que el arma sea una Granada o tenga la Palabra Clave PESADO."
+     "Puntería a Corto Alcance",
+     "añade +1 DADO a las Tiradas de Éxito de los Ataques a Distancia hechos a Corto Alcance por el Teniente y los Yeomen de una Banda de las Fuerzas Expedicionarias de Abisinia, salvo que el Arma atacante sea una Granada o tenga la Palabra Clave PESADO."
     ],
     [
      "Fuerzas de Vanguardia",
-     "una Banda de las Fuerzas Expedicionarias de Abisinia no puede incluir Topos de Trinchera. En su lugar, hasta 4 Yeomen pueden tener la capacidad Flanqueo por +5 ♛ cada uno.\n• Flanqueo: la primera vez que se despliegue en una partida, una miniatura con esta capacidad puede desplegarse normalmente en su zona de despliegue o en contacto con cualquier borde del campo de batalla y a al menos 8\" de cualquier miniatura enemiga. Se despliegan antes que las miniaturas con INFILTRADOR, pero después de todas las demás. Si un escenario obliga a las miniaturas con INFILTRADOR a desplegarse normalmente, estas también deben hacerlo."
+     "una Banda de las Fuerzas Expedicionarias de Abisinia no puede incluir Topos de Trinchera. En su lugar, hasta 4 Yeomen de esta Banda pueden tener la capacidad Flanqueo por +5 ♛ cada uno.\n• Flanqueo: cuando se despliegue por primera vez en una partida una miniatura con esta capacidad, se la puede desplegar con normalidad en su propia zona de despliegue o en contacto con cualquier borde del campo de batalla y al menos a 8\" de las miniaturas enemigas. Las miniaturas con esta capacidad se despliegan antes que las que tienen la Palabra Clave INFILTRADOR, pero después de todas las demás. Si un escenario tiene una regla especial que diga que las miniaturas con la Palabra Clave INFILTRADOR deben desplegarse con normalidad, las que tengan esta capacidad también deben hacerlo."
     ],
     [
      "Nobles Guerreros",
      "los Chewa son una élite guerrera tradicional. Las Tropas de Choque y las miniaturas con la Palabra Clave ÉLITE de una Banda de las Fuerzas Expedicionarias de Abisinia pueden tener la capacidad Chewa por +5 ♛ cada una.\n• Chewa: añade +1 DADO a la Tirada de Éxito de un Ataque Cuerpo a Cuerpo hecho por una miniatura con la capacidad Chewa por cada otra miniatura amiga a 1\" o menos del objetivo, hasta un máximo de +2 DADOS."
     ],
     [
-     "Armas de Guerra Móvil",
-     "una Banda de las Fuerzas Expedicionarias de Abisinia puede tener como máximo 3 Armas a Distancia con la Palabra Clave PESADO."
+     "Armas de la Guerra de Movimiento",
+     "una Banda de las Fuerzas Expedicionarias de Abisinia puede tener como máximo 3 Armas a Distancia con la Palabra Clave PESADO.\nEl SEÑOR es nuestro león; nuestros corazones laten con su VALOR. — Grito de guerra de los Chewa"
     ]
    ],
    "armeria": [
@@ -776,8 +772,8 @@
      "claves": "CRÍTICO",
      "reglas": [
       [
-       "Rodear el Escudo",
-       "el Shotel está pensado para superar los escudos enemigos. Ignora los DADOS DE HERIDA o -MODIFICADORES DE HERIDA de los Escudos contra los Ataques Cuerpo a Cuerpo hechos con un Shotel. Las demás Palabras Clave y reglas especiales del Escudo se aplican normalmente."
+       "Sortear el Escudo",
+       "la Shotel está diseñada específicamente para superar los escudos enemigos. Ignora los -DADOS DE HERIDA o -MODIFICADORES DE HERIDA de los Escudos contra los Ataques Cuerpo a Cuerpo hechos con una Shotel. Las demás Palabras Clave o reglas especiales que se apliquen al Escudo se usan con normalidad."
       ]
      ]
     },
@@ -790,7 +786,7 @@
      "reglas": [
       [
        "Aguas Sanadoras",
-       "cuando despliegues una miniatura que tenga Agua Bendita de Lalibela, puedes decir que la usará. Si lo haces, hasta el final de la partida, añade +1 DADO cuando esa miniatura haga una Tirada de Éxito para una ACCIÓN que pueda retirar MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN de una miniatura."
+       "cuando despliegues una miniatura que tenga Agua Bendita de Lalibela, puedes decir que la usará. Si lo haces, hasta el final de la partida, cuando esa miniatura haga una Tirada de Éxito para una ACCIÓN que pueda retirar MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN de una miniatura, añade +1 DADO."
       ]
      ]
     },
@@ -802,8 +798,8 @@
      "claves": "ANULA MIEDO",
      "reglas": [
       [
-       "Prenda de Honor",
-       "añade +1 DADO a la Característica de Cuerpo a Cuerpo de una miniatura que tenga un Anfarro."
+       "Muestra de Honor",
+       "añade +1 DADO a la Característica de Cuerpo a Cuerpo de una miniatura con un Anfarro."
       ]
      ]
     },
@@ -816,7 +812,7 @@
      "reglas": [
       [
        "Recompensas Virtuosas",
-       "coloca 1 MARCADOR DE BENDICIÓN junto a una miniatura que tenga un Tabot cada vez que una ACCIÓN de una miniatura amiga retire uno o más MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN de una o más miniaturas amigas."
+       "coloca 1 MARCADOR DE BENDICIÓN junto a una miniatura que tenga un Tabot cada vez que una ACCIÓN llevada a cabo por una miniatura amiga haga que se retiren uno o más MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN de una o más miniaturas amigas."
       ]
      ]
     }
@@ -874,23 +870,23 @@
    "reglas": [
     [
      "",
-     "Las siguientes reglas especiales se aplican a una Banda de la Fuerza de Intervención de los Estados Pontificios."
+     "Pontificios A una Banda de la Fuerza de Intervención de los Estados Pontificios se le aplican las siguientes reglas especiales."
     ],
     [
-     "Lejos de Casa",
+     "Lejos del Hogar",
      "una Banda de la Fuerza de Intervención de los Estados Pontificios no puede incluir Topos de Trinchera."
     ],
     [
      "Lector",
-     "una Banda de la Fuerza de Intervención de los Estados Pontificios debe incluir 1 Clérigo de Trinchera, pero no tiene que incluir un Teniente. Su Clérigo de Trinchera tiene la Palabra Clave LÍDER y esta capacidad adicional:\n• ACCIÓN ¡Levántate y sana!: haz una Tirada de Éxito Arriesgada por la miniatura. Si es un Éxito o un Éxito Crítico, elige a la propia miniatura o a 1 miniatura amiga a 3\" o menos. La miniatura elegida puede levantarse sin coste para su movimiento, y puedes retirarle hasta D3 MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN."
+     "una Banda de la Fuerza de Intervención de los Estados Pontificios debe incluir 1 Clérigo de Trinchera, pero no tiene que incluir un Teniente. El Clérigo de Trinchera de esta Banda tiene la Palabra Clave LÍDER y la siguiente capacidad adicional:\n• ACCIÓN ¡Levántate y Sana!: un Clérigo de Trinchera de la Fuerza de Intervención de los Estados Pontificios puede realizar una ACCIÓN de ¡Levántate y Sana! Si lo hace, haz una Tirada de Éxito Arriesgada por él. Si es un Éxito o un Éxito Crítico, elige al Clérigo de Trinchera o a 1 miniatura amiga a 3\" o menos de él. La miniatura elegida puede levantarse sin coste para su movimiento, y puedes retirar de ella hasta D3 MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN."
     ],
     [
-     "Fuerza Especializada",
-     "tienes 500 ♛ y 11 ☼ para reclutar una Banda de la Fuerza de Intervención de los Estados Pontificios para una campaña. Gana 4 ☼ cada vez que pide Refuerzos. En una campaña, su Valor Umbral se reduce en 200 ♛. Al reclutarla como recién llegada o para una partida suelta, reduce en 200 los ♛ que tiene para gastar y aumenta en 11 sus ☼."
+     "Fuerza Especialista",
+     "dispones de 500 ♛ y 11 ☼ para reclutar una Banda de la Fuerza de Intervención de los Estados Pontificios para una campaña (▸ véase Recluta tu Banda en el Reglamento de Trench Crusade).\n• Una Fuerza de Intervención de los Estados Pontificios obtiene 4 ☼ cada vez que pide Refuerzos. En una campaña, su Valor Umbral se reduce en 200 ♛. Cuando reclutes miniaturas como jugador que se incorpora tarde a una campaña, o para una partida suelta, tras acordar el tamaño de la partida reduce en 200 ♛ la cantidad de ♛ que puede gastar una Banda de la Fuerza de Intervención de los Estados Pontificios y aumenta en 11 ☼ la cantidad de ☼ que puede gastar."
     ],
     [
      "Bendición Suprema",
-     "al reclutar una Banda de la Fuerza de Intervención de los Estados Pontificios, debes dar el Crucifijo del Sumo Pontífice a una de sus miniaturas. El Crucifijo que se coge al crear la Banda es gratis y no cuesta ☼ (si se pierde, el de reemplazo se paga normalmente)."
+     "cuando reclutes una Banda de la Fuerza de Intervención de los Estados Pontificios, debes dar el Crucifijo del Sumo Pontífice a una miniatura de la Banda. El Crucifijo que se coge al crear la Banda es gratuito y no cuesta ☼ (si se pierde, su reemplazo se debe pagar con normalidad)."
     ],
     [
      "Guardia Suiza",
@@ -944,11 +940,11 @@
   {
    "id": "eire",
    "nombre": "Rangers de Éire",
-   "en": "Eire Rangers",
+   "en": "Éire Rangers",
    "reglas": [
     [
      "",
-     "Las siguientes reglas especiales se aplican a una Banda de los Rangers de Éire."
+     "A una Banda de los Rangers de Éire se le aplican las siguientes reglas especiales."
     ],
     [
      "Munición Ungida",
@@ -956,7 +952,7 @@
     ],
     [
      "Berserker",
-     "el Teniente o uno de los Fianna de una Banda de los Rangers de Éire puede ascenderse a Berserker por +15 ♛. Un Berserker no puede tener Armadura (sí Escudos). Además, tiene la Palabra Clave ANULA MIEDO y nunca se le colocan MARCADORES DE SANGRE bajo ninguna circunstancia."
+     "el Teniente o uno de los Fianna de una Banda de los Rangers de Éire se puede mejorar a Berserker por +15 ♛. Un Berserker no puede tener Armadura (puede tener Escudos). Además, tiene la Palabra Clave ANULA MIEDO, y nunca se colocan MARCADORES DE SANGRE junto a él bajo ninguna circunstancia."
     ],
     [
      "Carnyx",
@@ -964,27 +960,27 @@
     ],
     [
      "Fianna",
-     "los Fianna son famosos guerreros cazadores. Las Tropas de Choque de una Banda de los Rangers de Éire pueden tener las Palabras Clave INFILTRADOR y HOSTIGADOR por +10 ♛ por miniatura."
+     "los Fianna son célebres guerreros cazadores. Las Tropas de Choque de una Banda de los Rangers de Éire pueden tener las Palabras Clave INFILTRADOR y HOSTIGADOR por +10 ♛ por miniatura."
     ],
     [
      "Seguidores de San Patricio",
      "el Patrono de una Banda de los Rangers de Éire es siempre un Santo Docto."
     ],
     [
-     "Tácticas de Golpe y Fuga",
-     "añade -1 DADO a la tirada de un Ataque Cuerpo a Cuerpo cuyo objetivo sea una miniatura de una Banda de los Rangers de Éire que se esté retirando."
+     "Tácticas de Golpear y Huir",
+     "añade -1 DADO a la tirada de un Ataque Cuerpo a Cuerpo cuyo objetivo sea una miniatura de una Banda de los Rangers de Éire que esté haciendo una Retirada."
     ],
     [
      "Infantería Ligera",
-     "a las miniaturas de una Banda de los Rangers de Éire se les aplican estas restricciones:\n• Solo puede incluir 1 miniatura de Infantería Pesada Mecanizada, pero puede tener hasta 4 Ingenieros de Combate, y el Límite de Cargas Explosivas pasa a 4.\n• No puede incluir más de 3 miniaturas con Gran Espada/Hacha, y la Infantería Pesada Mecanizada no puede tener Gran Espada/Hacha.\n• Salvo las Grandes Espadas/Hachas, solo la Infantería Pesada Mecanizada puede tener Armas a Distancia y Armas Cuerpo a Cuerpo con la Palabra Clave PESADO. Los Ingenieros de Combate pueden tener Cargas Explosivas.\n• Solo la Infantería Pesada Mecanizada puede tener Armadura Reforzada o Armadura Mecánica."
+     "a las miniaturas de una Banda de los Rangers de Éire se les aplican las siguientes restricciones:\n• Solo puede incluir 1 miniatura de Infantería Pesada Mecanizada, pero puede tener hasta 4 Ingenieros de Combate, y el Límite de las Cargas Explosivas (Satchel Charges) cambia a 4.\n• No puede incluir más de 3 miniaturas que tengan una Gran Espada/Hacha. Además, las miniaturas de Infantería Pesada Mecanizada no pueden tener una Gran Espada/Hacha.\n• Con la excepción de las Grandes Espadas/Hachas, solo la miniatura de Infantería Pesada Mecanizada puede tener Armas a Distancia y Armas Cuerpo a Cuerpo con la Palabra Clave PESADO. Los Ingenieros de Combate pueden tener Cargas Explosivas.\n• Solo la Infantería Pesada Mecanizada puede tener Armadura Reforzada o Armadura Mecánica."
     ],
     [
      "Formación Abierta",
-     "el Teniente de una Banda de los Rangers de Éire sustituye su capacidad ¡Alto el Fuego! por la Palabra Clave HOSTIGADOR, sin cambio en su coste en ♛."
+     "el Teniente de una Banda de los Rangers de Éire sustituye su capacidad ¡Alto el Fuego! por la Palabra Clave HOSTIGADOR sin cambio en su coste en ♛."
     ],
     [
      "Fuertes en la Fe",
-     "Éire es un bastión de la Iglesia, con muchos guerreros sacerdotes famosos que van a la guerra. Una Banda de los Rangers de Éire puede incluir 0-2 Clérigos de Trinchera, que sustituyen la capacidad ¡Adelante, Soldados Cristianos! por estas dos:\n• ACCIÓN ¡Levántate y sana!: haz una Tirada de Éxito Arriesgada por la miniatura. Si es un Éxito o un Éxito Crítico, elige a la propia miniatura o a 1 miniatura amiga a 3\" o menos. La miniatura elegida puede levantarse sin coste para su movimiento, y puedes retirarle hasta D3 MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN.\n• ACCIÓN ¡Fuera, Serpientes!: elige 1 miniatura enemiga a 12\" o menos del Clérigo de Trinchera y di que le ordena arrastrarse sobre el vientre como una serpiente. Después haz una Tirada de Éxito Arriesgada por el Clérigo; añade -1 DADO si la miniatura enemiga va en una peana de 40 mm o más. Si es un Éxito o un Éxito Crítico, la miniatura enemiga queda Derribada."
+     "Éire es un bastión de la Iglesia, con muchos célebres sacerdotes guerreros que viajan a la guerra. Una Banda de los Rangers de Éire puede incluir 0-2 Clérigos de Trinchera. Además, los Clérigos de Trinchera de esta Banda sustituyen la capacidad ¡Adelante, Soldados Cristianos! por las dos capacidades siguientes:\n• ACCIÓN ¡Levántate y Sana!: un Clérigo de Trinchera de los Rangers de Éire puede realizar una ACCIÓN de ¡Levántate y Sana! Si lo hace, haz una Tirada de Éxito Arriesgada por él. Si es un Éxito o un Éxito Crítico, elige al Clérigo de Trinchera o a 1 miniatura amiga a 3\" o menos de él. La miniatura elegida puede levantarse sin coste para su movimiento, y puedes retirar de ella hasta D3 MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN.\n• ACCIÓN ¡Fuera, Serpientes!: un Clérigo de Trinchera de los Rangers de Éire puede realizar una ACCIÓN de ¡Fuera, Serpientes! Si lo hace, elige 1 miniatura enemiga a 12\" o menos del Clérigo y di que este le ordena arrastrarse sobre el vientre como una serpiente. Después haz una Tirada de Éxito Arriesgada por el Clérigo. Añade -1 DADO a la tirada si la miniatura enemiga está montada en una peana de 40 mm o más. Si es un Éxito o un Éxito Crítico, la miniatura enemiga queda Derribada.\nLa muerte es segura. La condenación es opcional. — Yeoman Geoff\nDestacamento de Asalto del Reino de Alba [Kingdom of Alba Assault Detachment] Procedentes de las Tierras Altas escocesas, donde la Iglesia es fuerte, estos hombres y mujeres acuden a Nueva Antioquía en busca de gloria y del perdón de sus pecados, con el sueño de conseguir un botín valioso que enviar a su tierra, pero ante todo para echar mano a unos cuantos adoradores del Diablo, ¡de cerca y en combate personal! La flota submarina Hereje hostiga sin cesar las costas del Reino, empobrece sus tierras y se lleva encadenados a sus jóvenes para sacrificarlos en los oscuros altares de los archidiablos. Por eso el odio de los montañeses hacia las fuerzas del Infierno es hondo y amargo. La flota de Inglaterra y su famosa Fortaleza Móvil se reservan en exclusiva para guardar sus propias costas, lo que causa roces y resentimiento entre sus vecinos del norte, cuyas defensas costeras son mucho menos completas. Como es tradición en Alba, estas bandas prefieren el combate cercano y las cargas feroces a la defensa y los ataques a larga distancia. Empuñan con gran destreza las hachas de Lochaber y sus famosas claymores. Para hacer frente al terreno abrupto de su patria, la Corona de Alba produce una versión muy móvil de la armadura mecánica."
     ]
    ],
    "armeria": [
@@ -1048,11 +1044,11 @@
    "reglas": [
     [
      "",
-     "Las siguientes reglas especiales se aplican a una Banda del Destacamento de Asalto del Reino de Alba."
+     "A una Banda del Destacamento de Asalto del Reino de Alba se le aplican las siguientes reglas especiales."
     ],
     [
-     "Gaitas",
-     "un Instrumento Musical de una Banda del Destacamento de Asalto del Reino de Alba puede mejorarse a unas Gaitas sin coste adicional en ♛. Las miniaturas amigas a 8\" o menos de una miniatura con Gaitas tienen la Palabra Clave ANULA MIEDO."
+     "Gaita",
+     "un Instrumento Musical de una Banda del Destacamento de Asalto del Reino de Alba se puede mejorar a una Gaita sin coste adicional en ♛. Las miniaturas amigas a 8\" o menos de una miniatura que tenga una Gaita tienen la Palabra Clave ANULA MIEDO."
     ],
     [
      "Valientes",
@@ -1060,39 +1056,39 @@
     ],
     [
      "Armadura Mecánica Celta",
-     "las miniaturas con Armadura Mecánica de esta Banda tienen una Bonificación de Carga de D6\" (la Armadura Mecánica no la reduce a D3\")."
+     "las miniaturas con Armadura Mecánica de una Banda del Destacamento de Asalto del Reino de Alba tienen una Bonificación de Carga de D6\" (la Armadura Mecánica no la reduce a D3\")."
     ],
     [
      "Forjadores de Claymores",
-     "las Grandes Espadas/Hachas cuestan 7 ♛ en lugar de 12 para las miniaturas de esta Banda."
+     "las Grandes Espadas/Hachas cuestan 7 ♛ en lugar de 12 a las miniaturas de una Banda del Destacamento de Asalto del Reino de Alba."
     ],
     [
      "Acero Frío",
-     "reduce a la mitad el coste de un Arma Cuerpo a Cuerpo la primera vez que se compra para la Banda. Por ejemplo, la primera Espada/Hacha costaría 2 ♛ y las siguientes 4 ♛ cada una."
+     "reduce a la mitad el coste de un Arma Cuerpo a Cuerpo la primera vez que se compre para una Banda del Destacamento de Asalto del Reino de Alba. Por ejemplo, la primera Espada/ Hacha que se compre para la Banda costaría 2 ♛, mientras que las demás costarían 4 ♛ cada una."
     ],
     [
      "Munición Dum-Dum",
-     "las miniaturas de esta Banda pueden tener Balas Dum-Dum con un coste de 5 ♛ cada una. Las Balas Dum-Dum tienen la estipulación Límite: 3."
+     "las miniaturas de una Banda del Destacamento de Asalto del Reino de Alba pueden tener Balas Dum-Dum con un coste de 5 ♛ cada una. Las Balas Dum-Dum tienen la estipulación Límite: 3."
     ],
     [
      "Fuerza de las Tierras Altas",
-     "el Teniente de esta Banda tiene la Palabra Clave FUERTE sin coste adicional. Además, las Tropas de Choque sustituyen la capacidad Instrucción de Asalto por Legado de los Reivers:\n• Legado de los Reivers: puedes ignorar el Efecto de la Palabra Clave PESADO en 1 Arma Cuerpo a Cuerpo que tenga una miniatura de Tropas de Choque; aun así, no puede tener más de 1 Pertrecho con PESADO. Además, puede equipar y usar un Arma Cuerpo a Cuerpo de 2 Manos como si fuera de 1 Mano."
+     "el Teniente de una Banda del Destacamento de Asalto del Reino de Alba tiene la Palabra Clave FUERTE sin coste adicional. Además, las Tropas de Choque de esta Banda sustituyen la capacidad Instrucción de Asalto por la capacidad Legado de los Reivers:\n• Legado de los Reivers: puedes ignorar el Efecto de la Palabra Clave PESADO en 1 Arma Cuerpo a Cuerpo que tenga un miembro de las Tropas de Choque. Aun así, no puede tener más\nde 1 Pertrecho con la Palabra Clave PESADO. Además, puede equiparse con un Arma Cuerpo a Cuerpo de 2 Manos y usarla como si fuera un Arma Cuerpo a Cuerpo de 1 Mano."
     ],
     [
      "Armadura Ligera",
-     "solo el Teniente y la Infantería Pesada Mecanizada de esta Banda pueden tener Armadura Mecánica o Armadura Reforzada."
+     "solo el Teniente y las miniaturas de Infantería Pesada Mecanizada de una Banda del Destacamento de Asalto del Reino de Alba pueden tener Armadura Mecánica o Armadura Reforzada."
     ],
     [
      "Centrados en el Cuerpo a Cuerpo",
-     "la Infantería Pesada Mecanizada de esta Banda tiene una Característica de Cuerpo a Cuerpo de +1 DADO y una Característica A Distancia de +0 DADOS."
+     "la Infantería Pesada Mecanizada de una Banda del Destacamento de Asalto del Reino de Alba tiene una Característica de Cuerpo a Cuerpo de +1 DADO y una Característica A Distancia de +0 DADOS."
     ],
     [
-     "Carga Desenfrenada",
-     "las miniaturas de esta Banda tienen la Palabra Clave IGNORA OBSTÁCULO DEFENDIDO."
+     "Carga Rampante",
+     "las miniaturas de una Banda del Destacamento de Asalto del Reino de Alba tienen la Palabra Clave IGNORA OBSTÁCULO DEFENDIDO."
     ],
     [
      "Suministros Escasos",
-     "las Escopetas Automáticas, Lanzagranadas, Ametralladoras, Fusiles de Francotirador y Subfusiles tienen un Límite de 1 en esta Banda."
+     "las Escopetas Automáticas, Lanzagranadas, Ametralladoras, Fusiles de Francotirador y Subfusiles de una Banda del Destacamento de Asalto del Reino de Alba tienen un Límite de 1."
     ]
    ],
    "armeria": [
@@ -1122,12 +1118,7 @@
      "tipo": "2 Manos",
      "alcance": "C/C",
      "claves": "+2 DADOS DE HERIDA, BLOQUEO, CRÍTICO, APARATOSO, PESADO",
-     "reglas": [
-      [
-       "Hacha y asta",
-       "combina la potencia de un hacha de batalla con las cualidades defensivas de un arma de asta."
-      ]
-     ]
+     "reglas": []
     }
    ],
    "unidades": [],
