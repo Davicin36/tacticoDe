@@ -1,0 +1,844 @@
+{
+ "id": "incursores",
+ "nombre": "Incursores Navales Herejes",
+ "en": "Heretic Naval Raiders",
+ "clave": "HEREJE",
+ "alineamiento": "Caído",
+ "crear": "Las Bandas de Incursores Navales Herejes son Caídas y usan la Palabra Clave de Facción HEREJE (salvo que se indique otra cosa).",
+ "reglas": [
+  [
+   "",
+   "Las siguientes reglas especiales se aplican a la Banda, incluidas todas las Variantes de Banda de los Incursores Navales Herejes:"
+  ],
+  [
+   "Rápidos como el Rayo",
+   "añade +1 DADO a la Tirada de Éxito Arriesgada de las miniaturas de una Banda de Incursores Navales Herejes que estén realizando una ACCIÓN de Carrera."
+  ],
+  [
+   "Avance Inadvertido",
+   "hasta 3 miniaturas sin la Palabra Clave ÉLITE de una Banda de Incursores Navales Herejes pueden recibir la Palabra Clave INFILTRADOR con un coste de +10 ♛ cada una."
+  ]
+ ],
+ "armeria": [
+  {
+   "nombre": "Fusil Antimaterial",
+   "en": "Anti-Materiel Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 3,
+   "moneda": "g",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Fusil Automático",
+   "en": "Automatic Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Enganche de Bayoneta, Límite: 2",
+   "limite": 2,
+   "bayoneta": true
+  },
+  {
+   "nombre": "Escopeta Automática",
+   "en": "Automatic Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Fusil de Cerrojo",
+   "en": "Bolt-Action Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Lanzallamas",
+   "en": "Flamethrower",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Límite: 3",
+   "limite": 3
+  },
+  {
+   "nombre": "Lanzagranadas",
+   "en": "Grenade Launcher",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Lanzallamas Pesado",
+   "en": "Heavy Flamethrower",
+   "cat": "Armas a Distancia",
+   "coste": 55,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Ametralladora",
+   "en": "Machine Gun",
+   "cat": "Armas a Distancia",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Pistola",
+   "en": "Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 6,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Fusil Semiautomático",
+   "en": "Semi-Automatic Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Escopeta",
+   "en": "Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Pistola Silenciada",
+   "en": "Silenced Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Subfusil",
+   "en": "Submachine Gun",
+   "cat": "Armas a Distancia",
+   "coste": 25,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Cadena Atormentadora",
+   "en": "Tormentor Chain",
+   "cat": "Armas a Distancia",
+   "coste": 3,
+   "moneda": "g",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Bayoneta",
+   "en": "Bayonet",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 2,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Báculo Blasfemo",
+   "en": "Blasphemous Staff",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Hacha de Abordaje",
+   "en": "Boarding Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Gran Martillo/Mazo",
+   "en": "Great Hammer/Maul",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Gran Espada/Hacha",
+   "en": "Great Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 12,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Hoja Infernal",
+   "en": "Hellblade",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 1,
+   "moneda": "g",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Taladro de Casco",
+   "en": "Hull Drill",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Solo Comando Abisal",
+   "solo": [
+    "Comando Abisal"
+   ]
+  },
+  {
+   "nombre": "Arma de Asta",
+   "en": "Polearm",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 7,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Hoja de Sacrificio",
+   "en": "Sacrificial Blade",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 23,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Límite: 2",
+   "limite": 2,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Espada/Hacha",
+   "en": "Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 4,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Garras del Tártaro",
+   "en": "Tartarus Claws",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo Comando Abisal",
+   "solo": [
+    "Comando Abisal"
+   ]
+  },
+  {
+   "nombre": "Porra de Trinchera",
+   "en": "Trench Club",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cuchillo de Trinchera",
+   "en": "Trench Knife",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 1,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Antorcha de Desguace",
+   "en": "Wrecker's Torch",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Combo de Escudo",
+   "solo": [
+    "ÉLITE"
+   ],
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Granadas de Fragmentación",
+   "en": "Frag Grenades",
+   "cat": "Granadas",
+   "coste": 7,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas de Gas",
+   "en": "Gas Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas Incendiarias",
+   "en": "Incendiary Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Escudo de Trinchera",
+   "en": "Trench Shield",
+   "cat": "Escudos",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Armadura Reforzada",
+   "en": "Reinforced Armour",
+   "cat": "Armaduras",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Solo ÉLITE e Incursores Herejes Ungi-dos",
+   "solo": [
+    "ÉLITE e Incursores Herejes Ungi-dos"
+   ]
+  },
+  {
+   "nombre": "Armadura Estándar",
+   "en": "Standard Armour",
+   "cat": "Armaduras",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Casco de Combate",
+   "en": "Combat Helmet",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Tocado",
+   "tocado": true
+  },
+  {
+   "nombre": "Máscara de Gas",
+   "en": "Gas Mask",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Contrato de Alma Condenada [Hellbound Soul Contract]                                                Incursores Herejes, Límite: 3",
+   "en": "",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Solo Incursores Herejes y Legionarios",
+   "solo": [
+    "Incursores Herejes",
+    "Legionarios"
+   ]
+  },
+  {
+   "nombre": "Munición Incendiaria",
+   "en": "Incendiary Ammunition",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Marca Infernal",
+   "en": "Infernal Brand",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Kit de Montañero",
+   "en": "Mountaineer Kit",
+   "cat": "Equipo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Instrumento Musical",
+   "en": "Musical Instrument",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Talismán de Diente de Tiburón",
+   "en": "Shark Tooth Talisman",
+   "cat": "Equipo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Pala",
+   "en": "Shovel",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Bandera de Tropa",
+   "en": "Troop Flag",
+   "cat": "Equipo",
+   "coste": 1,
+   "moneda": "g",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Reliquia Impía",
+   "en": "Unholy Relic",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Baratija Impía",
+   "en": "Unholy Trinket",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  }
+ ],
+ "propios": [
+  {
+   "nombre": "Báculo Blasfemo",
+   "en": "Blasphemous Staff",
+   "tipo": "1 Mano",
+   "alcance": "C/C",
+   "claves": "CRÍTICO, FUEGO",
+   "reglas": [
+    [
+     "Poder Maligno",
+     "añade +1 DADO a las tiradas de una miniatura que tenga uno o más Báculos Blasfemos, salvo a las tiradas para realizar una ACCIÓN de Carrera o las de Ataques a Distancia o Cuerpo a Cuerpo."
+    ]
+   ]
+  },
+  {
+   "nombre": "Hacha de Abordaje",
+   "en": "Boarding Axe",
+   "tipo": "1 Mano",
+   "alcance": "C/C",
+   "claves": "PERFORANTE, CRÍTICO, ARRIESGADO",
+   "reglas": [
+    [
+     "Abordaje",
+     "añade +1 DADO a las Tiradas de Éxito Arriesgadas de las miniaturas amigas con este Pertrecho que intenten Escalar una superficie vertical."
+    ]
+   ]
+  },
+  {
+   "nombre": "Taladro de Casco",
+   "en": "Hull Drill",
+   "tipo": "1 Mano",
+   "alcance": "C/C",
+   "claves": "CRÍTICO, EN MANO, IGNORA ARMADURA, ARRIESGADO",
+   "reglas": []
+  },
+  {
+   "nombre": "Hoja de Sacrificio",
+   "en": "Sacrificial Blade",
+   "tipo": "1 Mano",
+   "alcance": "C/C",
+   "claves": "+2 MODIFICADOR DE HERIDA, ARRIESGADO",
+   "reglas": []
+  },
+  {
+   "nombre": "Talismán de Diente de Tiburón",
+   "en": "Shark Tooth Talisman",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "CONSUMIBLE, ANULA MIEDO",
+   "reglas": [
+    [
+     "Frenesí de Sangre",
+     "una vez durante la partida, una miniatura con un Talismán de Diente de Tiburón puede usarlo para invocar un Frenesí de Sangre. Si lo hace y hay alguna miniatura (amiga o enemiga) a 1\" o menos de ella con 1 o más MARCADORES DE SANGRE, añade +1 DADO a las Tiradas de Éxito de los Ataques Cuerpo a Cuerpo que haga la miniatura con el Talismán durante el resto de su Activación."
+    ]
+   ]
+  },
+  {
+   "nombre": "Garras del Tártaro",
+   "en": "Tartarus Claws",
+   "tipo": "2 Manos",
+   "alcance": "C/C",
+   "claves": "HENDER 2, CRÍTICO, APARATOSO",
+   "reglas": [
+    [
+     "Asalto Desgarrador",
+     "una vez por Turno, si un ataque hecho con las Garras del Tártaro deja a una miniatura Derribada o Fuera de Combate, puedes mover de inmediato a la miniatura atacante hasta 3\" sin recibir ataques gratuitos. Puedes usar esto para mover la miniatura a 1\" o menos de otra miniatura enemiga y, si lo haces, puede realizar contra ella una segunda ACCIÓN de Combate."
+    ]
+   ]
+  },
+  {
+   "nombre": "Antorcha de Desguace",
+   "en": "Wrecker's Torch",
+   "tipo": "2 Manos",
+   "alcance": "C/C",
+   "claves": "PERFORANTE, BLOQUEO, APARATOSO, FUEGO",
+   "reglas": []
+  }
+ ],
+ "unidades": [
+  {
+   "nombre": "Capitán Hereje",
+   "en": "Heretic Captain",
+   "min": 1,
+   "max": 1,
+   "coste": 80,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+2 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Una Banda de Incursores Navales Herejes debe incluir 1 Capitán Hereje. El Capitán Hereje es el amo absoluto de su nave y de todas las almas que van a bordo. Es sumo sacerdote y profeta de su tripulación, para la que pronuncia sermones y hace sacrificios sobre la cubierta resbaladiza de sangre. Se ha consagrado por entero a una de las Siete Cabezas de la Serpiente, a la que ha entregado su alma inmortal a cambio de un poder absoluto sobre su pequeño reino mortal, delimitado solo por madera o hierro. Son hombres extraños y obsesivos, dados a la codicia, la locura y la fijación, atrapados en un geas eterno que los obliga a buscar y saquear para sus amos infernales a fin de saldar deudas que nunca podrán pagarse.",
+   "pertrechos": "un Capitán Hereje puede tener cualquier Pertrecho de las Tablas de Armería de los Incursores Navales Herejes.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "ACCIÓN Titiritero",
+     "un Capitán Hereje puede realizar una ACCIÓN de Titiritero. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura. Si es un Éxito o un Éxito Crítico, elige 1 miniatura (amiga o enemiga) que esté a 12\" o menos del Capitán Hereje y en su Línea de Visión, aparte del propio Capitán. Puedes hacer con ella un movimiento forzado de hasta D6\". El movimiento debe ser en línea recta, pero puede ser en cualquier dirección, y se puede usar para que la miniatura mueva a 1\" o menos de un enemigo, haga un movimiento de retirada, Escale, Salte o Salte hacia abajo. La miniatura no puede hacer una Carga en Picado y no cuenta como si cargara si termina el movimiento a 1\" o menos de una miniatura enemiga."
+    ]
+   ],
+   "claves": "HEREJE, ÉLITE, LÍDER, DURO"
+  },
+  {
+   "nombre": "Comando Abisal",
+   "en": "Abyssal Commando",
+   "min": 0,
+   "max": 1,
+   "coste": 90,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "El Comando Abisal es un Comando de la Muerte que elige acechar en solitario las profundidades, y a menudo invade puertos y estuarios para condenar a los barcos que se esconden de los incursores en alta mar. Fuera del agua, los Comandos Abisales están rodeados de una niebla helada, nacida del frío eterno que traen consigo de las profundidades sin luz. Emergen para trabajar junto a las tripulaciones de Incursores en respuesta a una llamada lejana que solo ellos pueden oír.",
+   "pertrechos": "un Comando Abisal puede tener Pertrechos de las Tablas de Armería de los Incursores Navales Herejes. Las únicas Armas a Distancia que puede tener son Pistolas Silenciadas y Cadenas Atormentadoras, y las únicas Granadas, Granadas de Gas. No se aplican restricciones a los demás Tipos de Pertrechos.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Armadura Abisal",
+     "un Comando Abisal con Armadura Reforzada puede mejorarla a Armadura Abisal por 5 ♛. Un Comando Abisal con Armadura Abisal cuenta como terreno Abierto cualquier terreno compuesto parcial o totalmente de agua (como charcas, arroyos y pantanos). Además, cuando esté tocando ese terreno puede usar una ACCIÓN de Desvanecerse y cuenta como En Cobertura si el área del terreno es mayor que una peana de 32 mm."
+    ],
+    [
+     "ACCIÓN Desvanecerse",
+     "un Comando Abisal puede realizar una ACCIÓN de Desvanecerse si está en contacto con terreno compuesto de agua o con una pieza de terreno de al menos ½\" de altura. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura y añade +1 DADO a la tirada. Si es un Éxito o un Éxito Crítico, las miniaturas enemigas no pueden elegir al Comando Abisal como objetivo de un Ataque a Distancia o Carga hasta que este mueva, cargue, se retire o haga un Ataque a Distancia, o hasta que una miniatura enemiga mueva a 1,5\" o menos de él. Puede ser impactado si está en el radio de explosión de un Arma con la Palabra Clave EXPLOSIÓN."
+    ],
+    [
+     "Envuelto en Niebla",
+     "añade -1 DADO a los Ataques a Distancia cuyo objetivo sea un Comando Abisal."
+    ]
+   ],
+   "claves": "HEREJE, ÉLITE, INFILTRADOR"
+  },
+  {
+   "nombre": "Corista Ahogado",
+   "en": "Drowned Chorister",
+   "min": 0,
+   "max": 1,
+   "coste": 65,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "-2 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Se dice que quienes han estado a punto de morir ahogados hablan de haber oído algo en las profundidades: un canto, una llamada o un rugido que no pueden explicar. Algunos nunca logran sacudirse el recuerdo, que los atormenta en sueños y en la vigilia hasta que reciben la revelación y la consumación. Condenados a buscarlo para siempre, algunos toman la campana de Leviatán, un casco sellado lleno de aguas abisales. Dentro de la campana se ahogan y renacen, y evocan las sonoras llamadas de las profundidades más oscuras, un sonido capaz de nublar la mente y helar la médula de cualquier alma mortal que lo oiga. Los Coristas Ahogados flotan eternamente en aguas invisibles, con sus cadenas de atadura agitadas por corrientes fantasmales.",
+   "pertrechos": "un Corista Ahogado puede tener cualquier Pertrecho de las Tablas de Armería de los Incursores Navales Herejes.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Campana de Leviatán",
+     "un Corista Ahogado puede tener una Campana de Leviatán por 10 ♛. No tienes que hacer una Tirada de Éxito Arriesgada por un Corista Ahogado con una Campana de Leviatán cuando Escale o Salte, ni una Tirada de Herida si Cae."
+    ],
+    [
+     "Himnos Impíos",
+     "añade -1 DADO a las Tiradas de Éxito de las miniaturas enemigas que estén a 8\" o menos de Coristas Ahogados amigos."
+    ]
+   ],
+   "claves": "HEREJE, ÉLITE, MIEDO"
+  },
+  {
+   "nombre": "Incursores Herejes",
+   "en": "Heretic Raiders",
+   "min": 0,
+   "max": null,
+   "coste": 30,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+0 DADOS",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Los Incursores Herejes forman el grueso de la banda y han jurado servir al Capitán Hereje hasta que se resquebraje el Cielo y se sequen los mares. Son rápidos y van bien armados, equipados con lo mejor del botín de un centenar de incursiones. Los Legionarios Incursores Herejes son veteranos de la tripulación, a menudo artilleros y hombres de cubierta de confianza, que compiten por ser los primeros en pisar tierra o invadir una cubierta ajena.",
+   "pertrechos": "un Incursor Hereje o Legionario Incursor Hereje puede tener cualquier Pertrecho de las Tablas de Armería de los Incursores Navales Herejes.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Legionarios Incursores Herejes",
+     "puedes mejorar a los Incursores Herejes de tu Banda a Legionarios Incursores Herejes con un coste de 10 ♛ cada uno. No puedes mejorar a un Incursor Hereje si eso haría que hubiera en tu Banda más Legionarios Incursores Herejes que Incursores Herejes. Cuando mejores a un Incursor Hereje a Legionario Incursor Hereje, puedes cambiar de 0 a +1 su Característica A Distancia o su Característica de Cuerpo a Cuerpo."
+    ]
+   ],
+   "claves": "HEREJE",
+   "mejoras": [
+    {
+     "nombre": "Legionarios Incursores Herejes",
+     "coste": 10,
+     "moneda": "d",
+     "texto": "puedes mejorar a los Incursores Herejes de tu Banda a Legionarios Incursores Herejes con un coste de 10 ♛ cada uno. No puedes mejorar a un Incursor Hereje si eso haría que hubiera en tu Banda más Legionarios Incursores Herejes que Incursores Herejes. Cuando mejores a un Incursor Hereje a Legionario Incursor Hereje, puedes cambiar de 0 a +1 su Característica A Distancia o su Característica de Cuerpo a Cuerpo."
+    }
+   ]
+  },
+  {
+   "nombre": "Desdichados",
+   "en": "Wretched",
+   "min": 0,
+   "max": null,
+   "coste": 25,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "-1 DADO",
+   "cac": "-1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Los Incursores Herejes han despoblado costas enteras con sus ataques incesantes a lo largo de generaciones. Siguen apresando a un número enorme de almas como botín, para venderlas en los mercados de carne y a las caravanas del Pecado, aunque los propios incursores pueden quedarse con los más fuertes para el entretenimiento y el trabajo. A estos Desdichados se los marca con tatuajes malditos que devoran la carne como garantía contra la fuga, y se los droga intensamente para degradar y embotar su voluntad sin mermar su agresividad.",
+   "pertrechos": "los Desdichados pueden tener cualquier Pertrecho de las Tablas de Armería de los Incursores Navales Herejes que cueste hasta 10 ♛. Un Desdichado debe tener al menos 1 Arma: no se lo puede enviar a la batalla completamente desarmado.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Bienes Muebles",
+     "en una campaña, los Desdichados se pueden vender en el Paso de Intendencia por 25 ♛ más la mitad del coste en ♛ de los Pertrechos que tengan."
+    ],
+    [
+     "Bendición Oscura",
+     "cuando un Desdichado quede Fuera de Combate, coloca 1 MARCADOR DE BENDICIÓN junto a la miniatura amiga más cercana con las Palabras Clave ÉLITE y HEREJE. Si dos o más miniaturas que cumplan la condición están igual de cerca del Desdichado, puedes elegir cuál recibe el MARCADOR DE BENDICIÓN."
+    ],
+    [
+     "Ley del Infierno",
+     "si un ataque hecho por un Desdichado deja Fuera de Combate a una miniatura enemiga con la Palabra Clave ÉLITE, la miniatura de Desdichado obtiene su libertad y se retira de inmediato de la partida. Deja de contar como parte de la Banda a efectos de Chequeos de Moral y se elimina de la Hoja de Banda."
+    ]
+   ],
+   "claves": "HEREJE, NO ASCENDIBLE"
+  },
+  {
+   "nombre": "Incursores Herejes Ungidos",
+   "en": "Anointed Heretic Raiders",
+   "min": 0,
+   "max": 2,
+   "coste": 95,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "-2",
+   "peana": "32 mm",
+   "desc": "Los Incursores Herejes Ungidos van tan fuertemente armados y acorazados como sus parientes de tierra. Su fuerza brutal y sus almas condenadas los convierten en perfectos primeros oficiales y contramaestres. En el barco hacen cumplir con brutalidad la palabra de su capitán como si fuera ley.",
+   "pertrechos": "un Incursor Hereje Ungido siempre tiene Armadura Reforzada y una Marca Infernal. Estos Pertrechos tienen la Palabra Clave INNATO, y el Modificador de Herida de la Armadura ya está incluido en el Perfil anterior. También puede tener cualquier Pertrecho de las Tablas de Armería de los Incursores Navales Herejes, salvo Armadura.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "",
+     "ninguna."
+    ]
+   ],
+   "claves": "HEREJE, FUERTE",
+   "fijos": [
+    "Armadura Reforzada",
+    "Marca Infernal"
+   ]
+  },
+  {
+   "nombre": "Bruja Marina",
+   "en": "Sea Hag",
+   "min": 0,
+   "max": 1,
+   "coste": 100,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "-1 DADO",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Igual que las Brujas de Artillería acechan en los campos de batalla de tierra, las Brujas Marinas cazan sobre las olas. Invocan una marea interminable de minas marinas infernales que asola la navegación y las costas y paraliza los movimientos con el mero rumor de su presencia. Es improbable que los Herejes hubieran podido lograr tantas victorias navales sin la funesta influencia de las Brujas Marinas, pues sus terribles armas han sido la perdición de más de un orgulloso buque de guerra.",
+   "pertrechos": "una Bruja Marina siempre tiene Bombas Infernales (▸ véase más abajo) y puede tener cualquier Pertrecho de las Tablas de Armería de los Incursores Navales Herejes, salvo Armas a Distancia o Granadas. Una Bruja Marina puede mejorar sus Bombas Infernales a Mina Infernal por 10 ♛.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Vida Abiótica",
+     "añade -1 DADO DE HERIDA a las Tiradas de Herida por una Bruja Marina que tengan la Palabra Clave GAS."
+    ],
+    [
+     "Levitar",
+     "no tienes que hacer una Tirada de Éxito Arriesgada por una Bruja Marina cuando Escale o Salte, ni una Tirada de Herida si Cae."
+    ]
+   ],
+   "claves": "HEREJE, ARTIFICIAL, POTENCIAL LIMITADO, ANULA MIEDO, ANULA GAS",
+   "fijos": [
+    "Bombas Infernales"
+   ],
+   "propios": [
+    {
+     "nombre": "Bomba Infernal",
+     "en": "Infernal Bomb",
+     "tipo": "1 Mano",
+     "alcance": "36\"",
+     "claves": "EXPLOSIÓN 3\", IGNORA COBERTURA, IGNORA POSICIÓN ELEVADA, IGNORA LARGO ALCANCE, INNATO, RECARGA, DISPERSIÓN, METRALLA",
+     "reglas": [
+      [
+       "¡Agachaos!",
+       "añade -1 DADO DE HERIDA a la tirada de una miniatura impactada por una Bomba Infernal si está en contacto con una pieza de terreno de al menos ½\" de altura que se encuentre entre ella y el punto objetivo."
+      ],
+      [
+       "Mina Infernal",
+       "si se ha comprado la mejora Mina Infernal, después de tirar la dispersión, una Bomba Infernal se puede dejar en su sitio para que detone más adelante por la proximidad de una miniatura enemiga o a voluntad del jugador que controla a la Bruja Marina. Deja un marcador apropiado en el punto donde cayó la bomba. Si una miniatura enemiga termina un movimiento a 3\" o menos de un marcador de Mina Infernal, puedes interrumpir su Activación y detonar la mina. Si hay una Mina Infernal sin explotar en el campo de batalla al inicio de la activación de la Bruja Marina, se puede detonar con una ACCIÓN de Detonar [Detonate]. Cuando se detone la Mina Infernal, resuélvela como una Bomba Infernal (▸ véase arriba). Una Bruja Marina solo puede tener en juego 1 marcador de Mina Infernal a la vez."
+      ],
+      [
+       "Impacto Infernal",
+       "si la Tirada de Éxito de un Ataque a Distancia con una Bomba Infernal cuyo objetivo sea una miniatura enemiga es un Éxito o un Éxito Crítico, o si el ataque es un Fallo y el punto objetivo se dispersa hasta la peana de una miniatura, aplica el efecto de la Palabra Clave LETAL a la Tirada de Herida de esa miniatura. Las Tiradas de Herida de las demás miniaturas atrapadas en la EXPLOSIÓN de la Bomba Infernal se hacen con normalidad."
+      ],
+      [
+       "Explosión Poderosa",
+       "si una miniatura impactada por una Bomba Infernal no queda Fuera de Combate por la Tirada de Herida, sale despedida por la explosión y hace un movimiento forzado de D3\" en línea recta, aunque esté Derribada. Tira por separado por cada miniatura para ver a qué distancia sale despedida. Si la miniatura era el objetivo del ataque, o si el punto objetivo se dispersa hasta la peana de una miniatura, sale despedida alejándose directamente de la Bruja Marina. Si estaba en la EXPLOSIÓN del arma, sale despedida alejándose directamente del punto objetivo. Una miniatura no puede Escalar como parte de este movimiento forzado."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "poderes": [],
+ "variantes": [
+  {
+   "id": "coro-ahogado",
+   "nombre": "Coro Ahogado",
+   "en": "The Drowned Choir",
+   "reglas": [
+    [
+     "",
+     "A una Banda del Coro Ahogado se le aplican las siguientes reglas especiales:"
+    ],
+    [
+     "Una Canción en las Profundidades",
+     "las Bandas del Coro Ahogado deben incluir 1-3 Coristas Ahogados. Además, 1 Corista Ahogado debe coger la mejora Coro Leviatal [Leviathal Chorus] con un coste de 20 ♛. El Corista Ahogado con esta mejora aumenta a 40 mm el tamaño de su peana, tiene las Palabras Clave LÍDER y DURO y sustituye su capacidad Himnos Impíos por la capacidad Armonía del Pavor.\n• Armonía del Pavor: todas las Tiradas de Éxito hechas por miniaturas enemigas a 8\" o menos de un Coro Leviatal se convierten en Tiradas de Éxito Arriesgadas (no hay efecto adicional si ya lo son)."
+    ],
+    [
+     "Un Coro de Desdichados",
+     "las miniaturas de Desdichado de una Banda del Coro Ahogado cuestan 30 ♛ y tienen una Característica de Cuerpo a Cuerpo de +0 DADOS. Las miniaturas de Desdichado a 8\" o menos de cualquier número de miniaturas amigas de Corista Ahogado o Coro Leviatal tienen una Característica de Cuerpo a Cuerpo de +1 DADO en lugar de +0 DADOS."
+    ],
+    [
+     "Locura Creciente",
+     "aumenta en +4\" el alcance de la Capacidad Himnos Impíos de un Corista Ahogado si está a 8\" o menos de otro Corista Ahogado o Coro Leviatal amigo."
+    ],
+    [
+     "Sin más Propósito que el Suyo",
+     "las Bandas del Coro Ahogado no pueden incluir ninguna de las siguientes miniaturas: Capitán Hereje, Comando Abisal, Incursores Herejes Ungidos, Bruja Marina."
+    ]
+   ],
+   "armeria": [],
+   "armeriaCompleta": false,
+   "propios": [],
+   "unidades": [],
+   "poderes": [],
+   "excluir": [
+    "Capitán Hereje",
+    "Comando Abisal",
+    "Incursores Herejes Ungidos",
+    "Bruja Marina"
+   ],
+   "limites": {
+    "Corista Ahogado": [
+     1,
+     3
+    ]
+   },
+   "costes": {
+    "Desdichados": [
+     30,
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "banco-leviatan",
+   "nombre": "Banco de Leviatán",
+   "en": "The Leviathan Shoal",
+   "reglas": [
+    [
+     "",
+     "A una Banda del Banco de Leviatán se le aplican las siguientes reglas especiales:"
+    ],
+    [
+     "Cargar y Desgarrar",
+     "las miniaturas de una Banda del Banco de Leviatán no pueden tener más Armas a Distancia que Armas Cuerpo a Cuerpo. Si alguna vez las tienen, debes eliminar Armas a Distancia de la Hoja de Banda hasta que deje de haber más Armas a Distancia que Armas Cuerpo a Cuerpo. Además, las miniaturas de esta Banda no pueden tener Armas a Distancia con la Palabra Clave PESADO, y las Hojas de Sacrificio tienen en esta Banda Límite: 4 y se pueden comprar para miniaturas de Incursor Hereje Ungido."
+    ],
+    [
+     "Hijos Escogidos",
+     "la primera vez en una partida que un Incursor Hereje Ungido de una Banda del Banco de Leviatán deje Fuera de Combate a una miniatura enemiga con un Ataque Cuerpo a Cuerpo, ese Incursor Hereje Ungido obtiene la Palabra Clave DURO durante el resto de la partida."
+    ],
+    [
+     "Frenesí Devorador",
+     "añade +1 DADO a las Tiradas de Éxito de los Ataques Cuerpo a Cuerpo hechos por miniaturas de una Banda del Banco de Leviatán por cada miniatura (amiga o enemiga) con 1 o más MARCADORES DE SANGRE a 1\" o menos de la miniatura que haga el Ataque, hasta un máximo de +3 DADOS."
+    ],
+    [
+     "Solo Sobreviven los Fuertes",
+     "las Bandas del Banco de Leviatán pueden incluir 0-4 Incursores Herejes Ungidos, y hasta 1 se puede reclutar con la Palabra Clave ÉLITE sin coste adicional. Además, los Capitanes Herejes de esta Banda tienen la Palabra Clave FUERTE, pero la Banda no puede incluir Coristas Ahogados, Desdichados ni Brujas Marinas."
+    ]
+   ],
+   "armeria": [],
+   "armeriaCompleta": false,
+   "propios": [],
+   "unidades": [],
+   "poderes": [],
+   "excluir": [
+    "Corista Ahogado",
+    "Desdichados",
+    "Bruja Marina"
+   ],
+   "limites": {
+    "Incursores Herejes Ungidos": [
+     0,
+     4
+    ]
+   }
+  }
+ ]
+}

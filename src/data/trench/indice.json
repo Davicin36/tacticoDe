@@ -1,0 +1,137 @@
+[
+ {
+  "id": "peregrinos",
+  "nombre": "Peregrinos de las Trincheras",
+  "alineamiento": "Fiel",
+  "variantes": [
+   {
+    "id": "cabalgata",
+    "nombre": "Cabalgata de la Décima Plaga"
+   },
+   {
+    "id": "san-metodio",
+    "nombre": "Peregrinación de Guerra de San Metodio"
+   }
+  ]
+ },
+ {
+  "id": "procesion",
+  "nombre": "La Procesión de la Sagrada Aflicción",
+  "alineamiento": "Fiel",
+  "variantes": [
+   {
+    "id": "san-lazaro",
+    "nombre": "Caballeros de San Lázaro"
+   },
+   {
+    "id": "rebano-bendito",
+    "nombre": "Procesión del Rebaño Bendito"
+   }
+  ]
+ },
+ {
+  "id": "prusia",
+  "nombre": "El Estado Libre de Prusia",
+  "alineamiento": "Fiel",
+  "variantes": []
+ },
+ {
+  "id": "sultanato",
+  "nombre": "El Sultanato de la Muralla de Hierro",
+  "alineamiento": "Fiel",
+  "variantes": [
+   {
+    "id": "alamut",
+    "nombre": "Asesinos de Alamut"
+   },
+   {
+    "id": "defensores",
+    "nombre": "Defensores de la Muralla de Hierro"
+   },
+   {
+    "id": "casa-sabiduria",
+    "nombre": "La Casa de la Sabiduría"
+   }
+  ]
+ },
+ {
+  "id": "legiones",
+  "nombre": "Legiones Herejes",
+  "alineamiento": "Caído",
+  "variantes": [
+   {
+    "id": "fantasmas",
+    "nombre": "Fantasmas de las Trincheras"
+   },
+   {
+    "id": "avaricia",
+    "nombre": "Caballeros de la Avaricia"
+   }
+  ]
+ },
+ {
+  "id": "incursores",
+  "nombre": "Incursores Navales Herejes",
+  "alineamiento": "Caído",
+  "variantes": [
+   {
+    "id": "coro-ahogado",
+    "nombre": "Coro Ahogado"
+   },
+   {
+    "id": "banco-leviatan",
+    "nombre": "Banco de Leviatán"
+   }
+  ]
+ },
+ {
+  "id": "corte",
+  "nombre": "La Corte de la Serpiente de Siete Cabezas",
+  "alineamiento": "Caído",
+  "variantes": [
+   {
+    "id": "soberbia",
+    "nombre": "La Alta Cátedra de la Soberbia"
+   },
+   {
+    "id": "avaricia",
+    "nombre": "El Trono Dorado de la Avaricia"
+   },
+   {
+    "id": "lujuria",
+    "nombre": "El Diván Carnal de la Lujuria"
+   },
+   {
+    "id": "envidia",
+    "nombre": "El Klismos Negro de la Envidia"
+   },
+   {
+    "id": "gula",
+    "nombre": "El Trono Hambriento de la Gula"
+   },
+   {
+    "id": "ira",
+    "nombre": "La Silla Curul de Hierro de la Ira"
+   },
+   {
+    "id": "pereza",
+    "nombre": "El Lecho de Seda de la Pereza"
+   }
+  ]
+ },
+ {
+  "id": "grial",
+  "nombre": "El Culto del Grial Negro",
+  "alineamiento": "Caído",
+  "variantes": [
+   {
+    "id": "canto-funebre",
+    "nombre": "Canto Fúnebre del Hegemón Perdido"
+   },
+   {
+    "id": "gran-hambruna",
+    "nombre": "La Gran Hambruna"
+   }
+  ]
+ }
+]

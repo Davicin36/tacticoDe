@@ -13,6 +13,9 @@ import { EditorMordheim } from './mordheim/EditorMordheim';
 import type { ListaWarmaster } from './warmaster/tipos';
 import { nuevaListaWarmaster } from './warmaster/logica';
 import { EditorWarmaster } from './warmaster/EditorWarmaster';
+import type { ListaTrench } from './trench/tipos';
+import { nuevaListaTrench } from './trench/logica';
+import { EditorTrench } from './trench/EditorTrench';
 
 export default function App() {
   const [estado, setEstado] = useState<Estado>(cargar);
@@ -75,10 +78,24 @@ export default function App() {
     }));
   }, []);
 
+  const cambiarTrench = useCallback((id: string, fn: (l: ListaTrench) => void) => {
+    setEstado(e => ({
+      ...e,
+      trench: e.trench.map(l => {
+        if (l.id !== id) return l;
+        const c = structuredClone(l);
+        fn(c);
+        c.actualizada = Date.now();
+        return c;
+      }),
+    }));
+  }, []);
+
   const banda = estado.bandas.find(b => b.id === abierta);
   const listaM = estado.mordheim.find(l => l.id === abierta);
   const lista = estado.ejercitos.find(l => l.id === abierta);
   const listaW = estado.warmaster.find(l => l.id === abierta);
+  const listaT = estado.trench.find(l => l.id === abierta);
 
   if (banda) {
     return (
@@ -132,6 +149,23 @@ export default function App() {
     );
   }
 
+  if (listaT) {
+    return (
+      <EditorTrench
+        lista={listaT}
+        onCambiar={fn => cambiarTrench(listaT.id, fn)}
+        onVolver={() => setAbierta(null)}
+        onBorrar={() => { setEstado(e => ({ ...e, trench: e.trench.filter(l => l.id !== listaT.id) })); setAbierta(null); }}
+        onDuplicar={() => {
+          const c: ListaTrench = { ...structuredClone(listaT), id: nuevoId(), nombre: `${listaT.nombre} (copia)`, actualizada: Date.now() };
+          c.miembros.forEach(m => { m.uid = nuevoId(); });
+          setEstado(e => ({ ...e, trench: [...e.trench, c] }));
+          setAbierta(c.id);
+        }}
+      />
+    );
+  }
+
   if (listaW) {
     return (
       <EditorWarmaster
@@ -155,6 +189,7 @@ export default function App() {
       ejercitos={estado.ejercitos}
       mordheim={estado.mordheim}
       warmaster={estado.warmaster}
+      trench={estado.trench}
       ajustes={estado.ajustes}
       estado={estado}
       onAbrir={setAbierta}
@@ -178,8 +213,13 @@ export default function App() {
         setEstado(e => ({ ...e, warmaster: [...e.warmaster, l] }));
         setAbierta(l.id);
       }}
-      onBorrar={id => setEstado(e => ({ ...e, bandas: e.bandas.filter(b => b.id !== id), ejercitos: e.ejercitos.filter(l => l.id !== id), mordheim: e.mordheim.filter(l => l.id !== id), warmaster: e.warmaster.filter(l => l.id !== id) }))}
-      onImportar={(bs, es, ms, ws) => setEstado(e => ({ ...e, bandas: [...e.bandas, ...bs], ejercitos: [...e.ejercitos, ...es], mordheim: [...e.mordheim, ...ms], warmaster: [...e.warmaster, ...ws] }))}
+      onCrearTrench={(nombre, faccion, variante, ducados) => {
+        const l = nuevaListaTrench(nombre, faccion, variante, ducados);
+        setEstado(e => ({ ...e, trench: [...e.trench, l] }));
+        setAbierta(l.id);
+      }}
+      onBorrar={id => setEstado(e => ({ ...e, bandas: e.bandas.filter(b => b.id !== id), ejercitos: e.ejercitos.filter(l => l.id !== id), mordheim: e.mordheim.filter(l => l.id !== id), warmaster: e.warmaster.filter(l => l.id !== id), trench: e.trench.filter(l => l.id !== id) }))}
+      onImportar={(bs, es, ms, ws, ts) => setEstado(e => ({ ...e, bandas: [...e.bandas, ...bs], ejercitos: [...e.ejercitos, ...es], mordheim: [...e.mordheim, ...ms], warmaster: [...e.warmaster, ...ws], trench: [...e.trench, ...ts] }))}
     />
   );
 }

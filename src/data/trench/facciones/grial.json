@@ -1,0 +1,1490 @@
+{
+ "id": "grial",
+ "nombre": "El Culto del Grial Negro",
+ "en": "The Cult of the Black Grail",
+ "clave": "GRIAL NEGRO",
+ "alineamiento": "Caído",
+ "crear": "Las Bandas del Culto del Grial Negro son Caídas y usan la Palabra Clave de Facción GRIAL NEGRO (salvo que se indique otra cosa).",
+ "reglas": [
+  [
+   "",
+   "Las siguientes reglas especiales se aplican a una Banda del Culto del Grial Negro (incluidas sus Variantes de Banda)."
+  ],
+  [
+   "Aterradores",
+   "tu adversario debe añadir -1 DADO a todos los Chequeos de Moral, salvo que la Palabra Clave de Facción de su Banda sea LA CORTE o GRIAL NEGRO.\nMarcadores de Infección Los MARCADORES DE INFECCIÓN funcionan igual que los MARCADORES DE SANGRE, salvo que crecen y se multiplican con el tiempo si no se tratan.\nColocar Marcadores de Infección Los MARCADORES DE INFECCIÓN se colocan junto a una miniatura del mismo modo que un MARCADOR DE SANGRE. Una miniatura puede tener a la vez hasta seis MARCADORES DE INFECCIÓN y hasta seis MARCADORES DE SANGRE. Recomendamos usar dados de otro color (¡cuanto más repugnante, mejor!) para representar los MARCADORES DE INFECCIÓN.\nRetirar Marcadores de Infección Las reglas que permiten retirar un MARCADOR DE SANGRE de una miniatura no se pueden usar para retirar un MARCADOR DE INFECCIÓN, salvo que se indique expresamente otra cosa.\nUsar Marcadores de Infección Un MARCADOR DE INFECCIÓN se puede usar igual que un MARCADOR DE SANGRE; por ejemplo, se puede gastar para modificar Tiradas de Éxito y Tiradas de Herida, y/o para convertir una Tirada de Herida en una Tirada de Baño de Sangre. Además, puedes combinar MARCADORES DE SANGRE y MARCADORES DE INFECCIÓN para afectar a la misma tirada o causar un Baño de Sangre.\nLa Infección se Propaga Si hay uno o más MARCADORES DE INFECCIÓN junto a una miniatura cuando esta es Activada, coloca 1 MARCADOR DE INFECCIÓN más junto a ella antes de que realice ninguna Acción y antes de que surtan efecto otras capacidades, Palabras Clave o reglas especiales."
+  ]
+ ],
+ "armeria": [
+  {
+   "nombre": "Trabuco",
+   "en": "Blunderbuss",
+   "cat": "Armas a Distancia",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Fusil de Cerrojo",
+   "en": "Bolt-Action Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Eructador de Corrupción",
+   "en": "Corruption Belcher",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Fusil Infestado",
+   "en": "Infested Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Mosquete",
+   "en": "Musket",
+   "cat": "Armas a Distancia",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Pistola",
+   "en": "Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 6,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Escopeta Pútrida",
+   "en": "Putrid Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 2",
+   "limite": 2,
+   "bayoneta": true
+  },
+  {
+   "nombre": "Escopeta",
+   "en": "Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Cañón de Vísceras",
+   "en": "Viscera Cannon",
+   "cat": "Armas a Distancia",
+   "coste": 50,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Límite: 2",
+   "limite": 2,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Bayoneta",
+   "en": "Bayonet",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 2,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Hacha de Belcebú",
+   "en": "Beelzebub's Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Límite: 1",
+   "limite": 1,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Gran Martillo/Mazo",
+   "en": "Great Hammer/Maul",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Gran Espada/Hacha",
+   "en": "Great Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 12,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Hoja de la Peste",
+   "en": "Plague Blade",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 7,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Límite: 3",
+   "limite": 3,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Arma de Asta",
+   "en": "Polearm",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 7,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Espada/Hacha",
+   "en": "Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 4,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Porra de Trinchera",
+   "en": "Trench Club",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cuchillo de Trinchera",
+   "en": "Trench Knife",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 1,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas de Gas",
+   "en": "Gas Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas Parásitas",
+   "en": "Parasite Grenades",
+   "cat": "Granadas",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Escudo del Grial Negro",
+   "en": "Black Grail Shield",
+   "cat": "Escudos",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Combo de Escudo",
+   "solo": [
+    "ÉLITE"
+   ],
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Escudo de Trinchera",
+   "en": "Trench Shield",
+   "cat": "Escudos",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Armadura Reforzada",
+   "en": "Reinforced Armour",
+   "cat": "Armaduras",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Armadura Estándar",
+   "en": "Standard Armour",
+   "cat": "Armaduras",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Casco de Combate",
+   "en": "Combat Helmet",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Tocado",
+   "tocado": true
+  },
+  {
+   "nombre": "Casco de Ojos Compuestos [Compound Eyes Helmet]                                               cado, Límite: 3",
+   "en": "",
+   "cat": "Equipo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Solo ÉLITE y Heraldos de Belcebú, To-",
+   "solo": [
+    "ÉLITE",
+    "Heraldos de Belcebú"
+   ]
+  },
+  {
+   "nombre": "Devoto del Grial",
+   "en": "Grail Devotee",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Límite: 2",
+   "limite": 2,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Santuario de Campaña",
+   "en": "Field Shrine",
+   "cat": "Equipo",
+   "coste": 2,
+   "moneda": "g",
+   "restr": ""
+  },
+  {
+   "nombre": "Instrumento Musical",
+   "en": "Musical Instrument",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Bandera de Tropa",
+   "en": "Troop Flag",
+   "cat": "Equipo",
+   "coste": 1,
+   "moneda": "g",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Baratija Impía",
+   "en": "Unholy Trinket",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  }
+ ],
+ "propios": [
+  {
+   "nombre": "Hacha de Belcebú",
+   "en": "Beelzebub's Axe",
+   "tipo": "2 Manos",
+   "alcance": "C/C",
+   "claves": "+2 DADOS DE HERIDA, PESADO, MARCADORES DE INFECCIÓN",
+   "reglas": []
+  },
+  {
+   "nombre": "Escudo del Grial Negro",
+   "en": "Black Grail Shield",
+   "tipo": "Escudo",
+   "alcance": "–",
+   "claves": "-1 MODIFICADOR DE HERIDA",
+   "reglas": [
+    [
+     "Poder del Grial Negro",
+     "cuando se elija como objetivo de un Ataque a Distancia a una miniatura con un Escudo del Grial Negro, esta recurrirá al Poder del Grial Negro antes de que se haga la Tirada de Éxito del ataque. Haz una Tirada de Éxito por la miniatura con el Escudo. Si es un Éxito, añade -2 DADOS a la tirada del Ataque a Distancia. Si es un Éxito Crítico, el ataque es automáticamente un Fallo (no hagas una Tirada de Éxito para el ataque)."
+    ]
+   ]
+  },
+  {
+   "nombre": "Casco de Ojos Compuestos",
+   "en": "Compound Eyes Helmet",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "ANULA METRALLA",
+   "reglas": [
+    [
+     "Visión Mejorada",
+     "añade +1 DADO a la Tirada de Éxito de los Ataques a Distancia de una miniatura que tenga un Casco de Ojos Compuestos."
+    ]
+   ]
+  },
+  {
+   "nombre": "Eructador de Corrupción",
+   "en": "Corruption Belcher",
+   "tipo": "2 Manos",
+   "alcance": "8\"",
+   "claves": "LANZALLAMAS, GAS, IGNORA ARMADURA",
+   "reglas": []
+  },
+  {
+   "nombre": "Devoto del Grial",
+   "en": "Grail Devotee",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "–",
+   "reglas": [
+    [
+     "Seguidores Rastreros",
+     "hasta 2 miniaturas pueden tener hasta 2 Devotos del Grial cada una. Añade +1 MODIFICADOR DE HERIDA a las Tiradas de Herida de los Ataques Cuerpo a Cuerpo hechos por la miniatura por cada Devoto del Grial que tenga. Si lo deseas, cada Devoto se puede representar con una miniatura. Colócalos junto a la miniatura a la que siguen, pero ten en cuenta que no se consideran miniaturas a ningún efecto de reglas; apártalos sin más si estorban a una miniatura «de verdad»."
+    ],
+    [
+     "Obsesión Celosa",
+     "el Límite de 2 es el número de miniaturas que pueden tener Devotos del Grial; cada miniatura puede tener hasta 2. El coste del segundo Devoto que se coja para una miniatura se paga en ☼ en lugar de ♛. Los Devotos del Grial no se pueden reasignar, salvo que la miniatura que los tenía sea eliminada de la Hoja de Banda."
+    ]
+   ]
+  },
+  {
+   "nombre": "Fusil Infestado",
+   "en": "Infested Rifle",
+   "tipo": "2 Manos",
+   "alcance": "18\"",
+   "claves": "PERFORANTE",
+   "reglas": [
+    [
+     "Balas Semiconscientes",
+     "si la Tirada de Éxito de un Ataque a Distancia hecho con un Fusil Infestado es un Éxito Crítico, la Tirada de Herida del ataque tiene la Palabra Clave MARCADORES DE INFECCIÓN."
+    ]
+   ]
+  },
+  {
+   "nombre": "Granadas Parásitas",
+   "en": "Parasite Grenades",
+   "tipo": "Granada",
+   "alcance": "8\"",
+   "claves": "ASALTO, PIFIA, IGNORA COBERTURA, IGNORA LARGO ALCANCE",
+   "reglas": [
+    [
+     "Alucinaciones Aterradoras",
+     "si una Granada Parásita impacta en un objetivo, tras resolver la Tirada de Herida puedes hacer un movimiento forzado de hasta 3\" con la miniatura objetivo. El movimiento debe ser en línea recta, pero puede ser en cualquier dirección, y se puede usar para que la miniatura mueva a 1\" o menos de un enemigo, haga un movimiento de retirada, Escale, Salte o Salte hacia abajo. La miniatura no puede hacer una Carga en Picado y no cuenta como si cargara si termina el movimiento a 1\" o menos de una miniatura enemiga."
+    ]
+   ]
+  },
+  {
+   "nombre": "Hoja de la Peste",
+   "en": "Plague Blade",
+   "tipo": "1 Mano",
+   "alcance": "C/C",
+   "claves": "MARCADORES DE INFECCIÓN",
+   "reglas": []
+  },
+  {
+   "nombre": "Escopeta Pútrida",
+   "en": "Putrid Shotgun",
+   "tipo": "2 Manos",
+   "alcance": "12\"",
+   "claves": "+1 DADO, ASALTO, MARCADORES DE INFECCIÓN, ESCOPETA",
+   "reglas": []
+  },
+  {
+   "nombre": "Cañón de Vísceras",
+   "en": "Viscera Cannon",
+   "tipo": "2 Manos",
+   "alcance": "24\"",
+   "claves": "+2 DADOS, PESADO",
+   "reglas": [
+    [
+     "Autosacrificio",
+     "si un Cañón de Vísceras impacta en un objetivo, tras resolver la Tirada de Herida puedes colocar hasta 3 MARCADORES DE SANGRE junto a la miniatura que hizo el Ataque (hasta que tenga un máximo de 6 marcadores). Después coloca 1 MARCADOR DE INFECCIÓN junto al objetivo por cada MARCADOR DE SANGRE que hayas colocado junto a la miniatura atacante."
+    ]
+   ]
+  }
+ ],
+ "unidades": [
+  {
+   "nombre": "Señor de los Tumores",
+   "en": "Lord of Tumours",
+   "min": 0,
+   "max": 1,
+   "coste": 130,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+4 DADOS",
+   "arm": "0",
+   "peana": "50 mm",
+   "desc": "Una Banda del Culto del Grial Negro debe incluir al menos 1 Señor de los Tumores o 1 Caballero de la Peste. Oficiante noble de alto rango del Culto del Grial Negro, el Señor de los Tumores esparce inmundicia y corrupción por igual entre amigos y enemigos. Comulga con el Señor de las Moscas mediante un éxtasis semejante al trance y puede canalizar el mismísimo poder del Séptimo Círculo del Infierno, que Belcebú gobierna.",
+   "pertrechos": "un Señor de los Tumores puede tener cualquier Pertrecho de las Tablas de Armería del Culto del Grial Negro.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Toque de Belcebú",
+     "cada vez que un Ataque Cuerpo a Cuerpo hecho por un Señor de los Tumores haga que se coloquen MARCADORES DE SANGRE o MARCADORES DE INFECCIÓN junto al objetivo, coloca 1 MARCADOR DE INFECCIÓN adicional junto a la miniatura objetivo."
+    ],
+    [
+     "Golpes Aplastantes",
+     "un Señor de los Tumores puede hacer un Ataque Cuerpo a Cuerpo de Golpes Aplastantes aunque no tenga Armas Cuerpo a Cuerpo, o en lugar de usar las que tenga. Si lo hace, este Ataque Cuerpo a Cuerpo tiene la Palabra Clave HENDER 2."
+    ],
+    [
+     "Fortaleza No Muerta",
+     "añade -1 DADO DE HERIDA a las Tiradas de Herida por un Señor de los Tumores, salvo que el ataque tenga la Palabra Clave FUEGO."
+    ]
+   ],
+   "claves": "GRIAL NEGRO, ÉLITE, MIEDO, LÍDER, ANULA GAS, FUERTE, DURO"
+  },
+  {
+   "nombre": "Caballeros de la Peste",
+   "en": "Plague Knights",
+   "min": 0,
+   "max": 2,
+   "coste": 60,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Una Banda del Culto del Grial Negro debe incluir un Señor de los Tumores acompañado de hasta 2 Caballeros de la Peste o, si no se coge un Señor de los Tumores, entre 1 y 3 Caballeros de la Peste. Los de menor rango en la nobleza del Grial Negro, estos grandes guerreros con armadura fueron antaño adoradores verdaderamente depravados de Belcebú. Cuando el Culto del Grial Negro vino a por ellos, se sometieron de buen grado a la autoridad del Señor de las Moscas. Gracias a ello conservan una apariencia",
+   "pertrechos": "un Caballero de la Peste puede tener cualquier Pertrecho de las Tablas de Armería del Culto del Grial Negro. Al reclutarlo, debe tener una Armadura. No se aplican restricciones a los demás Tipos de Pertrechos.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Rangos de Caballero de la Peste",
+     "a cada Caballero de la Peste de una Banda se le puede dar uno de los siguientes Rangos con el coste en ♛ indicado:\n• Caballero Compañero de la Mosca (5 ♛): añade +1 DADO a la Característica A Distancia o a la de Cuerpo a Cuerpo de este Caballero de la Peste (puedes elegir cuál aumenta).\n• Caballero de la Cruz Podrida (5 ♛, Límite: 1): puedes comprar para esta miniatura 1 Arma a Distancia o 1 Arma Cuerpo a Cuerpo de las Tablas de Armería de Nueva Antioquía o de las Legiones Herejes. Deben cumplirse las estipulaciones que se apliquen al Arma (así que no tiene sentido coger una que solo pueda usar una miniatura concreta). El Arma no se puede vender ni reasignar en el Paso de Intendencia de la Fase de Campaña, pero se puede reemplazar si se pierde por cualquier motivo.\n• Limosnero de la Peste (10 ♛): si conviertes una Tirada de Herida en una Tirada de Baño de Sangre en un ataque hecho por este Caballero de la Peste, el coste en MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN de la Tirada de Baño de Sangre se reduce en 1."
+    ],
+    [
+     "Fortaleza No Muerta",
+     "añade -1 DADO DE HERIDA a las Tiradas de Herida por un Caballero de la Peste, salvo que el ataque tenga la Palabra Clave FUEGO."
+    ]
+   ],
+   "claves": "GRIAL NEGRO, ÉLITE, MIEDO, ANULA GAS, FUERTE",
+   "mejoras": [
+    {
+     "nombre": "Caballero Compañero de la Mosca",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "añade +1 DADO a la Característica A Distancia o a la de Cuerpo a Cuerpo de este Caballero de la Peste (puedes elegir cuál aumenta)."
+    },
+    {
+     "nombre": "Limosnero de la Peste",
+     "coste": 10,
+     "moneda": "d",
+     "texto": "si conviertes una Tirada de Herida en una Tirada de Baño de Sangre en un ataque hecho por este Caballero de la Peste, el coste en MARCADORES DE SANGRE y/o MARCADORES DE INFECCIÓN de la Tirada de Baño de Sangre se reduce en 1."
+    }
+   ]
+  },
+  {
+   "nombre": "Guardias Cadáver",
+   "en": "Corpse Guards",
+   "min": 0,
+   "max": 3,
+   "coste": 55,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Solo los devotos humanos más fuertes pueden sobrevivir a las múltiples bendiciones del Culto del Grial Negro. A los que lo logran se los admite en las filas de los Guardias Cadáver, guardaespaldas y escuderos de la nobleza de la Orden de la Mosca. Si sirven con distinción, algún día podrán ocupar el lugar de aquellos a quienes protegen, pero sobrevivir a su papel en el campo de batalla no es su único obstáculo. La misma fortaleza impía que permite a un Guardia Cadáver conservar su raciocinio lo convierte también en objetivo apetecible para alguno de los innumerables parásitos infernales que llevarían a huéspedes menores a un colapso biológico y espiritual completo. Ya los asalte un nido de hormigas colmena de hueso, tricocéfalos espinosos o incluso una sola bestia de mayor tamaño, como un ácaro barrenador o un saco de cría ocular, muchos Guardias Cadáver solo sobreviven tentando a sus viles polizones hacia una simbiosis más provechosa para ambos. Convenientemente, el derramamiento de sangre fiel resulta ser una alternativa apetitosa.",
+   "pertrechos": "un Guardia Cadáver puede tener cualquier Pertrecho de las Tablas de Armería del Culto del Grial Negro.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Guardaespaldas",
+     "si una miniatura GRIAL NEGRO amiga a 1\" o menos de un Guardia Cadáver es impactada por un Ataque a Distancia o un Ataque Cuerpo a Cuerpo, puedes decir que el Guardia Cadáver recibirá el impacto. Si lo haces, haz la Tirada de Herida por el Guardia Cadáver en lugar de por el objetivo original. Esta capacidad no se puede usar contra ataques que alcancen a varias miniaturas a la vez, como los que tienen la Palabra Clave EXPLOSIÓN o un ataque hecho con un Cañón de Llamas [Flame Cannon]."
+    ],
+    [
+     "Huésped de Parásitos",
+     "cada vez que un Ataque Cuerpo a Cuerpo hecho por un Guardia Cadáver haga que se coloquen MARCADORES DE SANGRE o MARCADORES DE INFECCIÓN junto al objetivo, puedes retirar hasta 1 MARCADOR DE SANGRE o MARCADOR DE INFECCIÓN de la miniatura de Guardia Cadáver atacante."
+    ],
+    [
+     "Fortaleza No Muerta",
+     "añade -1 DADO DE HERIDA a las Tiradas de Herida por un Guardia Cadáver, salvo que el ataque tenga la Palabra Clave FUEGO."
+    ]
+   ],
+   "claves": "GRIAL NEGRO, ÉLITE, MIEDO, ANULA GAS"
+  },
+  {
+   "nombre": "Siervos del Grial",
+   "en": "Grail Thralls",
+   "min": 0,
+   "max": null,
+   "coste": 25,
+   "moneda": "d",
+   "mov": "5\"/Infantería",
+   "dist": "-",
+   "cac": "-1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Los dones del Culto del Grial Negro conducen, despacio pero sin remedio, por la senda de la corrupción absoluta. Solo muy pocos de los elegidos pueden resistir las bendiciones del Señor de las Moscas. La mayoría se convierte en Siervos del Grial, destinados a unirse a las interminables legiones de cáscaras vacías, huecas y enfermas que deben obedecer los caprichos de los nobles del Culto del Grial Negro por toda la eternidad, mientras sufren el tormento de sus incontables infecciones sobrenaturales.",
+   "pertrechos": "un Siervo del Grial no puede tener Pertrechos, pero puede tener hasta 1 Cepa del Grial.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Horda Abrumadora",
+     "un Siervo del Grial puede hacer un Ataque Cuerpo a Cuerpo aunque no tenga un Arma Cuerpo a Cuerpo. Además, añade +1 DADO a la Tirada de Éxito de un Ataque Cuerpo a Cuerpo hecho por un Siervo del Grial por cada una de las demás miniaturas amigas a 3\" o menos de la miniatura atacante."
+    ],
+    [
+     "Fortaleza No Muerta",
+     "añade -1 DADO DE HERIDA a las Tiradas de Herida por un Siervo del Grial, salvo que el ataque tenga la Palabra Clave FUEGO."
+    ]
+   ],
+   "claves": "GRIAL NEGRO, MIEDO, ANULA GAS, NO ASCENDIBLE",
+   "sinArmeria": true
+  },
+  {
+   "nombre": "Heraldos de Belcebú",
+   "en": "Heralds of Beelzebub",
+   "min": 0,
+   "max": 4,
+   "coste": 50,
+   "moneda": "d",
+   "mov": "10\"/Vuelo",
+   "dist": "+0 DADOS",
+   "cac": "+0 DADOS",
+   "arm": "0",
+   "peana": "40 mm",
+   "desc": "Algunas víctimas del Culto del Grial Negro sufren un destino mucho peor que convertirse en Siervos. Se les otorga el negro honor de ser fundidas con moscas infernales y convertirse en un grotesco insecto alado de carne abotargada. Tras esta torturante metamorfosis, alzan el vuelo como Heraldos de Belcebú, los escuderos y exploradores alados de la Orden de la Mosca. Sus cuerpos humanos vestigiales siguen conscientes mientras son devorados lentamente desde dentro para servir de combustible al Heraldo, y entretanto sus cuerpos deformados luchan contra su voluntad por la gloria del Infierno. Los Heraldos son la vanguardia de todo asalto del Culto del Grial Negro, y el zumbido ensordecedor y sobrenatural de sus alas infunde terror en cualquier defensor, rompe su concentración y mina su voluntad. Los Heraldos empuñan armas desechadas, contaminadas por gusanos horribles que se agitan en su interior y que a su vez infectan a sus víctimas. Cada bala enferma tiene consciencia propia, halla hasta el más pequeño resquicio de cualquier armadura, se abre camino hasta el sistema nervioso y licúa los órganos internos desde dentro.",
+   "pertrechos": "un Heraldo de Belcebú puede tener cualquier Arma a Distancia de las Tablas de Armería del Culto del Grial Negro. No puede tener ningún otro Pertrecho, salvo un Casco de Ojos Compuestos.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Probóscide Infectada",
+     "un Heraldo de Belcebú puede hacer un Ataque Cuerpo a Cuerpo con la Palabra Clave MARCADORES DE INFECCIÓN aunque no tenga un Arma Cuerpo a Cuerpo. Si un Ataque Cuerpo a Cuerpo hecho por un Heraldo de Belcebú hace que se coloquen MARCADORES DE INFECCIÓN junto a la miniatura objetivo, puedes retirar hasta 1 MARCADOR DE SANGRE del Heraldo atacante."
+    ],
+    [
+     "Zumbido Enloquecedor",
+     "hasta 1 miniatura de Heraldo de Belcebú puede tener la capacidad Zumbido Enloquecedor con un coste de +10 ♛. Las Tiradas de Éxito de las miniaturas enemigas a 8\" o menos de una miniatura con esta capacidad se convierten en Tiradas de Éxito Arriesgadas (no hay efecto adicional si ya lo son)."
+    ]
+   ],
+   "claves": "GRIAL NEGRO, MIEDO, VUELO, ANULA GAS, HOSTIGADOR",
+   "mejoras": [
+    {
+     "nombre": "Zumbido Enloquecedor",
+     "coste": 10,
+     "moneda": "d",
+     "texto": "hasta 1 miniatura de Heraldo de Belcebú puede tener la capacidad Zumbido Enloquecedor con un coste de +10 ♛. Las Tiradas de Éxito de las miniaturas enemigas a 8\" o menos de una miniatura con esta capacidad se convierten en Tiradas de Éxito Arriesgadas (no hay efecto adicional si ya lo son)."
+    }
+   ],
+   "sinArmeria": true
+  },
+  {
+   "nombre": "Sabuesos del Grial",
+   "en": "Grail Hounds",
+   "min": 0,
+   "max": 3,
+   "coste": 55,
+   "moneda": "d",
+   "mov": "8\"/Infantería",
+   "dist": "-",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "30 × 60 mm",
+   "desc": "Son cadáveres parasitarios de cánidos, infestados de gusanos y moscas engendrados por el cuerpo del propio Belcebú. Su misión impía es merodear por la Tierra de Nadie y propagar enfermedad y pestilencia en nombre de su oscuro amo.",
+   "pertrechos": "un Sabueso del Grial no puede tener Pertrechos.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Portador de Enfermedades",
+     "si una miniatura enemiga es Activada mientras está a 1\" o menos de 1 o más Sabuesos del Grial, coloca 1 MARCADOR DE INFECCIÓN junto a ella antes de que realice ninguna Acción."
+    ],
+    [
+     "Velocidad Pavorosa",
+     "añade +1 DADO a la Tirada de Éxito Arriesgada de un Sabueso del Grial que realice una ACCIÓN de Carrera. Además, no reduzcas a la mitad la Característica de Movimiento de un Sabueso del Grial cuando se levante al inicio de una Activación."
+    ],
+    [
+     "Cadáveres Infestados",
+     "un Sabueso del Grial puede añadir la Palabra Clave MARCADORES DE INFECCIÓN a sus Ataques Cuerpo a Cuerpo con un coste de +5 ♛ cada uno."
+    ],
+    [
+     "Dientes y Garras",
+     "un Sabueso del Grial puede hacer un Ataque Cuerpo a Cuerpo aunque no tenga un Arma Cuerpo a Cuerpo."
+    ],
+    [
+     "Fortaleza No Muerta",
+     "añade -1 DADO DE HERIDA a las Tiradas de Herida por un Sabueso del Grial, salvo que el ataque tenga la Palabra Clave FUEGO."
+    ]
+   ],
+   "claves": "GRIAL NEGRO, MIEDO, ANULA GAS, NO ASCENDIBLE",
+   "mejoras": [
+    {
+     "nombre": "Cadáveres Infestados",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "un Sabueso del Grial puede añadir la Palabra Clave MARCADORES DE INFECCIÓN a sus Ataques Cuerpo a Cuerpo con un coste de +5 ♛ cada uno."
+    }
+   ],
+   "sinArmeria": true
+  },
+  {
+   "nombre": "Amalgama",
+   "en": "Amalgam",
+   "min": 0,
+   "max": 1,
+   "coste": 150,
+   "moneda": "d",
+   "mov": "5\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+1 DADO",
+   "arm": "-1",
+   "peana": "60 mm",
+   "desc": "Una Amalgama es una enorme masa bamboleante formada por docenas de cuerpos de guerreros enemigos infectados, insectos, mamíferos y cualquier otra criatura viva que haya tenido la desgracia de sucumbir a las agónicas bendiciones del Culto del Grial Negro. Estas aberraciones avanzan torpemente por el campo de batalla como montañas andantes de carne corpulenta y enferma, y sus brazos, que se agitan, aún empuñan las armas que sus víctimas usaron en vida. Cualquier persona o cosa lo bastante desafortunada para hallarse en su camino acaba aplastada en una pulpa repugnante bajo sus pies elefantinos.",
+   "pertrechos": "una Amalgama siempre tiene un Arsenal Glotón. No puede tener ningún otro Pertrecho, pero puede tener hasta 1 Corpus Vil (véase más abajo).",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Absorber",
+     "cuando una miniatura a 1\" o menos de una Amalgama quede Fuera de Combate, puedes retirar un MARCADOR DE SANGRE de la Amalgama. Además, si la miniatura que queda Fuera de Combate está montada en una peana de 40 mm o más y la Palabra Clave DURO de la Amalgama ya se ha usado en esta partida, la Amalgama puede usarla la próxima vez que sufra un resultado de Fuera de Combate en la Tabla de Heridas como si nunca hubiera quedado Fuera de Combate."
+    ],
+    [
+     "Corpulenta",
+     "añade -2 DADOS a las Tiradas de Herida por una Amalgama."
+    ],
+    [
+     "Maldición sobre la Creación",
+     "si el Valor Umbral de tu partida es de 1000 ♛ o más, en cualquier Paso de Ascensos, tras hacer todas las Tiradas de Avance, puedes eliminar 6 Siervos del Grial de tu Hoja de Banda. Si lo haces, aumenta a 0-2 el Límite de Amalgamas que puede tener tu Banda y recluta de inmediato una Amalgama sin coste en ♛."
+    ],
+    [
+     "ACCIÓN Pisotear",
+     "una Amalgama puede realizar una ACCIÓN de Pisotear. Si lo hace, puede hacer un Ataque Cuerpo a Cuerpo cuyo objetivo debe ser una miniatura enemiga Derribada. Un Ataque Cuerpo a Cuerpo de Pisotear no usa un Arma Cuerpo a Cuerpo y tiene la Palabra Clave IGNORA ARMADURA."
+    ],
+    [
+     "Imparable",
+     "las miniaturas enemigas montadas en una peana de 32 mm o menos no pueden hacer ataques gratuitos contra una Amalgama. Además, una Amalgama puede realizar una ACCIÓN de Mover o de Carga si todas las miniaturas enemigas a 1\" o menos de ella están montadas en peanas de 32 mm o menos."
+    ]
+   ],
+   "claves": "GRIAL NEGRO, MIEDO, ANULA GAS, DURO, NO ASCENDIBLE",
+   "propios": [
+    {
+     "nombre": "Arsenal Glotón",
+     "en": "Gluttonous Arsenal",
+     "tipo": "Especial",
+     "alcance": "C/C/16\"",
+     "claves": "ASALTO, AUTOMÁTICA 3, HENDER 3, INNATO",
+     "reglas": [
+      [
+       "Rociada Pútrida",
+       "los Ataques Cuerpo a Cuerpo hechos con un Arsenal Glotón tienen la Palabra Clave MARCADORES DE INFECCIÓN."
+      ]
+     ]
+    }
+   ],
+   "sinArmeria": true
+  }
+ ],
+ "poderes": [],
+ "variantes": [
+  {
+   "id": "canto-funebre",
+   "nombre": "Canto Fúnebre del Hegemón Perdido",
+   "en": "Dirge of the Lost Hegemon",
+   "reglas": [
+    [
+     "",
+     "A una Banda del Canto Fúnebre del Hegemón Perdido se le aplican las siguientes reglas especiales."
+    ],
+    [
+     "Los Dolientes",
+     "los Dolientes usan la Entrada de Banda Siervo del Grial, salvo que tienen una Característica A Distancia de +0 DADOS y un coste de 35 ♛, y pueden tener Armas a Distancia, Granadas, un Escudo de Trinchera, Armadura Estándar, un Instrumento Musical o una Bandera de Tropa de las Tablas de Armería del Culto del Grial Negro. Además, la única Cepa del Grial que puede tener un Doliente es Hueste de Moscas Infernales."
+    ],
+    [
+     "Deshonrados",
+     "las miniaturas de una Banda del Canto Fúnebre del Hegemón Perdido no pueden tener el Hacha de Belcebú ni un Escudo del Grial Negro."
+    ],
+    [
+     "El Albacea",
+     "una Banda del Canto Fúnebre del Hegemón Perdido debe incluir 1 Albacea. El Albacea usa la Entrada de Banda Caballero de la Peste, salvo que tiene una Característica A Distancia de +1 DADO y las Palabras Clave LÍDER y DURO, y un coste de 80 ♛. La Banda puede seguir incluyendo 0-2 Caballeros de la Peste."
+    ],
+    [
+     "Los Caídos",
+     "una Banda del Canto Fúnebre del Hegemón Perdido no puede incluir un Señor de los Tumores ni una Amalgama."
+    ],
+    [
+     "Última Bendición del Hegemón",
+     "las Escopetas Pútridas de esta Banda tienen un Límite de 3, y los Cañones de Vísceras tienen un Límite de 3 y no tienen la estipulación Solo ÉLITE."
+    ],
+    [
+     "Voluntad del Hegemón",
+     "valiéndose de los restos del poder persistente de un Hegemón caído, un Caballero de la Peste de la Banda puede dar órdenes directas a un Doliente cercano. Un Albacea o un Caballero de la Peste de una Banda del Canto Fúnebre del Hegemón Perdido puede realizar una ACCIÓN de Mandar a los Dolientes [Command Bereaved]. Si lo hace, puedes retirar cualquier número de MARCADORES DE INFECCIÓN de miniaturas enemigas. Por cada MARCADOR DE INFECCIÓN retirado, puedes llevar a cabo una de las siguientes Órdenes con un Doliente que esté a 18\" o menos de la miniatura que realiza la ACCIÓN. No se puede dar a un Doliente más de 1 Orden por Turno, pero cumplirla no impide que sea también Activado en el mismo Turno (antes o después de darse la Orden).\n• Orden de Carga: el Doliente realiza una ACCIÓN de Carga.\n• Orden de Combate: el Doliente realiza una ACCIÓN de Combate.\n• Orden de Movimiento: el Doliente realiza una ACCIÓN de Mover (no puede Cargar ni Retirarse).\n• Orden de Disparo: el Doliente realiza una ACCIÓN de Disparo."
+    ],
+    [
+     "Los Perdidos",
+     "una Banda del Canto Fúnebre del Hegemón Perdido solo puede incluir 0-2 Sabuesos del Grial y solo puede incluir 0-2 Heraldos de Belcebú."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Corona Rota",
+     "en": "Broken Crown",
+     "cat": "Equipo",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Urna de las Cenizas Amargas",
+     "en": "Urn of the Bitter Ashes",
+     "cat": "Equipo",
+     "coste": 40,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    }
+   ],
+   "armeriaCompleta": false,
+   "propios": [
+    {
+     "nombre": "Corona Rota",
+     "en": "Broken Crown",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "Foco de Desesperación",
+       "cada vez que la miniatura con la Corona Rota sea Activada, antes de realizar ninguna ACCIÓN con ella, coloca 1 MARCADOR DE INFECCIÓN junto a cada miniatura enemiga a 1\" o menos de la miniatura con la Corona Rota."
+      ]
+     ]
+    },
+    {
+     "nombre": "Urna de las Cenizas Amargas",
+     "en": "Urn of the Bitter Ashes",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "Susurros Siniestros",
+       "añade -1 DADO a la tirada de los Ataques a Distancia cuyo objetivo sea una miniatura que tenga la Urna de las Cenizas Amargas o que esté a 3\" o menos de la miniatura con la Urna."
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [],
+   "excluir": [
+    "Señor de los Tumores",
+    "Amalgama",
+    "Siervos del Grial"
+   ],
+   "limites": {
+    "Sabuesos del Grial": [
+     0,
+     2
+    ],
+    "Heraldos de Belcebú": [
+     0,
+     2
+    ]
+   },
+   "derivadas": [
+    {
+     "nombre": "Albacea",
+     "en": "Executor",
+     "base": "Caballeros de la Peste",
+     "min": 1,
+     "max": 1,
+     "coste": 80,
+     "dist": "+1 DADO",
+     "claves": "LÍDER, DURO",
+     "texto": "Usa la Entrada de Banda Caballero de la Peste con +1 DADO A Distancia y las Palabras Clave LÍDER y DURO."
+    },
+    {
+     "nombre": "Dolientes",
+     "en": "The Bereaved",
+     "base": "Siervos del Grial",
+     "min": 0,
+     "max": null,
+     "coste": 35,
+     "dist": "+0 DADOS",
+     "texto": "Usan la Entrada de Banda Siervo del Grial con +0 DADOS A Distancia; pueden tener Armas a Distancia, Granadas, Escudo de Trinchera, Armadura Estándar, Instrumento Musical o Bandera de Tropa."
+    }
+   ],
+   "prohibidos": [
+    "Hacha de Belcebú",
+    "Escudo del Grial Negro"
+   ]
+  },
+  {
+   "id": "gran-hambruna",
+   "nombre": "La Gran Hambruna",
+   "en": "The Great Hunger",
+   "reglas": [
+    [
+     "",
+     "La Gran Hambruna es una Variante de Banda de la Lista de Facción del Culto del Grial Negro. A una Banda de la Gran Hambruna se le aplican las siguientes reglas especiales."
+    ],
+    [
+     "Apetencia Eterna",
+     "la Gran Hambruna es una agonía en eterna evolución, en la que los infectados oscilan entre el hambre que los pudre y el consumo expulsivo. Los MARCADORES DE INFECCIÓN de las miniaturas de una Banda de la Gran Hambruna representan su apetito monstruoso y cambiante, que las hace más volátiles en el campo de batalla. Al inicio de cada Turno, debes elegir para tu Banda uno de los siguientes efectos de la Hambruna. Cada efecto dura hasta el final del Turno."
+    ],
+    [
+     "Revoltura Agónica",
+     "cuando Actives una miniatura amiga que esté a 8\" o menos de una Bruja Matagot amiga y tenga al menos 2 MARCADORES DE INFECCIÓN, antes de realizar ninguna ACCIÓN puedes retirar de ella 2 MARCADORES DE INFECCIÓN y colocarlos junto a cualquier miniatura enemiga a 1\" o menos que no tenga las Palabras Clave ARTIFICIAL o DEMONÍACO."
+    ],
+    [
+     "Masticación Ruinosa",
+     "al inicio de este Turno, coloca 1 MARCADOR DE INFECCIÓN junto a cada una de las demás miniaturas amigas que estén a 8\" o menos de una Bruja Matagot amiga (sin incluir a la propia Bruja Matagot). Hasta el final del Turno, tu adversario no puede gastar los MARCADORES DE INFECCIÓN de una miniatura amiga para añadir -DADOS a las tiradas de los Ataques Cuerpo a Cuerpo que esta haga si tiene 2 o más MARCADORES DE INFECCIÓN."
+    ],
+    [
+     "Arcadas Espasmódicas",
+     "al inicio de este Turno, coloca 1 MARCADOR DE INFECCIÓN junto a cada una de las demás miniaturas amigas que estén a 8\" o menos de una Bruja Matagot amiga (sin incluir a la propia Bruja Matagot). Hasta el final del Turno, añade -1 DADO a las Tiradas de Éxito de los Ataques a Distancia cuyo objetivo sea una miniatura amiga con 2 o más MARCADORES DE INFECCIÓN."
+    ],
+    [
+     "Ansia Vil",
+     "cuando Actives una miniatura amiga que esté a 8\" o menos de una Bruja Matagot amiga y tenga al menos 2 MARCADORES DE INFECCIÓN, antes de realizar ninguna ACCIÓN puedes retirar de ella 2 MARCADORES DE INFECCIÓN y moverla hasta la mitad de su Característica de Movimiento (hasta un máximo de 4\") directamente hacia la miniatura enemiga más cercana."
+    ],
+    [
+     "Caballeros Carniceros",
+     "una Banda de la Gran Hambruna puede tener 0-2 Caballeros de la Peste, que deben ir montados en peanas de 32 mm o de 40 mm. Estos Caballeros de la Peste tienen la Capacidad Infección Voraz (véase la Entrada de Banda Voraces) sin coste adicional en ♛, y solo se les puede dar uno de los siguientes Rangos de Caballero de la Peste, en lugar de los que figuran en las Reglas Especiales del Culto del Grial Negro:"
+    ],
+    [
+     "Cuna de Inmundicia",
+     "una Banda de la Gran Hambruna puede incluir 0-3 Siervos de la Cuna. Los Siervos de la Cuna [Cradle Thralls] usan la Entrada de Banda Voraces, pero no cuentan para la Fuerza de\nCampo Máxima de la Banda, tienen la Palabra Clave INFILTRADOR y cuesta 2 ☼ reclutarlos (no cuestan ♛)."
+    ],
+    [
+     "Cáscaras Desecadas",
+     "una Banda de la Gran Hambruna puede incluir 0-2 Cáscaras Desecadas. Usan la Entrada de Banda Guardia Cadáver, pero sus Ataques Cuerpo a Cuerpo obtienen la Palabra Clave CRÍTICO, y sustituyen la Capacidad Guardaespaldas por la Capacidad Más Gusano que Hombre:"
+    ],
+    [
+     "Más Gusano que Hombre",
+     "tu adversario no puede gastar los MARCADORES DE INFECCIÓN de una Cáscara Desecada, salvo que esté convirtiendo una Tirada de Herida en una Tirada de Baño de Sangre."
+    ],
+    [
+     "Hambre Atroz",
+     "las miniaturas de una Banda de la Gran Hambruna no pueden tener el Hacha de Belcebú, Escudos del Grial Negro, Fusiles de Cerrojo, Trabucos, Cascos de Ojos Compuestos, Eructadores de Corrupción, Granadas de Gas, Fusiles Infestados, Ametralladoras, Instrumentos Musicales, Mosquetes, Pistolas, Banderas de Tropa ni Cañones de Vísceras."
+    ],
+    [
+     "Las Grandes Fauces",
+     "la Gran Hambruna avanza como una fuerza de la naturaleza impía y, cuando su matanza y su consumo alcanzan el paroxismo, atrae a los caníbales de andar bamboleante conocidos como Grandes Fauces. Si el coste total de todas las demás miniaturas de la Banda (incluidos sus Pertrechos, etc.) suma 1000 ♛ o más, una Banda de la Gran Hambruna puede reclutar 0-1 Grandes Fauces. Unas Grandes Fauces usan la Entrada de Banda Señor de los Tumores, pero no tienen la Palabra Clave LÍDER."
+    ],
+    [
+     "Engendros de la Gula",
+     "una Banda de la Gran Hambruna debe incluir 1 Bruja Matagot. No puede incluir un Señor de los Tumores, Guardias Cadáver, Siervos del Grial, Heraldos de Belcebú ni una Amalgama."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Fusil de la Mancha Negra",
+     "en": "Black Spot Rifle",
+     "cat": "Armas a Distancia",
+     "coste": 25,
+     "moneda": "d",
+     "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 2",
+     "limite": 2,
+     "bayoneta": true
+    },
+    {
+     "nombre": "Escopeta Pútrida",
+     "en": "Putrid Shotgun",
+     "cat": "Armas a Distancia",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Enganche de Bayoneta, Combo de Escu-do, Límite: 2",
+     "limite": 2,
+     "bayoneta": true
+    },
+    {
+     "nombre": "Escopeta",
+     "en": "Shotgun",
+     "cat": "Armas a Distancia",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Enganche de Bayoneta, Combo de Escu-do",
+     "bayoneta": true
+    },
+    {
+     "nombre": "Bayoneta",
+     "en": "Bayonet",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 2,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Bayoneta de Carnicero",
+     "en": "Butcher Bayonet",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Combo de Escudo, Límite: 2",
+     "limite": 2,
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Gran Martillo/Mazo",
+     "en": "Great Hammer/Maul",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Gran Espada/Hacha",
+     "en": "Great Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 12,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Colmillo Pestilente",
+     "en": "Pestilent Fang",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Hoja de la Peste",
+     "en": "Plague Blade",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 7,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Arma de Asta",
+     "en": "Polearm",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 7,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Espada/Hacha",
+     "en": "Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Porra de Trinchera",
+     "en": "Trench Club",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 3,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cuchillo de Trinchera",
+     "en": "Trench Knife",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 1,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas Parásitas",
+     "en": "Parasite Grenades",
+     "cat": "Granadas",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Escudo de Trinchera",
+     "en": "Trench Shield",
+     "cat": "Escudos",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Armadura Reforzada",
+     "en": "Reinforced Armour",
+     "cat": "Armaduras",
+     "coste": 40,
+     "moneda": "d",
+     "restr": "Solo ÉLITE",
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Armadura Estándar",
+     "en": "Standard Armour",
+     "cat": "Armaduras",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Palanquín Fétido",
+     "en": "Foetid Palanquin",
+     "cat": "Armaduras",
+     "coste": 4,
+     "moneda": "g",
+     "restr": "Solo Bruja Matagot, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "Bruja Matagot"
+     ]
+    },
+    {
+     "nombre": "Casco de Combate",
+     "en": "Combat Helmet",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Tocado",
+     "tocado": true
+    },
+    {
+     "nombre": "Copa de Inmundicia",
+     "en": "Cup of Filth",
+     "cat": "Equipo",
+     "coste": 4,
+     "moneda": "g",
+     "restr": "Solo Bruja Matagot, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "Bruja Matagot"
+     ]
+    },
+    {
+     "nombre": "Santuario de Campaña",
+     "en": "Field Shrine",
+     "cat": "Equipo",
+     "coste": 2,
+     "moneda": "g",
+     "restr": ""
+    },
+    {
+     "nombre": "Devoto del Grial",
+     "en": "Grail Devotee",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Baratija Impía",
+     "en": "Unholy Trinket",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Consumible"
+    }
+   ],
+   "armeriaCompleta": true,
+   "propios": [
+    {
+     "nombre": "Fusil de la Mancha Negra",
+     "en": "Black Spot Rifle",
+     "tipo": "2 Manos",
+     "alcance": "18\"",
+     "claves": "+1 DADO, -1 DADO DE HERIDA, ASALTO, MARCADORES DE INFECCIÓN",
+     "reglas": [
+      [
+       "Carne Fresca",
+       "si una Tirada de Herida de un Ataque a Distancia hecho con un Fusil de la Mancha Negra no deja Fuera de Combate a una miniatura enemiga, un Voraz o un Sabueso del Grial Negro a 12\" o menos de la miniatura atacante puede realizar de inmediato un movimiento de Carga. Este movimiento no impide que esa miniatura sea también Activada en el mismo Turno (antes o después del movimiento de Carga)."
+      ]
+     ]
+    },
+    {
+     "nombre": "Bayoneta de Carnicero",
+     "en": "Butcher Bayonet",
+     "tipo": "2 Manos",
+     "alcance": "C/C",
+     "claves": "+1 DADO DE HERIDA, APARATOSO",
+     "reglas": [
+      [
+       "Añadido Retorcido",
+       "una miniatura debe tener un Arma a Distancia con Enganche de Bayoneta para poder tener una Bayoneta de Carnicero."
+      ],
+      [
+       "Tajar y Descuartizar",
+       "las miniaturas amigas a 3\" o menos de una miniatura con una Bayoneta de Carnicero logran un Éxito Crítico con un 11+ en sus Ataques Cuerpo a Cuerpo."
+      ]
+     ]
+    },
+    {
+     "nombre": "Copa de Inmundicia",
+     "en": "Cup of Filth",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "Beber de la Copa",
+       "al inicio de la partida, antes de que ninguno de los bandos se despliegue, puedes elegir 1 miniatura ÉLITE o hasta 4 Voraces para que beban de la copa. Durante el resto de la partida, añade +1 DADO a la Tirada de Éxito Arriesgada de las miniaturas que bebieron cuando realicen una ACCIÓN de Carrera.\nHay quien llamaría reliquia a la Copa de Inmundicia. Es una herida. El Señor de las Moscas vertió en ella su corrupción, y de esa herida salieron arrastrándose todas las enfermedades que jamás han acechado a la Creación."
+      ]
+     ]
+    },
+    {
+     "nombre": "Palanquín Fétido",
+     "en": "Foetid Palanquin",
+     "tipo": "Armadura",
+     "alcance": "–",
+     "claves": "-1 MODIFICADOR DE HERIDA",
+     "reglas": [
+      [
+       "ACCIÓN Coágulo de Bilis",
+       "una vez por Turno, una Bruja Matagot con un Palanquín Fétido puede realizar una ACCIÓN de Coágulo de Bilis inmediatamente antes de que se haga una Tirada de Herida por ella. Si lo hace, puedes retirar cualquier número de MARCADORES DE INFECCIÓN de cualquier miniatura (amiga o enemiga) a 18\" o menos de la Bruja Matagot. Añade a la tirada un -1 MODIFICADOR DE HERIDA por cada 2 MARCADORES DE INFECCIÓN retirados así (sin superar el máximo habitual de -3 MODIFICADOR DE HERIDA que se puede añadir a una Tirada de Herida)."
+      ]
+     ]
+    },
+    {
+     "nombre": "Colmillo Pestilente",
+     "en": "Pestilent Fang",
+     "tipo": "2 Manos",
+     "alcance": "C/C",
+     "claves": "+1 MODIFICADOR DE HERIDA, PESADO",
+     "reglas": [
+      [
+       "Golpe Rechinante",
+       "cuando un Ataque Cuerpo a Cuerpo hecho con un Colmillo Pestilente haga que se coloquen 1 o más MARCADORES DE SANGRE junto al objetivo, coloca 1 MARCADOR DE INFECCIÓN junto a la miniatura objetivo."
+      ],
+      [
+       "Astillas Podridas",
+       "si la Tirada de Éxito de un Ataque Cuerpo a Cuerpo hecho con un Colmillo Pestilente es un Éxito Crítico, la Tirada de Herida del Ataque tiene la Palabra Clave IGNORA ARMADURA."
+      ]
+     ]
+    }
+   ],
+   "unidades": [
+    {
+     "nombre": "Bruja Matagot",
+     "en": "Matagot Hag",
+     "min": 1,
+     "max": 1,
+     "coste": 135,
+     "moneda": "d",
+     "mov": "6\"/Infantería",
+     "dist": "-",
+     "cac": "+2 DADOS",
+     "arm": "0",
+     "peana": "60 mm",
+     "desc": "La Bruja Matagot es un recipiente imperecedero de la Gran Hambruna y la hija predilecta de Belcebú, pues este odia en su corazón todo lo que hay en la Creación y el círculo natural de la vida. Esta criatura es la cáscara desdichada de una madre que antaño fue humana, maldita a parir monstruosidades sin fin. Su cuerpo abotargado y distendido está atrapado en un ciclo obsceno de constante regeneración y descomposición: su carne se abre en grandes roturas purulentas solo para volver a coserse, hinchada por la siguiente abominación que se retuerce en su vientre. Su piel, estirada y de una palidez enfermiza, está moteada de venas ennegrecidas y llagas palpitantes; sus ojos se pudrieron hace mucho y solo quedan cuencas vacías que lloran un icor espeso e infeccioso. Los Siervos del Grial que pare la llevan en alto y la tratan como una efigie viviente de la gula y el sufrimiento. Aunque la mueve un hambre insensata, la Bruja no carece de propósito: sus arrullos susurrados y guturales son himnos de devoción a Belcebú que convocan cada vez más horrores para devorar el mundo.",
+     "pertrechos": "una Bruja Matagot puede tener una Copa de Inmundicia, Devotos del Grial y/o un Palanquín Fétido. No puede tener ningún otro Pertrecho.",
+     "poderes": "",
+     "capacidades": [
+      [
+       "Cuadro de Carne",
+       "si una Bruja Matagot amiga a 3\" o menos de una miniatura de Voraz amiga es impactada por un Ataque a Distancia o un Ataque Cuerpo a Cuerpo, puedes decir que el Voraz recibirá el impacto. Si lo haces, haz la Tirada de Herida por el Voraz en lugar de por la Bruja Matagot. Si el Ataque a Distancia tenía la Palabra Clave EXPLOSIÓN, haz la Tirada de Herida de la Bruja Matagot antes que la de cualquier otra miniatura alcanzada por la explosión."
+      ],
+      [
+       "Seguidores Frenéticos",
+       "añade +1 DADO a las Tiradas de Éxito Arriesgadas de las miniaturas amigas que estén realizando una ACCIÓN de Carrera y se encuentren a 8\" o menos de la Bruja Matagot."
+      ],
+      [
+       "ACCIÓN Llamada de la Madre",
+       "una Bruja Matagot puede realizar una ACCIÓN de Llamada de la Madre. Si lo hace, puedes retirar cualquier número de MARCADORES DE INFECCIÓN de cualquier miniatura (amiga o enemiga) a 18\" o menos de la Bruja Matagot. Por cada MARCADOR DE INFECCIÓN retirado, puedes llevar a cabo una de las siguientes Órdenes con un Voraz que esté a 8\" o menos de la Bruja Matagot. No se puede dar a una miniatura más de 1 Orden por Turno, pero cumplirla no impide que sea también Activada en el mismo Turno (antes o después de darse la Orden).\n• Orden de Festín: la miniatura realiza una ACCIÓN de Infección Voraz (véase Voraces). Coloca un MARCADOR DE INFECCIÓN adicional junto al objetivo si la Tirada de Éxito Arriesgada es un Éxito o un Éxito Crítico.\n• Orden de Combate: la miniatura hace un Ataque Cuerpo a Cuerpo y añade +1 DADO a la Tirada de Éxito.\n• Orden de Seguir: la miniatura realiza un Movimiento (no puede Cargar ni Retirarse)."
+      ],
+      [
+       "Pestilente",
+       "una Bruja Matagot puede hacer un Ataque Cuerpo a Cuerpo con las Palabras Clave MARCADORES DE INFECCIÓN y CRÍTICO aunque no tenga un Arma Cuerpo a Cuerpo. Además, cada vez que un Ataque Cuerpo a Cuerpo hecho por una Bruja Matagot haga que se coloquen MARCADORES DE INFECCIÓN en el objetivo, coloca 1 MARCADOR DE INFECCIÓN adicional junto a la miniatura objetivo."
+      ],
+      [
+       "Fortaleza No Muerta",
+       "añade -1 DADO DE HERIDA a las Tiradas de Herida por una Bruja Matagot, salvo que el ataque tenga la Palabra Clave FUEGO."
+      ]
+     ],
+     "claves": "GRIAL NEGRO, ÉLITE, MIEDO, LÍDER, ANULA GAS, DURO",
+     "sinArmeria": true
+    },
+    {
+     "nombre": "Voraces",
+     "en": "Ravenous",
+     "min": 0,
+     "max": null,
+     "coste": 35,
+     "moneda": "d",
+     "mov": "5\"/Infantería",
+     "dist": "-",
+     "cac": "+0 DADOS",
+     "arm": "0",
+     "peana": "25 mm o 32 mm",
+     "desc": "Los Voraces son la expresión más común y más espantosa de la Gran Hambruna. Son la marea que se alza contra la Cristiandad: un enjambre interminable movido por una compulsión que lo roe. Donde se congregan, la carne es arrancada del hueso y la propia tierra queda mancillada por su rastro. Estas cosas no son soldados. Son una plaga con patas, el odio reptante de Belcebú hecho manifiesto. Antaño humanos, sus cuerpos ya no son más que una burla de aquella forma: complexiones demacradas y a la vez hinchadas, estiradas hasta casi desgarrarse, con entrañas que se derraman de abdómenes rajados y se arrastran por la tierra. Sus rostros se hunden en fauces distendidas de dientes irregulares, que castañetean y murmuran anticipando la carne.",
+     "pertrechos": "un Voraz no puede tener Pertrechos, y puede tener hasta 3 Cepas de la Hambruna.",
+     "poderes": "",
+     "capacidades": [
+      [
+       "Horda Glotona",
+       "un Voraz puede hacer un Ataque Cuerpo a Cuerpo con la Palabra Clave CRÍTICO aunque no tenga un Arma Cuerpo a Cuerpo. Además, añade +1 DADO a la Tirada de Éxito de un Ataque Cuerpo a Cuerpo hecho por un Voraz por cada una de las demás miniaturas amigas a 3\" o menos de la miniatura atacante (sin incluir a la propia miniatura atacante)."
+      ],
+      [
+       "ACCIÓN Infección Voraz",
+       "un Voraz puede realizar una ACCIÓN de Infección Voraz. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura. Si es un Fallo, su Activación termina de inmediato. Si es un Éxito o un Éxito Crítico, puedes colocar 1 MARCADOR DE INFECCIÓN junto a cualquier otra miniatura a 1\" o menos de la que realiza la ACCIÓN. Después, la Activación de la miniatura que realiza la ACCIÓN de Infección Voraz termina de inmediato."
+      ],
+      [
+       "Fortaleza No Muerta",
+       "añade -1 DADO DE HERIDA a las Tiradas de Herida por un Voraz, salvo que el ataque tenga la Palabra Clave FUEGO."
+      ]
+     ],
+     "claves": "GRIAL NEGRO, MIEDO, ANULA GAS",
+     "sinArmeria": true
+    },
+    {
+     "nombre": "Gregori Gula",
+     "en": "Gregori Gula",
+     "min": 0,
+     "max": 2,
+     "coste": 140,
+     "moneda": "d",
+     "mov": "9\"/Vuelo",
+     "dist": "-",
+     "cac": "+2 DADOS",
+     "arm": "0",
+     "peana": "60 mm",
+     "desc": "Los Gregori Gula se cuentan entre los más perturbadores siervos de Belcebú: siluetas angélicas y demacradas, envueltas en cortinas de carne pastosa que gotea y cuelga como una mortaja. Recorren el campo de batalla a la deriva con una gracia espantosa, y sus movimientos son demasiado deliberados para confundirlos con los de simples bestias. Bajo sus pliegues superpuestos acechan incontables bocas ocultas que rechinan y",
+     "pertrechos": "un Gregori Gula no puede tener Pertrechos.",
+     "poderes": "",
+     "capacidades": [
+      [
+       "Hambre Latente",
+       "una vez por Turno, cuando un Gregori Gula vaya a quedar Fuera de Combate, entra en cambio en letargo. Retira todos sus MARCADORES DE INFECCIÓN y sustituye su miniatura por una pieza de terreno Intransitable de 60 mm que represente su estado latente. El Marcador no puede ser atacado ni ser objetivo de Capacidades que interactúen con el Terreno, y no cuenta como miniatura a ningún efecto. Si una miniatura de Voraz amiga termina un movimiento a 1\" o menos de este Marcador, retira el Marcador y la miniatura de Voraz, y coloca la miniatura de Gregori Gula donde estaba el Marcador. Un Gregori Gula colocado así está Derribado, pero puede ser Activado este Turno si no lo ha sido ya. Un Gregori Gula en estado latente se considera Fuera de Combate a efectos de Moral, y también en el Paso de Trauma de la Fase de Campaña si está latente al final de una batalla. Si se retiró una miniatura de Voraz para revivir al Gregori Gula, el Voraz se elimina de la Hoja de Banda en el Paso de Trauma (muere para salvar al Gregori Gula)."
+      ],
+      [
+       "Rechinar y Desgarrar",
+       "un Gregori Gula puede hacer un Ataque Cuerpo a Cuerpo con las Palabras Clave +1 DADO DE HERIDA, MARCADORES DE INFECCIÓN y HENDER 2 aunque no tenga un Arma Cuerpo a Cuerpo. Además, si un Gregori Gula ha hecho un movimiento de carga antes en la misma Activación, sustituye la Palabra Clave HENDER 2 por HENDER 3 en los Ataques Cuerpo a Cuerpo que haga durante esa Activación."
+      ],
+      [
+       "Carne Apestada",
+       "añade -2 DADOS DE HERIDA a las Tiradas de Herida por un Gregori Gula, salvo que el ataque tenga la Palabra Clave FUEGO."
+      ],
+      [
+       "Tripas Impías",
+       "un Gregori Gula puede tener el Arma a Distancia Vomitus con un coste de 40 ♛. Esta arma no se puede perder ni retirar durante la campaña por ningún motivo."
+      ]
+     ],
+     "claves": "GRIAL NEGRO, MIEDO, INFILTRADOR, ANULA GAS",
+     "mejoras": [
+      {
+       "nombre": "Tripas Impías",
+       "coste": 40,
+       "moneda": "d",
+       "texto": "un Gregori Gula puede tener el Arma a Distancia Vomitus con un coste de 40 ♛. Esta arma no se puede perder ni retirar durante la campaña por ningún motivo."
+      }
+     ],
+     "propios": [
+      {
+       "nombre": "Vomitus",
+       "en": "Vomitus",
+       "tipo": "Especial",
+       "alcance": "8\"",
+       "claves": "+1 MODIFICADOR DE HERIDA, ASALTO, MARCADORES DE INFECCIÓN",
+       "reglas": [
+        [
+         "Torrente de Bilis",
+         "cuando se use Vomitus para hacer un Ataque a Distancia, no hagas una Tirada de Éxito para el ataque. En su lugar, mide una línea recta de 1 mm de ancho y hasta 8\" de largo desde la miniatura atacante hasta un punto del suelo o de la peana de una miniatura. La línea se detiene si llega a una pieza de terreno más alta que la miniatura que hace el Ataque. Haz una Tirada de Herida por cada miniatura (amiga o enemiga) que toque la línea, salvo la propia miniatura atacante."
+        ],
+        [
+         "Fermento Vil",
+         "antes de hacer las Tiradas de Herida por las miniaturas impactadas por un Ataque a Distancia hecho con Vomitus, puedes retirar 2 MARCADORES DE INFECCIÓN del Gregori Gula que realizó la ACCIÓN de Disparo. Si lo haces, añade +1 MODIFICADOR DE HERIDA a las Tiradas de Herida de cada miniatura impactada por este ataque de Vomitus."
+        ]
+       ],
+       "coste": 40,
+       "moneda": "d"
+      }
+     ],
+     "sinArmeria": true
+    }
+   ],
+   "poderes": [],
+   "mejoras": [
+    {
+     "nombre": "Rey Carnicero",
+     "coste": 10,
+     "moneda": "d",
+     "texto": "al final de una batalla, si este Caballero de la Peste no está Fuera de Combate y ha dejado Fuera de Combate al menos a una miniatura enemiga con un Ataque Cuerpo a Cuerpo, gana 1 ☼."
+    },
+    {
+     "nombre": "Caballero Compañero del Festín",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "añade +1 DADO a la Tirada de Éxito Arriesgada de una ACCIÓN de Infección Voraz (véase Voraces) si la miniatura que realiza la ACCIÓN es una miniatura amiga a 3\" o menos de este Caballero de la Peste."
+    },
+    {
+     "nombre": "Caballero de las Cuchillas Gemelas",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "este Caballero de la Peste tiene la Palabra Clave IGNORA ARMA DE MANO SECUNDARIA y sus Ataques Cuerpo a Cuerpo tienen la Palabra Clave METRALLA."
+    },
+    {
+     "nombre": "Mandíbulas Devoradoras",
+     "coste": 2,
+     "moneda": "g",
+     "texto": "Una miniatura con las Mandíbulas Devoradoras puede realizar una ACCIÓN de Devorar. • ACCIÓN Devorar [Devour]: si una miniatura realiza una ACCIÓN de Devorar, puede hacer un Ataque Cuerpo a Cuerpo contra una miniatura enemiga a 1\" o menos. Un Ataque Cuerpo a Cuerpo de Devorar no usa un Arma Cuerpo a Cuerpo y tiene la Palabra Clave CRÍTICO. Además, si no deja Fuera de Combate a la miniatura objetivo, coloca 1 MARCADOR DE SANGRE junto a la miniatura que realiza la ACCIÓN de Devorar.",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ],
+     "restr": "Solo ÉLITE, Límite: 1"
+    },
+    {
+     "nombre": "Fauces Prensiles",
+     "coste": 15,
+     "moneda": "d",
+     "texto": "Una miniatura con la Cepa Fauces Prensiles puede realizar una ACCIÓN de Aferrar. • ACCIÓN Aferrar [Grasp]: si una miniatura realiza una ACCIÓN de Aferrar, haz una Tirada de Éxito Arriesgada por ella. Si es un Fallo, su Activación termina de inmediato. Si es un Éxito o un Éxito Crítico, elige 1 miniatura enemiga que esté a 12\" o menos de la miniatura que realiza la ACCIÓN y en su Línea de Visión. Puedes mover 3\" a la miniatura elegida. El movimiento debe ser en línea recta directamente hacia la miniatura que realiza la ACCIÓN, y se puede usar para hacer que la miniatura Salte hacia abajo, mueva a 1\" o menos de un enemigo o se retire, pero no puedes hacer ataques Cuerpo a Cuerpo con miniaturas a 1\" o menos de ella antes de que se retire. La miniatura se detiene si entra en contacto con otra miniatura, con Terreno Difícil, Peligroso o Intransitable, o con una pieza de terreno que no pueda cruzar sin Escalar o Saltar.",
+     "restr": ""
+    },
+    {
+     "nombre": "Hueste de Moscas Infernales",
+     "coste": 0,
+     "moneda": "d",
+     "texto": "Una miniatura con la Cepa Hueste de Moscas Infernales sustituye su Característica de Movimiento por 6\"/ Vuelo y obtiene la Palabra Clave VUELO. Además, pierde la capacidad Fortaleza No Muerta.",
+     "solo": [
+      "Voraces"
+     ],
+     "restr": "Solo Voraces"
+    },
+    {
+     "nombre": "Mordisco de Tétanos",
+     "coste": 15,
+     "moneda": "d",
+     "texto": "Cuando una miniatura enemiga realice una ACCIÓN de Retirada a 1\" o menos de una miniatura con la Cepa Mordisco de Tétanos, coloca 1 MARCADOR DE INFECCIÓN junto a la miniatura que se retira (antes de que se haga ningún ataque cuerpo a cuerpo contra ella).",
+     "restr": ""
+    },
+    {
+     "nombre": "Piel Papilar",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "Una miniatura con la Cepa Piel Papilar no necesita tener Línea de Visión hasta un objetivo cuando realiza una ACCIÓN de Carga (siguen aplicándose las demás restricciones). 10",
+     "restr": "Voraces y Sabuesos del Grial Negro"
+    },
+    {
+     "nombre": "Cuchillas Podridas",
+     "coste": 10,
+     "moneda": "d",
+     "texto": "Una miniatura con la Cepa Cuchillas Podridas añade la Palabra Clave HENDER 2 a los Ataques Cuerpo a Cuerpo que haga.",
+     "solo": [
+      "Bruja Matagot",
+      "Voraces"
+     ],
+     "restr": "Solo Bruja Matagot y Voraces"
+    },
+    {
+     "nombre": "Inanición Interminable",
+     "coste": 10,
+     "moneda": "d",
+     "texto": "Cáscaras Desecadas y Voraces Una miniatura con la Cepa Inanición Interminable añade +1\" a su Característica de Movimiento. 11",
+     "solo": [
+      "Bruja Matagot"
+     ],
+     "restr": "Solo Bruja Matagot, Grandes Fauces,"
+    }
+   ],
+   "excluir": [
+    "Señor de los Tumores",
+    "Guardias Cadáver",
+    "Siervos del Grial",
+    "Heraldos de Belcebú",
+    "Amalgama"
+   ],
+   "limites": {
+    "Caballeros de la Peste": [
+     0,
+     2
+    ]
+   },
+   "derivadas": [
+    {
+     "nombre": "Siervos de la Cuna",
+     "en": "Cradle Thralls",
+     "base": "Voraces",
+     "min": 0,
+     "max": 3,
+     "coste": 2,
+     "moneda": "g",
+     "claves": "INFILTRADOR",
+     "texto": "Usan la Entrada de Banda Voraces; no cuentan para la Fuerza de Campo Máxima."
+    },
+    {
+     "nombre": "Cáscaras Desecadas",
+     "en": "Desiccated Husks",
+     "base": "Guardias Cadáver",
+     "min": 0,
+     "max": 2,
+     "texto": "Usan la Entrada de Banda Guardia Cadáver; sus Ataques Cuerpo a Cuerpo tienen CRÍTICO y cambian Guardaespaldas por Más Gusano que Hombre."
+    },
+    {
+     "nombre": "Grandes Fauces",
+     "en": "The Great Maw",
+     "base": "Señor de los Tumores",
+     "min": 0,
+     "max": 1,
+     "quitarClaves": [
+      "LÍDER"
+     ],
+     "texto": "Solo si el resto de la Banda suma 1000 ♛ o más. Usa la Entrada de Banda Señor de los Tumores sin la Palabra Clave LÍDER."
+    }
+   ],
+   "base": "Bruja Matagot"
+  }
+ ],
+ "mejoras": [
+  {
+   "nombre": "Tripas de Bolgia",
+   "coste": 10,
+   "moneda": "d",
+   "texto": "una miniatura con la Cepa Tripas de Bolgia puede realizar una ACCIÓN de Estallido. Además, si una miniatura enemiga termina un movimiento a 3\" o menos de una miniatura con esta Cepa, puedes interrumpir su Activación y explotar sin tener que realizar una ACCIÓN de Estallido. ◦ ACCIÓN Estallido [Burst]: cuando una miniatura con la Cepa Tripas de Bolgia realiza una ACCIÓN de Estallido, todas las demás miniaturas (amigas o enemigas) a 3\" o menos de ella y en su Línea de Visión son impactadas por un Ataque a Distancia con las Palabras Clave -1 DADO DE HERIDA, GAS y MARCADORES DE INFECCIÓN. Después, la miniatura con la Cepa Tripas de Bolgia queda Fuera de Combate. 15 Entradas de Banda de Tropas: Siervos del Culto del Grial Negro"
+  },
+  {
+   "nombre": "Hueste de Moscas Infernales",
+   "coste": 0,
+   "moneda": "d",
+   "texto": "una miniatura con esta Cepa sustituye su Característica de Movimiento por 6\"/Vuelo y obtiene la Palabra Clave VUELO. Además, pierde la capacidad Fortaleza No Muerta."
+  },
+  {
+   "nombre": "Presa de Sanguijuela",
+   "coste": 7,
+   "moneda": "d",
+   "texto": "una miniatura con esta Cepa tiene una Característica de Cuerpo a Cuerpo de +0. Además, cuando una miniatura enemiga realice una ACCIÓN de Retirada a 1\" o menos de una miniatura con esta Cepa, coloca 1 MARCADOR DE SANGRE junto a la miniatura que se retira."
+  },
+  {
+   "nombre": "Enjambre de Tenias",
+   "coste": 10,
+   "moneda": "d",
+   "texto": "añade -1 DADO a las tiradas de los Ataques a Distancia cuyo objetivo sea una miniatura con esta Cepa si está a Corto Alcance de la miniatura atacante. Esta Cepa no tiene efecto si la miniatura tiene la Palabra Clave ANULA MIEDO. 0-4 Heraldos de Belcebú [Heralds of Beelzebub] – Coste: 50 ♛"
+  },
+  {
+   "nombre": "Horda de Bombardeo",
+   "coste": 20,
+   "moneda": "d",
+   "texto": "una Amalgama con este Corpus Vil tiene una Característica A Distancia de +1 DADO y una Característica de Cuerpo a Cuerpo de +0 DADOS. Además, cuando esta miniatura realice una ACCIÓN de Disparo con su Arsenal Glotón, puedes sustituir la Palabra Clave AUTOMÁTICA 3 por las Palabras Clave EXPLOSIÓN 3\" y DISPERSIÓN. 18 Canto Fúnebre del Hegemón Perdido [Dirge of the Lost Hegemon]"
+  }
+ ]
+}

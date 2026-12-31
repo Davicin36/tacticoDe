@@ -1,0 +1,5282 @@
+{
+ "id": "corte",
+ "nombre": "La Corte de la Serpiente de Siete Cabezas",
+ "en": "The Court of the Seven-Headed Serpent",
+ "clave": "LA CORTE",
+ "alineamiento": "Caído",
+ "crear": "Las Bandas de la Corte de la Serpiente de Siete Cabezas son Caídas y usan la Palabra Clave de Facción LA CORTE (salvo que se indique otra cosa).",
+ "reglas": [
+  [
+   "",
+   "Las siguientes reglas especiales se aplican a una Banda de la Corte de la Serpiente de Siete Cabezas (incluidas todas sus Variantes de Banda)."
+  ],
+  [
+   "MARCADORES DE PECADO",
+   "a los guerreros de la Corte los fortalecen sus actos diabólicos en el mundo material, representados por MARCADORES DE PECADO que se gastan para alimentar los Hechizos Goéticos. Los MARCADORES DE PECADO se pueden obtener con Reglas Especiales (como Sufrimiento Mortal) o Pertrechos (como un Recipiente Ctónico), y se registran con un D6 colocado junto a la miniatura (recomendamos usar un dado negro u otro color temático distinto del de los demás marcadores de tu partida). Ninguna miniatura puede tener más de 6 MARCADORES DE PECADO.\n• Sufrimiento Mortal: cuando una miniatura amiga con la Palabra Clave DEMONÍACO fuera a colocar un MARCADOR DE SANGRE junto a una miniatura enemiga por cualquier motivo (ataques, capacidades, etc.), puedes colocar en su lugar un MARCADOR DE PECADO junto a esa miniatura amiga.\n• Perversión de las Leyes de Dios: cuando se fuera a colocar un MARCADOR DE SANGRE junto a una miniatura amiga con la Palabra Clave DEMONÍACO, tu adversario puede optar en su lugar por retirarle un MARCADOR DE PECADO. Por ejemplo, junto a un Demonio del Yugo amigo con 3 MARCADORES DE PECADO se colocarían 2 MARCADORES DE SANGRE por una Tirada de Herida hecha con la Palabra Clave METRALLA. En su lugar, tu adversario puede optar por retirar 1 de los 3 MARCADORES DE PECADO del Demonio del Yugo y colocar 1 MARCADOR DE SANGRE junto a él."
+  ],
+  [
+   "Poderes Goéticos",
+   "las miniaturas de ÉLITE de una Banda de la Corte de la Serpiente de Siete Cabezas pueden tener Poderes Goéticos. El número que puede tener una miniatura se indica en su Entrada de Banda. Se pueden comprar al reclutar la miniatura o durante el Paso de Intendencia. Sin em-\nbargo, en el Paso de Intendencia debes pagar 1 ☼ por cada miniatura para la que quieras comprar un Poder Goético, en representación del esfuerzo necesario para aprender un nuevo poder. Todos los Poderes Goéticos disponibles se describen en la Lista de Poderes Goéticos, más abajo, o justo después de la Entrada de Banda de la miniatura que los usa. Los Poderes Goéticos se dividen en Capacidades Goéticas y Hechizos Goéticos.\n• Capacidades Goéticas: se usan igual que una Capacidad de la Entrada de Banda de la miniatura. No requieren gastar MARCADORES DE PECADO.\n• Hechizos Goéticos: los hechizos Goéticos se deben lanzar para poder usarlos. La descripción del hechizo dice cómo y cuándo se puede lanzar. Ten en cuenta que no tienes que hacer una Tirada de Éxito por una miniatura para lanzar un hechizo. Una miniatura no puede lanzar el mismo hechizo más de una vez por Activación, salvo que se indique otra cosa. A la miniatura que lanza el hechizo se la llama lanzador.\nPara lanzar un Hechizo Goético, debes retirar de tus miniaturas un número de MARCADORES DE PECADO igual al coste del hechizo. Puedes retirarlos de cualquier miniatura amiga con la Palabra Clave DEMONÍACO. Las miniaturas pueden estar en cualquier lugar del campo de batalla, no tienen que estar en la Línea de Visión del lanzador, y si quieres puedes pagar el coste retirando MARCADORES DE PECADO de más de una miniatura. Si el coste de un Hechizo Goético es un intervalo, debes elegir cuántos MARCADORES DE PECADO vas a pagar antes de lanzarlo. Por ejemplo, si un Hechizo Goético tuviera (Coste 1-3), debes pagar 1, 2 o 3 MARCADORES DE PECADO antes de lanzarlo. Algunos Hechizos Goéticos solo se pueden lanzar si la miniatura realiza una ACCIÓN de Lanzar Hechizo [Cast Spell]. Cuando lo haga, debes pagar el coste del hechizo como se ha descrito, y después puedes lanzarlo con la miniatura. Puedes usar la ACCIÓN de Lanzar Hechizo más de una vez por Activación, siempre que no lances el mismo hechizo más de una vez."
+  ]
+ ],
+ "armeria": [
+  {
+   "nombre": "Arcabuz",
+   "en": "Arquebus",
+   "cat": "Armas a Distancia",
+   "coste": 8,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Trabuco",
+   "en": "Blunderbuss",
+   "cat": "Armas a Distancia",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Gatling Demoníaca",
+   "en": "Fiendbound Gatling Gun",
+   "cat": "Armas a Distancia",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Límite: 3",
+   "limite": 3
+  },
+  {
+   "nombre": "Lanzallamas",
+   "en": "Flamethrower",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Lanzallamas Pesado",
+   "en": "Heavy Flamethrower",
+   "cat": "Armas a Distancia",
+   "coste": 55,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Fusil Ofidio",
+   "en": "Ophidian Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 25,
+   "moneda": "d",
+   "restr": "Solo ÉLITE, Límite: 3",
+   "limite": 3,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Pistola",
+   "en": "Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 6,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cañón de Asalto Serpiente",
+   "en": "Serpent Assault Gun",
+   "cat": "Armas a Distancia",
+   "coste": 45,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Escopeta",
+   "en": "Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Cadena Atormentadora",
+   "en": "Tormentor Chain",
+   "cat": "Armas a Distancia",
+   "coste": 3,
+   "moneda": "g",
+   "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+   "limite": 2,
+   "solo": [
+    "Caballeros Infernales",
+    "Santo Profa-nado"
+   ]
+  },
+  {
+   "nombre": "Gran Martillo/Mazo",
+   "en": "Great Hammer/Maul",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Gran Espada/Hacha",
+   "en": "Great Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 12,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Decapitador",
+   "en": "Headtaker",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Hoja Infernal",
+   "en": "Hellblade",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 3",
+   "limite": 3
+  },
+  {
+   "nombre": "Mangual de Doncella de Hierro",
+   "en": "Iron Maiden Flail",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 4,
+   "moneda": "g",
+   "restr": "Solo Caballeros Infernales, Límite: 2",
+   "limite": 2,
+   "solo": [
+    "Caballeros Infernales"
+   ]
+  },
+  {
+   "nombre": "Espada Malebranche",
+   "en": "Malebranche Sword",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 35,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Arma de Asta",
+   "en": "Polearm",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 7,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Espada/Hacha",
+   "en": "Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 4,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Instrumento de Tortura",
+   "en": "Torture Instrument",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Solo DEMONÍACO",
+   "solo": [
+    "DEMONÍACO"
+   ]
+  },
+  {
+   "nombre": "Porra de Trinchera",
+   "en": "Trench Club",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cuchillo de Trinchera",
+   "en": "Trench Knife",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 1,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas de Gas",
+   "en": "Gas Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas Incendiarias",
+   "en": "Incendiary Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Fauces de Hierro",
+   "en": "Jaws of Iron",
+   "cat": "Granadas",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Solo Demonios del Yugo",
+   "solo": [
+    "Demonios del Yugo"
+   ]
+  },
+  {
+   "nombre": "Escudo de Trinchera",
+   "en": "Trench Shield",
+   "cat": "Escudos",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Armadura Reforzada",
+   "en": "Reinforced Armour",
+   "cat": "Armaduras",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Armadura Estándar",
+   "en": "Standard Armour",
+   "cat": "Armaduras",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Recipiente Ctónico",
+   "en": "Chthonic Vessel",
+   "cat": "Equipo",
+   "coste": 1,
+   "moneda": "g",
+   "restr": "Solo ÉLITE, Límite: 1",
+   "limite": 1,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Casco de Combate",
+   "en": "Combat Helmet",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Tocado",
+   "tocado": true
+  },
+  {
+   "nombre": "Corona de Fuego Infernal",
+   "en": "Crown of Hellfire",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Solo ÉLITE y Langostas del Pozo",
+   "solo": [
+    "ÉLITE",
+    "Langostas del Pozo"
+   ]
+  },
+  {
+   "nombre": "Máscara de Gas",
+   "en": "Gas Mask",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Munición Incendiaria",
+   "en": "Incendiary Ammunition",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Instrumento Musical",
+   "en": "Musical Instrument",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Bozal de Contención",
+   "en": "Restraining Muzzle",
+   "cat": "Equipo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Solo Demonios del Yugo, Límite: 3",
+   "limite": 3,
+   "solo": [
+    "Demonios del Yugo"
+   ]
+  },
+  {
+   "nombre": "Pala",
+   "en": "Shovel",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Solo Demonios del Yugo y Desdichados",
+   "solo": [
+    "Demonios del Yugo",
+    "Desdichados"
+   ]
+  },
+  {
+   "nombre": "Bandera de Tropa",
+   "en": "Troop Flag",
+   "cat": "Equipo",
+   "coste": 1,
+   "moneda": "g",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Reliquia Impía",
+   "en": "Unholy Relic",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Baratija Impía",
+   "en": "Unholy Trinket",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  }
+ ],
+ "propios": [
+  {
+   "nombre": "Arcabuz",
+   "en": "Arquebus",
+   "tipo": "2 Manos",
+   "alcance": "18\"/C/C",
+   "claves": "APARATOSO",
+   "reglas": []
+  },
+  {
+   "nombre": "Recipiente Ctónico",
+   "en": "Chthonic Vessel",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "CONSUMIBLE",
+   "reglas": [
+    [
+     "ACCIÓN Romper Recipiente",
+     "una vez por partida, una miniatura con un Recipiente Ctónico puede usarlo para realizar una ACCIÓN de Romper Recipiente. Si lo hace, coloca 2 MARCADORES DE PECADO junto a la miniatura que realiza la ACCIÓN. Si quieres, cada Recipiente Ctónico se puede representar con una miniatura que se retira cuando su dueño realiza la ACCIÓN de Romper Recipiente. Colócala adyacente a la miniatura a la que sigue, pero ten en cuenta que los Recipientes Ctónicos no se tratan como miniaturas a ningún efecto de reglas; simplemente apártalos si estorban a una miniatura «de verdad»."
+    ]
+   ]
+  },
+  {
+   "nombre": "Corona de Fuego Infernal",
+   "en": "Crown of Hellfire",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "–",
+   "reglas": [
+    [
+     "Llamas Abrasadoras",
+     "cuando una miniatura con una Corona de Fuego Infernal termine su Activación, coloca 1 MARCADOR DE SANGRE junto a cada miniatura enemiga a 1\" o menos de ella, salvo las miniaturas enemigas que tengan la Palabra Clave ANULA FUEGO."
+    ]
+   ]
+  },
+  {
+   "nombre": "Gatling Demoníaca",
+   "en": "Fiendbound Gatling Gun",
+   "tipo": "2 Manos",
+   "alcance": "24\"",
+   "claves": "PESADO, METRALLA",
+   "reglas": [
+    [
+     "Atormentar",
+     "antes de hacer un Ataque a Distancia con una miniatura armada con una Gatling Demoníaca, puedes decir que Atormentará el arma. Para hacerlo, la miniatura debe tener la Palabra Clave FUERTE o estar en contacto con una miniatura amiga. Un Ataque a Distancia Atormentado obtiene las Palabras Clave AUTOMÁTICA 2 y RECARGA."
+    ]
+   ]
+  },
+  {
+   "nombre": "Decapitador",
+   "en": "Headtaker",
+   "tipo": "1 Mano",
+   "alcance": "C/C",
+   "claves": "–",
+   "reglas": [
+    [
+     "Arma de Emboscada",
+     "añade un +2 MODIFICADOR DE HERIDA a las tiradas hechas con esta arma si el objetivo aún no ha sido Activado este Turno."
+    ]
+   ]
+  },
+  {
+   "nombre": "Mangual de Doncella de Hierro",
+   "en": "Iron Maiden Flail",
+   "tipo": "2 Manos",
+   "alcance": "C/C",
+   "claves": "+1 DADO, APARATOSO, PESADO",
+   "reglas": [
+    [
+     "Aplastado en su Interior",
+     "al inicio de cada partida, antes del despliegue, puedes decir que un Desdichado será Aplastado en el Interior del Mangual de Doncella de Hierro. El Desdichado elegido se elimina permanentemente de tu Banda, pero en una campaña puedes añadir sus Pertrechos al Arsenal de tu Banda. Los ataques hechos con un Mangual de Doncella de Hierro que tenga a un Desdichado Aplastado en su Interior tienen la Palabra Clave IGNORA ARMADURA. Además, coloca 1 MARCADOR DE PECADO junto a la miniatura que lo tenga cuando un Ataque Cuerpo a Cuerpo hecho con él sea un Éxito o un Éxito Crítico."
+    ]
+   ]
+  },
+  {
+   "nombre": "Fauces de Hierro",
+   "en": "Jaws of Iron",
+   "tipo": "Granada",
+   "alcance": "6\"",
+   "claves": "-1 DADO DE HERIDA, ASALTO, IGNORA LARGO ALCANCE",
+   "reglas": [
+    [
+     "Cierre de Golpe",
+     "si un Ataque a Distancia hecho con Fauces de Hierro es un Éxito o un Éxito Crítico, la miniatura que hizo el Ataque puede añadir +1 DADO a los Ataques Cuerpo a Cuerpo que haga contra la misma miniatura durante la misma Activación."
+    ]
+   ]
+  },
+  {
+   "nombre": "Espada Malebranche",
+   "en": "Malebranche Sword",
+   "tipo": "2 Manos",
+   "alcance": "C/C",
+   "claves": "LETAL, PESADO",
+   "reglas": []
+  },
+  {
+   "nombre": "Fusil Ofidio",
+   "en": "Ophidian Rifle",
+   "tipo": "2 Manos",
+   "alcance": "30\"",
+   "claves": "PESADO, IGNORA COBERTURA, IGNORA LARGO ALCANCE",
+   "reglas": [
+    [
+     "Inversión Antinatural",
+     "añade +1 DADO a la tirada de los ataques hechos con esta arma si se les aplicaría el modificador de Cobertura, y añade +1 DADO si se les aplicaría el modificador de Largo Alcance. Ten en cuenta que estos +DADOS se aplican aunque el arma tenga las Palabras Clave IGNORA COBERTURA e IGNORA LARGO ALCANCE."
+    ]
+   ]
+  },
+  {
+   "nombre": "Bozal de Contención",
+   "en": "Restraining Muzzle",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "–",
+   "reglas": [
+    [
+     "Metido en Vereda",
+     "añade +1 DADO a las tiradas de un Ataque a Distancia hecho por un Demonio del Yugo que tenga un Bozal de Contención."
+    ]
+   ]
+  },
+  {
+   "nombre": "Cañón de Asalto Serpiente",
+   "en": "Serpent Assault Gun",
+   "tipo": "2 Manos",
+   "alcance": "36\"",
+   "claves": "ASALTO, AUTOMÁTICA 2, GAS, PESADO",
+   "reglas": []
+  },
+  {
+   "nombre": "Instrumento de Tortura",
+   "en": "Torture Instrument",
+   "tipo": "2 Manos",
+   "alcance": "C/C",
+   "claves": "–",
+   "reglas": [
+    [
+     "Heridas Agónicas",
+     "cuando hagas una Tirada de Herida por un ataque hecho con un Instrumento de Tortura, tira 1D6 en lugar de 2D6, pero después duplica el número de MARCADORES DE SANGRE causados por la tirada (si los hay). Los +DADOS DE HERIDA o -DADOS DE HERIDA que se aplicaran a la Tirada de Herida se aplican con normalidad, salvo que eliges el dado más alto o más bajo de la tirada en lugar de los 2 más altos o más bajos. Ten en cuenta que cuando hagas una Tirada de Baño de Sangre por un ataque hecho con un Instrumento de Tortura, solo tiras 2D6 en lugar de 3D6, pero después puedes duplicar el número de MARCADORES DE SANGRE causados por la tirada."
+    ],
+    [
+     "ACCIÓN Tortura",
+     "una miniatura con un Instrumento de Tortura puede realizar en su Activación una ACCIÓN de Tortura en lugar de una ACCIÓN de Combate. Si lo hace, puede hacer con el Instrumento un Ataque Cuerpo a Cuerpo contra una miniatura amiga a 1\" o menos que no tenga la Palabra Clave DEMONÍACO. Si la Tirada de Éxito del Ataque es un Éxito o un Éxito Crítico, coloca 1 MARCADOR DE PECADO junto a la miniatura que realiza la ACCIÓN de Tortura, y la miniatura objetivo queda Derribada (no hagas una Tirada de Herida por ella)."
+    ]
+   ]
+  }
+ ],
+ "unidades": [
+  {
+   "nombre": "Pretor",
+   "en": "Praetor",
+   "min": 0,
+   "max": 1,
+   "coste": 115,
+   "moneda": "d",
+   "mov": "8\"/Vuelo",
+   "dist": "+3 DADOS",
+   "cac": "+3 DADOS",
+   "arm": "0",
+   "peana": "50 mm",
+   "desc": "Una Banda de la Corte de la Serpiente de Siete Cabezas debe incluir un Pretor o un Hechicero, y puede incluir a ambos. Los Pretores son comandantes demoníacos y magistrados de un pequeño rincón del feudo de un poderoso archidiablo o señor demonio. Cada uno manda pequeñas cohortes a las órdenes de su señor, reclutadas entre los moradores de los siempre cambiantes dominios del Infierno. Los Demonios del Yugo se congregan a su mandato, y los Caballeros Infernales, sujetos a obediencia ciega, hincan la rodilla ante estos comandantes de campo del Infierno.",
+   "pertrechos": "un Pretor puede tener cualquier Pertrecho de las Tablas de Armería de la Corte de la Serpiente de Siete Cabezas.",
+   "poderes": "un Pretor puede tener hasta 2 Poderes Goéticos.",
+   "capacidades": [
+    [
+     "Faro de Corrupción",
+     "cuando un Pretor sea Activado, coloca 1 MARCADOR DE PECADO junto a él."
+    ]
+   ],
+   "claves": "LA CORTE, DEMONÍACO, ÉLITE, MIEDO, VUELO, LÍDER, FUERTE, DURO"
+  },
+  {
+   "nombre": "Hechicero",
+   "en": "Sorcerer",
+   "min": 0,
+   "max": 1,
+   "coste": 85,
+   "moneda": "d",
+   "mov": "6\"/Vuelo",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "50 mm",
+   "desc": "Una Banda de la Corte de la Serpiente de Siete Cabezas debe incluir un Pretor o un Hechicero, y puede incluir a ambos. Los Hechiceros adoptan muchas formas y manipulan su cuerpo para lanzar mejor los poderosos hechizos que tienen encomendados. Unos tienen muchos brazos; otros, varias cabezas o incontables alteraciones y terribles mejoras, algunas autoadministradas y otras impuestas, según los caprichos del archidiablo y del cónclave de Altos Hechiceros que dirigen su estrategia Goética. Los pies de un Hechicero no tocan el suelo, eco lejano de su pasado angélico; en su lugar flotan por la Tierra de Nadie, entonando a su avance el cruel evangelio del Infierno. Su oscura sabiduría y su astucia los hacen igual de capaces de dirigir una de las bandas de la Corte que de actuar como consejeros de uno de los Pretores cuando estos salen a los reinos mortales.",
+   "pertrechos": "un Hechicero puede tener cualquier Pertrecho de las Tablas de Armería de la Corte de la Serpiente de Siete Cabezas, salvo Armas a Distancia y Granadas.",
+   "poderes": "un Hechicero tiene el Hechizo Goético Infierno Ardiente (▸ véase más abajo) y puede tener hasta 3 Poderes Goéticos adicionales.",
+   "capacidades": [
+    [
+     "Hechicero Auxilia",
+     "un Hechicero puede tener la Palabra Clave LÍDER con un coste de +5 ♛."
+    ]
+   ],
+   "claves": "LA CORTE, DEMONÍACO, ÉLITE, MIEDO, VUELO",
+   "mejoras": [
+    {
+     "nombre": "Hechicero Auxilia",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "un Hechicero puede tener la Palabra Clave LÍDER con un coste de +5 ♛."
+    }
+   ]
+  },
+  {
+   "nombre": "Caballeros Infernales",
+   "en": "Hell Knights",
+   "min": 0,
+   "max": 3,
+   "coste": 100,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "-2",
+   "peana": "40 mm",
+   "desc": "Los Caballeros Infernales forman los batallones silenciosos del Inferno, convocados a servir cuando la Corte de la Serpiente de Siete Cabezas busca diversión. Sus estandartes siempre ardientes ondean mientras marchan a la guerra y cumplen los mandatos de sus amos. Son los abanderados de los altos señores de la Corte, campeones que responden a los necios mortales que osan desafiar a las partidas de caza de la nobleza de la Serpiente.",
+   "pertrechos": "un Caballero Infernal siempre tiene una Armadura de Hierro Infernal (▸ véase más abajo). El Modificador de Herida de la Armadura ya está incluido en el Perfil anterior. También puede tener cualquier Pertrecho de las Tablas de Armería de la Corte de la Serpiente de Siete Cabezas, salvo Armadura.",
+   "poderes": "un Caballero Infernal tiene el Hechizo Goético Magia de Sangre y puede tener hasta 1 Poder Goético adicional.",
+   "capacidades": [
+    [
+     "Fuegos Fatuos",
+     "un Caballero Infernal puede tener la Palabra Clave MIEDO con un coste de +5 ♛."
+    ]
+   ],
+   "claves": "LA CORTE, DEMONÍACO, ÉLITE, FUERTE",
+   "mejoras": [
+    {
+     "nombre": "Fuegos Fatuos",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "un Caballero Infernal puede tener la Palabra Clave MIEDO con un coste de +5 ♛."
+    }
+   ],
+   "propios": [
+    {
+     "nombre": "Armadura de Hierro Infernal",
+     "en": "Infernal Iron Armour",
+     "tipo": "Armadura",
+     "alcance": "–",
+     "claves": "-2 MODIFICADOR DE HERIDA, IMPENETRABLE, INNATO",
+     "reglas": []
+    }
+   ]
+  },
+  {
+   "nombre": "Cazador del Sendero de la Mano Izquierda",
+   "en": "Hunter of the Left- Hand Path",
+   "min": 0,
+   "max": 1,
+   "coste": 110,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+2 DADOS",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Los Cazadores de la Corte de la Serpiente de Siete Cabezas son seguidores del Sendero de la Mano Izquierda. Acechan en los páramos primordiales del infierno, donde cazan bestias aterradoras. Realizan viles magias y augurios con las entrañas de sus presas aún vivas para discernir portentos y presagios.",
+   "pertrechos": "un Cazador del Sendero de la Mano Izquierda siempre tiene un Arco de Lete (▸ véase más abajo). También puede tener cualquier Pertrecho de las Tablas de Armería de la Corte de la Serpiente de Siete Cabezas, salvo Armas de 2 Manos o Escudos.",
+   "poderes": "un Cazador del Sendero de la Mano Izquierda siempre tiene los Poderes Goéticos Sendero de la Mano Izquierda, Capa de la Bestia Oráculo y Caminante de las Sombras (▸ véase más abajo). No puede perder ni reemplazar estos Poderes Goéticos.",
+   "capacidades": [
+    [
+     "",
+     "ninguna."
+    ]
+   ],
+   "claves": "LA CORTE, DEMONÍACO, ÉLITE, INFILTRADOR",
+   "propios": [
+    {
+     "nombre": "Arco de Lete",
+     "en": "Bow of Lethe",
+     "tipo": "1 Mano",
+     "alcance": "24\"",
+     "claves": "ASALTO, EN MANO, INNATO",
+     "reglas": [
+      [
+       "Flechas Funestas",
+       "antes de hacer una Tirada de Herida por un ataque hecho con un Arco de Lete, debes elegir si la tirada tendrá la Palabra Clave +2 DADOS DE HERIDA o la Palabra Clave IGNORA ARMADURA."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Desdichados de la Corte",
+   "en": "Wretched of the Court",
+   "min": 0,
+   "max": null,
+   "coste": 20,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "-1 DADO",
+   "cac": "-1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "El número de miniaturas con la Palabra Clave DEMONÍACO de una Banda debe superar al de Desdichados de la Corte. Estas almas desafortunadas no poseen ni una gota de sangre demoníaca. Actúan como tropas de choque prescindibles o se usan como sujetos de tortura para alimentar la magia Goética de los hechiceros y demás practicantes de las artes oscuras. Si un Desdichado de la Corte abate a un adversario poderoso, la ley del Infierno es clara: el mortal obtendrá su libertad, en memoria y honor de la Primera Rebelión, cuando hubo guerra en el Cielo y la sangre de los ángeles tiñó de rojo el firmamento.",
+   "pertrechos": "los Desdichados de la Corte pueden tener cualquier Pertrecho de las Tablas de Armería de la Corte de la Serpiente de Siete Cabezas que cueste hasta 10 ♛. Un Desdichado de la Corte debe tener al menos 1 Arma (no se lo puede enviar a la batalla completamente desarmado).",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Aguijoneados",
+     "añade +1 DADO a las Tiradas de Éxito Arriesgadas de un Desdichado de la Corte que esté realizando una ACCIÓN de Carrera si hay un Demonio del Yugo amigo a 8\" o menos y en Línea de Visión."
+    ],
+    [
+     "Ley del Infierno",
+     "si un ataque hecho por un Desdichado de la Corte deja Fuera de Combate a una miniatura enemiga con la Palabra Clave ÉLITE, la miniatura de Desdichado obtiene su libertad y se retira de inmediato de la partida. Deja de contar como parte de la Banda a efectos de Chequeos de Moral y se elimina de la Hoja de Banda."
+    ]
+   ],
+   "claves": "LA CORTE, NO ASCENDIBLE"
+  },
+  {
+   "nombre": "Langostas del Pozo",
+   "en": "Pit Locusts",
+   "min": 0,
+   "max": 3,
+   "coste": 90,
+   "moneda": "d",
+   "mov": "8\"/Vuelo",
+   "dist": "+0 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "-2",
+   "peana": "30 x 60 mm",
+   "desc": "Las Langostas del Pozo son criaturas aterradoras del tamaño de un caballo, aladas y acorazadas, con rostros retorcidos que recuerdan a los humanos. Luchan con hojas desgarradoras unidas a sus extremidades y con aguijones venenosos.",
+   "pertrechos": "una Langosta del Pozo puede tener una Corona de Fuego Infernal de las Tablas de Armería de la Corte de la Serpiente de Siete Cabezas. No puede tener ningún otro Pertrecho.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Aguijones de Insecto",
+     "una Langosta del Pozo puede hacer un Ataque Cuerpo a Cuerpo con las Palabras Clave HENDER 2 y METRALLA aunque no tenga un Arma Cuerpo a Cuerpo."
+    ]
+   ],
+   "claves": "LA CORTE, DEMONÍACO, MIEDO, VUELO, POTENCIAL LIMITADO",
+   "sinArmeria": true
+  },
+  {
+   "nombre": "Demonios del Yugo",
+   "en": "Yoke Fiends",
+   "min": 0,
+   "max": null,
+   "coste": 35,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Un Demonio del Yugo mide entre siete y ocho pies de altura, con capas de grasa y músculo temblorosos marcadas a fuego por sus amos y talladas por los cuchillos de los sacerdotes del Infierno para señalarlo como propiedad de demonios mayores. Tienen rasgos bestiales y odian ver su propio reflejo, pues en lo más hondo de su corazón conocen la belleza y la gloria que han perdido por toda la eternidad.",
+   "pertrechos": "un Demonio del Yugo puede tener cualquier Pertrecho de las Tablas de Armería de la Corte de la Serpiente de Siete Cabezas. Sin embargo, solo puede tener 1 Arma a Distancia, que debe tener un coste de 30 ♛ o menos.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Gloria Perdida",
+     "añade +1 DADO a los Ataques Cuerpo a Cuerpo hechos por un Demonio del Yugo si hay 3 o más MARCADORES DE PECADO junto a cualquier número de Demonios del Yugo amigos en el campo de batalla."
+    ]
+   ],
+   "claves": "LA CORTE, DEMONÍACO, NO ASCENDIBLE"
+  },
+  {
+   "nombre": "Santo Profanado",
+   "en": "Desecrated Saint",
+   "min": 0,
+   "max": 1,
+   "coste": 140,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "-3",
+   "peana": "60 mm",
+   "desc": "Los Santos Profanados son las posesiones más preciadas de los señores del Infierno: hombres y mujeres destinados antaño, según el plan de Dios, a ser santos, grandes profetas o elegidos, pero que se extraviaron y cayeron en desgracia.",
+   "pertrechos": "un Santo Profanado tiene varios brazos. Puede tener hasta tres Armas Cuerpo a Cuerpo de 1 Mano de las Tablas de Armería de la Corte, o dos Armas Cuerpo a Cuerpo de 1 Mano y una de 2 Manos (que puede usar con 1 Mano, ya que tiene la Palabra Clave FUERTE). Además, una de las manos usadas para un Arma Cuerpo a Cuerpo de 1 Mano se puede usar en su lugar para una Cadena Atormentadora. No puede tener ningún otro Pertrecho.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Aniquilador",
+     "un Santo Profanado puede realizar 1 ACCIÓN de Combate por Activación con cada Arma Cuerpo a Cuerpo con la que esté equipado."
+    ],
+    [
+     "Aura de Pecado",
+     "las miniaturas enemigas a 6\" o menos de este Santo Profanado no cuentan como miniaturas amigas a efectos de las capacidades, las ACCIONES o las reglas especiales de Banda o Pertrechos de otras miniaturas enemigas, salvo para Disparar a un Cuerpo a Cuerpo."
+    ],
+    [
+     "Implacable",
+     "no reduzcas a la mitad la Característica de Movimiento de un Santo Profanado cuando se levante al inicio de una Activación."
+    ],
+    [
+     "Totémico",
+     "si una miniatura amiga con la Palabra Clave DEMONÍACO es Activada mientras está a 1\" o menos de un Santo Profanado amigo, coloca 1 MARCADOR DE PECADO junto a ella antes de que realice ninguna Acción."
+    ]
+   ],
+   "claves": "LA CORTE, DEMONÍACO, MIEDO, POTENCIAL LIMITADO, ANULA APARATOSO, ANULA TERRENO DIFÍCIL, FUERTE, DURO",
+   "sinArmeria": true
+  }
+ ],
+ "poderes": [
+  {
+   "nombre": "Corazón Negro",
+   "en": "Black Heart",
+   "coste": 5,
+   "moneda": "d",
+   "clase": "Hechizo (Coste 1)",
+   "restr": "Solo ÉLITE, Límite: 2",
+   "texto": [
+    [
+     "",
+     "El pecado ha corrompido el corazón de esta criatura caída hasta tal punto que tiene en el pecho un agujero abierto, del que sangra un espeso alquitrán negro que da fuerza a sus actos perversos. Puedes lanzar este hechizo antes de hacer una Tirada de Éxito o una Tirada de Éxito Arriesgada por el lanzador. Si lo haces, añade +1 DADO a la tirada."
+    ]
+   ],
+   "limite": 2,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Bendición de la Luna Serpiente",
+   "en": "Blessing of the Serpent Moon",
+   "coste": 5,
+   "moneda": "d",
+   "clase": "Hechizo (Coste 2/4/6)",
+   "restr": "Solo Hechicero",
+   "texto": [
+    [
+     "",
+     "Como es arriba, es abajo. Puedes lanzar este hechizo antes de que se haga una Tirada de Herida por el lanzador. Si lo haces, añade un -1 MODIFICADOR DE HERIDA a la tirada por cada 2 MARCADORES DE PECADO que se pagaran para lanzarlo."
+    ]
+   ],
+   "solo": [
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Desafío Infernal",
+   "en": "Infernal Challenge",
+   "coste": 10,
+   "moneda": "d",
+   "clase": "Capacidad",
+   "restr": "Solo Caballeros Infernales",
+   "texto": [
+    [
+     "",
+     "El propósito de un Caballero Infernal va más allá del de un simple guerrero: también representa la gloria impía de sus perversos amos. Añade +1 DADO DE HERIDA a los Ataques Cuerpo a Cuerpo hechos por una miniatura con esta Capacidad Goética si la miniatura objetivo tiene la Palabra Clave DURO."
+    ]
+   ],
+   "solo": [
+    "Caballeros Infernales"
+   ]
+  },
+  {
+   "nombre": "Lluvia de Sangre",
+   "en": "Raining Blood",
+   "coste": 10,
+   "moneda": "d",
+   "clase": "Hechizo (Coste 1-3)",
+   "restr": "Solo ÉLITE, Límite: 3",
+   "texto": [
+    [
+     "",
+     "El lanzador hace un gesto vil hacia los cielos, y sus dedos crueles trazan lesiones en el propio firmamento. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, elige como objetivo un número de miniaturas enemigas a 18\" o menos del lanzador igual al número de MARCADORES DE PECADO que se pagaron para lanzarlo (no se requiere Línea de Visión). Coloca 1 MARCADOR DE SANGRE junto a cada miniatura enemiga objetivo."
+    ]
+   ],
+   "limite": 3,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Amo de Esclavos",
+   "en": "Slavemaster",
+   "coste": 10,
+   "moneda": "d",
+   "clase": "Hechizo (Coste 1)",
+   "restr": "Solo ÉLITE",
+   "texto": [
+    [
+     "",
+     "Los miembros más poderosos de la Corte tienen a los Demonios del Yugo totalmente sometidos. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, puedes ejecutar una de las siguientes Órdenes con un Demonio del Yugo amigo a 18\" o menos del lanzador. Ejecutar una Orden no impide que el Demonio del Yugo sea Activado en el mismo Turno (antes o después de que se diera la Orden)."
+    ],
+    [
+     "Orden de Combate",
+     "el Demonio del Yugo realiza una ACCIÓN de Combate."
+    ],
+    [
+     "Orden de Movimiento",
+     "el Demonio del Yugo realiza una ACCIÓN de Mover (no puede Cargar ni Retirarse)."
+    ],
+    [
+     "Orden de Sacrificio",
+     "el Demonio del Yugo se mata. Queda Fuera de Combate."
+    ],
+    [
+     "Orden de Disparo",
+     "el Demonio del Yugo realiza una ACCIÓN de Disparo."
+    ]
+   ],
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Infierno Ardiente",
+   "en": "Burning Inferno",
+   "coste": 0,
+   "moneda": "d",
+   "clase": "Hechizo (Coste 1-3)",
+   "restr": "Solo Hechicero",
+   "texto": [
+    [
+     "",
+     "El Hechicero abre un portal al Lago de Fuego y extrae una gran bola aullante de lava Infernal mezclada con almas condenadas. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, el lanzador puede hacer un Ataque a Distancia con un Alcance de 36\". El ataque tiene las siguientes Palabras Clave según el número de MARCADORES DE PECADO que se pagaron para lanzarlo:"
+    ],
+    [
+     "1 MARCADOR DE PECADO",
+     "EXPLOSIÓN 1\", FUEGO, DISPERSIÓN."
+    ],
+    [
+     "2 MARCADORES DE PECADO",
+     "PERFORANTE, EXPLOSIÓN 2\", FUEGO, DISPERSIÓN."
+    ],
+    [
+     "3 MARCADORES DE PECADO",
+     "PERFORANTE, EXPLOSIÓN 3\", FUEGO, DISPERSIÓN. Además, si la Tirada de Éxito de un Ataque a Distancia con un Infierno Ardiente cuyo objetivo sea una miniatura enemiga y por el que se pagaron 3 MARCADORES DE PECADO es un Éxito o un Éxito Crítico, o si el ataque es un Fallo y el punto objetivo se dispersa hasta la peana de una miniatura, aplica el efecto de la Palabra Clave IGNORA ARMADURA a la Tirada de Herida de esa miniatura."
+    ]
+   ],
+   "solo": [
+    "Hechicero"
+   ]
+  },
+  {
+   "nombre": "Magia de Sangre",
+   "en": "Blood Magic",
+   "coste": 0,
+   "moneda": "d",
+   "clase": "Hechizo (Coste 1)",
+   "restr": "Solo Caballero Infernal",
+   "texto": [
+    [
+     "",
+     "Puedes lanzar este hechizo antes de hacer Tiradas de Herida por un ataque hecho por el lanzador. Si lo haces, añade +1 DADO DE HERIDA a todas las Tiradas de Herida que hagas por el ataque. Por ejemplo, si el ataque tiene la Palabra Clave EXPLOSIÓN, añadirías +1 DADO DE HERIDA a las tiradas de cada miniatura atrapada en el radio de explosión.\nNos vendisteis a vuestro falso redentor por unas míseras treinta monedas de plata. ¿Qué os hace pensar que vuestro propio precio será más alto? — Bera, señor plutócrata de Mammón"
+    ]
+   ],
+   "solo": [
+    "Caballero Infernal"
+   ]
+  },
+  {
+   "nombre": "Sendero de la Mano Izquierda",
+   "en": "Left-Hand Path",
+   "coste": 0,
+   "moneda": "d",
+   "clase": "Hechizo (Coste 2)",
+   "restr": "Solo Cazador del Sendero de la Mano Izquierda",
+   "texto": [
+    [
+     "",
+     "Puedes lanzar este hechizo cuando el lanzador realice una ACCIÓN de Mover o de Carrera. Si lo haces, puedes interrumpir su movimiento para retirarlo del campo de batalla y redesplegarlo en contacto con una pieza de terreno a 24\" o menos y a más de 1\" de las miniaturas enemigas. Después puedes continuar su movimiento con normalidad. Este hechizo se puede lanzar más de una vez en el transcurso de una sola ACCIÓN (debes pagar su coste cada vez)."
+    ]
+   ],
+   "solo": [
+    "Cazador del Sendero de la Mano Izquierda"
+   ]
+  },
+  {
+   "nombre": "Capa de la Bestia Oráculo",
+   "en": "Oracle Beast Cloak",
+   "coste": 0,
+   "moneda": "d",
+   "clase": "Hechizo (Coste 3)",
+   "restr": "Solo Cazador del Sendero de la Mano Izquierda",
+   "texto": [
+    [
+     "",
+     "Puedes lanzar este hechizo una vez por Turno después de que se haga una Tirada de Herida por el lanzador. Si lo haces, el resultado de la Tirada de Herida cambia a Sin Efecto (haz con normalidad las Tiradas de Herida de las demás miniaturas impactadas por el mismo ataque)."
+    ]
+   ],
+   "solo": [
+    "Cazador del Sendero de la Mano Izquierda"
+   ]
+  },
+  {
+   "nombre": "Caminante de las Sombras",
+   "en": "Shadow-Walker",
+   "coste": 0,
+   "moneda": "d",
+   "clase": "Hechizo (Coste 2)",
+   "restr": "Solo Cazador del Sendero de la Mano Izquierda",
+   "texto": [
+    [
+     "",
+     "Puedes lanzar este hechizo antes de que el lanzador realice una ACCIÓN de Retirada. Si lo haces, las miniaturas enemigas no pueden hacer ataques gratuitos contra él."
+    ]
+   ],
+   "solo": [
+    "Cazador del Sendero de la Mano Izquierda"
+   ]
+  }
+ ],
+ "variantes": [
+  {
+   "id": "soberbia",
+   "nombre": "La Alta Cátedra de la Soberbia",
+   "en": "The High Cathedra of Pride",
+   "reglas": [
+    [
+     "",
+     "Las siguientes reglas especiales se aplican a una Banda de la Alta Cátedra de la Soberbia, además de las que se aplican a las Bandas de la Corte de la Serpiente de Siete Cabezas."
+    ],
+    [
+     "Vergüenza Ardiente",
+     "si una miniatura de una Banda de la Alta Cátedra de la Soberbia hace un movimiento de retirada, el jugador rival puede colocar 1 MARCADOR DE BENDICIÓN junto a cualquier miniatura de su Banda."
+    ],
+    [
+     "Non Pavebo",
+     "una Banda de la Alta Cátedra de la Soberbia no tiene la regla especial Sufrimiento Mortal. Además, siempre que una miniatura amiga con la Palabra Clave ÉLITE sea Activada en terreno Abierto y no esté en contacto con una pieza de terreno de al menos ½\" de altura y tan ancha como su peana, de modo que tuviera la Palabra Clave COBERTURA, coloca 2 MARCADORES DE PECADO junto a ella. Por otra parte, cuando una miniatura de esta Banda lance un hechizo, no puede gastar para ello MARCADORES DE PECADO que estén junto a otras miniaturas amigas que tengan Poderes Goéticos."
+    ],
+    [
+     "Estandarte Orgulloso",
+     "mientras una miniatura de tu Banda que tenga una Bandera de Tropa no esté Derribada ni Fuera de Combate, reduce en 1 la tirada necesaria para lograr un Éxito Crítico en los ataques hechos por miniaturas amigas.\nCon lenguas de serpiente y ojos en llamas, atraen a las almas a su vil abrazo. — Novae Revelationes 75:4"
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Arcabuz",
+     "en": "Arquebus",
+     "cat": "Armas a Distancia",
+     "coste": 8,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Trabuco",
+     "en": "Blunderbuss",
+     "cat": "Armas a Distancia",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Gatling Demoníaca",
+     "en": "Fiendbound Gatling Gun",
+     "cat": "Armas a Distancia",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Lanzallamas",
+     "en": "Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Lanzallamas Pesado",
+     "en": "Heavy Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 55,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Fusil Portador de Luz",
+     "en": "Lightbringer Rifle",
+     "cat": "Armas a Distancia",
+     "coste": 40,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Fusil Ofidio",
+     "en": "Ophidian Rifle",
+     "cat": "Armas a Distancia",
+     "coste": 25,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Pistola",
+     "en": "Pistol",
+     "cat": "Armas a Distancia",
+     "coste": 6,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cañón de Asalto Serpiente",
+     "en": "Serpent Assault Gun",
+     "cat": "Armas a Distancia",
+     "coste": 45,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Escopeta",
+     "en": "Shotgun",
+     "cat": "Armas a Distancia",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Cadena Atormentadora",
+     "en": "Tormentor Chain",
+     "cat": "Armas a Distancia",
+     "coste": 3,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales",
+      "Santo Profa-nado"
+     ]
+    },
+    {
+     "nombre": "Gran Martillo/Mazo",
+     "en": "Great Hammer/Maul",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Gran Espada/Hacha",
+     "en": "Great Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 12,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Decapitador",
+     "en": "Headtaker",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Hoja Infernal",
+     "en": "Hellblade",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Mangual de Doncella de Hierro",
+     "en": "Iron Maiden Flail",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales"
+     ]
+    },
+    {
+     "nombre": "Espada Malebranche",
+     "en": "Malebranche Sword",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 35,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Arma de Asta",
+     "en": "Polearm",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 7,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Espada/Hacha",
+     "en": "Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Instrumento de Tortura",
+     "en": "Torture Instrument",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo DEMONÍACO",
+     "solo": [
+      "DEMONÍACO"
+     ]
+    },
+    {
+     "nombre": "Porra de Trinchera",
+     "en": "Trench Club",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 3,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cuchillo de Trinchera",
+     "en": "Trench Knife",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 1,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas de Gas",
+     "en": "Gas Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas Incendiarias",
+     "en": "Incendiary Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Fauces de Hierro",
+     "en": "Jaws of Iron",
+     "cat": "Granadas",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo",
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Escudo de Trinchera",
+     "en": "Trench Shield",
+     "cat": "Escudos",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Manto del Lucero del Alba [Cloak of the Morningstar]                                           1",
+     "en": "",
+     "cat": "Armaduras",
+     "coste": 3,
+     "moneda": "g",
+     "restr": "Solo ÉLITE y Santo Profanado, Límite:",
+     "solo": [
+      "ÉLITE",
+      "Santo Profanado"
+     ]
+    },
+    {
+     "nombre": "Armadura Reforzada",
+     "en": "Reinforced Armour",
+     "cat": "Armaduras",
+     "coste": 40,
+     "moneda": "d",
+     "restr": "Solo ÉLITE",
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Armadura Estándar",
+     "en": "Standard Armour",
+     "cat": "Armaduras",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Recipiente Ctónico",
+     "en": "Chthonic Vessel",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Casco de Combate",
+     "en": "Combat Helmet",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Tocado",
+     "tocado": true
+    },
+    {
+     "nombre": "Corona de Fuego Infernal",
+     "en": "Crown of Hellfire",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Solo ÉLITE y Langostas del Pozo",
+     "solo": [
+      "ÉLITE",
+      "Langostas del Pozo"
+     ]
+    },
+    {
+     "nombre": "Luz Gloriosa",
+     "en": "Glorious Light",
+     "cat": "Equipo",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales",
+      "Santo Profa-nado"
+     ]
+    },
+    {
+     "nombre": "Máscara de Gas",
+     "en": "Gas Mask",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Munición Incendiaria",
+     "en": "Incendiary Ammunition",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Instrumento Musical",
+     "en": "Musical Instrument",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Pétalos de Rosas de Sangre",
+     "en": "Petals of Blood Roses",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Desdichados de la Corte, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Desdichados de la Corte"
+     ]
+    },
+    {
+     "nombre": "Bozal de Contención",
+     "en": "Restraining Muzzle",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Pala",
+     "en": "Shovel",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo y Desdichados de la Corte",
+     "solo": [
+      "Demonios del Yugo",
+      "Desdichados de la Corte"
+     ]
+    },
+    {
+     "nombre": "Bandera de Tropa",
+     "en": "Troop Flag",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo ÉLITE y Santo Profanado, Límite:",
+     "solo": [
+      "ÉLITE",
+      "Santo Profanado"
+     ]
+    },
+    {
+     "nombre": "Reliquia Impía",
+     "en": "Unholy Relic",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Baratija Impía",
+     "en": "Unholy Trinket",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Manto del Lucero del Alba",
+     "en": "Cloak of the Morningstar",
+     "cat": "Armaduras",
+     "coste": 3,
+     "moneda": "g",
+     "restr": "Solo ÉLITE y Santo Profanado,",
+     "solo": [
+      "ÉLITE",
+      "Santo Profanado"
+     ]
+    },
+    {
+     "nombre": "Laureles del Supremo",
+     "en": "Laurels of the Supreme",
+     "cat": "Equipo",
+     "coste": 3,
+     "moneda": "g",
+     "restr": "Solo Pretor y Hechicero, Tocado, Límite:",
+     "solo": [
+      "Pretor",
+      "Hechicero"
+     ],
+     "tocado": true
+    }
+   ],
+   "armeriaCompleta": true,
+   "propios": [
+    {
+     "nombre": "Manto del Lucero del Alba",
+     "en": "Cloak of the Morningstar",
+     "tipo": "Armadura",
+     "alcance": "–",
+     "claves": "-3 MODIFICADOR DE HERIDA, INNATO",
+     "reglas": [
+      [
+       "Rebelión Desafiante",
+       "no se puede obligar a esta miniatura a hacer un movimiento forzado. Se siguen aplicando todos los demás efectos de lo que hubiera causado el movimiento forzado. El Manto sustituye permanentemente a cualquier otra Armadura que lleve la miniatura (aunque tenga la Palabra Clave INNATO) y no se puede perder ni retirar por ningún motivo."
+      ]
+     ]
+    },
+    {
+     "nombre": "Luz Gloriosa",
+     "en": "Glorious Light",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "Glorioso a la Vista",
+       "añade -1 DADO a la Tirada de Éxito de los ataques cuyo objetivo sea esta miniatura."
+      ]
+     ]
+    },
+    {
+     "nombre": "Laureles del Supremo",
+     "en": "Laurels of the Supreme",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "ANULA METRALLA",
+     "reglas": [
+      [
+       "Todos Están por Debajo de Mí",
+       "una vez, en cualquier momento de su Activación, si esta miniatura tiene Línea de Visión hasta al menos 1 miniatura enemiga que esté al menos 2\" por debajo de ella, coloca 1 MARCADOR DE BENDICIÓN junto a esta miniatura."
+      ]
+     ]
+    },
+    {
+     "nombre": "Fusil Portador de Luz",
+     "en": "Lightbringer Rifle",
+     "tipo": "2 Manos",
+     "alcance": "48\"",
+     "claves": "CRÍTICO",
+     "reglas": [
+      [
+       "La Soberbia Precede a la Caída",
+       "añade +3 DADOS a la Tirada de Éxito de un Ataque a Distancia hecho con un Fusil Portador de Luz si el objetivo está al menos 2\" más alto que la miniatura que hace el Ataque. Además, si la Tirada de Éxito de un Ataque a Distancia con este fusil es un\nÉxito o un Éxito Crítico, el objetivo Cae automáticamente (véase las reglas de Caer) si está a 2\" o menos de una cornisa, ventana, puerta u otro espacio por el que pueda caer. Si hay varios a 2\" o menos, elige el más cercano."
+      ]
+     ]
+    },
+    {
+     "nombre": "Pétalos de Rosas de Sangre",
+     "en": "Petals of Blood Roses",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "Avance Glorioso",
+       "si una miniatura DEMONÍACO amiga a 3\" o menos de una miniatura amiga con este Pertrecho es impactada por un Ataque a Distancia con la Palabra Clave EXPLOSIÓN (impacto directo o no), tira 1D6 y mueve el objetivo del ataque exactamente ese número de pulgadas en la dirección que elijas, hasta un punto del campo de batalla, de una pieza de terreno o de la peana de una miniatura. Debe haber Línea de Visión entre el punto elegido y el objetivo original del ataque. Si esto es imposible por cualquier motivo, trata el ataque como fallado y determina de nuevo a quién alcanza, como se describe en las reglas de EXPLOSIÓN."
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [
+    {
+     "nombre": "Luz de Samael",
+     "en": "Light of Samael",
+     "coste": 15,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 2)",
+     "restr": "Solo Pretor y Hechicero",
+     "texto": [
+      [
+       "",
+       "El ángel Samael cayó del esplendor y la gloria, y ahora su luz divina quema todo a su paso. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, elige una miniatura enemiga a 24\" o menos del lanzador y en su Línea de Visión, y haz una Tirada de Herida por ella. Además, si la miniatura enemiga no queda Fuera de Combate por la Tirada de Herida y está montada en una peana de 40 mm o menos, hace un movimiento forzado de D6\" en línea recta alejándose directamente del lanzador, aunque esté Derribada."
+      ]
+     ],
+     "solo": [
+      "Pretor",
+      "Hechicero"
+     ]
+    },
+    {
+     "nombre": "Desafío Orgulloso",
+     "en": "Proud Defiance",
+     "coste": 15,
+     "moneda": "d",
+     "clase": "Capacidad",
+     "restr": "Solo ÉLITE",
+     "texto": [
+      [
+       "",
+       "Retirarse significaría someterse a otros, un acto impensable. Nunca haces Chequeos de Moral si tu Banda tiene en el campo de batalla al menos 1 miniatura con esta Capacidad Goética."
+      ]
+     ],
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Demasiado Orgulloso para Caer",
+     "en": "Too Proud to Fall",
+     "coste": 10,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 2)",
+     "restr": "Solo Pretor y Hechicero",
+     "texto": [
+      [
+       "",
+       "La soberbia de esta criatura iguala a la del propio Lucero del Alba. Jamás se arrodillará por voluntad propia. Puedes lanzar este hechizo inmediatamente después de que el lanzador quede Derribado. Si lo haces, el lanzador ignora el resultado de Derribada y permanece en pie, pero sufre igualmente cualquier otro efecto de la Tirada de Herida o regla que lo hubiera Derribado. Por ejemplo, los MARCADORES DE SANGRE de una Tirada de Herida se deben colocar junto a la miniatura con normalidad, y si se usó la Palabra Clave DURO, no se puede volver a usar durante la partida, etc."
+      ]
+     ],
+     "solo": [
+      "Pretor",
+      "Hechicero"
+     ]
+    }
+   ],
+   "limites": {
+    "Pretor": [
+     0,
+     1
+    ],
+    "Hechicero": [
+     0,
+     1
+    ],
+    "Caballeros Infernales": [
+     0,
+     3
+    ],
+    "Cazador del Sendero de la Mano Izquierda": [
+     0,
+     1
+    ],
+    "Desdichados de la Corte": [
+     0,
+     null
+    ],
+    "Langostas del Pozo": [
+     0,
+     3
+    ],
+    "Demonios del Yugo": [
+     0,
+     null
+    ],
+    "Santo Profanado": [
+     0,
+     1
+    ]
+   },
+   "excluir": [],
+   "notasReclutamiento": [
+    [
+     "Pretor",
+     "debe incluir un Pretor o un Hechicero, y puede incluir a ambos. Tienen la capacidad Superior."
+    ],
+    [
+     "Hechicero",
+     "debe incluir un Pretor o un Hechicero, y puede incluir a ambos. Tienen la capacidad Superior."
+    ],
+    [
+     "Desdichados de la Corte",
+     "el número de miniaturas DEMONÍACO debe superar al de Desdichados de la Corte."
+    ],
+    [
+     "Demonios del Yugo",
+     "sin Bozal de Contención tienen ANULA MIEDO y la capacidad Soberbio."
+    ],
+    [
+     "Santo Profanado",
+     "puede tener Bandera de Tropa y Luz Gloriosa, y sustituir su armadura por el Manto del Lucero del Alba."
+    ]
+   ]
+  },
+  {
+   "id": "avaricia",
+   "nombre": "El Trono Dorado de la Avaricia",
+   "en": "The Golden Seat of Greed",
+   "reglas": [
+    [
+     "",
+     "Las siguientes reglas especiales se aplican a una Banda del Trono Dorado de la Avaricia, además de las que se aplican a las Bandas de la Corte de la Serpiente de Siete Cabezas."
+    ],
+    [
+     "Auditoría de Avaritia",
+     "una Banda del Trono Dorado de la Avaricia no tiene la regla especial Sufrimiento Mortal. Una partida que incluya a una Banda del Trono Dorado de la Avaricia tiene un\nUmbral de Weregild [Weregild Threshold], que se fija al inicio de cada Turno. Cuando, como parte de la Activación de una miniatura amiga con la Palabra Clave DEMONÍACO, fueras a colocar un MARCADOR DE SANGRE junto a una miniatura enemiga que valga en ♛ el Umbral de Weregild o más (incluido el coste de sus Pertrechos, Poderes Goéticos, etc.), puedes colocar en su lugar 1 MARCADOR DE PECADO junto a esa miniatura amiga. Las miniaturas sin un coste en ♛ no están ni por encima ni por debajo del Umbral de Weregild.\nTurno                           Umbral de Weregild 1                               100 ♛ 2                               80 ♛ 3                               60 ♛ 4+                              40 ♛"
+    ],
+    [
+     "Red Comercial Mammonita",
+     "puedes vender 1 Pertrecho con un coste en ♛ por su precio completo en cada Paso de Intendencia."
+    ],
+    [
+     "El Príncipe de la Avaricia",
+     "una Banda del Trono Dorado de la Avaricia puede elegir el Banco de Mammón como Patrono en lugar de las opciones estándar."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Escopeta Tintineante del Calibre 40",
+     "en": "40-Bore Ring Gun",
+     "cat": "Armas a Distancia",
+     "coste": 25,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Arcabuz",
+     "en": "Arquebus",
+     "cat": "Armas a Distancia",
+     "coste": 8,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Trabuco",
+     "en": "Blunderbuss",
+     "cat": "Armas a Distancia",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Gatling Demoníaca",
+     "en": "Fiendbound Gatling Gun",
+     "cat": "Armas a Distancia",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Lanzallamas",
+     "en": "Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Lanzallamas Pesado",
+     "en": "Heavy Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 55,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Fusil Ofidio",
+     "en": "Ophidian Rifle",
+     "cat": "Armas a Distancia",
+     "coste": 25,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Pistola",
+     "en": "Pistol",
+     "cat": "Armas a Distancia",
+     "coste": 6,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cañón de Asalto Serpiente",
+     "en": "Serpent Assault Gun",
+     "cat": "Armas a Distancia",
+     "coste": 45,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Escopeta",
+     "en": "Shotgun",
+     "cat": "Armas a Distancia",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Cadena Atormentadora",
+     "en": "Tormentor Chain",
+     "cat": "Armas a Distancia",
+     "coste": 3,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales",
+      "Santo Profa-nado"
+     ]
+    },
+    {
+     "nombre": "Gran Martillo/Mazo",
+     "en": "Great Hammer/Maul",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Gran Espada/Hacha",
+     "en": "Great Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 12,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Decapitador",
+     "en": "Headtaker",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Hoja Infernal",
+     "en": "Hellblade",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Martillo Herodiano",
+     "en": "Herodic Hammer",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Mangual de Doncella de Hierro",
+     "en": "Iron Maiden Flail",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales"
+     ]
+    },
+    {
+     "nombre": "Espada Malebranche",
+     "en": "Malebranche Sword",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 35,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Arma de Asta",
+     "en": "Polearm",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 7,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Espada/Hacha",
+     "en": "Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Instrumento de Tortura",
+     "en": "Torture Instrument",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo DEMONÍACO",
+     "solo": [
+      "DEMONÍACO"
+     ]
+    },
+    {
+     "nombre": "Porra de Trinchera",
+     "en": "Trench Club",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 3,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cuchillo de Trinchera",
+     "en": "Trench Knife",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 1,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas de Gas",
+     "en": "Gas Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas Incendiarias",
+     "en": "Incendiary Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Fauces de Hierro",
+     "en": "Jaws of Iron",
+     "cat": "Granadas",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo",
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Escudo de Trinchera",
+     "en": "Trench Shield",
+     "cat": "Escudos",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Armadura Reforzada",
+     "en": "Reinforced Armour",
+     "cat": "Armaduras",
+     "coste": 40,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Armadura Estándar",
+     "en": "Standard Armour",
+     "cat": "Armaduras",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Recipiente Ctónico",
+     "en": "Chthonic Vessel",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Casco de Combate",
+     "en": "Combat Helmet",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Tocado",
+     "tocado": true
+    },
+    {
+     "nombre": "Corona de Fuego Infernal",
+     "en": "Crown of Hellfire",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Solo ÉLITE y Langostas del Pozo",
+     "solo": [
+      "ÉLITE",
+      "Langostas del Pozo"
+     ]
+    },
+    {
+     "nombre": "Máscara de Gas",
+     "en": "Gas Mask",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Munición Incendiaria",
+     "en": "Incendiary Ammunition",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Instrumento Musical",
+     "en": "Musical Instrument",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Huesos de la Reina",
+     "en": "Queen's Bones",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Desdichados de la Corte",
+     "solo": [
+      "Desdichados de la Corte"
+     ]
+    },
+    {
+     "nombre": "Bozal de Contención",
+     "en": "Restraining Muzzle",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Pala",
+     "en": "Shovel",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo y Desdichados de la Corte",
+     "solo": [
+      "Demonios del Yugo",
+      "Desdichados de la Corte"
+     ]
+    },
+    {
+     "nombre": "Sentimentalismo Robado",
+     "en": "Stolen Sentimentality",
+     "cat": "Equipo",
+     "coste": 12,
+     "moneda": "d",
+     "restr": "Límite: 4",
+     "limite": 4
+    },
+    {
+     "nombre": "Bandera de Tropa",
+     "en": "Troop Flag",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Reliquia Impía",
+     "en": "Unholy Relic",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Baratija Impía",
+     "en": "Unholy Trinket",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "El Trato de Esaú",
+     "en": "Esau's Bargain",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "g",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    }
+   ],
+   "armeriaCompleta": true,
+   "propios": [
+    {
+     "nombre": "Escopeta Tintineante del Calibre 40",
+     "en": "40-Bore Ring Gun",
+     "tipo": "2 Manos",
+     "alcance": "12\"",
+     "claves": "+1 DADO, AUTOMÁTICA 2, ESCOPETA, METRALLA",
+     "reglas": [
+      [
+       "Canción de Monedas",
+       "cuando una miniatura use una Escopeta Tintineante del Calibre 40 para hacer 2 Ataques a Distancia durante una ACCIÓN de Disparo, coloca 1 MARCADOR DE BENDICIÓN junto a ella si las Tiradas de Éxito de ambos Ataques fueron un Éxito o un Éxito Crítico."
+      ]
+     ]
+    },
+    {
+     "nombre": "El Trato de Esaú",
+     "en": "Esau's Bargain",
+     "tipo": "Especial",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "Del Campo",
+       "duplica la cantidad de Puntos de Experiencia que obtiene una miniatura con El Trato de Esaú durante el Paso de Ascensos y Experiencia."
+      ],
+      [
+       "Mnemocosecha",
+       "después de tirar en la Tabla de Traumas por una miniatura que tenga al menos 1 Habilidad y El Trato de Esaú, puedes optar por tratar el resultado como una Recuperación Completa. Si lo haces, elige 1 Habilidad que tenga la miniatura y elimínala de tu Hoja de Banda."
+      ]
+     ]
+    },
+    {
+     "nombre": "Martillo Herodiano",
+     "en": "Herodic Hammer",
+     "tipo": "2 Manos",
+     "alcance": "C/C",
+     "claves": "+1 MODIFICADOR DE HERIDA, APARATOSO, PESADO",
+     "reglas": [
+      [
+       "Por Debajo de Mí",
+       "añade +1 DADO DE HERIDA a las Tiradas de Herida hechas con un Martillo Herodiano contra miniaturas enemigas que valgan en ♛ menos que la miniatura atacante (incluido el coste de sus Pertrechos, Poderes Goéticos, etc.)."
+      ],
+      [
+       "Presionar",
+       "si una miniatura enemiga sin la Palabra Clave ÉLITE y montada en una peana de 32 mm o menos es impactada por un Ataque Cuerpo a Cuerpo con un Martillo Herodiano y no queda Fuera de Combate, puedes hacer de inmediato un segundo Ataque Cuerpo a Cuerpo contra ella con el Martillo. El segundo Ataque no genera ataques adicionales de este modo."
+      ]
+     ]
+    },
+    {
+     "nombre": "Huesos de la Reina",
+     "en": "Queen's Bones",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "Cálculo en Servidumbre",
+       "añade +1 DADO a las tiradas de los ataques contra miniaturas que valgan el Umbral de Weregild o más hechos por miniaturas amigas a 1\" o menos de una miniatura que lleve Huesos de la Reina."
+      ]
+     ]
+    },
+    {
+     "nombre": "Sentimentalismo Robado",
+     "en": "Stolen Sentimentality",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "CONSUMIBLE",
+     "reglas": [
+      [
+       "Mata a tus Seres Queridos",
+       "cuando despliegues una miniatura que tenga Sentimentalismo Robado, puedes decir que lo usará. Si lo haces, hasta el final de la partida la miniatura tiene la Palabra Clave -1 MODIFICADOR DE HERIDA. Las Tiradas de Herida causadas por un ataque hecho con un arma con la Palabra Clave IGNORA ARMADURA ignoran los efectos de Sentimentalismo Robado."
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [
+    {
+     "nombre": "Cuerpo de Oro",
+     "en": "Body of Gold",
+     "coste": 15,
+     "moneda": "d",
+     "clase": "Capacidad",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "texto": [
+      [
+       "",
+       "Tan grande es la devoción de este siervo de la Avaricia que todo su cuerpo adopta el aspecto del metal precioso. Una miniatura con esta Capacidad Goética tiene la Palabra Clave GÓLEM. Además, pierde la Palabra Clave DURO si la tiene, y no puede obtenerla por ningún otro medio."
+      ]
+     ],
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Recompensa del Necio",
+     "en": "Fool's Reward",
+     "coste": 10,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 1)",
+     "restr": "Solo Hechicero y Brujo Goético, Límite: 1",
+     "texto": [
+      [
+       "",
+       "Es más fácil que un camello pase por el ojo de una aguja que el que un rico entre en el reino de Dios. A los magos de Avaritia no les importan las míseras sumas de monedas, pero se deleitan con los extremos a los que llegan los mortales en sus riñas por el brillo y el oro. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, el lanzador puede hacer un Ataque a Distancia con un Alcance de 8\" que tiene las Palabras Clave LANZALLAMAS y METRALLA. Si la miniatura objetivo no quedó Fuera de Combate, puede optar por llenarse los bolsillos. Si lo hace, el jugador que la controla añade de inmediato 10 ♛ a su Cofre, y después el lanzador puede hacer contra la misma miniatura un Ataque a Distancia adicional como el descrito. Mientras un ataque causado por Recompensa del Necio no la deje Fuera de Combate, la miniatura objetivo puede optar por seguir llenándose los bolsillos después de resolver cada Ataque a Distancia. La segunda vez que una miniatura se llene los bolsillos, añade 15 ♛ al Cofre; la tercera, 20 ♛, y así sucesivamente, aumentando la cifra en 5 ♛ cada vez que la miniatura opte por llenárselos."
+      ]
+     ],
+     "limite": 1,
+     "solo": [
+      "Hechicero",
+      "Brujo Goético"
+     ]
+    },
+    {
+     "nombre": "Corazones Avariciosos",
+     "en": "Greedy Hearts",
+     "coste": 15,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 1)",
+     "restr": "Solo ÉLITE",
+     "texto": [
+      [
+       "",
+       "Para los siervos de la Avaricia, hasta los esplendores pasajeros de la vida y las penalidades de la batalla son garantías sueltas que incautar y atesorar en sus corazones mezquinos. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, puedes retirar hasta 6 MARCADORES DE SANGRE, MARCADORES DE BENDICIÓN, MARCADORES DE INFECCIÓN o MARCADORES DE PECADO (en cualquier combinación) de miniaturas (amigas o enemigas) a 3\" o menos del lanzador que estén por encima del Umbral de Weregild, y colocar junto al lanzador un número igual de cada marcador retirado."
+      ]
+     ],
+     "solo": [
+      "ÉLITE"
+     ]
+    }
+   ],
+   "limites": {
+    "Pretor": [
+     0,
+     1
+    ],
+    "Hechicero": [
+     0,
+     1
+    ],
+    "Caballeros Infernales": [
+     0,
+     3
+    ],
+    "Desdichados de la Corte": [
+     0,
+     null
+    ],
+    "Langostas del Pozo": [
+     0,
+     3
+    ],
+    "Demonios del Yugo": [
+     0,
+     null
+    ],
+    "Santo Profanado": [
+     0,
+     1
+    ]
+   },
+   "excluir": [
+    "Cazador del Sendero de la Mano Izquierda"
+   ],
+   "notasReclutamiento": [
+    [
+     "Pretor",
+     "una Banda del Trono Dorado de la Avaricia debe incluir un Pretor o un Hechicero, y puede incluir a ambos. El coste total de los Pertrechos con los que esté equipado un Pretor de esta Banda debe ser de al menos 50 ♛."
+    ],
+    [
+     "Hechicero",
+     "una Banda del Trono Dorado de la Avaricia debe incluir un Pretor o un Hechicero, y puede incluir a ambos. El coste total de los Pertrechos con los que esté equipado un Hechicero de esta Banda debe ser de al menos 50 ♛."
+    ],
+    [
+     "Caballeros Infernales",
+     "el coste total de los Pertrechos con los que esté equipado un Caballero Infernal de esta Banda debe ser de al menos 50 ♛."
+    ],
+    [
+     "Desdichados de la Corte",
+     "el número de miniaturas con la Palabra Clave DEMONÍACO de la Banda debe superar al de Desdichados de la Corte."
+    ],
+    [
+     "Demonios del Yugo",
+     "el coste total de los Pertrechos con los que esté equipado un Demonio del Yugo de esta Banda debe ser de al menos 35 ♛. Además, los Demonios del Yugo de esta Banda que no lleven Bozal de Contención tienen la capacidad Avaricioso:"
+    ],
+    [
+     "Santo Profanado",
+     "los Santos Profanados de una Banda del Trono Dorado de la Avaricia sustituyen la capacidad Aura de Pecado por la capacidad Amasar Riquezas:"
+    ]
+   ]
+  },
+  {
+   "id": "lujuria",
+   "nombre": "El Diván Carnal de la Lujuria",
+   "en": "The Flesh Divan of Lust",
+   "reglas": [
+    [
+     "",
+     "Las siguientes reglas especiales se aplican a una Banda del Diván Carnal de la Lujuria, además de las que se aplican a las Bandas de la Corte de la Serpiente de Siete Cabezas."
+    ],
+    [
+     "Vetiti Voluptas",
+     "una Banda del Diván Carnal de la Lujuria no tiene la regla especial Sufrimiento Mortal, y los MARCADORES DE PECADO de las miniaturas amigas se pueden gastar para alimentar Hechizos Goéticos aunque esa miniatura no tenga la Palabra Clave DEMONÍACO. Cuando una ACCIÓN realizada por una miniatura amiga fuera a hacer que colocaras 2 o más MARCADORES DE SANGRE junto a otra miniatura amiga, puedes colocar en su lugar solo 1 MARCADOR DE SANGRE junto a esa miniatura y 1 MARCADOR DE PECADO junto a la miniatura amiga que realiza la ACCIÓN."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Arcabuz",
+     "en": "Arquebus",
+     "cat": "Armas a Distancia",
+     "coste": 8,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Trabuco",
+     "en": "Blunderbuss",
+     "cat": "Armas a Distancia",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Gatling Demoníaca",
+     "en": "Fiendbound Gatling Gun",
+     "cat": "Armas a Distancia",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Fusil Ofidio",
+     "en": "Ophidian Rifle",
+     "cat": "Armas a Distancia",
+     "coste": 25,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Pistola",
+     "en": "Pistol",
+     "cat": "Armas a Distancia",
+     "coste": 6,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cañón de Asalto Serpiente",
+     "en": "Serpent Assault Gun",
+     "cat": "Armas a Distancia",
+     "coste": 45,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Escopeta",
+     "en": "Shotgun",
+     "cat": "Armas a Distancia",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Cadena Atormentadora",
+     "en": "Tormentor Chain",
+     "cat": "Armas a Distancia",
+     "coste": 3,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales",
+      "Santo Profa-nado"
+     ]
+    },
+    {
+     "nombre": "Gran Martillo/Mazo",
+     "en": "Great Hammer/Maul",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Gran Espada/Hacha",
+     "en": "Great Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 12,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Decapitador",
+     "en": "Headtaker",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Hoja Infernal",
+     "en": "Hellblade",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Mangual de Doncella de Hierro",
+     "en": "Iron Maiden Flail",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "g",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Lanza de Asmoday",
+     "en": "Lance of Asmoday",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Solo Caballeros Infernales y Santo Profa-nado",
+     "solo": [
+      "Caballeros Infernales",
+      "Santo Profa-nado"
+     ]
+    },
+    {
+     "nombre": "Flagelo Naamahrita",
+     "en": "Naamahrite Scourge",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Arma de Asta",
+     "en": "Polearm",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 7,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Espada/Hacha",
+     "en": "Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Instrumento de Tortura",
+     "en": "Torture Instrument",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Porra de Trinchera",
+     "en": "Trench Club",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 3,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cuchillo de Trinchera",
+     "en": "Trench Knife",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 1,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas de Gas",
+     "en": "Gas Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas Incendiarias",
+     "en": "Incendiary Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Fauces de Hierro",
+     "en": "Jaws of Iron",
+     "cat": "Granadas",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo",
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Escudo de Trinchera",
+     "en": "Trench Shield",
+     "cat": "Escudos",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Armadura Reforzada",
+     "en": "Reinforced Armour",
+     "cat": "Armaduras",
+     "coste": 40,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Armadura Estándar",
+     "en": "Standard Armour",
+     "cat": "Armaduras",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Altar de Tormento",
+     "en": "Altar of Torment",
+     "cat": "Equipo",
+     "coste": 60,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Recipiente Ctónico",
+     "en": "Chthonic Vessel",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Casco de Combate",
+     "en": "Combat Helmet",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Tocado",
+     "tocado": true
+    },
+    {
+     "nombre": "Corona de Fuego Infernal",
+     "en": "Crown of Hellfire",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Solo ÉLITE y Langostas del Pozo",
+     "solo": [
+      "ÉLITE",
+      "Langostas del Pozo"
+     ]
+    },
+    {
+     "nombre": "Máscara de Gas",
+     "en": "Gas Mask",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cuerno de Luxuria",
+     "en": "Horn of Luxuria",
+     "cat": "Equipo",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Munición Incendiaria",
+     "en": "Incendiary Ammunition",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Instrumento Musical",
+     "en": "Musical Instrument",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Bozal de Contención",
+     "en": "Restraining Muzzle",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Pala",
+     "en": "Shovel",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo y Desdichados de la Corte",
+     "solo": [
+      "Demonios del Yugo",
+      "Desdichados de la Corte"
+     ]
+    },
+    {
+     "nombre": "Despojos de la Lujuria",
+     "en": "Spoils of Lust",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Desdichados de la Corte",
+     "solo": [
+      "Desdichados de la Corte"
+     ]
+    },
+    {
+     "nombre": "Bandera de Tropa",
+     "en": "Troop Flag",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Reliquia Impía",
+     "en": "Unholy Relic",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Baratija Impía",
+     "en": "Unholy Trinket",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Astrágaloi",
+     "en": "Astrágaloi",
+     "cat": "Equipo",
+     "coste": 2,
+     "moneda": "g",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    }
+   ],
+   "armeriaCompleta": true,
+   "propios": [
+    {
+     "nombre": "Astrágaloi",
+     "en": "Astrágaloi",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "ACCIÓN Tentar al Destino",
+       "una vez por partida, una miniatura con este Pertrecho puede realizar una ACCIÓN de Tentar al Destino. Para ello, elige como objetivo una miniatura enemiga a 6\" o menos de la que realiza la ACCIÓN. El adversario que controla la miniatura objetivo debe hacer una de\ntres apuestas: menos de 7, exactamente 7 o más de 7. Después tira 2D6, suma los resultados de ambos dados y compáralos con la apuesta de tu adversario.\n• Si tu adversario apostó a menos de 7 o a más de 7 y acertó, coloca 1 MARCADOR DE PECADO junto a la miniatura que realiza la ACCIÓN de Tentar al Destino. Si falló, coloca 1 MARCADOR DE PECADO junto a la miniatura que realiza la ACCIÓN, y la miniatura objetivo queda Derribada.\n• Si tu adversario apostó a exactamente 7 y acertó, coloca 1 MARCADOR DE BENDICIÓN junto a la miniatura objetivo. Si falló, coloca 3 MARCADORES DE PECADO junto a la miniatura que realiza la ACCIÓN, y la miniatura objetivo queda Derribada."
+      ]
+     ]
+    },
+    {
+     "nombre": "Cuerno de Luxuria",
+     "en": "Horn of Luxuria",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "Serenata Negra",
+       "cuando una miniatura de una Banda del Diván Carnal de la Lujuria realice una ACCIÓN de Carrera mientras haya en el campo de batalla una miniatura con este Pertrecho, puede gastar 1 MARCADOR DE PECADO como si lanzara un Hechizo Goético. Si lo hace, añade +1 DADO a la Tirada de Éxito Arriesgada de la Carrera."
+      ],
+      [
+       "Extasiados de Placer",
+       "las miniaturas enemigas sin la Palabra Clave ARTIFICIAL que estén Derribadas deben hacer una Tirada de Éxito para levantarse si están a 4\" o menos de una miniatura con el Cuerno de Luxuria."
+      ]
+     ]
+    },
+    {
+     "nombre": "Lanza de Asmoday",
+     "en": "Lance of Asmoday",
+     "tipo": "2 Manos",
+     "alcance": "C/C/18\"",
+     "claves": "+1 DADO, ASALTO, APARATOSO, IGNORA LARGO ALCANCE",
+     "reglas": [
+      [
+       "Tuyo si lo Tomas",
+       "si un Ataque a Distancia hecho con una Lanza de Asmoday es un Éxito, antes de hacer la Tirada de Herida puedes hacer con la miniatura objetivo un movimiento forzado de hasta D6\" en línea recta, pero debes moverla de modo que termine lo más cerca posible de la miniatura atacante. Si para acercarse lo más posible a la miniatura atacante debe mover a 1\" o menos de un enemigo, hacer un movimiento de retirada, atravesar terreno Peligroso, Escalar, Saltar o Saltar hacia abajo, debe hacerlo. La miniatura no puede hacer una Carga en Picado."
+      ],
+      [
+       "Nuevas Sensaciones",
+       "si un Ataque a Distancia hecho con una Lanza de Asmoday es un Éxito Crítico, las miniaturas enemigas a 2\" o menos de la miniatura enemiga objetivo (incluida esta) quedan Derribadas."
+      ]
+     ]
+    },
+    {
+     "nombre": "Flagelo Naamahrita",
+     "en": "Naamahrite Scourge",
+     "tipo": "1 Mano",
+     "alcance": "C/C",
+     "claves": "+1 MODIFICADOR DE HERIDA, METRALLA, ARRIESGADO",
+     "reglas": [
+      [
+       "Tal como Nos Hizo el Tirano",
+       "si un Ataque hecho con un Flagelo Naamahrita es un Éxito o un Éxito Crítico, el jugador que controla la miniatura objetivo puede optar por añadir la Palabra Clave IGNORA ARMADURA a la Tirada de Herida de esa miniatura. Si lo hace, el resultado de Golpe Leve de esa Tirada de Herida cuenta como Sin Efecto. Si no lo hace, coloca 1 MARCADOR DE PECADO junto a la miniatura atacante."
+      ]
+     ]
+    },
+    {
+     "nombre": "Despojos de la Lujuria",
+     "en": "Spoils of Lust",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "Presencia Angustiosa",
+       "coloca 1 MARCADOR DE SANGRE junto a una miniatura enemiga cuando sea Activada a 1\" o menos de cualquier número de miniaturas con este Pertrecho."
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [
+    {
+     "nombre": "Llamada de la Carne",
+     "en": "Call of the Flesh",
+     "coste": 15,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 2)",
+     "restr": "Solo Pretor y Hechicero",
+     "texto": [
+      [
+       "",
+       "Nadie puede resistirse a la llamada de la Lujuria. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, la Activación del lanzador termina de inmediato, y la primera ACCIÓN que realice la siguiente miniatura que Active tu adversario debe ser Mover, Carga o Retirada. Además, cuando tu adversario mueva esa miniatura, esta debe terminar el movimiento lo más cerca posible del lanzador; realiza una ACCIÓN de Retirada si es Activada a 1\" o menos de una miniatura enemiga, y una ACCIÓN de Carga si es Activada a 12\" o menos del lanzador y en su Línea de Visión. Si para acercarse lo más posible al lanzador la miniatura debe atravesar terreno Peligroso, Escalar, Saltar o Saltar hacia abajo, debe hacerlo. Después de realizar la ACCIÓN de Mover, Carga o Retirada, la miniatura puede realizar otras ACCIONES con normalidad, salvo que no puede elegir al lanzador como objetivo de un Ataque a Distancia o Cuerpo a Cuerpo durante el resto del Turno."
+      ]
+     ],
+     "solo": [
+      "Pretor",
+      "Hechicero"
+     ]
+    },
+    {
+     "nombre": "Dolor Exquisito",
+     "en": "Exquisite Pain",
+     "coste": 15,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 1-3)",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "texto": [
+      [
+       "",
+       "El dolor y el placer no son sino dos caras de la misma moneda. Esa es la sabiduría del Pecado de la Lujuria. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, elige una miniatura que esté en la Línea de Visión del lanzador (amiga o enemiga). Coloca junto a ella un número de MARCADORES DE SANGRE igual al número de MARCADORES DE PECADO pagados para lanzar el hechizo."
+      ]
+     ],
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Placeres Prohibidos",
+     "en": "Forbidden Pleasures",
+     "coste": 10,
+     "moneda": "d",
+     "clase": "Capacidad",
+     "restr": "Solo Pretor y Hechicero",
+     "texto": [
+      [
+       "",
+       "Más vale callar las cosas indecibles que se le han hecho al pobre esclavo de los demonios. Puedes usar esta Capacidad Goética al inicio de cada partida, antes del despliegue. Por cada miniatura de tu Banda que la tenga, elige una miniatura de tu Banda que no tenga la Palabra Clave DEMONÍACO. Coloca 3 MARCADORES DE SANGRE y 3 MARCADORES DE PECADO junto a cada miniatura elegida cuando la despliegues."
+      ]
+     ],
+     "solo": [
+      "Pretor",
+      "Hechicero"
+     ]
+    }
+   ],
+   "limites": {
+    "Pretor": [
+     0,
+     1
+    ],
+    "Hechicero": [
+     0,
+     1
+    ],
+    "Caballeros Infernales": [
+     0,
+     3
+    ],
+    "Cazador del Sendero de la Mano Izquierda": [
+     0,
+     1
+    ],
+    "Desdichados de la Corte": [
+     0,
+     null
+    ],
+    "Langostas del Pozo": [
+     0,
+     3
+    ],
+    "Demonios del Yugo": [
+     0,
+     null
+    ],
+    "Santo Profanado": [
+     0,
+     1
+    ]
+   },
+   "excluir": [],
+   "notasReclutamiento": [
+    [
+     "Pretor",
+     "una Banda del Diván Carnal de la Lujuria debe incluir un Pretor o un Hechicero, y puede incluir a ambos."
+    ],
+    [
+     "Hechicero",
+     "una Banda del Diván Carnal de la Lujuria debe incluir un Pretor o un Hechicero, y puede incluir a ambos."
+    ],
+    [
+     "Desdichados de la Corte",
+     "en una Banda del Diván Carnal de la Lujuria no es necesario que el número de miniaturas con la Palabra Clave DEMONÍACO supere al de Desdichados de la Corte. Además, los Desdichados de la Corte de esta Banda tienen la capacidad Satisfacción Mutua:"
+    ],
+    [
+     "Demonios del Yugo",
+     "los Demonios del Yugo de una Banda del Diván Carnal de la Lujuria que no lleven Bozal de Contención tienen la capacidad Lujurioso:"
+    ],
+    [
+     "Santo Profanado",
+     "los Santos Profanados de una Banda del Diván Carnal de la Lujuria tienen la Palabra Clave VUELO, una Característica de Armadura de -2 y una Característica de Movimiento de 8\"/ Vuelo. Además, sustituyen la capacidad Aura de Pecado por la capacidad Mirada Penetrante:"
+    ]
+   ]
+  },
+  {
+   "id": "envidia",
+   "nombre": "El Klismos Negro de la Envidia",
+   "en": "The Black Klismos of Envy",
+   "reglas": [
+    [
+     "",
+     "Las siguientes reglas especiales se aplican a una Banda del Klismos Negro de la Envidia, además de las que se aplican a las Bandas de la Corte de la Serpiente de Siete Cabezas."
+    ],
+    [
+     "Ojos Envidiosos",
+     "cuando crees una Banda del Klismos Negro de la Envidia, puedes añadir a tu Armería 2 Pertrechos distintos que tengan un coste en ♛ de las Armerías de Nueva Antioquía, los Peregrinos de las Trincheras, el Sultanato de Hierro o las Legiones Herejes. Estos Pertrechos conservan las estipulaciones que se les aplicaran en la Tabla de Armería de la que se tomaron (así que tiene poco sentido coger la Daga de Asesino, por ejemplo, ya que solo la pueden usar los Asesinos del Sultanato), pero también obtienen la estipulación Solo Caballeros Infernales. Estos 2 Pertrechos no se pueden vender ni redistribuir en el Paso de Intendencia, y puedes volver a comprarlos más adelante en la campaña si se pierden por cualquier otro motivo."
+    ],
+    [
+     "Potestas Negata",
+     "una Banda del Klismos Negro de la Envidia no tiene la regla especial Sufrimiento Mortal. Cuando una miniatura amiga deje a una miniatura enemiga Derribada o Fuera de Combate, coloca 1 MARCADOR DE PECADO junto a todas las demás miniaturas amigas con la Palabra Clave DEMONÍACO a 6\" o menos de esa miniatura amiga."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Arcabuz",
+     "en": "Arquebus",
+     "cat": "Armas a Distancia",
+     "coste": 8,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Trabuco",
+     "en": "Blunderbuss",
+     "cat": "Armas a Distancia",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Gatling Demoníaca",
+     "en": "Fiendbound Gatling Gun",
+     "cat": "Armas a Distancia",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Lanzallamas",
+     "en": "Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Lanzallamas Pesado",
+     "en": "Heavy Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 55,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Fusil Ofidio",
+     "en": "Ophidian Rifle",
+     "cat": "Armas a Distancia",
+     "coste": 25,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Pistola",
+     "en": "Pistol",
+     "cat": "Armas a Distancia",
+     "coste": 6,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cañón de Asalto Serpiente",
+     "en": "Serpent Assault Gun",
+     "cat": "Armas a Distancia",
+     "coste": 45,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Escopeta",
+     "en": "Shotgun",
+     "cat": "Armas a Distancia",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Cadena Atormentadora",
+     "en": "Tormentor Chain",
+     "cat": "Armas a Distancia",
+     "coste": 3,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales y Santos Pro-fanados, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales",
+      "Santos Pro-fanados"
+     ]
+    },
+    {
+     "nombre": "Gran Martillo/Mazo",
+     "en": "Great Hammer/Maul",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Gran Espada/Hacha",
+     "en": "Great Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 12,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Decapitador",
+     "en": "Headtaker",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Hoja Infernal",
+     "en": "Hellblade",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Mangual de Doncella de Hierro [Iron Maiden Flail]                                              fanados, Límite: 2",
+     "en": "",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales y Santos Pro-",
+     "solo": [
+      "Caballeros Infernales",
+      "Santos Pro-"
+     ]
+    },
+    {
+     "nombre": "Cuchillo Mentiroso",
+     "en": "Lying Knife",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 12,
+     "moneda": "d",
+     "restr": "Solo ÉLITE",
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Espada Malebranche",
+     "en": "Malebranche Sword",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 35,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Arma de Asta",
+     "en": "Polearm",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 7,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Espada/Hacha",
+     "en": "Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Instrumento de Tortura",
+     "en": "Torture Instrument",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo DEMONÍACO",
+     "solo": [
+      "DEMONÍACO"
+     ]
+    },
+    {
+     "nombre": "Porra de Trinchera",
+     "en": "Trench Club",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 3,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cuchillo de Trinchera",
+     "en": "Trench Knife",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 1,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas de Gas",
+     "en": "Gas Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas Incendiarias",
+     "en": "Incendiary Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Fauces de Hierro",
+     "en": "Jaws of Iron",
+     "cat": "Granadas",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo",
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Pavés Espejo de Pirita",
+     "en": "Pyrite Mirror Pavise",
+     "cat": "Escudos",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Solo Caballeros Infernales, Combo de Escudo, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "Caballeros Infernales"
+     ],
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Escudo de Trinchera",
+     "en": "Trench Shield",
+     "cat": "Escudos",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Armadura Reforzada",
+     "en": "Reinforced Armour",
+     "cat": "Armaduras",
+     "coste": 40,
+     "moneda": "d",
+     "restr": "Solo ÉLITE",
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Armadura Estándar",
+     "en": "Standard Armour",
+     "cat": "Armaduras",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Marca de Moloch",
+     "en": "Brand of Moloch",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo ÉLITE",
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Recipiente Ctónico",
+     "en": "Chthonic Vessel",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Casco de Combate",
+     "en": "Combat Helmet",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Tocado",
+     "tocado": true
+    },
+    {
+     "nombre": "Corona de Fuego Infernal",
+     "en": "Crown of Hellfire",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Solo ÉLITE y Langostas del Pozo",
+     "solo": [
+      "ÉLITE",
+      "Langostas del Pozo"
+     ]
+    },
+    {
+     "nombre": "Máscara de Gas",
+     "en": "Gas Mask",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Munición Incendiaria",
+     "en": "Incendiary Ammunition",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Instrumento Musical",
+     "en": "Musical Instrument",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Bozal de Contención",
+     "en": "Restraining Muzzle",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Pala",
+     "en": "Shovel",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo y Desdichados de la Corte",
+     "solo": [
+      "Demonios del Yugo",
+      "Desdichados de la Corte"
+     ]
+    },
+    {
+     "nombre": "Bandera de Tropa",
+     "en": "Troop Flag",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Reliquia Impía",
+     "en": "Unholy Relic",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Baratija Impía",
+     "en": "Unholy Trinket",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Alambre-Sierra del Usurpador [Usurper's Saw- Wire]                                             fanados",
+     "en": "",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo Caballeros Infernales y Santos Pro-",
+     "solo": [
+      "Caballeros Infernales",
+      "Santos Pro-"
+     ]
+    },
+    {
+     "nombre": "Vasallaje Cobarde",
+     "en": "Craven Vassalage",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "Caballeros Infernales"
+     ]
+    },
+    {
+     "nombre": "Alambre-Sierra del Usurpador",
+     "en": "Usurper's Saw-Wire",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo Caballeros Infernales y",
+     "solo": [
+      "Caballeros Infernales y"
+     ]
+    }
+   ],
+   "armeriaCompleta": true,
+   "propios": [
+    {
+     "nombre": "Marca de Moloch",
+     "en": "Brand of Moloch",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "ACCIÓN Infanticidio",
+       "una miniatura con una Marca de Moloch que esté a 1\" o menos de un Desdichado de la Corte amigo puede realizar una ACCIÓN de Infanticidio. Si lo hace, elige una miniatura amiga de Desdichado de la Corte a 1\" o menos y déjala Fuera de Combate. El siguiente Hechizo Goético que lance esta miniatura durante esta Activación no cuesta MARCADORES DE PECADO. Los hechizos con un coste variable (p. ej., 1-3) se lanzan automáticamente con su coste máximo."
+      ]
+     ]
+    },
+    {
+     "nombre": "Vasallaje Cobarde",
+     "en": "Craven Vassalage",
+     "tipo": "Especial",
+     "alcance": "–",
+     "claves": "INNATO",
+     "reglas": [
+      [
+       "Agente del Cambio",
+       "cuando se compre un Vasallaje Cobarde, se debe asignar a una miniatura. Después, elige una de las siguientes Capacidades.\n• Jurado a Leviatán: esta miniatura tiene la Capacidad Faro de Corrupción (▸ véase la Entrada de Banda Pretor).\n• Jurado a Moloch: esta miniatura conoce el Hechizo Goético Infierno Ardiente (▸ véase la Entrada de Banda Hechicero). No cuenta para el número máximo de Poderes Goéticos que puede tener esta miniatura."
+      ],
+      [
+       "Un Simulacro de Poder",
+       "una miniatura con un Vasallaje Cobarde aumenta a 50 mm el tamaño de su peana, obtiene la Palabra Clave VUELO y cambia a 6\"/Vuelo su Característica de Movimiento."
+      ]
+     ]
+    },
+    {
+     "nombre": "Cuchillo Mentiroso",
+     "en": "Lying Knife",
+     "tipo": "1 Mano",
+     "alcance": "C/C",
+     "claves": "+1 MODIFICADOR DE HERIDA, ARRIESGADO",
+     "reglas": [
+      [
+       "Hoja Mercurial",
+       "cuando una miniatura haga un Ataque Cuerpo a Cuerpo con un Cuchillo Mentiroso, elige un Arma Cuerpo a Cuerpo con la que esté equipada la miniatura enemiga objetivo.\nAñade a este Ataque Cuerpo a Cuerpo una Palabra Clave presente en el Arma elegida. Las Palabras Clave añadidas así solo duran ese Ataque y se acumulan con las que ya tiene el Cuchillo Mentiroso."
+      ]
+     ]
+    },
+    {
+     "nombre": "Pavés Espejo de Pirita",
+     "en": "Pyrite Mirror Pavise",
+     "tipo": "Escudo",
+     "alcance": "–",
+     "claves": "-1 MODIFICADOR DE HERIDA",
+     "reglas": [
+      [
+       "ACCIÓN Reflejo Burlón",
+       "una miniatura con un Pavés Espejo de Pirita puede realizar una ACCIÓN de Reflejo Burlón. Si lo hace, puede realizar de inmediato una ACCIÓN que figure en la Entrada de Banda de una miniatura enemiga a 1\" o menos como si figurara en la suya (esto incluye Poderes Goéticos o ACCIONES otorgadas por Habilidades, pero no las concedidas por Pertrechos). Si lo hace, sustituye las referencias al nombre de esa miniatura enemiga por Caballero Infernal. (Por ejemplo, un Caballero Infernal amigo que realice una ACCIÓN de Reflejo Burlón a 1\" o menos de un Teniente enemigo puede realizar una ACCIÓN de ¡Alto el Fuego!, sustituyendo todas las referencias a «Teniente» por «Caballero Infernal»: eliges 1 miniatura enemiga en la Línea de Visión del Caballero Infernal que el adversario pueda Activar; la Activación del Caballero Infernal termina entonces, y el adversario debe Activar a la miniatura elegida)."
+      ]
+     ]
+    },
+    {
+     "nombre": "Alambre-Sierra del Usurpador",
+     "en": "Usurper's Saw-Wire",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "ACCIÓN Descoronar",
+       "una vez durante la partida, una miniatura con un Alambre-Sierra del Usurpador puede usarlo para hacer un Ataque Cuerpo a Cuerpo al realizar una ACCIÓN de Combate, en lugar de usar una de sus Armas Cuerpo a Cuerpo. Añade +2 DADOS DE HERIDA a las Tiradas de Herida de este ataque si el objetivo tiene la Palabra Clave ÉLITE o una peana de tamaño igual o mayor que la de la miniatura atacante."
+      ],
+      [
+       "Amargamente Insatisfactorio",
+       "si una ACCIÓN de Descoronar deja a una miniatura enemiga Fuera de Combate, coloca 2 MARCADORES DE PECADO junto a la miniatura atacante."
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [
+    {
+     "nombre": "Posición Codiciada",
+     "en": "Coveted Position",
+     "coste": 10,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 2)",
+     "restr": "Solo ÉLITE, Límite: 2",
+     "texto": [
+      [
+       "",
+       "Los celos y la envidia ardientes hacia quienes ocupan una posición mejor en la vida permiten a quien lanza este hechizo cambiarse al instante por aquel a quien envidia. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, elige una miniatura (amiga o enemiga) que esté a 12\" o menos del lanzador, en su Línea de Visión y a más de 1\" de cualquier otra miniatura. Entonces puedes intercambiar la posición de las dos miniaturas. Debes redesplegar cada una de modo que el centro de su peana quede en el lugar que ocupaba el centro de la peana de la otra. Si esto es imposible por cualquier motivo (p. ej., porque estorba terreno Intransitable u otra miniatura), ambas permanecen en su lugar original. Ten en cuenta que el lanzador puede lanzar este hechizo aunque esté a 1\" o menos de una miniatura enemiga (en cuyo caso esta no puede hacer un ataque gratuito antes de que se intercambie la posición del lanzador), y puede redesplegarse a 1\" o menos de una miniatura enemiga. Del mismo modo, el objetivo se puede redesplegar a 1\" o menos de una miniatura amiga."
+      ]
+     ],
+     "limite": 2,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Escudo de Carne",
+     "en": "Meat Shield",
+     "coste": 15,
+     "moneda": "d",
+     "clase": "Capacidad",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "texto": [
+      [
+       "",
+       "La amargura de esta criatura supera con creces a su orgullo. Si una miniatura con esta Capacidad Goética que esté a 1\" o menos de una miniatura amiga de Desdichado de la Corte es impactada por un Ataque a Distancia o un Ataque Cuerpo a Cuerpo, puedes decir que el Desdichado recibirá el impacto. Si lo haces, haz la Tirada de Herida por el Desdichado de la Corte en lugar de por el objetivo original. Esta capacidad no se puede usar contra ataques que alcancen a varias miniaturas a la vez, como los que tienen la Palabra Clave EXPLOSIÓN o un ataque hecho con un Cañón de Llamas [Flame Cannon]."
+      ]
+     ],
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Lo Tuyo es Mío",
+     "en": "What is Yours is Mine",
+     "coste": 10,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 1-3)",
+     "restr": "Solo ÉLITE",
+     "texto": [
+      [
+       "",
+       "Quien lanza este hechizo no soporta que otro posea lo que a él le falta, y doblega la realidad a su voluntad para saciar sus celos. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, puedes retirar un número igual de MARCADORES DE SANGRE, MARCADORES DE BENDICIÓN o MARCADORES DE PECADO (en cualquier combinación) de una miniatura en la Línea de Visión del lanzador (amiga o enemiga) y colocarlos junto al lanzador."
+      ]
+     ],
+     "solo": [
+      "ÉLITE"
+     ]
+    }
+   ],
+   "limites": {
+    "Caballeros Infernales": [
+     2,
+     5
+    ],
+    "Cazador del Sendero de la Mano Izquierda": [
+     0,
+     1
+    ],
+    "Desdichados de la Corte": [
+     0,
+     null
+    ],
+    "Langostas del Pozo": [
+     0,
+     3
+    ],
+    "Demonios del Yugo": [
+     0,
+     null
+    ]
+   },
+   "excluir": [
+    "Pretor",
+    "Hechicero",
+    "Santo Profanado"
+   ],
+   "notasReclutamiento": [
+    [
+     "Caballeros Infernales",
+     "al inicio de cada Turno, antes de que se Active ninguna miniatura, coloca 1 MARCADOR DE PECADO junto al Caballero Infernal amigo con menos MARCADORES DE PECADO. Si varios están empatados con el menor número, puedes elegir cuál de los empatados obtiene el MARCADOR DE PECADO. Añade +1 DADO a las tiradas de los Ataques hechos por un Caballero Infernal amigo con 3 o más MARCADORES DE PECADO. Además, siempre que haya 2 o más Caballeros Infernales en tu Banda, añade la Gesta Gloriosa Nobleza Mezquina a las normalmente disponibles en cada escenario que juegues:"
+    ],
+    [
+     "Desdichados de la Corte",
+     "el número de miniaturas con la Palabra Clave DEMONÍACO de la Banda debe superar al de Desdichados de la Corte."
+    ],
+    [
+     "Demonios del Yugo",
+     "los Demonios del Yugo de una Banda del Klismos Negro de la Envidia que no lleven Bozal de Contención tienen la capacidad Envidioso:"
+    ],
+    [
+     "Santos Profanados",
+     "los Manguales de Doncella de Hierro comprados para un Santo Profanado cuestan 40 ♛ (no cuestan ☼) y tienen las Palabras Clave FUEGO e INNATO. Además, los Santos Profanados de esta Banda pueden tener un Alambre-Sierra del Usurpador y sustituyen la capacidad Aura de Pecado por la capacidad Fauces de la Comparación:"
+    ]
+   ]
+  },
+  {
+   "id": "gula",
+   "nombre": "El Trono Hambriento de la Gula",
+   "en": "The Hungering Throne of Gluttony",
+   "reglas": [
+    [
+     "",
+     "Las siguientes reglas especiales se aplican a una Banda del Trono Hambriento de la Gula, además de las que se aplican a las Bandas de la Corte de la Serpiente de Siete Cabezas."
+    ],
+    [
+     "Consumo Ostentoso",
+     "al inicio del primer Turno, coloca 2 MARCADORES DE PECADO junto a la miniatura de tu Banda con el coste total más alto en ♛ (incluido el coste de sus Pertrechos, Poderes Goéticos, etc.)."
+    ],
+    [
+     "Omnia Devoranda",
+     "una Banda del Trono Hambriento de la Gula no tiene la regla especial Sufrimiento Mortal. Si una miniatura amiga con la Palabra Clave DEMONÍACO deja Derribada a\notra miniatura (amiga o enemiga), coloca 1 MARCADOR DE PECADO junto a ella. Además, la primera vez en cada Activación que una miniatura amiga con la Palabra Clave DEMONÍACO haga un Ataque Cuerpo a Cuerpo contra una miniatura Derribada, coloca 1 MARCADOR DE PECADO junto a la miniatura atacante."
+    ],
+    [
+     "Exceso",
+     "cuando fueras a gastar MARCADORES DE SANGRE que estén junto a miniaturas enemigas, debes gastar la mayor cantidad posible."
+    ],
+    [
+     "Masas Hambrientas, Élites Indolentes",
+     "las miniaturas de una Banda del Trono Hambriento de la Gula que no tengan la Palabra Clave ÉLITE añaden +1 DADO a la Tirada de Éxito Arriesgada cuando realicen una ACCIÓN de Carrera. Las que tengan la Palabra Clave ÉLITE obtienen la Palabra Clave BLOQUEO y tienen una Bonificación de Carga de D3\" en lugar de D6\"."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Arcabuz",
+     "en": "Arquebus",
+     "cat": "Armas a Distancia",
+     "coste": 8,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Trabuco",
+     "en": "Blunderbuss",
+     "cat": "Armas a Distancia",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Gatling Demoníaca",
+     "en": "Fiendbound Gatling Gun",
+     "cat": "Armas a Distancia",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Lanzallamas",
+     "en": "Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Lanzallamas Pesado",
+     "en": "Heavy Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 55,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Fusil Ofidio",
+     "en": "Ophidian Rifle",
+     "cat": "Armas a Distancia",
+     "coste": 25,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Pistola",
+     "en": "Pistol",
+     "cat": "Armas a Distancia",
+     "coste": 6,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cañón de Asalto Serpiente",
+     "en": "Serpent Assault Gun",
+     "cat": "Armas a Distancia",
+     "coste": 45,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Escopeta",
+     "en": "Shotgun",
+     "cat": "Armas a Distancia",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Cadena Atormentadora",
+     "en": "Tormentor Chain",
+     "cat": "Armas a Distancia",
+     "coste": 3,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales",
+      "Santo Profa-nado"
+     ]
+    },
+    {
+     "nombre": "Gran Martillo/Mazo",
+     "en": "Great Hammer/Maul",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Gran Espada/Hacha",
+     "en": "Great Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 12,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Decapitador",
+     "en": "Headtaker",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Hoja Infernal",
+     "en": "Hellblade",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Mangual de Doncella de Hierro",
+     "en": "Iron Maiden Flail",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales"
+     ]
+    },
+    {
+     "nombre": "Espada Malebranche",
+     "en": "Malebranche Sword",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 35,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Cuchilla Carnicera",
+     "en": "Meaty Cleaver",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 25,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Arma de Asta",
+     "en": "Polearm",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 7,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Espada/Hacha",
+     "en": "Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Instrumento de Tortura",
+     "en": "Torture Instrument",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo DEMONÍACO",
+     "solo": [
+      "DEMONÍACO"
+     ]
+    },
+    {
+     "nombre": "Porra de Trinchera",
+     "en": "Trench Club",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 3,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cuchillo de Trinchera",
+     "en": "Trench Knife",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 1,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas de Gas",
+     "en": "Gas Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas Incendiarias",
+     "en": "Incendiary Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Fauces de Hierro",
+     "en": "Jaws of Iron",
+     "cat": "Granadas",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo",
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Escudo de Trinchera",
+     "en": "Trench Shield",
+     "cat": "Escudos",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Armadura Reforzada",
+     "en": "Reinforced Armour",
+     "cat": "Armaduras",
+     "coste": 40,
+     "moneda": "d",
+     "restr": "Solo ÉLITE",
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Armadura Estándar",
+     "en": "Standard Armour",
+     "cat": "Armaduras",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Casco de Combate",
+     "en": "Combat Helmet",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Tocado",
+     "tocado": true
+    },
+    {
+     "nombre": "Corona de Fuego Infernal",
+     "en": "Crown of Hellfire",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Solo ÉLITE y Langostas del Pozo",
+     "solo": [
+      "ÉLITE",
+      "Langostas del Pozo"
+     ]
+    },
+    {
+     "nombre": "Máscara de Gas",
+     "en": "Gas Mask",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Bacinete de Fauces",
+     "en": "Jawed Bascinet",
+     "cat": "Equipo",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Tocado, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "ÉLITE"
+     ],
+     "tocado": true
+    },
+    {
+     "nombre": "Instrumento Musical",
+     "en": "Musical Instrument",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Ornamentación Ostentosa",
+     "en": "Ostentatious Ornamentation",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Solo LÍDER, Tocado, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "LÍDER"
+     ],
+     "tocado": true
+    },
+    {
+     "nombre": "Bozal de Contención",
+     "en": "Restraining Muzzle",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Pala",
+     "en": "Shovel",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo y Desdichados de la Corte",
+     "solo": [
+      "Demonios del Yugo",
+      "Desdichados de la Corte"
+     ]
+    },
+    {
+     "nombre": "Galas Horteras",
+     "en": "Tawdry Finery",
+     "cat": "Equipo",
+     "coste": 45,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Bandera de Tropa",
+     "en": "Troop Flag",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Reliquia Impía",
+     "en": "Unholy Relic",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Lanx Ciborum Exquisitorum",
+     "en": "Lanx Ciborum Exquisitorum",
+     "cat": "Equipo",
+     "coste": 8,
+     "moneda": "g",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    }
+   ],
+   "armeriaCompleta": true,
+   "propios": [
+    {
+     "nombre": "Bacinete de Fauces",
+     "en": "Jawed Bascinet",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "ANULA METRALLA",
+     "reglas": [
+      [
+       "Fauces Voraces",
+       "una miniatura con un Bacinete de Fauces tiene la Palabra Clave REGENERACIÓN 3 mientras esté a 1\" o menos de miniaturas enemigas."
+      ]
+     ]
+    },
+    {
+     "nombre": "Lanx Ciborum Exquisitorum",
+     "en": "Lanx Ciborum Exquisitorum",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "EN MANO, REGENERACIÓN 6",
+     "reglas": [
+      [
+       "Delicias Irresistibles",
+       "las Tiradas de Éxito de las miniaturas enemigas sin las Palabras Clave GRIAL NEGRO o DEMONÍACO a 8\" o menos de una miniatura con la Lanx Ciborum Exquisitorum se convierten en Tiradas de Éxito Arriesgadas (no hay efecto adicional si ya lo son). Además, cuando sea Activada una miniatura con la Lanx Ciborum Exquisitorum, todas las miniaturas a 8\" o menos que no tengan las Palabras Clave GRIAL NEGRO o DEMONÍACO deben hacer un movimiento forzado de 3\" directamente hacia ella. Si para acercarse lo más posible la miniatura debe mover a 1\" o menos de un enemigo, hacer un movimiento de retirada, atravesar terreno Peligroso, Escalar, Saltar o Saltar hacia abajo, debe hacerlo. La miniatura no puede hacer una Carga en Picado."
+      ]
+     ]
+    },
+    {
+     "nombre": "Cuchilla Carnicera",
+     "en": "Meaty Cleaver",
+     "tipo": "2 Manos",
+     "alcance": "C/C",
+     "claves": "+1 DADO DE HERIDA, HENDER 2, CRÍTICO, APARATOSO, PESADO",
+     "reglas": []
+    },
+    {
+     "nombre": "Ornamentación Ostentosa",
+     "en": "Ostentatious Ornamentation",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "Abrir Camino",
+       "mientras una miniatura con Ornamentación Ostentosa esté en contacto con una pieza de terreno que mida como máximo 8\" por 8\" y no tenga la Palabra Clave TERRENO INTRANSITABLE, las miniaturas enemigas tratan esa pieza como terreno Difícil, y las amigas, como terreno Abierto."
+      ]
+     ]
+    },
+    {
+     "nombre": "Galas Horteras",
+     "en": "Tawdry Finery",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "De lo Más Ostentoso",
+       "una miniatura con Galas Horteras cuenta como la de mayor coste en ♛ a efectos de la regla especial Consumo Ostentoso. Además, añade -1 DADO a las Tiradas de Éxito de los Ataques a Distancia cuyo objetivo sean miniaturas amigas a 3\" o menos de una miniatura con Galas Horteras."
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [
+    {
+     "nombre": "El Vientre de la Bestia",
+     "en": "Belly of the Beast",
+     "coste": 5,
+     "moneda": "d",
+     "clase": "Capacidad",
+     "restr": "Solo ÉLITE",
+     "texto": [
+      [
+       "",
+       "Se sabe que esta criatura se da un festín de enormes montones de carne antes de salir del Infierno. Si resulta herida en batalla, sus adversarios sufren agónicas quemaduras ácidas cuando el contenido de sus tripas se derrama sobre ellos. Después de que un Ataque Cuerpo a Cuerpo contra una miniatura con esta Capacidad Goética haga que se coloquen MARCADORES DE SANGRE junto a ella, coloca 1 MARCADOR DE SANGRE junto a la miniatura atacante."
+      ]
+     ],
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Devorador de Carne",
+     "en": "Eater of the Flesh",
+     "coste": 10,
+     "moneda": "d",
+     "clase": "Capacidad",
+     "restr": "Solo ÉLITE y Langostas del Pozo, Límite: 3",
+     "texto": [
+      [
+       "",
+       "Un hambre antinatural de carne atormenta a esta criatura. Siempre que se derrama sangre mortal, este ente demoníaco se alimenta a través de desgarros en el tejido de la realidad y se atiborra de vísceras y tripas. Después de que un Ataque Cuerpo a Cuerpo hecho por una miniatura con esta Capacidad Goética haga que se coloquen MARCADORES DE SANGRE junto a una miniatura objetivo que no tenga las Palabras Clave GRIAL NEGRO o DEMONÍACO, retira el mismo número de MARCADORES DE SANGRE de la miniatura atacante. Si la miniatura objetivo queda Fuera de Combate, retira en su lugar hasta 3 MARCADORES DE SANGRE de la miniatura atacante."
+      ]
+     ],
+     "limite": 3,
+     "solo": [
+      "ÉLITE",
+      "Langostas del Pozo"
+     ]
+    },
+    {
+     "nombre": "Gula Indiferente",
+     "en": "Uncaring Gluttony",
+     "coste": 10,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 2)",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "texto": [
+      [
+       "",
+       "Esta maldición enloquece a su víctima con un hambre antinatural y la vuelve ajena a todo peligro mientras trata de devorar cualquier materia que ahora percibe como comestible. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, elige 1 miniatura enemiga que aún no haya sido Activada este Turno y elige un Equipo que tenga (ten en cuenta que su Tipo debe ser Equipo, no Arma, Especial, etc.). El Equipo con la Palabra Clave CONSUMIBLE no se puede elegir si ya se ha usado en esta partida, y el Equipo con la Palabra Clave DESPLEGABLE no se puede elegir si está a más de 1\" de la miniatura. La miniatura mastica el Equipo, y se considera que no está equipada con él durante el resto de la partida."
+      ]
+     ],
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    }
+   ],
+   "limites": {
+    "Pretor": [
+     0,
+     1
+    ],
+    "Hechicero": [
+     0,
+     1
+    ],
+    "Caballeros Infernales": [
+     0,
+     3
+    ],
+    "Cazador del Sendero de la Mano Izquierda": [
+     0,
+     1
+    ],
+    "Desdichados de la Corte": [
+     0,
+     null
+    ],
+    "Langostas del Pozo": [
+     0,
+     4
+    ],
+    "Demonios del Yugo": [
+     0,
+     null
+    ],
+    "Santo Profanado": [
+     0,
+     1
+    ]
+   },
+   "excluir": [],
+   "notasReclutamiento": [
+    [
+     "Pretor",
+     "una Banda del Trono Hambriento de la Gula debe incluir un Pretor o un Hechicero, y puede incluir a ambos."
+    ],
+    [
+     "Hechicero",
+     "una Banda del Trono Hambriento de la Gula debe incluir un Pretor o un Hechicero, y puede incluir a ambos."
+    ],
+    [
+     "Caballeros Infernales",
+     "una Banda del Trono Hambriento de la Gula puede tener 0-3 Caballeros Infernales o Devoradores de Pecados (y puede tener una mezcla de ambos)."
+    ],
+    [
+     "Desdichados de la Corte",
+     "el número de miniaturas con la Palabra Clave DEMONÍACO de la Banda debe superar al de Desdichados de la Corte."
+    ],
+    [
+     "Langostas del Pozo",
+     "las Langostas del Pozo de una Banda del Trono Hambriento de la Gula pueden tener el Poder Goético Devorador de Carne."
+    ],
+    [
+     "Demonios del Yugo",
+     "los Demonios del Yugo de una Banda del Trono Hambriento de la Gula que no lleven Bozal de Contención tienen la capacidad Glotón:"
+    ],
+    [
+     "Santo Profanado",
+     "los Santos Profanados de una Banda del Trono Hambriento de la Gula tienen la Habilidad de Exploración Buscar (aunque no sean de ÉLITE) y sustituyen la capacidad Aura de Pecado por la capacidad Presencia Sanguijuela:"
+    ]
+   ]
+  },
+  {
+   "id": "ira",
+   "nombre": "La Silla Curul de Hierro de la Ira",
+   "en": "The Iron Curule of Wrath",
+   "reglas": [
+    [
+     "",
+     "Las siguientes reglas especiales se aplican a una Banda de la Silla Curul de Hierro de la Ira, además de las que se aplican a las Bandas de la Corte de la Serpiente de Siete Cabezas."
+    ],
+    [
+     "Exterminans Omnium",
+     "una Banda de la Silla Curul de Hierro de la Ira no tiene la regla especial Sufrimiento Mortal. Cuando una Tirada de Herida por una miniatura enemiga la cause un ataque con la Palabra Clave FUEGO hecho por una miniatura amiga con la Palabra Clave DEMONÍACO, coloca 1 MARCADOR DE PECADO junto a la miniatura atacante."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Arcabuz",
+     "en": "Arquebus",
+     "cat": "Armas a Distancia",
+     "coste": 8,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Trabuco",
+     "en": "Blunderbuss",
+     "cat": "Armas a Distancia",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Lanzallamas",
+     "en": "Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Lanzallamas Pesado",
+     "en": "Heavy Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 55,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Fusil Ofidio",
+     "en": "Ophidian Rifle",
+     "cat": "Armas a Distancia",
+     "coste": 25,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Pistola",
+     "en": "Pistol",
+     "cat": "Armas a Distancia",
+     "coste": 6,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Escopeta",
+     "en": "Shotgun",
+     "cat": "Armas a Distancia",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Cadena Atormentadora",
+     "en": "Tormentor Chain",
+     "cat": "Armas a Distancia",
+     "coste": 3,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales",
+      "Santo Profa-nado"
+     ]
+    },
+    {
+     "nombre": "Gran Martillo/Mazo",
+     "en": "Great Hammer/Maul",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Gran Espada/Hacha",
+     "en": "Great Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 12,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Decapitador",
+     "en": "Headtaker",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Hoja Infernal",
+     "en": "Hellblade",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Mangual de Doncella de Hierro",
+     "en": "Iron Maiden Flail",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales"
+     ]
+    },
+    {
+     "nombre": "Espada Malebranche",
+     "en": "Malebranche Sword",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 35,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Arma de Asta",
+     "en": "Polearm",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 7,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Pernach Ruinoso",
+     "en": "Ruinous Pernach",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Espada/Hacha",
+     "en": "Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Instrumento de Tortura",
+     "en": "Torture Instrument",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo DEMONÍACO",
+     "solo": [
+      "DEMONÍACO"
+     ]
+    },
+    {
+     "nombre": "Porra de Trinchera",
+     "en": "Trench Club",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 3,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cuchillo de Trinchera",
+     "en": "Trench Knife",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 1,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas de Gas",
+     "en": "Gas Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas Incendiarias",
+     "en": "Incendiary Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Fauces de Hierro",
+     "en": "Jaws of Iron",
+     "cat": "Granadas",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo",
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Escudo de Trinchera",
+     "en": "Trench Shield",
+     "cat": "Escudos",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Armadura Reforzada",
+     "en": "Reinforced Armour",
+     "cat": "Armaduras",
+     "coste": 40,
+     "moneda": "d",
+     "restr": "Solo ÉLITE",
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Armadura Estándar",
+     "en": "Standard Armour",
+     "cat": "Armaduras",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Ascua de Apolión",
+     "en": "Apollyon's Ember",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Recipiente Ctónico",
+     "en": "Chthonic Vessel",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Casco de Combate",
+     "en": "Combat Helmet",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Tocado",
+     "tocado": true
+    },
+    {
+     "nombre": "Corona de Fuego Infernal",
+     "en": "Crown of Hellfire",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Solo ÉLITE y Langostas del Pozo",
+     "solo": [
+      "ÉLITE",
+      "Langostas del Pozo"
+     ]
+    },
+    {
+     "nombre": "Máscara de Gas",
+     "en": "Gas Mask",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Munición Incendiaria",
+     "en": "Incendiary Ammunition",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Marca Menor de Caín",
+     "en": "Lesser Mark of Cain",
+     "cat": "Equipo",
+     "coste": 25,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Andar de Langosta",
+     "en": "Locust Gait",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo Caballeros Infernales",
+     "solo": [
+      "Caballeros Infernales"
+     ]
+    },
+    {
+     "nombre": "Instrumento Musical",
+     "en": "Musical Instrument",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Bozal de Contención",
+     "en": "Restraining Muzzle",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Pala",
+     "en": "Shovel",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo y Desdichados de la Corte",
+     "solo": [
+      "Demonios del Yugo",
+      "Desdichados de la Corte"
+     ]
+    },
+    {
+     "nombre": "Bandera de Tropa",
+     "en": "Troop Flag",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Reliquia Impía",
+     "en": "Unholy Relic",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Baratija Impía",
+     "en": "Unholy Trinket",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Lanza de Apolión",
+     "en": "Spear of Apollyon",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 6,
+     "moneda": "g",
+     "restr": "Solo ÉLITE, Combo de Escudo, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ],
+     "comboEscudo": true
+    }
+   ],
+   "armeriaCompleta": true,
+   "propios": [
+    {
+     "nombre": "Ascua de Apolión",
+     "en": "Apollyon's Ember",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "FUEGO",
+     "reglas": [
+      [
+       "Fuego Imperecedero",
+       "una miniatura con un Ascua de Apolión añade la Palabra Clave FUEGO a todos los Ataques Cuerpo a Cuerpo que haga."
+      ]
+     ]
+    },
+    {
+     "nombre": "Marca Menor de Caín",
+     "en": "Lesser Mark of Cain",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "–",
+     "reglas": [
+      [
+       "Asesino",
+       "una miniatura con la Marca Menor de Caín tiene la Palabra Clave -1 DADO DE HERIDA."
+      ]
+     ]
+    },
+    {
+     "nombre": "Andar de Langosta",
+     "en": "Locust Gait",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "VUELO",
+     "reglas": [
+      [
+       "Vuelo de Imitación",
+       "cambia a 6\"/Vuelo la Característica de Movimiento de una miniatura que tenga el Andar de Langosta."
+      ]
+     ]
+    },
+    {
+     "nombre": "Pernach Ruinoso",
+     "en": "Ruinous Pernach",
+     "tipo": "2 Manos",
+     "alcance": "C/C",
+     "claves": "+1 MODIFICADOR DE HERIDA, PESADO",
+     "reglas": [
+      [
+       "Placa Aplastada",
+       "si el primer Ataque Cuerpo a Cuerpo que hace una miniatura durante su Activación usa el Pernach Ruinoso, añade la Palabra Clave PERFORANTE a cada Ataque Cuerpo a Cuerpo posterior que haga contra el mismo objetivo durante esa Activación."
+      ]
+     ]
+    },
+    {
+     "nombre": "Lanza de Apolión",
+     "en": "Spear of Apollyon",
+     "tipo": "2 Manos",
+     "alcance": "C/C",
+     "claves": "+2 DADOS DE HERIDA, BLOQUEO, APARATOSO, FUEGO",
+     "reglas": [
+      [
+       "ACCIÓN Desgarrar el Mundo",
+       "una miniatura con una Lanza de Apolión puede realizar durante su Activación una ACCIÓN de Desgarrar el Mundo en lugar de una ACCIÓN de Combate. Si lo hace, mide una línea recta de 1 mm de ancho y hasta 12\" de largo desde la miniatura que realiza la ACCIÓN hasta un punto del campo de batalla, de una pieza de terreno o de la peana de una miniatura que también esté en su Línea de Visión. Después, retira cualquier número de MARCADORES DE PECADO de miniaturas amigas y tira un número de D6 igual al de MARCADORES DE PECADO retirados. Elige un D6 tirado, asígnalo a una miniatura (amiga o enemiga) que toque la línea (incluida la miniatura atacante) y coloca junto a ella un número de MARCADORES DE SANGRE igual al resultado del D6 elegido. Repite esto con cada D6 tirado hasta que te quedes sin dados o hasta que todas las miniaturas que toque la línea tengan asignado un D6. Ten en cuenta que al menos un D6 tirado se debe asignar a la miniatura atacante."
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [
+    {
+     "nombre": "Furia Ciega",
+     "en": "Blind Rage",
+     "coste": 10,
+     "moneda": "d",
+     "clase": "Capacidad",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "texto": [
+      [
+       "",
+       "Con una presteza nacida de la pura furia, esta criatura puede moverse a una velocidad asombrosa. Añade +1 DADO a la Tirada de Éxito Arriesgada de una miniatura con esta Capacidad Goética que esté realizando una ACCIÓN de Carrera."
+      ]
+     ],
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Carga de Odio",
+     "en": "Charge of Hatred",
+     "coste": 10,
+     "moneda": "d",
+     "clase": "Capacidad",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "texto": [
+      [
+       "",
+       "Prácticamente no hay escapatoria del odio de esta criatura. Cuando una miniatura con esta Capacidad Goética realice una ACCIÓN de Carga, no obtiene Bonificación de Carga (no la tires), pero cuenta como si tuviera una Característica de Movimiento de 12\" para el movimiento de carga. Además, si declara como objetivo de la carga a una miniatura enemiga distinta de la más cercana en su Línea de Visión, debes hacer de inmediato una Tirada de Éxito Arriesgada por ella antes de hacer el movimiento de carga. Si es un Éxito o un Éxito Crítico, puede hacer el movimiento de carga con normalidad."
+      ]
+     ],
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Deshacer la Creación",
+     "en": "Undo Creation",
+     "coste": 30,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 3)",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "texto": [
+      [
+       "",
+       "La Cabeza de la Serpiente de la Ira solo ansía una cosa: ver bañado en fuego infernal todo lo que ha hecho el Dios-Tirano. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, elige 1 pieza de terreno a 12\" o menos del lanzador, en su Línea de Visión, que mida como máximo 8\" por 8\". Esa pieza de terreno obtiene la Palabra Clave TERRENO PELIGROSO (FUEGO) durante el resto de la partida."
+      ]
+     ],
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    }
+   ],
+   "limites": {
+    "Pretor": [
+     0,
+     1
+    ],
+    "Hechicero": [
+     0,
+     1
+    ],
+    "Caballeros Infernales": [
+     0,
+     3
+    ],
+    "Cazador del Sendero de la Mano Izquierda": [
+     0,
+     1
+    ],
+    "Desdichados de la Corte": [
+     0,
+     null
+    ],
+    "Langostas del Pozo": [
+     0,
+     5
+    ],
+    "Demonios del Yugo": [
+     0,
+     null
+    ],
+    "Santo Profanado": [
+     0,
+     1
+    ]
+   },
+   "excluir": [],
+   "notasReclutamiento": [
+    [
+     "Pretor",
+     "una Banda de la Silla Curul de Hierro de la Ira debe incluir un Pretor o un Hechicero, y puede incluir a ambos."
+    ],
+    [
+     "Hechicero",
+     "una Banda de la Silla Curul de Hierro de la Ira debe incluir un Pretor o un Hechicero, y puede incluir a ambos."
+    ],
+    [
+     "Desdichados de la Corte",
+     "el número de miniaturas con la Palabra Clave DEMONÍACO de la Banda debe superar al de Desdichados de la Corte."
+    ],
+    [
+     "Langostas del Pozo",
+     "las Langostas del Pozo de una Banda de la Silla Curul de Hierro de la Ira sustituyen la Palabra Clave METRALLA de su capacidad Aguijones de Insecto por la Palabra Clave FUEGO, y pueden tener la capacidad ACCIÓN Escupitajo Infernal con un coste de +10 ♛ cada una:"
+    ],
+    [
+     "Demonios del Yugo",
+     "los Demonios del Yugo de una Banda de la Silla Curul de Hierro de la Ira que no lleven Bozal de Contención tienen la Palabra Clave ANULA TERRENO DIFÍCIL y la capacidad Iracundo:"
+    ],
+    [
+     "Santo Profanado",
+     "los Santos Profanados de una Banda de la Silla Curul de Hierro de la Ira sustituyen la capacidad Aura de Pecado por la capacidad Calor Hirviente:"
+    ]
+   ]
+  },
+  {
+   "id": "pereza",
+   "nombre": "El Lecho de Seda de la Pereza",
+   "en": "The Silk Bed of Sloth",
+   "reglas": [
+    [
+     "",
+     "Las siguientes reglas especiales se aplican a una Banda del Lecho de Seda de la Pereza, además de las que se aplican a las Bandas de la Corte de la Serpiente de Siete Cabezas."
+    ],
+    [
+     "Taedium Operandi",
+     "una Banda del Lecho de Seda de la Pereza no tiene la regla especial Sufrimiento Mortal. Una vez por Activación, cuando una miniatura amiga con la Palabra Clave DEMONÍACO fuera a hacer una Tirada de Éxito, puedes cambiarla por una Tirada de Éxito Arriesgada y colocar 1 MARCADOR DE PECADO junto a esa miniatura, o 2 MARCADORES DE PECADO si tiene la Palabra Clave ÉLITE."
+    ],
+    [
+     "Mente de Morfeo",
+     "durante la Fase de Iniciativa de cada Turno, cuando fueras a tener la Iniciativa, puedes decidir dársela a tu adversario. Si lo haces, elige una de las miniaturas de ese adversario en el campo de batalla. La miniatura elegida no puede ser la primera que tu adversario Active este Turno."
+    ]
+   ],
+   "armeria": [
+    {
+     "nombre": "Arcabuz",
+     "en": "Arquebus",
+     "cat": "Armas a Distancia",
+     "coste": 8,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Trabuco",
+     "en": "Blunderbuss",
+     "cat": "Armas a Distancia",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Mosquete de Mecha Desidiano",
+     "en": "Desidian Matchlock",
+     "cat": "Armas a Distancia",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Gatling Demoníaca",
+     "en": "Fiendbound Gatling Gun",
+     "cat": "Armas a Distancia",
+     "coste": 20,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Lanzallamas",
+     "en": "Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 30,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Lanzallamas Pesado",
+     "en": "Heavy Flamethrower",
+     "cat": "Armas a Distancia",
+     "coste": 55,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Fusil Ofidio",
+     "en": "Ophidian Rifle",
+     "cat": "Armas a Distancia",
+     "coste": 25,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Pistola",
+     "en": "Pistol",
+     "cat": "Armas a Distancia",
+     "coste": 6,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cañón de Asalto Serpiente",
+     "en": "Serpent Assault Gun",
+     "cat": "Armas a Distancia",
+     "coste": 45,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Escopeta",
+     "en": "Shotgun",
+     "cat": "Armas a Distancia",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Cadena Atormentadora",
+     "en": "Tormentor Chain",
+     "cat": "Armas a Distancia",
+     "coste": 3,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales y Santo Profa-nado, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales",
+      "Santo Profa-nado"
+     ]
+    },
+    {
+     "nombre": "Mangual/Flagelo",
+     "en": "Flail/Scourge",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Gran Martillo/Mazo",
+     "en": "Great Hammer/Maul",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Gran Espada/Hacha",
+     "en": "Great Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 12,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Decapitador",
+     "en": "Headtaker",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Hoja Infernal",
+     "en": "Hellblade",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 3",
+     "limite": 3
+    },
+    {
+     "nombre": "Mangual de Doncella de Hierro",
+     "en": "Iron Maiden Flail",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "g",
+     "restr": "Solo Caballeros Infernales, Límite: 2",
+     "limite": 2,
+     "solo": [
+      "Caballeros Infernales"
+     ]
+    },
+    {
+     "nombre": "Espada Malebranche",
+     "en": "Malebranche Sword",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 35,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Arma de Asta",
+     "en": "Polearm",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 7,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Espada/Hacha",
+     "en": "Sword/Axe",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 4,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Instrumento de Tortura",
+     "en": "Torture Instrument",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo DEMONÍACO",
+     "solo": [
+      "DEMONÍACO"
+     ]
+    },
+    {
+     "nombre": "Porra de Trinchera",
+     "en": "Trench Club",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 3,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Cuchillo de Trinchera",
+     "en": "Trench Knife",
+     "cat": "Armas Cuerpo a Cuerpo",
+     "coste": 1,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas de Gas",
+     "en": "Gas Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Granadas Incendiarias",
+     "en": "Incendiary Grenades",
+     "cat": "Granadas",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Límite: 2",
+     "limite": 2
+    },
+    {
+     "nombre": "Fauces de Hierro",
+     "en": "Jaws of Iron",
+     "cat": "Granadas",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo",
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Escudo de Trinchera",
+     "en": "Trench Shield",
+     "cat": "Escudos",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Combo de Escudo",
+     "comboEscudo": true
+    },
+    {
+     "nombre": "Armadura Reforzada",
+     "en": "Reinforced Armour",
+     "cat": "Armaduras",
+     "coste": 40,
+     "moneda": "d",
+     "restr": "Solo ÉLITE",
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Armadura Estándar",
+     "en": "Standard Armour",
+     "cat": "Armaduras",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Recipiente Ctónico",
+     "en": "Chthonic Vessel",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Casco de Combate",
+     "en": "Combat Helmet",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Tocado",
+     "tocado": true
+    },
+    {
+     "nombre": "Corona de Fuego Infernal",
+     "en": "Crown of Hellfire",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Solo ÉLITE y Langostas del Pozo",
+     "solo": [
+      "ÉLITE",
+      "Langostas del Pozo"
+     ]
+    },
+    {
+     "nombre": "Flor de Lytos",
+     "en": "Flower of Lytos",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Máscara de Gas",
+     "en": "Gas Mask",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Munición Incendiaria",
+     "en": "Incendiary Ammunition",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Instrumento Musical",
+     "en": "Musical Instrument",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Bozal de Contención",
+     "en": "Restraining Muzzle",
+     "cat": "Equipo",
+     "coste": 10,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo, Límite: 3",
+     "limite": 3,
+     "solo": [
+      "Demonios del Yugo"
+     ]
+    },
+    {
+     "nombre": "Pala",
+     "en": "Shovel",
+     "cat": "Equipo",
+     "coste": 5,
+     "moneda": "d",
+     "restr": "Solo Demonios del Yugo y Desdichados de la Corte",
+     "solo": [
+      "Demonios del Yugo",
+      "Desdichados de la Corte"
+     ]
+    },
+    {
+     "nombre": "Sudario de Balac",
+     "en": "Shroud of Balak",
+     "cat": "Equipo",
+     "coste": 50,
+     "moneda": "d",
+     "restr": "Solo Hechicero",
+     "solo": [
+      "Hechicero"
+     ]
+    },
+    {
+     "nombre": "Bandera de Tropa",
+     "en": "Troop Flag",
+     "cat": "Equipo",
+     "coste": 1,
+     "moneda": "g",
+     "restr": "Límite: 1",
+     "limite": 1
+    },
+    {
+     "nombre": "Reliquia Impía",
+     "en": "Unholy Relic",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "Baratija Impía",
+     "en": "Unholy Trinket",
+     "cat": "Equipo",
+     "coste": 15,
+     "moneda": "d",
+     "restr": ""
+    },
+    {
+     "nombre": "La Cuerda de Iscariote",
+     "en": "Iscariot's Rope",
+     "cat": "Equipo",
+     "coste": 2,
+     "moneda": "g",
+     "restr": "Solo ÉLITE, Límite: 1",
+     "limite": 1,
+     "solo": [
+      "ÉLITE"
+     ]
+    }
+   ],
+   "armeriaCompleta": true,
+   "propios": [
+    {
+     "nombre": "Mosquete de Mecha Desidiano",
+     "en": "Desidian Matchlock",
+     "tipo": "1 Mano",
+     "alcance": "12\"/C/C",
+     "claves": "PISTOLA",
+     "reglas": [
+      [
+       "A Medio Amartillar",
+       "añade +1 MODIFICADOR DE HERIDA a las tiradas hechas con esta arma si el objetivo ya ha sido Activado este Turno."
+      ]
+     ]
+    },
+    {
+     "nombre": "Flor de Lytos",
+     "en": "Flower of Lytos",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "CONSUMIBLE",
+     "reglas": [
+      [
+       "Comedor de Loto",
+       "una miniatura con una Flor de Lytos puede usarla cuando realice una ACCIÓN de Carga. Si lo hace, después de tirar la Bonificación de Carga, no muevas a la miniatura que carga. En su lugar, el objetivo de la carga hace un movimiento forzado de un número de pulgadas de hasta\nla Característica de Movimiento de la que carga más la Bonificación de Carga obtenida, con la miniatura que come la Flor de Lytos como objetivo. Si para acercarse lo más posible a la miniatura que come la Flor debe mover a 1\" o menos de un enemigo, hacer un movimiento de retirada, atravesar terreno Peligroso, Escalar, Saltar o Saltar hacia abajo, debe hacerlo. La miniatura que come la Flor de Lytos sigue contando como si cargara a efectos de otras reglas (p. ej., la Palabra Clave BLOQUEO, las Gestas Gloriosas, etc.). (N. del T.: el original dice «its Movement Characteristic», ambiguo; se interpreta como la Característica de la miniatura que carga.)"
+      ]
+     ]
+    },
+    {
+     "nombre": "La Cuerda de Iscariote",
+     "en": "Iscariot's Rope",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "CONSUMIBLE",
+     "reglas": [
+      [
+       "Desconvocar",
+       "una miniatura con La Cuerda de Iscariote puede usarla para Desconvocarse en cualquier momento de la partida entre ACCIONES, incluso durante la Activación de otra miniatura. Si lo hace, la miniatura se deja a sí misma Fuera de Combate. Durante el siguiente Paso de Trauma, se la trata como si hubiera sacado un resultado de Recuperación Completa en la Tabla de Traumas."
+      ]
+     ]
+    },
+    {
+     "nombre": "Sudario de Balac",
+     "en": "Shroud of Balak",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "DURO",
+     "reglas": [
+      [
+       "Trama de Weltschmerz",
+       "una miniatura con el Sudario de Balac no puede realizar ACCIONES de Carrera. Además, si solo ha realizado una vez la ACCIÓN de Lanzar Hechizo durante su Activación, puede realizar otra ACCIÓN de Lanzar Hechizo para lanzar el mismo Hechizo Goético por segunda vez (debe pagar el coste del hechizo cada vez, como es normal). Si lo hace, no puede volver a realizar la ACCIÓN de Lanzar Hechizo durante el resto de esa Activación."
+      ]
+     ]
+    }
+   ],
+   "unidades": [],
+   "poderes": [
+    {
+     "nombre": "Encanto de Acedia",
+     "en": "Charm of Acedia",
+     "coste": 15,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 1)",
+     "restr": "Solo ÉLITE",
+     "texto": [
+      [
+       "",
+       "La forma más segura de triunfar es ni siquiera intentarlo. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, la próxima vez que fueras a hacer una Tirada de Éxito o una Tirada de Éxito Arriesgada por el lanzador en esta Activación, es automáticamente un Éxito. No hagas la Tirada de Éxito."
+      ]
+     ],
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Daemonium Meridianum",
+     "en": "Daemonium Meridianum",
+     "coste": 20,
+     "moneda": "d",
+     "clase": "Capacidad",
+     "restr": "Solo ÉLITE, Límite: Es",
+     "texto": [
+      [
+       "",
+       "imposible acercarse a este guerrero infernal con energía o entusiasmo. Las miniaturas enemigas tratan el terreno Abierto o Peligroso a 6\" o menos de una miniatura con esta Capacidad Goética como si tuviera la Palabra Clave TERRENO DIFÍCIL."
+      ]
+     ],
+     "solo": [
+      "ÉLITE"
+     ]
+    },
+    {
+     "nombre": "Mirada Desapasionada",
+     "en": "Dispassionate Gaze",
+     "coste": 15,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 1)",
+     "restr": "Solo Caballeros Infernales",
+     "texto": [
+      [
+       "",
+       "Tan opresiva es la melancólica presencia de los caballeros de Acedia que hasta un simple acto se siente cataclísmicamente vacío. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo. Si lo haces, elige como objetivo una miniatura enemiga a 12\" o menos del lanzador y en su Línea de Visión. Coloca 1 MARCADOR DE SANGRE junto a la miniatura objetivo, o 2 MARCADORES DE SANGRE si ya ha sido Activada este Turno."
+      ]
+     ],
+     "solo": [
+      "Caballeros Infernales"
+     ]
+    },
+    {
+     "nombre": "Flecha de la Entropía",
+     "en": "Entropy's Arrow",
+     "coste": 15,
+     "moneda": "d",
+     "clase": "Hechizo (Coste 2)",
+     "restr": "Solo ÉLITE, Límite: 3",
+     "texto": [
+      [
+       "",
+       "La urgencia es una trampa tendida a quienes carecen de perspectiva. Debes realizar una ACCIÓN de Lanzar Hechizo con el lanzador para que lance este hechizo, y debe ser la primera ACCIÓN que realice el lanzador durante su Activación. Si lo hace, termina de inmediato la Activación de esta miniatura. Después, cuando todas las demás miniaturas amigas hayan sido Activadas este Turno, puedes Activar a esta miniatura como si no hubiera sido Activada ya. Si más de una miniatura amiga lanza este hechizo durante un Turno, elige cuál de las que lo han lanzado Activas, y sigue alternando Activaciones con tu adversario con normalidad."
+      ]
+     ],
+     "limite": 3,
+     "solo": [
+      "ÉLITE"
+     ]
+    }
+   ],
+   "limites": {
+    "Pretor": [
+     0,
+     1
+    ],
+    "Hechicero": [
+     1,
+     1
+    ],
+    "Caballeros Infernales": [
+     0,
+     3
+    ],
+    "Cazador del Sendero de la Mano Izquierda": [
+     0,
+     1
+    ],
+    "Desdichados de la Corte": [
+     0,
+     null
+    ],
+    "Langostas del Pozo": [
+     0,
+     3
+    ],
+    "Demonios del Yugo": [
+     0,
+     null
+    ],
+    "Santo Profanado": [
+     0,
+     1
+    ]
+   },
+   "excluir": [],
+   "notasReclutamiento": [
+    [
+     "Caballeros Infernales",
+     "los Caballeros Infernales de una Banda del Lecho de Seda de la Pereza tienen la capacidad Caballero Brujo:"
+    ],
+    [
+     "Cazador del Sendero de la Mano Izquierda",
+     "a una Banda del Lecho de Seda de la Pereza le cuesta 5 ☼ reclutar un Cazador del Sendero de la Mano Izquierda (no cuesta ♛)."
+    ],
+    [
+     "Desdichados de la Corte",
+     "el número de miniaturas con la Palabra Clave DEMONÍACO de la Banda debe superar al de Desdichados de la Corte."
+    ],
+    [
+     "Demonios del Yugo",
+     "los Demonios del Yugo de una Banda del Lecho de Seda de la Pereza que no lleven Bozal de Contención tienen la capacidad Perezoso:"
+    ],
+    [
+     "Santo Profanado",
+     "los Santos Profanados de una Banda del Lecho de Seda de la Pereza pueden usar una de las manos destinadas a un Arma Cuerpo a Cuerpo de 1 Mano para tener en su lugar un Mosquete de Mecha Desidiano, y sustituyen la capacidad Aura de Pecado por la capacidad Niebla Soporífera:"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,922 @@
+{
+ "id": "procesion",
+ "nombre": "La Procesión de la Sagrada Aflicción",
+ "en": "The Procession of the Sacred Affliction",
+ "clave": "PEREGRINO",
+ "alineamiento": "Fiel",
+ "crear": "Las Bandas de la Procesión de la Sagrada Aflicción son Fieles y usan la Palabra Clave de Facción PEREGRINO (salvo que se indique otra cosa).",
+ "reglas": [
+  [
+   "",
+   "Las siguientes reglas especiales se aplican a una Banda de la Procesión de la Sagrada Aflicción, incluidas todas sus Variantes de Banda:"
+  ],
+  [
+   "Piedras de Molino Castigadoras",
+   "añade +1 DADO DE HERIDA a los Ataques Cuerpo a Cuerpo hechos por miniaturas de una Procesión de la Sagrada Aflicción si el objetivo está Derribado. Ten en cuenta que esta bonificación se suma al modificador de +1 Dado de Herida que se aplica normalmente cuando un objetivo está Derribado, para un total de +2 DADOS DE HERIDA a la tirada."
+  ],
+  [
+   "Ira de Dios",
+   "hasta 1 Castigador Lazarista, Peregrino Leproso o Mártir Penitente puede tener la regla especial Ira de Dios con un coste de 15 ♛. Nunca se colocan MARCADORES DE SANGRE junto a una miniatura con esta regla especial, que además tiene la Palabra Clave ANULA MIEDO. No puede ser Quebrada en la Rueda por un Santuario Anacoreta. Una miniatura con la regla especial Ira de Dios no puede tener Armas a Distancia ni Armadura (puede tener un Escudo). Además, cambia a 32 mm el tamaño de su peana."
+  ]
+ ],
+ "armeria": [
+  {
+   "nombre": "Pistola Automática",
+   "en": "Automatic Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Trabuco",
+   "en": "Blunderbuss",
+   "cat": "Armas a Distancia",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Fusil de Cerrojo",
+   "en": "Bolt-Action Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Lanzallamas",
+   "en": "Flamethrower",
+   "cat": "Armas a Distancia",
+   "coste": 30,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta†, Límite: 2",
+   "limite": 2,
+   "bayoneta": true
+  },
+  {
+   "nombre": "Mosquete",
+   "en": "Musket",
+   "cat": "Armas a Distancia",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Pistola",
+   "en": "Pistol",
+   "cat": "Armas a Distancia",
+   "coste": 6,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cañón de Barca",
+   "en": "Punt Gun",
+   "cat": "Armas a Distancia",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Fusil Semiautomático",
+   "en": "Semi-Automatic Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Escopeta",
+   "en": "Shotgun",
+   "cat": "Armas a Distancia",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Fusil de Francotirador",
+   "en": "Sniper Rifle",
+   "cat": "Armas a Distancia",
+   "coste": 2,
+   "moneda": "g",
+   "restr": ""
+  },
+  {
+   "nombre": "Subfusil",
+   "en": "Submachine Gun",
+   "cat": "Armas a Distancia",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Enganche de Bayoneta, Combo de Escu-do",
+   "bayoneta": true
+  },
+  {
+   "nombre": "Martillo Antitanque",
+   "en": "Anti-Tank Hammer",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 35,
+   "moneda": "d",
+   "restr": "Límite: 3",
+   "limite": 3
+  },
+  {
+   "nombre": "Bayoneta",
+   "en": "Bayonet",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 2,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Mangual/Flagelo",
+   "en": "Flail/Scourge",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Gran Mangual/Flagelo",
+   "en": "Great Flail/Scourge",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 3",
+   "limite": 3
+  },
+  {
+   "nombre": "Gran Martillo/Mazo",
+   "en": "Great Hammer/Maul",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Gran Espada/Hacha",
+   "en": "Great Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 12,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Misericordia",
+   "en": "Misericordia",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Arma de Asta",
+   "en": "Polearm",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 7,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Espada/Hacha",
+   "en": "Sword/Axe",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 4,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Porra de Trinchera",
+   "en": "Trench Club",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cuchillo de Trinchera",
+   "en": "Trench Knife",
+   "cat": "Armas Cuerpo a Cuerpo",
+   "coste": 1,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Granadas Incendiarias",
+   "en": "Incendiary Grenades",
+   "cat": "Granadas",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cóctel Molotov",
+   "en": "Molotov Cocktail",
+   "cat": "Granadas",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Cruz de Guerra",
+   "en": "Warcross",
+   "cat": "Granadas",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Escudo de Icono Sagrado",
+   "en": "Holy Icon Shield",
+   "cat": "Escudos",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Escudo de Trinchera",
+   "en": "Trench Shield",
+   "cat": "Escudos",
+   "coste": 10,
+   "moneda": "d",
+   "restr": "Combo de Escudo",
+   "comboEscudo": true
+  },
+  {
+   "nombre": "Armadura de Iconos Sagrados",
+   "en": "Holy Icon Armour",
+   "cat": "Armaduras",
+   "coste": 30,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Vestiduras Harapientas",
+   "en": "Ragged Vestments",
+   "cat": "Armaduras",
+   "coste": 10,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Armadura Reforzada",
+   "en": "Reinforced Armour",
+   "cat": "Armaduras",
+   "coste": 40,
+   "moneda": "d",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Armadura Estándar",
+   "en": "Standard Armour",
+   "cat": "Armaduras",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Campanas de Protección",
+   "en": "Bells of Warding",
+   "cat": "Equipo",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Solo ÉLITE, Límite: 1",
+   "limite": 1,
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Icono Bendito",
+   "en": "Blessed Icon",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Piedra de Molino Bendita",
+   "en": "Blessed Millstone",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": "Solo Peregrinos Leprosos, Límite: 2",
+   "limite": 2,
+   "solo": [
+    "Peregrinos Leprosos"
+   ]
+  },
+  {
+   "nombre": "Santuario de Campaña",
+   "en": "Field Shrine",
+   "cat": "Equipo",
+   "coste": 2,
+   "moneda": "g",
+   "restr": ""
+  },
+  {
+   "nombre": "Máscara de Gas",
+   "en": "Gas Mask",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Reliquia Sagrada",
+   "en": "Holy Relic",
+   "cat": "Equipo",
+   "coste": 2,
+   "moneda": "g",
+   "restr": "Solo ÉLITE",
+   "solo": [
+    "ÉLITE"
+   ]
+  },
+  {
+   "nombre": "Munición Incendiaria",
+   "en": "Incendiary Ammunition",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Píldoras de Martirio",
+   "en": "Martyrdom Pills",
+   "cat": "Equipo",
+   "coste": 20,
+   "moneda": "d",
+   "restr": "Límite: 3",
+   "limite": 3
+  },
+  {
+   "nombre": "Botiquín",
+   "en": "Medi-kit",
+   "cat": "Equipo",
+   "coste": 5,
+   "moneda": "d",
+   "restr": ""
+  },
+  {
+   "nombre": "Kit de Montañero",
+   "en": "Mountaineer Kit",
+   "cat": "Equipo",
+   "coste": 3,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Instrumento Musical",
+   "en": "Musical Instrument",
+   "cat": "Equipo",
+   "coste": 15,
+   "moneda": "d",
+   "restr": "Límite: 1",
+   "limite": 1
+  },
+  {
+   "nombre": "Filacteria del Penitente",
+   "en": "Penitent's Phylactery",
+   "cat": "Equipo",
+   "coste": 12,
+   "moneda": "d",
+   "restr": "Límite: 2",
+   "limite": 2
+  },
+  {
+   "nombre": "Bandera de Tropa",
+   "en": "Troop Flag",
+   "cat": "Equipo",
+   "coste": 1,
+   "moneda": "g",
+   "restr": "Límite: 1",
+   "limite": 1
+  }
+ ],
+ "propios": [
+  {
+   "nombre": "Campanas de Protección",
+   "en": "Bells of Warding",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "EN MANO, LÍDER",
+   "reglas": [
+    [
+     "Llamada de Reunión",
+     "añade +1 DADO a las Tiradas de Éxito Arriesgadas de las miniaturas amigas que estén realizando una ACCIÓN de Carrera a 4\" o menos de una o más miniaturas con Campanas de Protección. Una miniatura a 4\" o menos de un Instrumento Musical no se beneficia de este efecto."
+    ]
+   ]
+  },
+  {
+   "nombre": "Piedra de Molino Bendita",
+   "en": "Blessed Millstone",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "–",
+   "reglas": [
+    [
+     "Cargado de Pecado",
+     "resta 1\" a la Característica de Movimiento de una miniatura con una Piedra de Molino Bendita, pero añade +2 DADOS DE HERIDA por la regla especial Piedras de Molino Castigadoras en lugar del +1 DADO DE HERIDA habitual. Si la miniatura deja a un enemigo Fuera de Combate con un Ataque Cuerpo a Cuerpo, a elección del jugador puede librarse del peso aplastante de la Piedra de Molino Bendita, recuperar toda su Característica de Movimiento más 1\" adicional (la libertad de un alma aligerada) y usar con normalidad desde entonces la regla especial Piedras de Molino Castigadoras. Tras la batalla puedes devolver la Piedra a la miniatura o concedérsela a otra miniatura de la Banda. (N. del T.: el original llama aquí a la regla «Crushing Millstones» la primera vez; se refiere a «Punishing Millstones».)"
+    ]
+   ]
+  },
+  {
+   "nombre": "Gran Mangual/Flagelo",
+   "en": "Great Flail/Scourge",
+   "tipo": "2 Manos",
+   "alcance": "C/C",
+   "claves": "+1 DADO, +1 DADO DE HERIDA, APARATOSO, PESADO",
+   "reglas": []
+  },
+  {
+   "nombre": "Armadura de Iconos Sagrados",
+   "en": "Holy Icon Armour",
+   "tipo": "Armadura",
+   "alcance": "–",
+   "claves": "-1 MODIFICADOR DE HERIDA, IMPENETRABLE",
+   "reglas": []
+  },
+  {
+   "nombre": "Filacteria del Penitente",
+   "en": "Penitent's Phylactery",
+   "tipo": "Equipo",
+   "alcance": "–",
+   "claves": "–",
+   "reglas": [
+    [
+     "Repudio del Pecado",
+     "cuando una miniatura con una Filacteria del Penitente haga un Ataque Cuerpo a Cuerpo que impacte a una miniatura con la Palabra Clave HEREJE, LA CORTE o GRIAL NEGRO, coloca 1 MARCADOR DE SANGRE adicional junto a la miniatura impactada después de hacer la Tirada de Herida (aunque la Tirada de Herida sea Sin Efecto)."
+    ]
+   ]
+  },
+  {
+   "nombre": "Cañón de Barca",
+   "en": "Punt Gun",
+   "tipo": "2 Manos",
+   "alcance": "18\"",
+   "claves": "+1 DADO, +1 DADO DE HERIDA, PESADO, ESCOPETA, METRALLA",
+   "reglas": [
+    [
+     "Sobrecarga",
+     "antes de hacer un Ataque a Distancia con una miniatura armada con un Cañón de Barca, puedes decir que Sobrecargará el arma. Para hacerlo, la miniatura debe tener la Palabra Clave FUERTE o estar en contacto de peana con una miniatura amiga. Un Ataque a Distancia Sobrecargado obtiene las Palabras Clave EXPLOSIÓN 3\" y RECARGA. Después de realizarlo, coloca 1 MARCADOR DE SANGRE junto a la miniatura que hizo el ataque, y su Activación termina de inmediato."
+    ]
+   ]
+  },
+  {
+   "nombre": "Vestiduras Harapientas",
+   "en": "Ragged Vestments",
+   "tipo": "Armadura",
+   "alcance": "–",
+   "claves": "–",
+   "reglas": [
+    [
+     "Salto de Fe",
+     "añade +1 DADO a la Tirada de Éxito Arriesgada cuando una miniatura con Vestiduras Harapientas Escale, Salte, haga una Carga en Picado o realice una ACCIÓN de Carrera, siempre que no tenga un Escudo ni Armas con la Palabra Clave PESADO."
+    ]
+   ]
+  },
+  {
+   "nombre": "Cruz de Guerra",
+   "en": "Warcross",
+   "tipo": "Granada",
+   "alcance": "8\"",
+   "claves": "ASALTO, IGNORA LARGO ALCANCE",
+   "reglas": []
+  }
+ ],
+ "unidades": [
+  {
+   "nombre": "Profeta Lazarista",
+   "en": "Lazarist Prophet",
+   "min": 1,
+   "max": 1,
+   "coste": 90,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+2 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Una Banda de la Sagrada Aflicción debe incluir 1 Profeta Lazarista. A los Profetas Lazaristas que llegan a dirigir las Procesiones de la Sagrada Aflicción no los mueven el deseo ni su propio sentido del destino. Ninguno de aquellos a quienes los afligidos llaman «Padre» se propuso jamás seguir esa senda. Quienquiera que fuese antes el profeta, el giro de la Rota Fortunae, la rueda de la fortuna, y la Voluntad de Dios han obrado en él a conciencia, y lo han afligido en cuerpo y mente. Solo cuando se han desprendido de todo rastro de tesoros terrenales y de todo Orgullo por su antigua existencia perciben de verdad y predican las enseñanzas de san Lázaro: el amor infinito de Dios y Su poder sobre la muerte, y cómo el Señor trae nueva vida incluso cuando toda esperanza parece perdida.",
+   "pertrechos": "un Profeta Lazarista puede tener cualquier Pertrecho de las Tablas de Armería de la Procesión de la Sagrada Aflicción.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "ACCIÓN Don del Sacramento",
+     "cuando Actives a un Profeta Lazarista, puede realizar una ACCIÓN de Don del Sacramento como parte de la Activación. Si lo hace, haz una Tirada de Éxito por la miniatura. Si es un Éxito, retira 1 MARCADOR DE SANGRE o 1 MARCADOR DE INFECCIÓN de una miniatura amiga a 6\" o menos del Profeta Lazarista. Si es un Éxito Crítico, retira 3 MARCADORES DE SANGRE o 3 MARCADORES DE INFECCIÓN de una miniatura amiga a 6\" o menos del Profeta en lugar de solo 1."
+    ],
+    [
+     "ACCIÓN Altavoces",
+     "un Profeta Lazarista puede realizar una ACCIÓN de Altavoces. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura y añade +2 DADOS a la tirada. Si es un Éxito o un Éxito Crítico, todas las miniaturas amigas a 8\" o menos del Profeta Lazarista pueden hacer cada una un movimiento forzado de hasta 3\". Deben terminarlo lo más cerca posible de la miniatura enemiga más cercana que les fuera visible al inicio del movimiento. Este movimiento se puede usar para llevar una miniatura a 1\" o menos de una miniatura enemiga, en cuyo caso cuenta como si cargara. Si no hay ninguna miniatura enemiga visible, pueden mover con normalidad."
+    ],
+    [
+     "Memento Mori",
+     "la primera vez que el Profeta Lazarista sufra un resultado de Fuera de Combate en la Tabla de Heridas, trátalo como un resultado de Sin Efecto. Un Profeta Lazarista no puede tener la Palabra Clave DURO."
+    ]
+   ],
+   "claves": "PEREGRINO, ÉLITE, LÍDER"
+  },
+  {
+   "nombre": "Comulgante Lazarista",
+   "en": "Lazarist Communicant",
+   "min": 0,
+   "max": 1,
+   "coste": 100,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "-3 DADOS",
+   "cac": "+2 DADOS",
+   "arm": "0",
+   "peana": "40 mm",
+   "desc": "Un Comulgante es una estampa rara en la mayoría de las Procesiones de la Sagrada Aflicción, pues su naturaleza suele dictar que se recupere por completo de sus heridas o que muera de ellas. Sin embargo, siguen siendo criaturas de Dios, y ni aun transformada divinamente está la carne pecadora del hombre libre de un",
+   "pertrechos": "un Comulgante Lazarista tiene una Cruz o Yelmo de Comulgante (▸ véase más abajo). También puede tener cualquier Pertrecho de las Tablas de Armería de la Procesión de la Sagrada Aflicción.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Guardaespaldas",
+     "si una miniatura PEREGRINO amiga a 1\" o menos de un Comulgante Lazarista es impactada por un Ataque a Distancia o un Ataque Cuerpo a Cuerpo, puedes decir que el Comulgante recibirá el impacto. Si lo haces, haz la Tirada de Herida por el Comulgante en lugar de por el objetivo original. Esta capacidad no se puede usar contra ataques que alcancen a varias miniaturas a la vez, como los que tienen la Palabra Clave EXPLOSIÓN o un ataque hecho con un Cañón de Llamas [Flame Cannon]."
+    ]
+   ],
+   "claves": "PEREGRINO, ÉLITE, POTENCIAL LIMITADO, REGENERACIÓN 1, FUERTE, DURO",
+   "propios": [
+    {
+     "nombre": "Cruz o Yelmo de Comulgante",
+     "en": "Communicant Cross or Helm",
+     "tipo": "Armadura",
+     "alcance": "–",
+     "claves": "INNATO, ANULA MIEDO, ANULA GAS, ANULA METRALLA",
+     "reglas": []
+    }
+   ]
+  },
+  {
+   "nombre": "Castigador Lazarista",
+   "en": "Lazarist Castigator",
+   "min": 0,
+   "max": 1,
+   "coste": 50,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "32 mm",
+   "desc": "Los Castigadores Lazaristas asumen el papel de árbitros en una Procesión de la Sagrada Aflicción. Su oído recoge la confesión, su mirada lo juzga todo y su mano sopesa si los peregrinos llevan la carga proporcional a su peso personal de pecado. Si es demasiado grande, el Castigador se encargará de aligerarla; si es demasiado pequeña, asignará al pecador un peso adicional apropiado en piedras para que lo lleve colgado del cuello. En la batalla, el Castigador suele recordar a los peregrinos su deber, para con Dios y para con los demás, de superar sus tribulaciones y arrojar sus cargas en torno al cuello de los enemigos de Dios.",
+   "pertrechos": "un Castigador Lazarista puede tener cualquier Pertrecho de las Tablas de Armería de la Procesión de la Sagrada Aflicción.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "ACCIÓN Ortodoxia Impuesta",
+     "un Castigador Lazarista puede realizar una ACCIÓN de Ortodoxia Impuesta. Si lo hace, haz una Tirada de Éxito Arriesgada por la miniatura y añade +1 DADO a la tirada. Si es un Éxito o un Éxito Crítico, todas las miniaturas amigas a 8\" o menos de un Castigador Lazarista que estén Derribadas se levantan de inmediato sin coste para su movimiento."
+    ],
+    [
+     "Látigo de Dios",
+     "cuando un Castigador Lazarista haga un Ataque Cuerpo a Cuerpo, puede tener como objetivo a una miniatura amiga a 1\" o menos en lugar de a una miniatura enemiga y, si lo hace, puede añadir -1 DADO DE HERIDA a la Tirada de Herida. Aparta un D6 cada vez que un Castigador Lazarista ataque a una miniatura amiga y la deje Fuera de Combate con un Ataque Cuerpo a Cuerpo. La próxima vez que la Banda del Castigador se vea obligada a hacer un Chequeo de Moral, cada D6 apartado añade +1 DADO a la tirada y después se descarta."
+    ],
+    [
+     "Fuerza de Fanático",
+     "un Castigador Lazarista puede tener la Palabra Clave FUERTE con un coste de +5 ♛."
+    ]
+   ],
+   "claves": "PEREGRINO, ÉLITE",
+   "mejoras": [
+    {
+     "nombre": "Fuerza de Fanático",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "un Castigador Lazarista puede tener la Palabra Clave FUERTE con un coste de +5 ♛."
+    }
+   ]
+  },
+  {
+   "nombre": "Peregrinos Leprosos",
+   "en": "Leper-Pilgrims",
+   "min": 0,
+   "max": null,
+   "coste": 30,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "+0 DADOS",
+   "cac": "+0 DADOS",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Los Peregrinos Leprosos proceden de todos los pueblos de la Fe y de toda condición. Los unen su Fe en Dios y en sus compañeros peregrinos para sobrellevar juntos la carga de sus aflicciones y seguir la senda que el Señor les ha trazado. El momento de la redención es ahora, no mañana.",
+   "pertrechos": "un Peregrino Leproso puede tener cualquier Pertrecho de las Tablas de Armería de la Procesión de la Sagrada Aflicción.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Resurrección",
+     "si un Peregrino Leproso muere tras una partida (▸ véase las reglas de Campaña del Reglamento de Trench Crusade), puede ser resucitado como Mártir Penitente, con el Perfil de Mártir Penitente, por un coste de 45 ♛. Añade -1 DADO DE HERIDA a las Tiradas de Herida por un Mártir Penitente. Un Mártir Penitente conserva sus Pertrechos y, si se compró, la capacidad Fuerza de Fanático, pero pierde sus Cicatrices de Batalla, Experiencia y Avances. Las Píldoras de Martirio no tienen efecto en una miniatura de Mártir Penitente."
+    ],
+    [
+     "Fuerza de Fanático",
+     "los Peregrinos Leprosos o Mártires Penitentes pueden recibir la Palabra Clave FUERTE con un coste de +5 ♛ cada uno. No puedes tener en tu Banda más de 3 miniaturas en total con Fuerza de Fanático a la vez. Las miniaturas con Fuerza de Fanático aumentan a 32 mm el tamaño de su peana."
+    ]
+   ],
+   "claves": "PEREGRINO",
+   "mejoras": [
+    {
+     "nombre": "Fuerza de Fanático",
+     "coste": 5,
+     "moneda": "d",
+     "texto": "los Peregrinos Leprosos o Mártires Penitentes pueden recibir la Palabra Clave FUERTE con un coste de +5 ♛ cada uno. No puedes tener en tu Banda más de 3 miniaturas en total con Fuerza de Fanático a la vez. Las miniaturas con Fuerza de Fanático aumentan a 32 mm el tamaño de su peana."
+    }
+   ]
+  },
+  {
+   "nombre": "Monjas Estigmáticas",
+   "en": "Stigmatic Nuns",
+   "min": 0,
+   "max": 4,
+   "coste": 60,
+   "moneda": "d",
+   "mov": "8\"/Infantería",
+   "dist": "+1 DADO",
+   "cac": "+1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "Varias órdenes de Monjas Estigmáticas tienen vínculos con las Procesiones, y algunas hermandades están incluso bendecidas ellas mismas con la Sagrada Aflicción. A menudo se unen a las Procesiones en largas peregrinaciones y comparten sus cargas por el camino. Sus hojas afiladas y su espíritu marcial son muy bienvenidos en la batalla.",
+   "pertrechos": "una Monja Estigmática puede tener Pertrechos de las Tablas de Armería de la Procesión de la Sagrada Aflicción. Las únicas Armas a Distancia que puede tener son Pistolas Automáticas y Pistolas, y las únicas Granadas, Cruces de Guerra. No se aplican restricciones a los demás tipos de Pertrechos.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Ágil",
+     "añade +1 DADO a la Tirada de Éxito Arriesgada cuando una Monja Estigmática Escale, Salte, haga una Carga en Picado o realice una ACCIÓN de Carrera."
+    ],
+    [
+     "Estigmas Benditos",
+     "cada vez que retires un MARCADOR DE SANGRE de una Monja Estigmática gracias a la Palabra Clave REGENERACIÓN 1, coloca 1 MARCADOR DE BENDICIÓN junto a ella."
+    ]
+   ],
+   "claves": "PEREGRINO, REGENERACIÓN 1"
+  },
+  {
+   "nombre": "Prisioneros Eclesiásticos",
+   "en": "Ecclesiastic Prisoners",
+   "min": 0,
+   "max": null,
+   "coste": 20,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "-",
+   "cac": "-1 DADO",
+   "arm": "0",
+   "peana": "25 mm",
+   "desc": "A algunos se los halla más allá del don del amor de Dios o de la redención por el trabajo y la carga, de modo que buscan un último sacrificio con la esperanza de que pueda limpiar de algún modo su alma mancillada. Puede que sea un momento triste para su Procesión el haber fallado así a uno de los suyos, pero cabe la gozosa esperanza de que la descarga espiritual del Prisionero pueda al menos borrar de paso las cargas de las almas Herejes. A los Prisioneros de la Sagrada Aflicción especialmente decididos se les permite pedir un minenhelm en lugar del habitual artefacto de martirio, lo que garantiza que su último acto de redención sea verdadera y absolutamente definitivo.",
+   "pertrechos": "hasta 4 Prisioneros Eclesiásticos pueden tener un Artefacto de Martirio por 25 ♛ (▸ véase más abajo). Los que tengan un Artefacto de Martirio pueden mejorarlo a Minenhelm por 10 ♛. No pueden tener ningún otro Pertrecho.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Esperado",
+     "un Prisionero Eclesiástico que quede Fuera de Combate al activarse su Artefacto de Martirio no cuenta para el número de miniaturas de la Banda que están Fuera de Combate a efectos de Chequeos de Moral."
+    ],
+    [
+     "Manoteo Endeble",
+     "un Prisionero Eclesiástico puede hacer un Ataque Cuerpo a Cuerpo aunque no tenga un Arma Cuerpo a Cuerpo. Si lo hace, añade -1 DADO a la Tirada de Éxito."
+    ],
+    [
+     "Carrera Enloquecida",
+     "añade +1 DADO a la Tirada de Éxito Arriesgada de un Prisionero Eclesiástico que realice una ACCIÓN de Carrera."
+    ]
+   ],
+   "claves": "PEREGRINO, NO ASCENDIBLE",
+   "propios": [
+    {
+     "nombre": "Artefacto de Martirio",
+     "en": "Martyrdom Device",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "EXPLOSIÓN 3\", CONSUMIBLE, METRALLA",
+     "reglas": [
+      [
+       "ACCIÓN Detonar",
+       "un Prisionero Eclesiástico con un Artefacto de Martirio puede realizar una ACCIÓN de Detonar. Si lo hace, el Artefacto detona y no se puede volver a usar. Cuando un Artefacto de Martirio detona, todas las miniaturas (amigas o enemigas) a 3\" o menos del Prisionero Eclesiástico que realiza la ACCIÓN y en su Línea de Visión son impactadas por un Ataque a Distancia con la Palabra Clave METRALLA. Añade +1 DADO DE HERIDA a las Tiradas de Herida de las miniaturas que estén a 1\" o menos del Prisionero Eclesiástico que realiza la ACCIÓN."
+      ],
+      [
+       "Buscar el Martirio",
+       "cuando un Prisionero Eclesiástico realice una ACCIÓN de Detonar, haz una Tirada de Herida por él tirando 4D6 y sumando los 4 dados. Si un Prisionero Eclesiástico detona su Artefacto de Martirio y sobrevive a la partida, debes comprarle un nuevo Artefacto por 25 ♛ o usarlo sin él."
+      ]
+     ],
+     "coste": 25,
+     "moneda": "d"
+    },
+    {
+     "nombre": "Minenhelm",
+     "en": "Minenhelm",
+     "tipo": "Equipo",
+     "alcance": "–",
+     "claves": "INNATO",
+     "reglas": [
+      [
+       "Último Acto",
+       "añade +1 DADO DE HERIDA a las Tiradas de Herida de las miniaturas que estén a 1\" o menos de un Prisionero Eclesiástico con un Minenhelm cuando este realice una ACCIÓN de Detonar (para un total de +2 DADOS DE HERIDA en lugar de +1). Los Prisioneros Eclesiásticos que tengan un Minenhelm mueren automáticamente cuando detona su Artefacto de Martirio."
+      ],
+      [
+       "Golpe de Minenhelm",
+       "un Prisionero Eclesiástico que tenga un Minenhelm puede hacer un Ataque Cuerpo a Cuerpo aunque no tenga un Arma Cuerpo a Cuerpo."
+      ]
+     ],
+     "coste": 10,
+     "moneda": "d"
+    }
+   ]
+  },
+  {
+   "nombre": "Santuario Anacoreta",
+   "en": "Anchorite Shrine",
+   "min": 0,
+   "max": 1,
+   "coste": 140,
+   "moneda": "d",
+   "mov": "6\"/Infantería",
+   "dist": "-",
+   "cac": "+2 DADOS",
+   "arm": "-3",
+   "peana": "60 mm",
+   "desc": "En reconocimiento de su devoción suprema, los Santuarios Anacoreta tienen un significado especial para las Procesiones. El monje piloto sepultado en su interior ha asumido la carga del encierro en una máquina insensible, no solo por el bien de su propia alma, sino por el de todos los Fieles del mundo. Por ello son miembros muy celebrados, a menudo adornados con vistosas guirnaldas y cubiertos de plegarias, talismanes y recuerdos de los peregrinos. Adónde puede conducir al final la senda de un Santuario Anacoreta, solo el Todopoderoso puede decirlo; pero mientras permanezca con una Procesión, todos lo aman.",
+   "pertrechos": "un Santuario Anacoreta tiene una Maza Rompehuesos y una Rueda de Catalina (▸ véase más abajo). No puede tener ningún otro Pertrecho.",
+   "poderes": "",
+   "capacidades": [
+    [
+     "Quebrado en la Rueda",
+     "al inicio de cada partida, antes del despliegue, puedes decir que un Peregrino Leproso o un Prisionero Eclesiástico será quebrado en la rueda para mostrar su piedad y devoción. La miniatura elegida se elimina permanentemente de tu Banda, pero en una campaña puedes añadir sus Pertrechos al Arsenal de tu Banda. Las heridas que se infligirían al Santuario Anacoreta las sufre en su lugar su desdichada víctima, hasta que esta finalmente fallece. Esto se representa con las siguientes reglas especiales, que se aplican al Santuario Anacoreta hasta que sufra un resultado de Fuera de Combate en la Tabla de Heridas:\n• Tiene una Característica de Armadura de 0 y no tiene las Palabras Clave ANULA METRALLA ni DURO.\n• Trata los resultados de Derribada como resultados de Golpe Leve.\n• La primera vez que el Santuario Anacoreta sufra un resultado de Fuera de Combate en la Tabla de Heridas, trátalo como un resultado de Sin Efecto. Cuando esto ocurra, retira todos los MARCADORES DE SANGRE del Santuario; desde entonces, estas reglas especiales dejan de aplicarse a la miniatura, que tiene una Característica de Armadura de -3 y obtiene las Palabras Clave ANULA ME-\nTRALLA y DURO (la Palabra Clave DURO se aplicará la próxima vez que sufra un resultado de Fuera de Combate en la Tabla de Heridas)."
+    ]
+   ],
+   "claves": "PEREGRINO, MIEDO, ANULA METRALLA, FUERTE, DURO, NO ASCENDIBLE",
+   "propios": [
+    {
+     "nombre": "Maza Rompehuesos",
+     "en": "Bonebreaker Mace",
+     "tipo": "1 Mano",
+     "alcance": "C/C",
+     "claves": "+1 DADO DE HERIDA, INNATO, ARRIESGADO",
+     "reglas": []
+    },
+    {
+     "nombre": "Rueda de Catalina",
+     "en": "Catherine Wheel",
+     "tipo": "1 Mano",
+     "alcance": "C/C",
+     "claves": "+1 DADO, LETAL, PESADO, INNATO, ARRIESGADO",
+     "reglas": []
+    }
+   ],
+   "sinArmeria": true
+  }
+ ],
+ "poderes": [],
+ "variantes": [
+  {
+   "id": "san-lazaro",
+   "nombre": "Caballeros de San Lázaro",
+   "en": "The Knights of Saint Lazarus",
+   "reglas": [
+    [
+     "",
+     "A una Banda de los Caballeros de San Lázaro se le aplican las siguientes reglas especiales:"
+    ],
+    [
+     "Armería Bendita",
+     "en una Banda de los Caballeros de San Lázaro, las Pistolas Automáticas cuestan 15 ♛, los Cascos de Combate cuestan 5 ♛ y las Grandes Espadas cuestan 7 ♛. Además, sus miniaturas no pueden tener Lanzallamas, Cañones de Barca, Fusiles de Francotirador ni Subfusiles."
+    ],
+    [
+     "Seguidores de San Lázaro",
+     "una Banda de los Caballeros de San Lázaro puede tener un Señor Temporal como Patrono, además de las opciones estándar a elegir."
+    ],
+    [
+     "Orden de Caballería",
+     "una Banda de los Caballeros de San Lázaro debe incluir 1-3 Caballeros Leprosos [Leper-Knights]. Usan la entrada de Banda Castigador Lazarista, pero deben llevar una Armadura, tienen una Característica de Cuerpo a Cuerpo de +2 DADOS y sustituyen la Capacidad Látigo de Dios por la Capacidad Código de Caballería.\n• Código de Caballería: cuando un Caballero Leproso haga un Ataque Cuerpo a Cuerpo que deje Fuera de Combate a una miniatura enemiga, puedes retirar 1 MARCADOR DE SANGRE del Caballero Leproso o de una miniatura amiga a 3\" o menos de él. Si la miniatura enemiga tenía la Palabra Clave ÉLITE, puedes colocar 1 MARCADOR DE BENDICIÓN junto al Caballero Leproso en lugar de retirar un MARCADOR DE SANGRE."
+    ],
+    [
+     "Código Sagrado",
+     "una Banda de los Caballeros de San Lázaro debe incluir 1-6 Monjas Estigmáticas. Además, no puede incluir Comulgantes Lazaristas ni Castigadores Lazaristas, y sus miniaturas no pueden realizar voluntariamente una ACCIÓN de Retirada."
+    ]
+   ],
+   "armeria": [],
+   "armeriaCompleta": false,
+   "propios": [],
+   "unidades": [],
+   "poderes": [],
+   "excluir": [
+    "Comulgante Lazarista",
+    "Castigador Lazarista"
+   ],
+   "limites": {
+    "Monjas Estigmáticas": [
+     1,
+     6
+    ]
+   },
+   "derivadas": [
+    {
+     "nombre": "Caballeros Leprosos",
+     "en": "Leper-Knights",
+     "base": "Castigador Lazarista",
+     "min": 1,
+     "max": 3,
+     "cac": "+2 DADOS",
+     "texto": "Usan la Entrada de Banda Castigador Lazarista, pero deben llevar una Armadura, tienen +2 DADOS en Cuerpo a Cuerpo y sustituyen Látigo de Dios por Código de Caballería."
+    }
+   ],
+   "prohibidos": [
+    "Lanzallamas",
+    "Cañón de Barca",
+    "Fusil de Francotirador",
+    "Subfusil"
+   ],
+   "costes": {
+    "Pistola Automática": [
+     15,
+     "d"
+    ],
+    "Casco de Combate": [
+     5,
+     "d"
+    ],
+    "Gran Espada/Hacha": [
+     7,
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "rebano-bendito",
+   "nombre": "Procesión del Rebaño Bendito",
+   "en": "Procession of the Blessed Flock",
+   "reglas": [
+    [
+     "",
+     "A una Banda de la Procesión del Rebaño Bendito se le aplican las siguientes reglas especiales:"
+    ],
+    [
+     "Procesión Desaliñada",
+     "una Banda de la Procesión del Rebaño Bendito solo puede tener 0-2 Monjas Estigmáticas, y no puede incluir Santuarios Anacoreta ni Peregrinos Leprosos."
+    ],
+    [
+     "Rebaño Flagelante",
+     "los Prisioneros Eclesiásticos de una Banda de la Procesión del Rebaño Bendito tienen una Característica A Distancia de -1 DADO sin coste adicional en ♛. Además, pueden comprar Mosquetes, Trabucos, Cruces de Guerra, Manguales/Flagelos, Vestiduras Harapientas y Escudos de Trinchera de la Tabla de Armería de la Procesión de la Sagrada Aflicción."
+    ],
+    [
+     "Guía",
+     "si un Comulgante Lazarista amigo es Activado mientras no está a 6\" o menos de un Castigador Lazarista amigo, todas las Tiradas de Éxito que haga durante esa Activación se convierten en Tiradas de Éxito Arriesgadas (no hay efecto adicional si ya lo son)."
+    ],
+    [
+     "Armería de Rebusca",
+     "una Banda de la Procesión del Rebaño Bendito no puede tener Pistolas Automáticas, Fusiles Semiautomáticos, Fusiles de Francotirador, Subfusiles, Granadas Incendiarias ni Armadura Reforzada."
+    ],
+    [
+     "Pastores y Corderos",
+     "una Banda de la Procesión del Rebaño Bendito puede incluir 1-3 Castigadores Lazaristas y 1-6 Comulgantes Lazaristas. Se debe coger un Castigador Lazarista por cada 2 Comulgantes Lazaristas o fracción (p. ej., 3 Comulgantes necesitarían 2 Castigadores que velaran por ellos). Los Comulgantes Lazaristas de esta Banda no tienen la Palabra Clave ÉLITE, pero su coste sigue siendo el mismo."
+    ]
+   ],
+   "armeria": [],
+   "armeriaCompleta": false,
+   "propios": [],
+   "unidades": [],
+   "poderes": [],
+   "excluir": [
+    "Santuario Anacoreta",
+    "Peregrinos Leprosos"
+   ],
+   "limites": {
+    "Monjas Estigmáticas": [
+     0,
+     2
+    ],
+    "Castigador Lazarista": [
+     1,
+     3
+    ],
+    "Comulgante Lazarista": [
+     1,
+     6
+    ]
+   },
+   "prohibidos": [
+    "Pistola Automática",
+    "Fusil Semiautomático",
+    "Fusil de Francotirador",
+    "Subfusil",
+    "Granadas Incendiarias",
+    "Armadura Reforzada"
+   ]
+  }
+ ]
+}
